@@ -14,15 +14,20 @@
     "help": "How to play",
     "settings": "Settings",
     "feedback": "Contact us",
-    "privacy": "Privacy"
+    "privacy": "Privacy",
+    "stats": "My stats",
+    "account": "Account"
   },
-  "list": { "comma": ", " },
+  "list": {
+    "comma": ", "
+  },
   "maps": {
     "world": "World",
     "egypt": "Egypt",
     "saudi": "Saudi Arabia",
     "iraq": "Iraq",
-    "tunisia": "Tunisia"
+    "tunisia": "Tunisia",
+    "label": "Map"
   },
   "game": {
     "loading": "Getting the route ready…",
@@ -33,7 +38,9 @@
     "guess": "Guess",
     "guesses": "Your guesses",
     "count": "Guess {used} of {total}",
-    "countOnly": "Guesses: {used}"
+    "countOnly": "Guesses: {used}",
+    "hard": "Hard mode: names are hidden on the map.",
+    "hidden": "The map is hidden. You can show it again in Settings."
   },
   "marks": {
     "on_track": "On track",
@@ -87,7 +94,8 @@
     "hints": "Hints: {count}",
     "route": "Send this route to a friend",
     "routeNote": "The link opens the same start and end, in your friend's language.",
-    "dare": "Do you know the way from {start} to {end}?"
+    "dare": "Do you know the way from {start} to {end}?",
+    "hard": "Hard mode"
   },
   "reminder": {
     "title": "Remind me every day",
@@ -125,6 +133,19 @@
       "ask": "Not chosen yet",
       "yes": "Yes",
       "no": "No"
+    },
+    "level": {
+      "title": "Difficulty",
+      "note": "One at a time. If you have already started guessing, hard mode begins with your next game.",
+      "normal": "Normal",
+      "hard": "Hard: no names on the map",
+      "hidden": "No map"
+    },
+    "projection": {
+      "title": "Map shape",
+      "note": "The first keeps sizes closer to real life. The second draws faster.",
+      "even": "True sizes",
+      "mercator": "Mercator"
     }
   },
   "feedback": {
@@ -198,6 +219,64 @@
     "offline": "No connection. Check your network and try again.",
     "unexpected": "Something went wrong on our side. Try again.",
     "retry": "Try again",
-    "home": "Go to today's route"
+    "home": "Go to today's route",
+    "bad_sign_in": "Signing in didn't work. Ask for a new link.",
+    "already_signed_in": "You are signed in, so your stats are already safe.",
+    "bad_code": "That code is wrong or has expired.",
+    "not_finished": "Finish the game first.",
+    "link_expired": "That link has expired. Ask for a new one."
+  },
+  "stats": {
+    "title": "My stats",
+    "played": "Games",
+    "winRate": "Win rate",
+    "streak": "Current streak",
+    "bestStreak": "Longest streak",
+    "perfectRate": "Perfect rate",
+    "cleanRate": "Without hints",
+    "hintsUsed": "Hints used",
+    "lastTen": "Wins in last 10",
+    "results": "How your games ended",
+    "result": "Result",
+    "perfect": "Perfect",
+    "failed": "Not finished",
+    "clean": "Without hints",
+    "hinted": "With hints",
+    "note": "Only the daily route counts. Practice and archive games never change these numbers.",
+    "share": "Copy my stats",
+    "guest": "Your stats are saved on this device only. To keep them for good:"
+  },
+  "world": {
+    "title": "The world today",
+    "top": "You are in the top {percent}",
+    "players": "Players finished: {count}"
+  },
+  "account": {
+    "signIn": "Sign in",
+    "why": "You don't need this to play. It keeps your stats on all your devices, and your past games come with you.",
+    "email": "Your email",
+    "sendLink": "Send me a link",
+    "sent": "We sent a link and a code to {email}. Open the link, or type the code here.",
+    "code": "Code",
+    "otherEmail": "Use another email",
+    "google": "Continue with Google",
+    "apple": "Continue with Apple",
+    "signedIn": "You are signed in",
+    "signedInNote": "Your stats are saved in your account and appear on any device you sign in on.",
+    "signOut": "Sign out"
+  },
+  "move": {
+    "title": "Move stats with a code",
+    "note": "No account needed: make a code on the old device and type it on the new one.",
+    "fromHere": "From this device",
+    "make": "Make a code",
+    "expires": "Works once, for 15 minutes.",
+    "toHere": "To this device",
+    "code": "Code from the other device",
+    "check": "Check",
+    "theirs": "Games that will move here: {count}.",
+    "lose": "They replace the games on this device ({count}). This can't be undone.",
+    "confirm": "Move the stats",
+    "cancel": "Cancel"
   }
 }

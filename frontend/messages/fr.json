@@ -1,0 +1,282 @@
+{
+  "app": {
+    "name": "Rahal",
+    "tagline": "L’énigme de géographie du jour",
+    "description": "Reliez deux pays en nommant ceux qui les séparent. Un nouvel itinéraire chaque jour."
+  },
+  "nav": {
+    "main": "Menu principal",
+    "more": "Autres liens",
+    "menu": "Menu",
+    "skip": "Aller au contenu",
+    "language": "Langue",
+    "daily": "Route du jour",
+    "help": "Comment jouer",
+    "settings": "Réglages",
+    "feedback": "Nous écrire",
+    "privacy": "Confidentialité",
+    "stats": "Mes statistiques",
+    "account": "Compte"
+  },
+  "list": {
+    "comma": ", "
+  },
+  "maps": {
+    "world": "Monde",
+    "egypt": "Égypte",
+    "saudi": "Arabie saoudite",
+    "iraq": "Irak",
+    "tunisia": "Tunisie",
+    "label": "Carte"
+  },
+  "game": {
+    "loading": "Préparation de la route…",
+    "route": "{start} → {end}",
+    "avoid": "Sans passer par : {names}",
+    "placeholder": "Tapez un nom de lieu",
+    "suggestions": "Suggestions",
+    "guess": "Essayer",
+    "guesses": "Vos essais",
+    "count": "Essai {used} sur {total}",
+    "countOnly": "Essais : {used}",
+    "hard": "Mode difficile : les noms sont masqués sur la carte.",
+    "hidden": "La carte est masquée. Vous pouvez la réafficher dans les réglages."
+  },
+  "marks": {
+    "on_track": "Sur la route",
+    "right": "Juste, mais pas le suivant",
+    "close": "Proche",
+    "detour": "Détour",
+    "off_land": "Aucun chemin terrestre"
+  },
+  "map": {
+    "label": "Carte de la route : le départ, l’arrivée et vos essais",
+    "zoomIn": "Agrandir",
+    "zoomOut": "Réduire",
+    "reset": "Recentrer la carte"
+  },
+  "hints": {
+    "title": "Indices",
+    "note": "Les indices ne coûtent pas d’essai, mais apparaissent dans votre résultat.",
+    "nextShown": "Le prochain lieu est tracé en pointillés sur la carte.",
+    "allShown": "Tous les lieux restants sont tracés en pointillés sur la carte.",
+    "initials": "Initiales, dans l’ordre :",
+    "take1": "Tracer le prochain lieu",
+    "take2": "Tracer tous les lieux restants",
+    "take3": "Montrer les initiales"
+  },
+  "intro": {
+    "title": "Première visite ?",
+    "one": "Nommez les pays qui relient le départ à l’arrivée par la terre, dans l’ordre de votre choix.",
+    "two": "Après chaque essai, une marque vous dit s’il était bon.",
+    "three": "Un nom mal écrit ou répété ne coûte rien.",
+    "ok": "C’est parti",
+    "more": "Voir un exemple"
+  },
+  "result": {
+    "perfect": "Parfait",
+    "failed": "Plus d’essais",
+    "perfectNote": "La route la plus courte, dans l’ordre du départ à l’arrivée. Essais : {count}. Réponse la plus courte : {shortest}.",
+    "wonNote": "Vous y êtes ! Essais : {count}. Réponse la plus courte : {shortest}.",
+    "failedNote": "Lieux qui manquaient pour finir la route : {count}.",
+    "shortest": "Route la plus courte",
+    "missed": "Il manquait : {names}",
+    "again": "Rejouer",
+    "next": "Prochaine route dans",
+    "nextReady": "Une nouvelle route est prête"
+  },
+  "share": {
+    "copy": "Copier",
+    "copied": "Copié",
+    "send": "Partager",
+    "manual": "Copiez ce texte",
+    "result": "Copier le résultat",
+    "hints": "Indices : {count}",
+    "route": "Envoyer cette route à un ami",
+    "routeNote": "Le lien ouvre le même départ et la même arrivée, dans la langue de votre ami.",
+    "dare": "Connaissez-vous le chemin : {start} → {end} ?",
+    "hard": "Mode difficile"
+  },
+  "reminder": {
+    "title": "Me le rappeler chaque jour",
+    "note": "Ajoute un rendez-vous quotidien à l’agenda de votre appareil.",
+    "time": "Heure",
+    "add": "Ajouter à l’agenda"
+  },
+  "counting": {
+    "title": "Mesure d’usage",
+    "ask": "Pouvons-nous compter vos visites et ce que vous utilisez dans Rahal ? Pas de publicité, aucun partage. Le jeu marche pareil dans les deux cas.",
+    "more": "Détails",
+    "yes": "Oui",
+    "no": "Non"
+  },
+  "settings": {
+    "title": "Réglages",
+    "theme": {
+      "title": "Apparence",
+      "note": "Le contraste élevé rend frontières et marques plus nettes.",
+      "auto": "Comme l’appareil",
+      "light": "Clair",
+      "dark": "Sombre",
+      "contrast": "Contraste élevé"
+    },
+    "digits": {
+      "title": "Chiffres",
+      "note": "Choisissez ceux dont vous avez l’habitude.",
+      "auto": "Comme l’appareil",
+      "arab": "٤٢",
+      "latn": "42"
+    },
+    "counting": {
+      "title": "Mesure d’usage",
+      "note": "Nous comptons visites et partages seulement si vous acceptez.",
+      "ask": "Pas encore choisi",
+      "yes": "Oui",
+      "no": "Non"
+    },
+    "level": {
+      "title": "Difficulté",
+      "note": "Une seule à la fois. Si vous avez déjà commencé, le mode difficile débute à la prochaine partie.",
+      "normal": "Normal",
+      "hard": "Difficile : carte sans noms",
+      "hidden": "Sans carte"
+    },
+    "projection": {
+      "title": "Forme de la carte",
+      "note": "La première respecte mieux les tailles réelles. La seconde s’affiche plus vite.",
+      "even": "Tailles réelles",
+      "mercator": "Mercator"
+    }
+  },
+  "feedback": {
+    "title": "Nous écrire",
+    "note": "Un nom ou une frontière à corriger ? Une idée ? Nous lisons chaque message.",
+    "message": "Votre message",
+    "contact": "Votre e-mail, si vous voulez une réponse (facultatif)",
+    "send": "Envoyer",
+    "thanks": "Message bien reçu. Merci."
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "gamesTitle": "Vos parties",
+    "games": "Nous gardons vos essais et résultats pour les noter et afficher vos statistiques. Nous utilisons deux cookies nécessaires : l’un reconnaît vos parties sans contenir votre nom, l’autre retient votre langue.",
+    "accountTitle": "Votre compte",
+    "account": "Le compte est facultatif. Si vous en créez un, nous gardons votre e-mail pour la connexion, rien d’autre.",
+    "countingTitle": "Mesure d’usage",
+    "counting": "Si vous acceptez, nous comptons les visites, les partages et l’ouverture de certaines pages. Si vous refusez, ou ne choisissez pas, nous ne comptons rien de tout cela.",
+    "neverTitle": "Ce que nous ne faisons pas",
+    "never": "Nous ne vendons pas vos données, n’affichons pas de publicité et n’utilisons pas les outils de suivi d’autres sociétés.",
+    "dataTitle": "Sources des cartes",
+    "data": "Frontières et noms viennent de Natural Earth (domaine public), de geoBoundaries (Office central de statistique d’Irak et OCHA, CC BY 3.0 IGO) et des contributeurs d’OpenStreetMap (ODbL), avec nos modifications."
+  },
+  "help": {
+    "title": "Comment jouer",
+    "goal": "Vous avez un pays de départ et un pays d’arrivée. Nommez ceux qui les séparent jusqu’à ce qu’une route terrestre continue les relie. S’il y a plusieurs routes aussi courtes, toutes sont justes.",
+    "exampleTitle": "Exemple : de la Libye à l’Irak",
+    "exampleRoute": "Imaginons ces essais, dans cet ordre :",
+    "example": {
+      "jordan": "Jordanie : juste, mais pas encore reliée à la Libye.",
+      "egypt": "Égypte : sur la route. Elle vient juste après la Libye.",
+      "syria": "Syrie : proche. Y passer allonge la route d’un pays.",
+      "iran": "Iran : détour. Y passer ajoute plus d’un pays.",
+      "japan": "Japon : aucun chemin terrestre n’y mène d’ici.",
+      "palestine": "Palestine : sur la route, et c’est gagné ! Égypte, Palestine, Jordanie."
+    },
+    "anyOrder": "L’ordre ne compte pas pour gagner. Mais la route la plus courte, donnée dans l’ordre du départ à l’arrivée, est un « Parfait ». +1 signifie un essai de trop, et ainsi de suite.",
+    "hintsTitle": "Indices",
+    "hints": "Trois indices s’ouvrent l’un après l’autre : le contour du prochain lieu, les contours de tous les lieux restants, puis leurs initiales. Ils ne coûtent pas d’essai, mais apparaissent dans votre résultat.",
+    "limitTitle": "Combien d’essais ?",
+    "limit": "Autant que la réponse la plus courte en demande, plus quelques-uns : 4 pour une réponse de 3 pays, jusqu’à 8 pour les routes les plus longues. Les noms inconnus ou répétés ne comptent pas.",
+    "bordersTitle": "Qu’est-ce qu’une frontière ?",
+    "rules": {
+      "bridges": "Les ponts et tunnels qui existent comptent : Arabie saoudite et Bahreïn, Royaume-Uni et France, Danemark et Suède, Malaisie et Singapour.",
+      "points": "Se toucher en un seul point compte.",
+      "pieces": "Les morceaux séparés d’un pays ne sont pas reliés : pas d’Espagne au Maroc par Ceuta, ni de Russie en Pologne par Kaliningrad.",
+      "palestine": "La Palestine est un seul pays relié : elle touche l’Égypte et la Jordanie.",
+      "islands": "Trois liens entre îles sont admis : Irlande et Royaume-Uni, Indonésie et Malaisie, Groenland et Canada.",
+      "far": "Les territoires lointains ont leur propre nom : la Guyane n’est pas la France.",
+      "planned": "Les ponts pas encore construits ne comptent pas, comme celui entre l’Égypte et l’Arabie saoudite.",
+      "disputed": "Dans les zones disputées, nous dessinons qui contrôle le terrain aujourd’hui. Cela décrit la carte, ce n’est pas une prise de position."
+    },
+    "dayTitle": "Quand la route change-t-elle ?",
+    "day": "À minuit UTC, au même instant pour tout le monde."
+  },
+  "errors": {
+    "unknown": "Nous ne connaissons pas ce nom. Choisissez dans la liste.",
+    "repeated": "Vous l’avez déjà essayé.",
+    "is_start": "C’est le départ.",
+    "is_end": "C’est l’arrivée. Nommez ce qui vient avant.",
+    "not_allowed": "Ce lieu n’est pas permis sur cette route.",
+    "finished": "Cette partie est finie.",
+    "no_more_hints": "Vous avez utilisé tous les indices.",
+    "no_route": "Aucune route terrestre ne correspond à ces réglages.",
+    "no_map": "Cette carte n’est pas disponible.",
+    "no_game": "Nous n’avons pas trouvé cette partie.",
+    "no_player": "Rechargez la page pour recommencer.",
+    "no_day": "Pas de route pour ce jour.",
+    "no_page": "Cette page est hors de la carte",
+    "slow_down": "Trop d’essais. Attendez un peu, puis réessayez.",
+    "offline": "Pas de connexion. Vérifiez le réseau et réessayez.",
+    "unexpected": "Un problème est survenu de notre côté. Réessayez.",
+    "retry": "Réessayer",
+    "home": "Aller à la route du jour",
+    "bad_sign_in": "La connexion a échoué. Demandez un nouveau lien.",
+    "already_signed_in": "Vous êtes connecté(e), vos statistiques sont déjà en sécurité.",
+    "bad_code": "Ce code est faux ou a expiré.",
+    "not_finished": "Terminez d’abord la partie.",
+    "link_expired": "Ce lien a expiré. Demandez-en un nouveau."
+  },
+  "stats": {
+    "title": "Mes statistiques",
+    "played": "Parties",
+    "winRate": "Victoires",
+    "streak": "Série en cours",
+    "bestStreak": "Plus longue série",
+    "perfectRate": "Parfaits",
+    "cleanRate": "Sans indice",
+    "hintsUsed": "Indices utilisés",
+    "lastTen": "Victoires sur les 10 dernières",
+    "results": "Comment vos parties ont fini",
+    "result": "Résultat",
+    "perfect": "Parfait",
+    "failed": "Non terminée",
+    "clean": "Sans indice",
+    "hinted": "Avec indices",
+    "note": "Seule la route du jour compte. L’entraînement et les archives ne changent pas ces chiffres.",
+    "share": "Copier mes statistiques",
+    "guest": "Vos statistiques sont sur cet appareil seulement. Pour les garder :"
+  },
+  "world": {
+    "title": "Le monde aujourd’hui",
+    "top": "Vous êtes dans les meilleurs {percent}",
+    "players": "Joueurs ayant terminé : {count}"
+  },
+  "account": {
+    "signIn": "Se connecter",
+    "why": "Inutile pour jouer. Le compte garde vos statistiques sur tous vos appareils, et vos parties passées vous suivent.",
+    "email": "Votre e-mail",
+    "sendLink": "M’envoyer un lien",
+    "sent": "Nous avons envoyé un lien et un code à {email}. Ouvrez le lien ou tapez le code ici.",
+    "code": "Code",
+    "otherEmail": "Utiliser un autre e-mail",
+    "google": "Continuer avec Google",
+    "apple": "Continuer avec Apple",
+    "signedIn": "Vous êtes connecté(e)",
+    "signedInNote": "Vos statistiques sont dans votre compte et s’affichent sur tout appareil où vous vous connectez.",
+    "signOut": "Se déconnecter"
+  },
+  "move": {
+    "title": "Déplacer les statistiques avec un code",
+    "note": "Sans compte : créez un code sur l’ancien appareil et tapez-le sur le nouveau.",
+    "fromHere": "Depuis cet appareil",
+    "make": "Créer un code",
+    "expires": "Valable une fois, pendant 15 minutes.",
+    "toHere": "Vers cet appareil",
+    "code": "Code de l’autre appareil",
+    "check": "Vérifier",
+    "theirs": "Parties qui arriveront ici : {count}.",
+    "lose": "Elles remplacent les parties de cet appareil ({count}). C’est définitif.",
+    "confirm": "Déplacer les statistiques",
+    "cancel": "Annuler"
+  }
+}

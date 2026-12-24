@@ -2,10 +2,13 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import { guess, nameOf, openGame, solve } from "./helpers";
 
-const PAGES = ["", "/help", "/settings", "/feedback", "/privacy"];
+const PAGES = ["", "/help", "/settings", "/feedback", "/privacy", "/stats", "/account"];
+const LANGS = ["ar", "ur", "fa", "en", "es", "tr", "fr", "id"];
 
-for (const lang of ["ar", "en"]) {
-  for (const path of PAGES) {
+for (const lang of LANGS) {
+  // Every page in Arabic and English. The other languages share the layout, so three pages will do.
+  const pages = ["ar", "en"].includes(lang) ? PAGES : ["", "/help", "/account"];
+  for (const path of pages) {
     test(`accessible: /${lang}${path} @desktop`, async ({ page }) => {
       if (path) await page.goto(`/${lang}${path}`);
       else {

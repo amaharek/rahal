@@ -16,6 +16,7 @@ class NewGame(BaseModel):
     start: str | None = None
     end: str | None = None
     blocked: list[str] = Field(default=[], max_length=300)
+    hard: bool = False
 
 
 class NewGuess(BaseModel):
@@ -56,6 +57,7 @@ class GameOut(BaseModel):
     end: str
     blocked: list[str]
     limit: int | None
+    hard: bool
     status: str
     guesses: list[GuessOut]
     hints: HintsOut
@@ -72,3 +74,53 @@ class NewFeedback(BaseModel):
 class NewEvent(BaseModel):
     name: Literal["visit", "share", "open_ranking", "open_challenge", "open_race"]
     lang: Lang = "ar"
+
+
+class NewSession(BaseModel):
+    access_token: str = Field(max_length=8000)
+
+
+class Me(BaseModel):
+    signed_in: bool
+    games: int
+
+
+class TransferOut(BaseModel):
+    code: str
+    expires_at: datetime
+
+
+class TransferPreview(BaseModel):
+    """How many games the code brings, and how many this device would lose."""
+
+    theirs: int
+    mine: int
+
+
+class Bucket(BaseModel):
+    """How many games ended one way. `key` is perfect, 0, 1, 2 … or failed."""
+
+    key: str
+    clean: int
+    hinted: int
+
+
+class StatsOut(BaseModel):
+    played: int
+    won: int
+    streak: int
+    best_streak: int
+    perfect: int
+    no_hints: int
+    hints: int
+    last_ten: list[bool]
+    results: list[Bucket]
+
+
+class Standing(BaseModel):
+    """How the whole world did today, and where this player landed."""
+
+    players: int
+    results: list[Bucket]
+    mine: str
+    top_percent: int

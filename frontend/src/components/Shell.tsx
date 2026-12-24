@@ -9,7 +9,9 @@ import { CountingChoice } from "./CountingChoice";
 
 const PAGES = [
   { href: "/", key: "daily" },
+  { href: "/stats", key: "stats" },
   { href: "/help", key: "help" },
+  { href: "/account", key: "account" },
 ] as const;
 const SMALL_PAGES = ["settings", "feedback", "privacy"] as const;
 

@@ -26,12 +26,14 @@ export function CountingChoice() {
             {t("more")}
           </Link>
         </p>
-        <button type="button" className="btn" onClick={() => setPref("counting", "no")}>
-          {t("no")}
-        </button>
-        <button type="button" className="btn" onClick={() => setPref("counting", "yes")}>
-          {t("yes")}
-        </button>
+        <div className="flex gap-2">
+          <button type="button" className="btn" onClick={() => setPref("counting", "no")}>
+            {t("no")}
+          </button>
+          <button type="button" className="btn" onClick={() => setPref("counting", "yes")}>
+            {t("yes")}
+          </button>
+        </div>
       </div>
     </section>
   );

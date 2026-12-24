@@ -7,10 +7,20 @@ export type Prefs = {
   theme: "auto" | "light" | "dark" | "contrast";
   digits: "auto" | "arab" | "latn";
   counting: "ask" | "yes" | "no";
+  /** Harder ways to play. Only one can be on at a time (R-25). */
+  level: "normal" | "hard" | "hidden";
+  projection: "even" | "mercator";
   introduced: boolean;
 };
 
-const DEFAULTS: Prefs = { theme: "auto", digits: "auto", counting: "ask", introduced: false };
+const DEFAULTS: Prefs = {
+  theme: "auto",
+  digits: "auto",
+  counting: "ask",
+  level: "normal",
+  projection: "even",
+  introduced: false,
+};
 const listeners = new Set<() => void>();
 
 export function readPref<K extends keyof Prefs>(key: K): Prefs[K] {

@@ -69,7 +69,7 @@ export async function guess(page: Page, text: string) {
 export async function openGame(page: Page, path: string) {
   const seen = watchGame(page);
   await page.goto(path);
-  await expect(page.getByRole("button", { name: /خمّن|Guess/ })).toBeEnabled();
+  await expect(page.locator('form:has(input[role="combobox"]) button[type="submit"]').last()).toBeEnabled();
   await expect.poll(() => seen.length).toBeGreaterThan(0);
   const game = seen[0];
   if (!game) throw new Error("no game");

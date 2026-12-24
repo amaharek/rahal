@@ -42,7 +42,7 @@ export function Choice<T extends string>({
   );
 }
 
-function PrefChoice<K extends "theme" | "digits" | "counting">({
+function PrefChoice<K extends "theme" | "digits" | "counting" | "level" | "projection">({
   name,
   values,
 }: {
@@ -70,6 +70,8 @@ export function SettingsForm() {
   return (
     <div className="page space-y-4">
       <h1 className="font-bold text-2xl">{t("title")}</h1>
+      <PrefChoice name="level" values={["normal", "hard", "hidden"]} />
+      <PrefChoice name="projection" values={["even", "mercator"]} />
       <PrefChoice name="theme" values={["auto", "light", "dark", "contrast"]} />
       {locale === "ar" && <PrefChoice name="digits" values={["auto", "arab", "latn"]} />}
       <CountingSetting />

@@ -16,7 +16,8 @@ def at_most(count: int, seconds: float) -> Dependency:
 
     def check(request: Request) -> None:
         host = request.client.host if request.client else ""
-        hits, clock = _hits[(request.url.path, host)], time.monotonic()
+        route = request.scope["route"].path
+        hits, clock = _hits[(route, host)], time.monotonic()
         while hits and hits[0] < clock - seconds:
             hits.popleft()
         if len(hits) >= count:

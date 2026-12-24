@@ -1,0 +1,95 @@
+"use client";
+
+import { useLocale, useTranslations } from "next-intl";
+import { useEffect, useState } from "react";
+import { LANGUAGES, type Locale } from "@/i18n/languages";
+import { Link } from "@/i18n/routing";
+import { type ApiError, api } from "@/lib/api";
+import { useNumber } from "@/lib/numbers";
+import { isolate } from "@/lib/share";
+import type { Me, Stats } from "@/lib/types";
+import { MapSelect } from "./MapSelect";
+import { ResultBars } from "./ResultBars";
+import { ShareButtons } from "./ShareButtons";
+
+export function StatsView() {
+  const t = useTranslations();
+  const n = useNumber();
+  const rtl = LANGUAGES[useLocale() as Locale].dir === "rtl";
+  const [map, setMap] = useState("world");
+  const [stats, setStats] = useState<Stats | null>(null);
+  const [me, setMe] = useState<Me | null>(null);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    setError("");
+    api<Stats>(`/stats?map=${map}`).then(setStats, (e: ApiError) => setError(e.code));
+  }, [map]);
+  useEffect(() => {
+    api<Me>("/me").then(setMe, () => {});
+  }, []);
+
+  const percent = (part: number, whole: number) =>
+    isolate(`${n(whole ? Math.round((100 * part) / whole) : 0)}%`);
+  const cards = stats && [
+    ["played", n(stats.played)],
+    ["winRate", percent(stats.won, stats.played)],
+    ["streak", n(stats.streak)],
+    ["bestStreak", n(stats.best_streak)],
+    ["perfectRate", percent(stats.perfect, stats.played)],
+    ["cleanRate", percent(stats.no_hints, stats.played)],
+    ["hintsUsed", n(stats.hints)],
+    ["lastTen", percent(stats.last_ten.filter(Boolean).length, stats.last_ten.length)],
+  ];
+  const text =
+    cards &&
+    [
+      `${t("app.name")} · ${t("stats.title")} · ${t(`maps.${map}`)}`,
+      ...cards.map(([key, value]) => `${rtl ? "\u200f" : ""}${t(`stats.${key}`)}: ${value}`),
+      typeof window === "undefined" ? "" : window.location.origin,
+    ].join("\n");
+
+  return (
+    <div className="page space-y-5">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h1 className="font-bold text-2xl">{t("stats.title")}</h1>
+        <MapSelect value={map} onChange={setMap} />
+      </div>
+      {error && (
+        <p role="alert" className="font-semibold text-bad">
+          {t(`errors.${error}`)}
+        </p>
+      )}
+      {me && !me.signed_in && me.games > 0 && (
+        <p className="card bg-tint">
+          {t("stats.guest")}{" "}
+          <Link href="/account" className="font-semibold underline">
+            {t("nav.account")}
+          </Link>
+        </p>
+      )}
+      {stats && cards && (
+        <>
+          <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4" data-testid="stats">
+            {cards.map(([key, value]) => (
+              <div key={key} className="card flex flex-col-reverse">
+                <dt className="text-sm text-soft">{t(`stats.${key}`)}</dt>
+                <dd className="font-bold text-2xl" data-testid={key}>
+                  {value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <section className="card" aria-labelledby="results">
+            <h2 id="results" className="mb-2 font-bold">
+              {t("stats.results")}
+            </h2>
+            <ResultBars results={stats.results} />
+          </section>
+          <p className="text-soft">{t("stats.note")}</p>
+          <ShareButtons text={text ?? ""} label={t("stats.share")} />
+        </>
+      )}
+    </div>
+  );
+}

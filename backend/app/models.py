@@ -65,6 +65,7 @@ class Game(Base):
     limit: Mapped[int | None]
     lang: Mapped[str] = mapped_column(String(2))
     guesses: Mapped[list[dict[str, str]]] = mapped_column(JSONB, default=list)
+    hard: Mapped[bool] = mapped_column(default=False, server_default=text("false"))
     hints: Mapped[int] = mapped_column(default=0)
     hinted: Mapped[str | None] = mapped_column(String(8))
     status: Mapped[str] = mapped_column(String(8), default="playing")
@@ -96,3 +97,13 @@ class Event(Base):
     lang: Mapped[str] = mapped_column(String(2))
     details: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict)
     created_at: Mapped[datetime] = mapped_column(TIMESTAMP(timezone=True), default=now)
+
+
+class Transfer(Base):
+    """A short-lived code that moves a guest's stats to another device."""
+
+    __tablename__ = "transfers"
+
+    code: Mapped[str] = mapped_column(String(8), primary_key=True)
+    player_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("players.id", ondelete="CASCADE"))
+    expires_at: Mapped[datetime] = mapped_column(TIMESTAMP(timezone=True))

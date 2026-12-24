@@ -55,6 +55,21 @@ function project(lands: Land[], mercator: boolean, unit: number): GeoProjection 
   );
 }
 
+type Label = { id: string; name: string; at: [number, number]; look: Land["look"] };
+
+/** Labels that would sit on top of each other wait until the player zooms in. Ends go first. */
+function readable(labels: Label[], size: number): Label[] {
+  const first = (l: Label) => (l.look === "end" ? 0 : 1);
+  const placed: Label[] = [];
+  for (const label of [...labels].sort((a, b) => first(a) - first(b))) {
+    const covers = (other: Label) =>
+      Math.abs(label.at[0] - other.at[0]) < (label.name.length + other.name.length) * size * 0.27 &&
+      Math.abs(label.at[1] - other.at[1]) < size;
+    if (!placed.some(covers)) placed.push(label);
+  }
+  return placed;
+}
+
 type View = { k: number; x: number; y: number };
 const HOME: View = { k: 1, x: 0, y: 0 };
 
@@ -80,6 +95,11 @@ export function GameMap({ lands, mercator = false }: { lands: Land[]; mercator?:
       at: path.centroid(mainland(land.shape)),
     }));
   }, [lands, mercator, unit]);
+
+  const size = (13 * unit) / view.k;
+  const labels = drawn.flatMap(({ id, name, at, look }) =>
+    name && Number.isFinite(at[0]) ? [{ id, name, at, look }] : [],
+  );
 
   const zoom = (by: number, cx = WIDTH / 2, cy = HEIGHT / 2) =>
     setView((v) => {
@@ -171,26 +191,24 @@ export function GameMap({ lands, mercator = false }: { lands: Land[]; mercator?:
               strokeLinejoin="round"
             />
           ))}
-          {drawn
-            .filter((l) => l.name && Number.isFinite(l.at[0]))
-            .map(({ id, at, name }) => (
-              <text
-                key={id}
-                x={at[0]}
-                y={at[1]}
-                textAnchor="middle"
-                dominantBaseline="middle"
-                fontSize={(13 * unit) / view.k}
-                fontWeight={700}
-                fill="var(--ink)"
-                stroke="var(--card)"
-                strokeWidth={(3.5 * unit) / view.k}
-                strokeLinejoin="round"
-                paintOrder="stroke"
-              >
-                {name}
-              </text>
-            ))}
+          {readable(labels, size).map(({ id, at, name }) => (
+            <text
+              key={id}
+              x={at[0]}
+              y={at[1]}
+              textAnchor="middle"
+              dominantBaseline="middle"
+              fontSize={size}
+              fontWeight={700}
+              fill="var(--ink)"
+              stroke="var(--card)"
+              strokeWidth={size * 0.27}
+              strokeLinejoin="round"
+              paintOrder="stroke"
+            >
+              {name}
+            </text>
+          ))}
         </g>
       </svg>
       <div className="absolute end-2 top-2 flex flex-col gap-1">

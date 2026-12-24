@@ -68,6 +68,7 @@ async def open_game(db: Db, player: Player, asked: NewGame, today: date) -> Game
         "blocked": sorted(route.blocked),
         "limit": Play.start(route).limit,
         "lang": asked.lang,
+        "hard": asked.hard,
     }
     if day is None:
         game = Game(**values)
@@ -76,7 +77,7 @@ async def open_game(db: Db, player: Player, asked: NewGame, today: date) -> Game
         return game
     # Two tabs opening today's game at once must end up in the same game.
     await db.execute(insert(Game).values(**_defaults(values)).on_conflict_do_nothing())
-    return (
+    game = (
         await db.scalars(
             select(Game).where(
                 Game.player_id == player.id,
@@ -86,6 +87,10 @@ async def open_game(db: Db, player: Player, asked: NewGame, today: date) -> Game
             )
         )
     ).one()
+    # Hard mode can still change until the first guess, never halfway through (R-25).
+    if not game.guesses and not game.hints and game.hard != asked.hard:
+        game.hard = asked.hard
+    return game
 
 
 def _defaults(values: dict[str, Any]) -> dict[str, Any]:
@@ -150,6 +155,7 @@ def view(game: Game) -> GameOut:
         end=game.end,
         blocked=game.blocked,
         limit=game.limit,
+        hard=game.hard,
         status=game.status,
         guesses=[
             GuessOut(unit=g.unit, mark=g.mark, connected=g.unit in connected) for g in play.guesses

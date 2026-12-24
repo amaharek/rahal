@@ -36,7 +36,10 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
   const text = shareText({
     heading: `${titleOf(game)} · ${nameResult(result)} · ${score}`,
     guesses: game.guesses,
-    notes: [game.hints.used ? `💡 ${t("share.hints", { count: n(game.hints.used) })}` : ""],
+    notes: [
+      game.hints.used ? `💡 ${t("share.hints", { count: n(game.hints.used) })}` : "",
+      game.hard ? `💪 ${t("share.hard")}` : "",
+    ],
     url: game.mode === "daily" && game.map === "world" ? site : routeLink,
     rtl: LANGUAGES[locale].dir === "rtl",
   });

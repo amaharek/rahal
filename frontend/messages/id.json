@@ -1,0 +1,282 @@
+{
+  "app": {
+    "name": "Rahal",
+    "tagline": "Teka-teki geografi harian",
+    "description": "Hubungkan dua negara dengan menyebut negara di antaranya. Rute baru setiap hari."
+  },
+  "nav": {
+    "main": "Menu utama",
+    "more": "Tautan lain",
+    "menu": "Menu",
+    "skip": "Langsung ke isi",
+    "language": "Bahasa",
+    "daily": "Rute hari ini",
+    "help": "Cara bermain",
+    "settings": "Pengaturan",
+    "feedback": "Hubungi kami",
+    "privacy": "Privasi",
+    "stats": "Statistik saya",
+    "account": "Akun"
+  },
+  "list": {
+    "comma": ", "
+  },
+  "maps": {
+    "world": "Dunia",
+    "egypt": "Mesir",
+    "saudi": "Arab Saudi",
+    "iraq": "Irak",
+    "tunisia": "Tunisia",
+    "label": "Peta"
+  },
+  "game": {
+    "loading": "Menyiapkan rute…",
+    "route": "{start} ke {end}",
+    "avoid": "Tanpa melewati: {names}",
+    "placeholder": "Ketik nama tempat",
+    "suggestions": "Saran",
+    "guess": "Tebak",
+    "guesses": "Tebakan Anda",
+    "count": "Tebakan {used} dari {total}",
+    "countOnly": "Tebakan: {used}",
+    "hard": "Mode sulit: nama disembunyikan di peta.",
+    "hidden": "Peta disembunyikan. Anda bisa menampilkannya lagi di Pengaturan."
+  },
+  "marks": {
+    "on_track": "Di jalur",
+    "right": "Benar, tapi bukan berikutnya",
+    "close": "Dekat",
+    "detour": "Memutar",
+    "off_land": "Tak ada jalan darat"
+  },
+  "map": {
+    "label": "Peta rute: awal, akhir, dan tebakan Anda sejauh ini",
+    "zoomIn": "Perbesar",
+    "zoomOut": "Perkecil",
+    "reset": "Atur ulang peta"
+  },
+  "hints": {
+    "title": "Petunjuk",
+    "note": "Petunjuk tidak memakai jatah tebakan, tapi tampil di hasil Anda.",
+    "nextShown": "Tempat berikutnya digambar di peta dengan garis putus-putus.",
+    "allShown": "Semua tempat yang tersisa digambar di peta dengan garis putus-putus.",
+    "initials": "Huruf awal, berurutan:",
+    "take1": "Gambar tempat berikutnya",
+    "take2": "Gambar semua yang tersisa",
+    "take3": "Tampilkan huruf awal"
+  },
+  "intro": {
+    "title": "Baru pertama kali?",
+    "one": "Sebutkan negara yang menghubungkan awal dan akhir lewat darat, urutannya bebas.",
+    "two": "Setelah tiap tebakan, sebuah tanda memberi tahu seberapa bagus.",
+    "three": "Nama yang salah ketik atau berulang tidak mengurangi jatah.",
+    "ok": "Ayo main",
+    "more": "Lihat contoh"
+  },
+  "result": {
+    "perfect": "Sempurna",
+    "failed": "Tebakan habis",
+    "perfectNote": "Rute terpendek, berurutan dari awal ke akhir. Tebakan: {count}. Jawaban terpendek: {shortest}.",
+    "wonNote": "Berhasil! Tebakan: {count}. Jawaban terpendek: {shortest}.",
+    "failedNote": "Tempat yang masih kurang untuk melengkapi rute: {count}.",
+    "shortest": "Rute terpendek",
+    "missed": "Yang terlewat: {names}",
+    "again": "Main lagi",
+    "next": "Rute berikutnya dalam",
+    "nextReady": "Rute baru sudah siap"
+  },
+  "share": {
+    "copy": "Salin",
+    "copied": "Tersalin",
+    "send": "Bagikan",
+    "manual": "Salin teks ini",
+    "result": "Salin hasil",
+    "hints": "Petunjuk: {count}",
+    "route": "Kirim rute ini ke teman",
+    "routeNote": "Tautan membuka awal dan akhir yang sama, dalam bahasa teman Anda.",
+    "dare": "Tahukah Anda jalan dari {start} ke {end}?",
+    "hard": "Mode sulit"
+  },
+  "reminder": {
+    "title": "Ingatkan saya setiap hari",
+    "note": "Menambahkan jadwal harian ke kalender perangkat Anda.",
+    "time": "Jam",
+    "add": "Tambahkan ke kalender"
+  },
+  "counting": {
+    "title": "Hitungan pemakaian",
+    "ask": "Bolehkah kami menghitung kunjungan dan apa yang Anda pakai di Rahal? Tanpa iklan, tidak dibagikan ke siapa pun. Gim tetap berjalan penuh apa pun pilihan Anda.",
+    "more": "Rincian",
+    "yes": "Ya",
+    "no": "Tidak"
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "theme": {
+      "title": "Tampilan",
+      "note": "Kontras tinggi membuat batas dan tanda lebih jelas.",
+      "auto": "Seperti perangkat",
+      "light": "Terang",
+      "dark": "Gelap",
+      "contrast": "Kontras tinggi"
+    },
+    "digits": {
+      "title": "Angka",
+      "note": "Pilih yang biasa Anda pakai.",
+      "auto": "Seperti perangkat",
+      "arab": "٤٢",
+      "latn": "42"
+    },
+    "counting": {
+      "title": "Hitungan pemakaian",
+      "note": "Kami menghitung kunjungan dan pembagian hanya jika Anda setuju.",
+      "ask": "Belum dipilih",
+      "yes": "Ya",
+      "no": "Tidak"
+    },
+    "level": {
+      "title": "Kesulitan",
+      "note": "Satu saja sekaligus. Jika sudah mulai menebak, mode sulit dimulai di gim berikutnya.",
+      "normal": "Normal",
+      "hard": "Sulit: tanpa nama di peta",
+      "hidden": "Tanpa peta"
+    },
+    "projection": {
+      "title": "Bentuk peta",
+      "note": "Yang pertama lebih dekat ke ukuran asli. Yang kedua lebih cepat digambar.",
+      "even": "Ukuran asli",
+      "mercator": "Mercator"
+    }
+  },
+  "feedback": {
+    "title": "Hubungi kami",
+    "note": "Menemukan nama atau batas yang salah? Punya ide? Kami membaca setiap pesan.",
+    "message": "Pesan Anda",
+    "contact": "Email Anda, jika ingin dibalas (opsional)",
+    "send": "Kirim",
+    "thanks": "Pesan Anda sudah kami terima. Terima kasih."
+  },
+  "privacy": {
+    "title": "Privasi",
+    "gamesTitle": "Permainan Anda",
+    "games": "Kami menyimpan tebakan dan hasil Anda untuk menilainya dan menampilkan statistik. Kami memakai dua kuki yang diperlukan: satu mengenali permainan Anda tanpa memuat nama, satu lagi mengingat bahasa Anda.",
+    "accountTitle": "Akun Anda",
+    "account": "Akun bersifat opsional. Jika Anda membuatnya, kami hanya menyimpan email untuk masuk.",
+    "countingTitle": "Hitungan pemakaian",
+    "counting": "Jika Anda setuju, kami menghitung kunjungan, pembagian, dan pembukaan halaman tertentu. Jika menolak atau tidak memilih, kami tidak menghitungnya.",
+    "neverTitle": "Yang tidak kami lakukan",
+    "never": "Kami tidak menjual data Anda, tidak menampilkan iklan, dan tidak memakai alat pelacak perusahaan lain.",
+    "dataTitle": "Sumber peta",
+    "data": "Batas dan nama berasal dari Natural Earth (domain publik), geoBoundaries (Kantor Statistik Pusat Irak dan OCHA, CC BY 3.0 IGO), dan kontributor OpenStreetMap (ODbL), dengan perubahan dari kami."
+  },
+  "help": {
+    "title": "Cara bermain",
+    "goal": "Anda mendapat negara awal dan negara akhir. Sebutkan yang ada di antaranya sampai jalur darat tanpa putus menghubungkan keduanya. Jika ada lebih dari satu rute terpendek, semuanya benar.",
+    "exampleTitle": "Contoh: Libya ke Irak",
+    "exampleRoute": "Misalkan Anda menebak dengan urutan ini:",
+    "example": {
+      "jordan": "Yordania: benar, tapi belum terhubung ke Libya.",
+      "egypt": "Mesir: di jalur. Letaknya tepat setelah Libya.",
+      "syria": "Suriah: dekat. Lewat sana membuat rute lebih panjang satu negara.",
+      "iran": "Iran: memutar. Lewat sana menambah lebih dari satu negara.",
+      "japan": "Jepang: tak ada jalan darat dari sini.",
+      "palestine": "Palestina: di jalur, dan selesai! Mesir, Palestina, lalu Yordania."
+    },
+    "anyOrder": "Urutan tidak penting untuk menang. Tapi rute terpendek yang ditebak berurutan dari awal ke akhir adalah “Sempurna”. +1 berarti satu tebakan lebih, dan seterusnya.",
+    "hintsTitle": "Petunjuk",
+    "hints": "Tiga petunjuk terbuka satu per satu: garis batas tempat berikutnya, garis batas semua yang tersisa, lalu huruf awalnya. Tidak memakai jatah tebakan, tapi tampil di hasil Anda.",
+    "limitTitle": "Berapa tebakan?",
+    "limit": "Sebanyak yang dibutuhkan jawaban terpendek, ditambah sedikit: 4 untuk jawaban 3 negara, hingga 8 untuk rute terpanjang. Nama yang tidak dikenal atau berulang tidak dihitung.",
+    "bordersTitle": "Apa yang dihitung sebagai batas?",
+    "rules": {
+      "bridges": "Jembatan dan terowongan yang sudah ada dihitung: Arab Saudi dan Bahrain, Britania Raya dan Prancis, Denmark dan Swedia, Malaysia dan Singapura.",
+      "points": "Bersentuhan di satu titik dihitung.",
+      "pieces": "Bagian negara yang terpisah tidak saling terhubung: tak ada jalan dari Spanyol ke Maroko lewat Ceuta, atau dari Rusia ke Polandia lewat Kaliningrad.",
+      "palestine": "Palestina adalah satu negara yang terhubung: berbatasan dengan Mesir dan Yordania.",
+      "islands": "Tiga hubungan pulau diperbolehkan: Irlandia dan Britania Raya, Indonesia dan Malaysia, Greenland dan Kanada.",
+      "far": "Wilayah yang jauh punya nama sendiri: Guyana Prancis bukan Prancis.",
+      "planned": "Jembatan yang belum dibangun tidak dihitung, seperti Mesir ke Arab Saudi.",
+      "disputed": "Di wilayah sengketa, kami menggambar siapa yang menguasai tanahnya sekarang. Itu menjelaskan peta, bukan sikap kami."
+    },
+    "dayTitle": "Kapan rute berganti?",
+    "day": "Tengah malam UTC, pada saat yang sama untuk semua orang di dunia."
+  },
+  "errors": {
+    "unknown": "Kami tidak mengenal nama itu. Pilih dari daftar.",
+    "repeated": "Itu sudah Anda tebak.",
+    "is_start": "Itu titik awal.",
+    "is_end": "Itu titik akhir. Sebutkan yang sebelumnya.",
+    "not_allowed": "Tempat itu tidak boleh dipakai di rute ini.",
+    "finished": "Permainan ini sudah selesai.",
+    "no_more_hints": "Semua petunjuk sudah dipakai.",
+    "no_route": "Tidak ada rute darat yang cocok dengan pengaturan itu.",
+    "no_map": "Peta itu tidak tersedia.",
+    "no_game": "Permainan itu tidak ditemukan.",
+    "no_player": "Muat ulang halaman untuk mulai lagi.",
+    "no_day": "Tidak ada rute untuk hari itu.",
+    "no_page": "Halaman ini di luar peta",
+    "slow_down": "Terlalu banyak percobaan. Tunggu sebentar, lalu coba lagi.",
+    "offline": "Tidak ada koneksi. Periksa jaringan dan coba lagi.",
+    "unexpected": "Ada masalah di pihak kami. Coba lagi.",
+    "retry": "Coba lagi",
+    "home": "Ke rute hari ini",
+    "bad_sign_in": "Gagal masuk. Minta tautan baru.",
+    "already_signed_in": "Anda sudah masuk, jadi statistik Anda aman.",
+    "bad_code": "Kode itu salah atau sudah kedaluwarsa.",
+    "not_finished": "Selesaikan permainannya dulu.",
+    "link_expired": "Tautan itu sudah kedaluwarsa. Minta yang baru."
+  },
+  "stats": {
+    "title": "Statistik saya",
+    "played": "Permainan",
+    "winRate": "Tingkat menang",
+    "streak": "Rentetan sekarang",
+    "bestStreak": "Rentetan terpanjang",
+    "perfectRate": "Tingkat sempurna",
+    "cleanRate": "Tanpa petunjuk",
+    "hintsUsed": "Petunjuk dipakai",
+    "lastTen": "Menang di 10 terakhir",
+    "results": "Akhir permainan Anda",
+    "result": "Hasil",
+    "perfect": "Sempurna",
+    "failed": "Tidak selesai",
+    "clean": "Tanpa petunjuk",
+    "hinted": "Dengan petunjuk",
+    "note": "Hanya rute harian yang dihitung. Latihan dan arsip tidak mengubah angka ini.",
+    "share": "Salin statistik saya",
+    "guest": "Statistik Anda hanya ada di perangkat ini. Agar tersimpan selamanya:"
+  },
+  "world": {
+    "title": "Dunia hari ini",
+    "top": "Anda termasuk {percent} teratas",
+    "players": "Pemain yang selesai: {count}"
+  },
+  "account": {
+    "signIn": "Masuk",
+    "why": "Tidak wajib untuk bermain. Akun menyimpan statistik di semua perangkat Anda, dan permainan lama ikut terbawa.",
+    "email": "Email Anda",
+    "sendLink": "Kirimi saya tautan",
+    "sent": "Kami mengirim tautan dan kode ke {email}. Buka tautannya, atau ketik kodenya di sini.",
+    "code": "Kode",
+    "otherEmail": "Pakai email lain",
+    "google": "Lanjutkan dengan Google",
+    "apple": "Lanjutkan dengan Apple",
+    "signedIn": "Anda sudah masuk",
+    "signedInNote": "Statistik tersimpan di akun Anda dan tampil di perangkat mana pun tempat Anda masuk.",
+    "signOut": "Keluar"
+  },
+  "move": {
+    "title": "Pindahkan statistik dengan kode",
+    "note": "Tanpa akun: buat kode di perangkat lama, lalu ketik di yang baru.",
+    "fromHere": "Dari perangkat ini",
+    "make": "Buat kode",
+    "expires": "Berlaku sekali, selama 15 menit.",
+    "toHere": "Ke perangkat ini",
+    "code": "Kode dari perangkat lain",
+    "check": "Periksa",
+    "theirs": "Permainan yang akan pindah ke sini: {count}.",
+    "lose": "Menggantikan permainan di perangkat ini ({count}). Tidak bisa dibatalkan.",
+    "confirm": "Pindahkan statistik",
+    "cancel": "Batal"
+  }
+}

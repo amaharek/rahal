@@ -25,6 +25,7 @@ export type Game = {
   end: string;
   blocked: string[];
   limit: number | null;
+  hard: boolean;
   status: Status;
   guesses: Guess[];
   hints: { used: number; outlines: MultiPolygon[]; initials: Record<string, string>[] };
@@ -50,3 +51,21 @@ export type Place = {
   continent: string | null;
   endpoint: boolean;
 };
+
+/** How many games ended one way. `key` is perfect, 0, 1, 2 … or failed. */
+export type Bucket = { key: string; clean: number; hinted: number };
+
+export type Stats = {
+  played: number;
+  won: number;
+  streak: number;
+  best_streak: number;
+  perfect: number;
+  no_hints: number;
+  hints: number;
+  last_ten: boolean[];
+  results: Bucket[];
+};
+
+export type Standing = { players: number; results: Bucket[]; mine: string; top_percent: number };
+export type Me = { signed_in: boolean; games: number };

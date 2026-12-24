@@ -3,6 +3,7 @@
 import { useLocale } from "next-intl";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ApiError, api } from "./api";
+import { usePref } from "./prefs";
 import type { Game, GameRequest } from "./types";
 
 export type GameHandle = {
@@ -23,17 +24,22 @@ export function useGame(request: GameRequest, endpoint = "/games"): GameHandle {
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [turn, setTurn] = useState(0);
-  const asked = JSON.stringify({ ...request, lang });
+  const level = usePref("level");
+  const hard = level === "hard";
+  // Read once the page has loaded, so a game never opens with the wrong difficulty.
+  const ready = level !== undefined;
+  const asked = JSON.stringify({ ...request, lang, hard });
   const opened = useRef("");
 
   useEffect(() => {
     // A practice game is a new one every time it is opened, so never open it twice.
+    if (!ready) return;
     if (opened.current === `${asked}${turn}`) return;
     opened.current = `${asked}${turn}`;
     setGame(null);
     setError(null);
     api<Game>(endpoint, JSON.parse(asked)).then(setGame, (e: ApiError) => setError(e.code));
-  }, [asked, endpoint, turn]);
+  }, [asked, endpoint, turn, ready]);
 
   const act = useCallback(
     async (path: string, body: unknown) => {

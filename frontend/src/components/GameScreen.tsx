@@ -5,6 +5,7 @@ import { type ReactNode, useEffect, useMemo, useRef, useState } from "react";
 import { COLOUR, SIGN } from "@/lib/marks";
 import { useNumber } from "@/lib/numbers";
 import { usePlaces, useShapes } from "@/lib/places";
+import { usePref } from "@/lib/prefs";
 import type { Game, GameRequest, Guess } from "@/lib/types";
 import { type GameHandle, useGame } from "@/lib/useGame";
 import { useGameTitle } from "@/lib/words";
@@ -12,6 +13,7 @@ import { GameMap, type Land } from "./GameMap";
 import { GuessBox } from "./GuessBox";
 import { Intro } from "./Intro";
 import { ResultPanel } from "./ResultPanel";
+import { WorldChart } from "./WorldChart";
 
 type Props = {
   request: GameRequest;
@@ -40,6 +42,8 @@ export function Board({
   const titleOf = useGameTitle();
   const places = usePlaces(game?.map ?? "world");
   const [unknown, setUnknown] = useState(false);
+  const hidden = usePref("level") === "hidden";
+  const mercator = usePref("projection") === "mercator";
   const nameOf = (id: string) => places?.get(id)?.name ?? "…";
   const lands = useLands(game, nameOf);
 
@@ -77,13 +81,19 @@ export function Board({
             </p>
           )}
         </div>
-        <GameMap lands={lands} />
+        {game.hard && !over && <p className="text-soft">{t("game.hard")}</p>}
+        {hidden && !over ? (
+          <p className="card text-soft">{t("game.hidden")}</p>
+        ) : (
+          <GameMap lands={lands} mercator={mercator} />
+        )}
       </div>
 
       <div className="space-y-4">
         {!over && <Intro />}
         {over ? (
           <ResultPanel game={game} nameOf={nameOf} onAgain={onAgain ?? reopen}>
+            {game.day && <WorldChart game={game} />}
             {after?.(game)}
           </ResultPanel>
         ) : (
@@ -128,6 +138,7 @@ function useLands(game: Game | null, nameOf: (id: string) => string): Land[] {
     : [];
   const shapes = useShapes(game?.map ?? "world", [...new Set(ids)]);
   const names = ids.map(nameOf).join("|");
+  const quiet = game?.hard && game.status === "playing";
   // biome-ignore lint/correctness/useExhaustiveDependencies: `names` stands in for nameOf
   return useMemo(() => {
     if (!game) return [];
@@ -140,13 +151,15 @@ function useLands(game: Game | null, nameOf: (id: string) => string): Land[] {
     );
     const lands = [...looks].flatMap(([id, look]): Land[] => {
       const shape = shapes[id];
-      return shape ? [{ id, shape, look, name: nameOf(id), far: far.has(id) }] : [];
+      return shape
+        ? [{ id, shape, look, name: quiet ? undefined : nameOf(id), far: far.has(id) }]
+        : [];
     });
     const hints = game.hints.outlines.map(
       (shape, i): Land => ({ id: `hint-${i}`, shape, look: "outline" }),
     );
     return [...lands, ...hints];
-  }, [game, shapes, names]);
+  }, [game, shapes, names, quiet]);
 }
 
 export function MarkBadge({ mark }: { mark: Guess["mark"] }) {

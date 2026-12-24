@@ -1,0 +1,282 @@
+{
+  "app": {
+    "name": "Rahal",
+    "tagline": "El acertijo diario de geografía",
+    "description": "Une dos países nombrando los que hay entre ellos. Una ruta nueva cada día."
+  },
+  "nav": {
+    "main": "Menú principal",
+    "more": "Más enlaces",
+    "menu": "Menú",
+    "skip": "Ir al contenido",
+    "language": "Idioma",
+    "daily": "Ruta de hoy",
+    "help": "Cómo se juega",
+    "settings": "Ajustes",
+    "feedback": "Escríbenos",
+    "privacy": "Privacidad",
+    "stats": "Mis datos",
+    "account": "Cuenta"
+  },
+  "list": {
+    "comma": ", "
+  },
+  "maps": {
+    "world": "Mundo",
+    "egypt": "Egipto",
+    "saudi": "Arabia Saudí",
+    "iraq": "Irak",
+    "tunisia": "Túnez",
+    "label": "Mapa"
+  },
+  "game": {
+    "loading": "Preparando la ruta…",
+    "route": "De {start} a {end}",
+    "avoid": "Sin pasar por: {names}",
+    "placeholder": "Escribe un lugar",
+    "suggestions": "Sugerencias",
+    "guess": "Probar",
+    "guesses": "Tus intentos",
+    "count": "Intento {used} de {total}",
+    "countOnly": "Intentos: {used}",
+    "hard": "Modo difícil: el mapa no muestra nombres.",
+    "hidden": "El mapa está oculto. Puedes mostrarlo en Ajustes."
+  },
+  "marks": {
+    "on_track": "En camino",
+    "right": "Correcto, pero no el siguiente",
+    "close": "Cerca",
+    "detour": "Rodeo",
+    "off_land": "Sin camino por tierra"
+  },
+  "map": {
+    "label": "Mapa de la ruta: el inicio, el final y tus intentos",
+    "zoomIn": "Acercar",
+    "zoomOut": "Alejar",
+    "reset": "Restablecer el mapa"
+  },
+  "hints": {
+    "title": "Pistas",
+    "note": "Las pistas no gastan intentos, pero aparecen en tu resultado.",
+    "nextShown": "El siguiente lugar está dibujado en el mapa con línea discontinua.",
+    "allShown": "Todos los lugares que faltan están dibujados en el mapa con línea discontinua.",
+    "initials": "Iniciales, en orden:",
+    "take1": "Dibujar el siguiente lugar",
+    "take2": "Dibujar todos los que faltan",
+    "take3": "Mostrar las iniciales"
+  },
+  "intro": {
+    "title": "¿Es tu primera vez?",
+    "one": "Nombra los países que unen por tierra el inicio con el final, en cualquier orden.",
+    "two": "Tras cada intento, una marca te dice lo bueno que fue.",
+    "three": "Un nombre mal escrito o repetido no gasta intentos.",
+    "ok": "¡A jugar!",
+    "more": "Ver un ejemplo"
+  },
+  "result": {
+    "perfect": "Perfecto",
+    "failed": "Sin intentos",
+    "perfectNote": "La ruta más corta, en orden de principio a fin. Intentos: {count}. Respuesta más corta: {shortest}.",
+    "wonNote": "¡Llegaste! Intentos: {count}. Respuesta más corta: {shortest}.",
+    "failedNote": "Lugares que faltaban para completar la ruta: {count}.",
+    "shortest": "Ruta más corta",
+    "missed": "Te faltó: {names}",
+    "again": "Jugar otra vez",
+    "next": "Próxima ruta en",
+    "nextReady": "Hay una ruta nueva"
+  },
+  "share": {
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "send": "Compartir",
+    "manual": "Copia este texto",
+    "result": "Copiar resultado",
+    "hints": "Pistas: {count}",
+    "route": "Enviar esta ruta a un amigo",
+    "routeNote": "El enlace abre el mismo inicio y final, en el idioma de tu amigo.",
+    "dare": "¿Sabes ir de {start} a {end}?",
+    "hard": "Modo difícil"
+  },
+  "reminder": {
+    "title": "Recuérdamelo cada día",
+    "note": "Añade una cita diaria al calendario de tu dispositivo.",
+    "time": "Hora",
+    "add": "Añadir al calendario"
+  },
+  "counting": {
+    "title": "Recuento de uso",
+    "ask": "¿Podemos contar tus visitas y lo que usas en Rahal? Sin anuncios y sin compartirlo con nadie. El juego funciona igual en ambos casos.",
+    "more": "Detalles",
+    "yes": "Sí",
+    "no": "No"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "theme": {
+      "title": "Aspecto",
+      "note": "El alto contraste hace más claras las fronteras y las marcas.",
+      "auto": "Como el dispositivo",
+      "light": "Claro",
+      "dark": "Oscuro",
+      "contrast": "Alto contraste"
+    },
+    "digits": {
+      "title": "Cifras",
+      "note": "Elige las que sueles usar.",
+      "auto": "Como el dispositivo",
+      "arab": "٤٢",
+      "latn": "42"
+    },
+    "counting": {
+      "title": "Recuento de uso",
+      "note": "Solo contamos visitas y envíos si aceptas.",
+      "ask": "Sin elegir",
+      "yes": "Sí",
+      "no": "No"
+    },
+    "level": {
+      "title": "Dificultad",
+      "note": "Solo una a la vez. Si ya empezaste a probar, el modo difícil comienza en la próxima partida.",
+      "normal": "Normal",
+      "hard": "Difícil: sin nombres en el mapa",
+      "hidden": "Sin mapa"
+    },
+    "projection": {
+      "title": "Forma del mapa",
+      "note": "La primera respeta mejor los tamaños reales. La segunda se dibuja más rápido.",
+      "even": "Tamaños reales",
+      "mercator": "Mercator"
+    }
+  },
+  "feedback": {
+    "title": "Escríbenos",
+    "note": "¿Viste un nombre o una frontera mal? ¿Tienes una idea? Leemos todos los mensajes.",
+    "message": "Tu mensaje",
+    "contact": "Tu correo, si quieres respuesta (opcional)",
+    "send": "Enviar",
+    "thanks": "Recibimos tu mensaje. Gracias."
+  },
+  "privacy": {
+    "title": "Privacidad",
+    "gamesTitle": "Tus partidas",
+    "games": "Guardamos tus intentos y resultados para puntuarlos y mostrar tus datos. Usamos dos cookies necesarias: una reconoce tus partidas y no contiene tu nombre; la otra recuerda tu idioma.",
+    "accountTitle": "Tu cuenta",
+    "account": "La cuenta es opcional. Si creas una, guardamos tu correo para entrar y nada más.",
+    "countingTitle": "Recuento de uso",
+    "counting": "Si aceptas, contamos visitas, envíos y la apertura de algunas páginas. Si dices que no, o no eliges, no contamos nada de eso.",
+    "neverTitle": "Lo que no hacemos",
+    "never": "No vendemos tus datos, no mostramos anuncios ni usamos herramientas de seguimiento de otras empresas.",
+    "dataTitle": "Fuentes de los mapas",
+    "data": "Las fronteras y los nombres vienen de Natural Earth (dominio público), geoBoundaries (Oficina Central de Estadística de Irak y OCHA, CC BY 3.0 IGO) y colaboradores de OpenStreetMap (ODbL), con cambios nuestros."
+  },
+  "help": {
+    "title": "Cómo se juega",
+    "goal": "Tienes un país de inicio y uno de final. Nombra los que hay entre ellos hasta que una ruta terrestre sin cortes los una. Si hay varias rutas igual de cortas, todas valen.",
+    "exampleTitle": "Ejemplo: de Libia a Irak",
+    "exampleRoute": "Supón que pruebas en este orden:",
+    "example": {
+      "jordan": "Jordania: correcto, pero todavía no conecta con Libia.",
+      "egypt": "Egipto: en camino. Va justo después de Libia.",
+      "syria": "Siria: cerca. Pasar por ella alarga la ruta un país.",
+      "iran": "Irán: rodeo. Pasar por él añade más de un país.",
+      "japan": "Japón: ningún camino por tierra llega desde aquí.",
+      "palestine": "Palestina: en camino, ¡y completa! Egipto, Palestina y Jordania."
+    },
+    "anyOrder": "El orden no importa para ganar. Pero la ruta más corta, probada en orden de principio a fin, es un «Perfecto». +1 significa un intento de más, y así sucesivamente.",
+    "hintsTitle": "Pistas",
+    "hints": "Hay tres pistas, una tras otra: el contorno del siguiente lugar, los contornos de todos los que faltan y sus iniciales. No gastan intentos, pero aparecen en tu resultado.",
+    "limitTitle": "¿Cuántos intentos?",
+    "limit": "Tantos como necesita la respuesta más corta y algunos más: 4 para una respuesta de 3 países, hasta 8 para las rutas más largas. Los nombres desconocidos o repetidos no cuentan.",
+    "bordersTitle": "¿Qué cuenta como frontera?",
+    "rules": {
+      "bridges": "Cuentan los puentes y túneles que existen: Arabia Saudí y Baréin, Reino Unido y Francia, Dinamarca y Suecia, Malasia y Singapur.",
+      "points": "Tocarse en un solo punto cuenta.",
+      "pieces": "Las partes separadas de un país no están unidas: no se pasa de España a Marruecos por Ceuta, ni de Rusia a Polonia por Kaliningrado.",
+      "palestine": "Palestina es un solo país unido: limita con Egipto y Jordania.",
+      "islands": "Se permiten tres enlaces entre islas: Irlanda y Reino Unido, Indonesia y Malasia, Groenlandia y Canadá.",
+      "far": "Los territorios lejanos tienen su propio nombre: la Guayana Francesa no es Francia.",
+      "planned": "Los puentes aún sin construir no cuentan, como el de Egipto a Arabia Saudí.",
+      "disputed": "En zonas en disputa dibujamos quién controla hoy el terreno. Describe el mapa; no es una postura."
+    },
+    "dayTitle": "¿Cuándo cambia la ruta?",
+    "day": "A medianoche UTC, en el mismo momento para todo el mundo."
+  },
+  "errors": {
+    "unknown": "No conocemos ese nombre. Elige uno de la lista.",
+    "repeated": "Ya probaste ese.",
+    "is_start": "Ese es el inicio.",
+    "is_end": "Ese es el final. Nombra lo que hay antes.",
+    "not_allowed": "Ese lugar no está permitido en esta ruta.",
+    "finished": "Esta partida ha terminado.",
+    "no_more_hints": "Ya usaste todas las pistas.",
+    "no_route": "Ninguna ruta por tierra cumple esas condiciones.",
+    "no_map": "Ese mapa no está disponible.",
+    "no_game": "No encontramos esa partida.",
+    "no_player": "Recarga la página para empezar de nuevo.",
+    "no_day": "No hay ruta para ese día.",
+    "no_page": "Esta página está fuera del mapa",
+    "slow_down": "Demasiados intentos. Espera un poco y prueba otra vez.",
+    "offline": "Sin conexión. Revisa la red y prueba otra vez.",
+    "unexpected": "Algo falló por nuestra parte. Prueba otra vez.",
+    "retry": "Probar otra vez",
+    "home": "Ir a la ruta de hoy",
+    "bad_sign_in": "No se pudo entrar. Pide un enlace nuevo.",
+    "already_signed_in": "Ya has entrado, así que tus datos están a salvo.",
+    "bad_code": "El código es incorrecto o ha caducado.",
+    "not_finished": "Termina antes la partida.",
+    "link_expired": "El enlace ha caducado. Pide uno nuevo."
+  },
+  "stats": {
+    "title": "Mis datos",
+    "played": "Partidas",
+    "winRate": "Victorias",
+    "streak": "Racha actual",
+    "bestStreak": "Racha más larga",
+    "perfectRate": "Perfectos",
+    "cleanRate": "Sin pistas",
+    "hintsUsed": "Pistas usadas",
+    "lastTen": "Victorias en las últimas 10",
+    "results": "Cómo acabaron tus partidas",
+    "result": "Resultado",
+    "perfect": "Perfecto",
+    "failed": "Sin completar",
+    "clean": "Sin pistas",
+    "hinted": "Con pistas",
+    "note": "Solo cuenta la ruta diaria. La práctica y el archivo no cambian estos números.",
+    "share": "Copiar mis datos",
+    "guest": "Tus datos solo están en este dispositivo. Para conservarlos:"
+  },
+  "world": {
+    "title": "El mundo hoy",
+    "top": "Estás en el mejor {percent}",
+    "players": "Jugadores que terminaron: {count}"
+  },
+  "account": {
+    "signIn": "Entrar",
+    "why": "No hace falta para jugar. Guarda tus datos en todos tus dispositivos, y tus partidas anteriores vienen contigo.",
+    "email": "Tu correo",
+    "sendLink": "Enviarme un enlace",
+    "sent": "Enviamos un enlace y un código a {email}. Abre el enlace o escribe el código aquí.",
+    "code": "Código",
+    "otherEmail": "Usar otro correo",
+    "google": "Continuar con Google",
+    "apple": "Continuar con Apple",
+    "signedIn": "Has entrado",
+    "signedInNote": "Tus datos están en tu cuenta y aparecen en cualquier dispositivo donde entres.",
+    "signOut": "Salir"
+  },
+  "move": {
+    "title": "Mover los datos con un código",
+    "note": "Sin cuenta: crea un código en el dispositivo antiguo y escríbelo en el nuevo.",
+    "fromHere": "Desde este dispositivo",
+    "make": "Crear un código",
+    "expires": "Sirve una vez, durante 15 minutos.",
+    "toHere": "A este dispositivo",
+    "code": "Código del otro dispositivo",
+    "check": "Comprobar",
+    "theirs": "Partidas que llegarán aquí: {count}.",
+    "lose": "Sustituyen a las partidas de este dispositivo ({count}). No se puede deshacer.",
+    "confirm": "Mover los datos",
+    "cancel": "Cancelar"
+  }
+}

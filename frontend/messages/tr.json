@@ -1,0 +1,282 @@
+{
+  "app": {
+    "name": "Rahal",
+    "tagline": "Günlük coğrafya bulmacası",
+    "description": "İki ülkeyi aralarındaki ülkeleri söyleyerek birleştir. Her gün yeni bir rota."
+  },
+  "nav": {
+    "main": "Ana menü",
+    "more": "Diğer bağlantılar",
+    "menu": "Menü",
+    "skip": "İçeriğe geç",
+    "language": "Dil",
+    "daily": "Bugünün rotası",
+    "help": "Nasıl oynanır",
+    "settings": "Ayarlar",
+    "feedback": "Bize yaz",
+    "privacy": "Gizlilik",
+    "stats": "İstatistiklerim",
+    "account": "Hesap"
+  },
+  "list": {
+    "comma": ", "
+  },
+  "maps": {
+    "world": "Dünya",
+    "egypt": "Mısır",
+    "saudi": "Suudi Arabistan",
+    "iraq": "Irak",
+    "tunisia": "Tunus",
+    "label": "Harita"
+  },
+  "game": {
+    "loading": "Rota hazırlanıyor…",
+    "route": "{start} → {end}",
+    "avoid": "Şuralardan geçmeden: {names}",
+    "placeholder": "Bir yer adı yaz",
+    "suggestions": "Öneriler",
+    "guess": "Tahmin et",
+    "guesses": "Tahminlerin",
+    "count": "Tahmin {used} / {total}",
+    "countOnly": "Tahmin: {used}",
+    "hard": "Zor mod: haritada adlar gizli.",
+    "hidden": "Harita gizli. Ayarlardan yeniden açabilirsin."
+  },
+  "marks": {
+    "on_track": "Yolunda",
+    "right": "Doğru ama sıradaki değil",
+    "close": "Yakın",
+    "detour": "Dolambaçlı",
+    "off_land": "Karadan yol yok"
+  },
+  "map": {
+    "label": "Rota haritası: başlangıç, bitiş ve şimdiye kadarki tahminlerin",
+    "zoomIn": "Yakınlaştır",
+    "zoomOut": "Uzaklaştır",
+    "reset": "Haritayı sıfırla"
+  },
+  "hints": {
+    "title": "İpuçları",
+    "note": "İpuçları tahmin hakkı harcamaz ama sonucunda görünür.",
+    "nextShown": "Sıradaki yer haritada kesik çizgiyle gösteriliyor.",
+    "allShown": "Kalan bütün yerler haritada kesik çizgiyle gösteriliyor.",
+    "initials": "Baş harfler, sırayla:",
+    "take1": "Sıradaki yeri çiz",
+    "take2": "Kalan bütün yerleri çiz",
+    "take3": "Baş harfleri göster"
+  },
+  "intro": {
+    "title": "İlk kez mi buradasın?",
+    "one": "Başlangıcı bitişe karadan bağlayan ülkeleri istediğin sırayla yaz.",
+    "two": "Her tahminden sonra bir işaret ne kadar iyi olduğunu söyler.",
+    "three": "Yanlış yazılan ya da tekrarlanan ad hakkından düşmez.",
+    "ok": "Oynayalım",
+    "more": "Örneği gör"
+  },
+  "result": {
+    "perfect": "Mükemmel",
+    "failed": "Hakkın bitti",
+    "perfectNote": "En kısa rota, baştan sona sırayla. Tahmin: {count}. En kısa cevap: {shortest}.",
+    "wonNote": "Başardın! Tahmin: {count}. En kısa cevap: {shortest}.",
+    "failedNote": "Rotayı tamamlamak için eksik kalan yer: {count}.",
+    "shortest": "En kısa rota",
+    "missed": "Kaçırdıkların: {names}",
+    "again": "Yeniden oyna",
+    "next": "Sonraki rotaya kalan",
+    "nextReady": "Yeni rota hazır"
+  },
+  "share": {
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "send": "Paylaş",
+    "manual": "Bu metni kopyala",
+    "result": "Sonucu kopyala",
+    "hints": "İpucu: {count}",
+    "route": "Bu rotayı bir arkadaşına gönder",
+    "routeNote": "Bağlantı aynı başlangıç ve bitişi arkadaşının dilinde açar.",
+    "dare": "Şu yolu biliyor musun: {start} → {end}?",
+    "hard": "Zor mod"
+  },
+  "reminder": {
+    "title": "Her gün hatırlat",
+    "note": "Cihazının takvimine günlük bir kayıt ekler.",
+    "time": "Saat",
+    "add": "Takvime ekle"
+  },
+  "counting": {
+    "title": "Kullanım sayımı",
+    "ask": "Ziyaretlerini ve Rahal'da ne kullandığını sayabilir miyiz? Reklam yok, kimseyle paylaşmayız. Oyun iki durumda da tam çalışır.",
+    "more": "Ayrıntılar",
+    "yes": "Evet",
+    "no": "Hayır"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "theme": {
+      "title": "Görünüm",
+      "note": "Yüksek kontrast sınırları ve işaretleri belirginleştirir.",
+      "auto": "Cihazla aynı",
+      "light": "Açık",
+      "dark": "Koyu",
+      "contrast": "Yüksek kontrast"
+    },
+    "digits": {
+      "title": "Rakamlar",
+      "note": "Alıştığını seç.",
+      "auto": "Cihazla aynı",
+      "arab": "٤٢",
+      "latn": "42"
+    },
+    "counting": {
+      "title": "Kullanım sayımı",
+      "note": "Ziyaret ve paylaşımları yalnızca kabul edersen sayarız.",
+      "ask": "Henüz seçilmedi",
+      "yes": "Evet",
+      "no": "Hayır"
+    },
+    "level": {
+      "title": "Zorluk",
+      "note": "Aynı anda yalnızca biri. Tahmine başladıysan zor mod sonraki oyunla başlar.",
+      "normal": "Normal",
+      "hard": "Zor: haritada ad yok",
+      "hidden": "Haritasız"
+    },
+    "projection": {
+      "title": "Harita biçimi",
+      "note": "İlki gerçek boyutlara daha yakındır, ikincisi daha hızlı çizilir.",
+      "even": "Gerçek boyutlar",
+      "mercator": "Mercator"
+    }
+  },
+  "feedback": {
+    "title": "Bize yaz",
+    "note": "Yanlış bir ad ya da sınır mı gördün? Bir fikrin mi var? Her mesajı okuyoruz.",
+    "message": "Mesajın",
+    "contact": "Yanıt istersen e-postan (isteğe bağlı)",
+    "send": "Gönder",
+    "thanks": "Mesajını aldık. Teşekkürler."
+  },
+  "privacy": {
+    "title": "Gizlilik",
+    "gamesTitle": "Oyunların",
+    "games": "Tahminlerini ve sonuçlarını puanlamak ve istatistiklerini göstermek için saklarız. İki zorunlu çerez kullanırız: biri oyunlarını tanır ve adını içermez, diğeri dilini hatırlar.",
+    "accountTitle": "Hesabın",
+    "account": "Hesap isteğe bağlıdır. Açarsan yalnızca giriş için e-postanı saklarız.",
+    "countingTitle": "Kullanım sayımı",
+    "counting": "Kabul edersen ziyaretleri, paylaşımları ve bazı sayfaların açılmasını sayarız. Hayır dersen ya da seçmezsen bunların hiçbirini saymayız.",
+    "neverTitle": "Yapmadıklarımız",
+    "never": "Verilerini satmayız, reklam göstermeyiz, başka şirketlerin izleme araçlarını kullanmayız.",
+    "dataTitle": "Harita kaynakları",
+    "data": "Sınırlar ve adlar Natural Earth (kamu malı), geoBoundaries (Irak Merkezi İstatistik Ofisi ve OCHA, CC BY 3.0 IGO) ve OpenStreetMap katılımcılarından (ODbL) gelir; bizim düzeltmelerimizle."
+  },
+  "help": {
+    "title": "Nasıl oynanır",
+    "goal": "Bir başlangıç ve bir bitiş ülkesi verilir. Kesintisiz bir kara yolu ikisini birleştirene kadar aradakileri yaz. Birden çok en kısa rota varsa hepsi doğrudur.",
+    "exampleTitle": "Örnek: Libya'dan Irak'a",
+    "exampleRoute": "Diyelim bu sırayla tahmin ettin:",
+    "example": {
+      "jordan": "Ürdün: doğru, ama henüz Libya'ya bağlı değil.",
+      "egypt": "Mısır: yolunda. Libya'dan hemen sonra gelir.",
+      "syria": "Suriye: yakın. Oradan geçmek rotayı bir ülke uzatır.",
+      "iran": "İran: dolambaçlı. Oradan geçmek birden fazla ülke ekler.",
+      "japan": "Japonya: buradan karadan ulaşılamaz.",
+      "palestine": "Filistin: yolunda, ve bitti! Mısır, Filistin, Ürdün."
+    },
+    "anyOrder": "Kazanmak için sıra önemli değil. Ama en kısa rotayı baştan sona sırayla yazarsan sonuç «Mükemmel» olur. +1 bir fazla tahmin demektir, böyle devam eder.",
+    "hintsTitle": "İpuçları",
+    "hints": "Üç ipucu sırayla açılır: sıradaki yerin sınırı, kalan bütün yerlerin sınırları, sonra baş harfleri. Hak harcamazlar ama sonucunda görünürler.",
+    "limitTitle": "Kaç tahmin hakkın var?",
+    "limit": "En kısa cevabın uzunluğu kadar ve biraz fazlası: 3 ülkelik cevap için 4, en uzun rotalarda 8'e kadar. Bilinmeyen ya da tekrarlanan adlar sayılmaz.",
+    "bordersTitle": "Ne sınır sayılır?",
+    "rules": {
+      "bridges": "Var olan köprü ve tüneller sayılır: Suudi Arabistan ile Bahreyn, Birleşik Krallık ile Fransa, Danimarka ile İsveç, Malezya ile Singapur.",
+      "points": "Tek noktada değmek sayılır.",
+      "pieces": "Bir ülkenin ayrı parçaları birbirine bağlı değildir: Ceuta üzerinden İspanya'dan Fas'a, Kaliningrad üzerinden Rusya'dan Polonya'ya geçilmez.",
+      "palestine": "Filistin tek ve bağlı bir ülkedir: Mısır ve Ürdün'e komşudur.",
+      "islands": "Üç ada bağlantısına izin var: İrlanda ile Birleşik Krallık, Endonezya ile Malezya, Grönland ile Kanada.",
+      "far": "Uzak toprakların kendi adı vardır: Fransız Guyanası Fransa değildir.",
+      "planned": "Henüz yapılmamış köprüler sayılmaz, örneğin Mısır ile Suudi Arabistan arası.",
+      "disputed": "Tartışmalı bölgelerde bugün toprağı kim denetliyorsa onu çizeriz. Bu haritayı anlatır, bir tutum değildir."
+    },
+    "dayTitle": "Rota ne zaman değişir?",
+    "day": "UTC gece yarısında, dünyadaki herkes için aynı anda."
+  },
+  "errors": {
+    "unknown": "Bu adı tanımıyoruz. Listeden seç.",
+    "repeated": "Bunu zaten denedin.",
+    "is_start": "Burası başlangıç.",
+    "is_end": "Burası bitiş. Öncesindekini yaz.",
+    "not_allowed": "Bu rotada oraya izin yok.",
+    "finished": "Bu oyun bitti.",
+    "no_more_hints": "Bütün ipuçlarını kullandın.",
+    "no_route": "Bu ayarlara uyan bir kara yolu yok.",
+    "no_map": "Bu harita kullanılamıyor.",
+    "no_game": "Bu oyunu bulamadık.",
+    "no_player": "Yeniden başlamak için sayfayı yenile.",
+    "no_day": "O gün için rota yok.",
+    "no_page": "Bu sayfa haritanın dışında",
+    "slow_down": "Çok fazla deneme. Biraz bekleyip yeniden dene.",
+    "offline": "Bağlantı yok. Ağını kontrol edip yeniden dene.",
+    "unexpected": "Bizden kaynaklı bir sorun oldu. Yeniden dene.",
+    "retry": "Yeniden dene",
+    "home": "Bugünün rotasına git",
+    "bad_sign_in": "Giriş olmadı. Yeni bir bağlantı iste.",
+    "already_signed_in": "Zaten giriş yaptın, istatistiklerin güvende.",
+    "bad_code": "Kod yanlış ya da süresi dolmuş.",
+    "not_finished": "Önce oyunu bitir.",
+    "link_expired": "Bağlantının süresi dolmuş. Yenisini iste."
+  },
+  "stats": {
+    "title": "İstatistiklerim",
+    "played": "Oyun",
+    "winRate": "Kazanma oranı",
+    "streak": "Şimdiki seri",
+    "bestStreak": "En uzun seri",
+    "perfectRate": "Mükemmel oranı",
+    "cleanRate": "İpuçsuz",
+    "hintsUsed": "Kullanılan ipucu",
+    "lastTen": "Son 10'da kazanma",
+    "results": "Oyunların nasıl bitti",
+    "result": "Sonuç",
+    "perfect": "Mükemmel",
+    "failed": "Tamamlanmadı",
+    "clean": "İpuçsuz",
+    "hinted": "İpuçlu",
+    "note": "Yalnızca günlük rota sayılır. Alıştırma ve arşiv bu sayıları değiştirmez.",
+    "share": "İstatistiklerimi kopyala",
+    "guest": "İstatistiklerin yalnızca bu cihazda. Kalıcı olması için:"
+  },
+  "world": {
+    "title": "Bugün dünya",
+    "top": "En iyi {percent} içindesin",
+    "players": "Bitiren oyuncu: {count}"
+  },
+  "account": {
+    "signIn": "Giriş yap",
+    "why": "Oynamak için gerekmez. İstatistiklerini bütün cihazlarında saklar, eski oyunların da seninle gelir.",
+    "email": "E-postan",
+    "sendLink": "Bağlantı gönder",
+    "sent": "{email} adresine bir bağlantı ve kod gönderdik. Bağlantıyı aç ya da kodu buraya yaz.",
+    "code": "Kod",
+    "otherEmail": "Başka e-posta kullan",
+    "google": "Google ile devam et",
+    "apple": "Apple ile devam et",
+    "signedIn": "Giriş yaptın",
+    "signedInNote": "İstatistiklerin hesabında ve giriş yaptığın her cihazda görünür.",
+    "signOut": "Çıkış yap"
+  },
+  "move": {
+    "title": "İstatistikleri kodla taşı",
+    "note": "Hesap gerekmez: eski cihazda kod oluştur, yenisinde yaz.",
+    "fromHere": "Bu cihazdan",
+    "make": "Kod oluştur",
+    "expires": "Bir kez, 15 dakika geçerli.",
+    "toHere": "Bu cihaza",
+    "code": "Diğer cihazdaki kod",
+    "check": "Denetle",
+    "theirs": "Buraya taşınacak oyun: {count}.",
+    "lose": "Bu cihazdaki oyunların yerini alır ({count}). Geri alınamaz.",
+    "confirm": "İstatistikleri taşı",
+    "cancel": "Vazgeç"
+  }
+}

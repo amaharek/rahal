@@ -92,6 +92,12 @@
   :lang(ur) body {
     font-family: var(--font-nastaliq);
     line-height: 2.1;
+    /* Nastaliq slopes down within each word, so every size needs more room. */
+    --text-sm--line-height: 2.2;
+    --text-lg--line-height: 2;
+    --text-xl--line-height: 1.9;
+    --text-2xl--line-height: 1.9;
+    --text-3xl--line-height: 1.8;
   }
   h1,
   h2,
