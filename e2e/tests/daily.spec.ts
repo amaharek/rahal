@@ -1,0 +1,107 @@
+import { expect, test } from "@playwright/test";
+import { guess, nameOf, openGame, pack, solve } from "./helpers";
+
+for (const lang of ["ar", "en"]) {
+  test(`a perfect game in ${lang} @desktop`, async ({ page, context }) => {
+    await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+    const game = await openGame(page, `/${lang}`);
+    await expect(page.locator("html")).toHaveAttribute("dir", lang === "ar" ? "rtl" : "ltr");
+    await expect(page.getByTestId("route")).toContainText(nameOf(game.start, lang));
+    for (const id of solve(game.start, game.end)) await guess(page, nameOf(id, lang));
+    await expect(page.getByTestId("result")).toHaveText(lang === "ar" ? "مثالي" : "Perfect");
+    await expect(page.getByTestId("answer").locator("li")).toHaveCount(
+      solve(game.start, game.end).length + 2,
+    );
+
+    await page.getByRole("button", { name: lang === "ar" ? "انسخ النتيجة" : "Copy result" }).click();
+    const text = await page.evaluate(() => navigator.clipboard.readText());
+    expect(text).toContain("✅");
+    for (const id of [game.start, game.end, ...solve(game.start, game.end)]) {
+      expect(text).not.toContain(nameOf(id, lang));
+    }
+    // Coming back shows the same finished game, not a new try.
+    await page.reload();
+    await expect(page.getByTestId("result")).toBeVisible();
+  });
+
+  test(`a lost game in ${lang}`, async ({ page }) => {
+    const game = await openGame(page, `/${lang}`);
+    const path = solve(game.start, game.end);
+    const islands = Object.entries(pack().units)
+      .filter(([id, u]) => !u.endpoint && u.coast && !path.includes(id))
+      .slice(0, game.limit);
+    for (const [i, [, unit]] of islands.entries()) {
+      await guess(page, unit.names[lang] as string);
+      if (i < islands.length - 1) {
+        await expect(page.getByTestId("guesses").locator("li")).toHaveCount(i + 1);
+      }
+    }
+    await expect(page.getByTestId("result")).toHaveText(
+      lang === "ar" ? "انتهت المحاولات" : "Out of guesses",
+    );
+    for (const id of path) {
+      await expect(page.getByTestId("answer")).toContainText(nameOf(id, lang));
+    }
+  });
+}
+
+test("a refused guess explains itself and costs nothing", async ({ page }) => {
+  const game = await openGame(page, "/ar");
+  await guess(page, "أطلانطس");
+  await expect(page.getByTestId("problem")).toContainText("لا نعرف هذا الاسم");
+  await guess(page, nameOf(game.start, "ar"));
+  await expect(page.getByTestId("problem")).toContainText("البداية");
+  await expect(page.getByTestId("guesses")).toHaveCount(0);
+});
+
+test("three hints open one after another", async ({ page }) => {
+  const game = await openGame(page, "/ar");
+  const length = solve(game.start, game.end).length;
+  await page.getByRole("button", { name: "أظهر حدود المكان التالي" }).click();
+  await expect(page.locator('path[data-look="outline"]')).toHaveCount(1);
+  await page.getByRole("button", { name: "أظهر حدود كل الأماكن المتبقية" }).click();
+  await expect(page.locator('path[data-look="outline"]')).toHaveCount(length);
+  await page.getByRole("button", { name: "أظهر الحروف الأولى" }).click();
+  await expect(page.getByTestId("initials")).toBeVisible();
+});
+
+test("a shared route opens in the friend's own language", async ({ browser }) => {
+  for (const [locale, dir, name] of [
+    ["ar-EG", "rtl", "إسبانيا"],
+    ["en-GB", "ltr", "Spain"],
+  ] as const) {
+    const friend = await browser.newContext({ locale });
+    const page = await friend.newPage();
+    await page.goto("/r/world/ESP-AUT");
+    await expect(page.locator("html")).toHaveAttribute("dir", dir);
+    await expect(page.getByTestId("route")).toContainText(name);
+    await friend.close();
+  }
+});
+
+test("a whole game with the keyboard only @desktop", async ({ page }) => {
+  await openGame(page, "/en/r/world/ESP-AUT");
+  await page.getByRole("combobox").last().focus();
+  await page.keyboard.type("fran");
+  await expect(page.getByRole("listbox").getByRole("option").first()).toBeVisible();
+  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("ArrowUp");
+  await page.keyboard.press("Enter");
+  await expect(page.getByTestId("guesses")).toContainText("France");
+  await expect(page.getByRole("combobox").last()).toHaveValue("");
+  await page.keyboard.type("switz");
+  await page.keyboard.press("Enter");
+  await expect(page.getByTestId("result")).toHaveText("Perfect");
+});
+
+test("nothing is counted before a yes", async ({ page }) => {
+  const counted: string[] = [];
+  page.on("request", (r) => r.url().includes("/api/events") && counted.push(r.url()));
+  await openGame(page, "/en");
+  await page.waitForTimeout(400);
+  expect(counted).toHaveLength(0);
+  await page.getByRole("button", { name: "Yes" }).click();
+  await expect.poll(() => counted.length).toBe(1);
+  const ours = ["rahal_player", "NEXT_LOCALE"];
+  for (const cookie of await page.context().cookies()) expect(ours).toContain(cookie.name);
+});

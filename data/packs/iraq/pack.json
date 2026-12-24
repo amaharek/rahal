@@ -1,0 +1,501 @@
+{
+ "country": "IRQ",
+ "edges": [
+  [
+   "IQ-AN#1",
+   "IQ-BB#1"
+  ],
+  [
+   "IQ-AN#1",
+   "IQ-BG#1"
+  ],
+  [
+   "IQ-AN#1",
+   "IQ-DI#1"
+  ],
+  [
+   "IQ-AN#1",
+   "IQ-KA#1"
+  ],
+  [
+   "IQ-AN#1",
+   "IQ-NA#1"
+  ],
+  [
+   "IQ-AN#1",
+   "IQ-NI#1"
+  ],
+  [
+   "IQ-AN#1",
+   "IQ-SD#1"
+  ],
+  [
+   "IQ-AR#1",
+   "IQ-DA#1"
+  ],
+  [
+   "IQ-AR#1",
+   "IQ-NI#1"
+  ],
+  [
+   "IQ-AR#1",
+   "IQ-SD#1"
+  ],
+  [
+   "IQ-AR#1",
+   "IQ-SU#1"
+  ],
+  [
+   "IQ-AR#1",
+   "IQ-TS#1"
+  ],
+  [
+   "IQ-BA#1",
+   "IQ-DQ#1"
+  ],
+  [
+   "IQ-BA#1",
+   "IQ-MA#1"
+  ],
+  [
+   "IQ-BA#1",
+   "IQ-MU#1"
+  ],
+  [
+   "IQ-BB#1",
+   "IQ-BG#1"
+  ],
+  [
+   "IQ-BB#1",
+   "IQ-DI#1"
+  ],
+  [
+   "IQ-BB#1",
+   "IQ-KA#1"
+  ],
+  [
+   "IQ-BB#1",
+   "IQ-NA#1"
+  ],
+  [
+   "IQ-BB#1",
+   "IQ-QA#1"
+  ],
+  [
+   "IQ-BB#1",
+   "IQ-WA#1"
+  ],
+  [
+   "IQ-BG#1",
+   "IQ-DI#1"
+  ],
+  [
+   "IQ-DA#1",
+   "IQ-NI#1"
+  ],
+  [
+   "IQ-DI#1",
+   "IQ-HA#1"
+  ],
+  [
+   "IQ-DI#1",
+   "IQ-SD#1"
+  ],
+  [
+   "IQ-DI#1",
+   "IQ-SU#1"
+  ],
+  [
+   "IQ-DI#1",
+   "IQ-WA#1"
+  ],
+  [
+   "IQ-DQ#1",
+   "IQ-MA#1"
+  ],
+  [
+   "IQ-DQ#1",
+   "IQ-MU#1"
+  ],
+  [
+   "IQ-DQ#1",
+   "IQ-QA#1"
+  ],
+  [
+   "IQ-DQ#1",
+   "IQ-WA#1"
+  ],
+  [
+   "IQ-HA#1",
+   "IQ-SU#1"
+  ],
+  [
+   "IQ-KA#1",
+   "IQ-NA#1"
+  ],
+  [
+   "IQ-MA#1",
+   "IQ-WA#1"
+  ],
+  [
+   "IQ-MU#1",
+   "IQ-NA#1"
+  ],
+  [
+   "IQ-MU#1",
+   "IQ-QA#1"
+  ],
+  [
+   "IQ-NA#1",
+   "IQ-QA#1"
+  ],
+  [
+   "IQ-NI#1",
+   "IQ-SD#1"
+  ],
+  [
+   "IQ-QA#1",
+   "IQ-WA#1"
+  ],
+  [
+   "IQ-SD#1",
+   "IQ-SU#1"
+  ],
+  [
+   "IQ-SD#1",
+   "IQ-TS#1"
+  ],
+  [
+   "IQ-SU#1",
+   "IQ-TS#1"
+  ]
+ ],
+ "id": "iraq",
+ "kind": "region",
+ "released": true,
+ "units": {
+  "IQ-AN": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الأنبار",
+    "en": "Al Anbar",
+    "es": "Ambar",
+    "fa": "انبار",
+    "fr": "Al-Anbar",
+    "id": "Al Anbar",
+    "tr": "Anbar",
+    "ur": "الانبار"
+   },
+   "pieces": [
+    "IQ-AN#1"
+   ]
+  },
+  "IQ-AR": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "أربيل",
+    "en": "Erbil",
+    "es": "Erbil",
+    "fa": "اربیل",
+    "fr": "Erbil",
+    "id": "Arbil",
+    "tr": "Erbil",
+    "ur": "اربیل"
+   },
+   "pieces": [
+    "IQ-AR#1"
+   ]
+  },
+  "IQ-BA": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "البصرة",
+    "en": "Basra",
+    "es": "Basora",
+    "fa": "بصره",
+    "fr": "Al-Basra",
+    "id": "Basra",
+    "tr": "Basra",
+    "ur": "بصرہ"
+   },
+   "pieces": [
+    "IQ-BA#1"
+   ]
+  },
+  "IQ-BB": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "بابل",
+    "en": "Babylon",
+    "es": "Babilonia",
+    "fa": "بابل",
+    "fr": "Babil",
+    "id": "Babil",
+    "tr": "Babil",
+    "ur": "بابل"
+   },
+   "pieces": [
+    "IQ-BB#1"
+   ]
+  },
+  "IQ-BG": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "بغداد",
+    "en": "Baghdad",
+    "es": "Bagdad",
+    "fa": "بغداد",
+    "fr": "Bagdad",
+    "id": "Bagdad",
+    "tr": "Bağdat",
+    "ur": "بغداد"
+   },
+   "pieces": [
+    "IQ-BG#1"
+   ]
+  },
+  "IQ-DA": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "دهوك",
+    "en": "Duhok",
+    "es": "Duhok",
+    "fa": "دهوک",
+    "fr": "Dahuk",
+    "id": "Dahuk",
+    "tr": "Duhok",
+    "ur": "دھوک"
+   },
+   "pieces": [
+    "IQ-DA#1"
+   ]
+  },
+  "IQ-DI": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "ديالى",
+    "en": "Diyala",
+    "es": "Diala",
+    "fa": "دیاله",
+    "fr": "Diyala",
+    "id": "Diyala",
+    "tr": "Diyala",
+    "ur": "دیالی"
+   },
+   "pieces": [
+    "IQ-DI#1"
+   ]
+  },
+  "IQ-DQ": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "ذي قار",
+    "en": "Dhi Qar",
+    "es": "Di Car",
+    "fa": "ذیقار",
+    "fr": "Dhi Qar",
+    "id": "Dhi Qar",
+    "tr": "Zi Kar",
+    "ur": "ذی قار"
+   },
+   "pieces": [
+    "IQ-DQ#1"
+   ]
+  },
+  "IQ-HA": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "حلبجة",
+    "en": "Halabja",
+    "es": "Halabja",
+    "fa": "حلبچه",
+    "fr": "Halabja",
+    "id": "Halabja",
+    "tr": "Halepçe",
+    "ur": "حلبجہ"
+   },
+   "pieces": [
+    "IQ-HA#1"
+   ]
+  },
+  "IQ-KA": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "كربلاء",
+    "en": "Karbala",
+    "es": "Kerbala",
+    "fa": "کربلا",
+    "fr": "Karbala",
+    "id": "Karbala",
+    "tr": "Kerbela",
+    "ur": "کربلا"
+   },
+   "pieces": [
+    "IQ-KA#1"
+   ]
+  },
+  "IQ-MA": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "ميسان",
+    "en": "Maysan",
+    "es": "Mesena",
+    "fa": "میسان",
+    "fr": "Maysan",
+    "id": "Maysan",
+    "tr": "Maysan",
+    "ur": "میسان"
+   },
+   "pieces": [
+    "IQ-MA#1"
+   ]
+  },
+  "IQ-MU": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "المثنى",
+    "en": "Al Muthanna",
+    "es": "Mutana",
+    "fa": "مثنی",
+    "fr": "Al-Muthanna",
+    "id": "Al Muthanna",
+    "tr": "Mutanna",
+    "ur": "مثنی"
+   },
+   "pieces": [
+    "IQ-MU#1"
+   ]
+  },
+  "IQ-NA": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "النجف",
+    "en": "Najaf",
+    "es": "Nayaf",
+    "fa": "نجف",
+    "fr": "An-Najaf",
+    "id": "Najaf",
+    "tr": "Necef",
+    "ur": "نجف"
+   },
+   "pieces": [
+    "IQ-NA#1"
+   ]
+  },
+  "IQ-NI": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "نينوى",
+    "en": "Nineveh",
+    "es": "Nínive",
+    "fa": "نینوا",
+    "fr": "Ninive",
+    "id": "Ninawa",
+    "tr": "Nineve",
+    "ur": "نینوی"
+   },
+   "pieces": [
+    "IQ-NI#1"
+   ]
+  },
+  "IQ-QA": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "القادسية",
+    "en": "Al-Qadisiyah",
+    "es": "Cadisia",
+    "fa": "قادسیه",
+    "fr": "Al-Qadisiyya",
+    "id": "Al-Qadisiyah",
+    "tr": "Kadisiye",
+    "ur": "قادسیہ"
+   },
+   "pieces": [
+    "IQ-QA#1"
+   ]
+  },
+  "IQ-SD": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "صلاح الدين",
+    "en": "Saladin",
+    "es": "Saladino",
+    "fa": "صلاحالدین",
+    "fr": "Salah ad-Din",
+    "id": "Salah ad Din",
+    "tr": "Selahaddin",
+    "ur": "صلاح الدین"
+   },
+   "pieces": [
+    "IQ-SD#1"
+   ]
+  },
+  "IQ-SU": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "السليمانية",
+    "en": "Sulaymaniyah",
+    "es": "Solimania",
+    "fa": "سلیمانیه",
+    "fr": "As-Sulaymaniya",
+    "id": "As Sulaymaniyah",
+    "tr": "Süleymaniye",
+    "ur": "سلیمانیہ"
+   },
+   "pieces": [
+    "IQ-SU#1"
+   ]
+  },
+  "IQ-TS": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "كركوك",
+    "en": "Kirkuk",
+    "es": "Kirkuk",
+    "fa": "کرکوک",
+    "fr": "Kirkouk",
+    "id": "Kirkuk",
+    "tr": "Kerkük",
+    "ur": "کرکوک"
+   },
+   "pieces": [
+    "IQ-TS#1"
+   ]
+  },
+  "IQ-WA": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "واسط",
+    "en": "Wasit",
+    "es": "Wasit",
+    "fa": "واسط",
+    "fr": "Wasit",
+    "id": "Wasit",
+    "tr": "Vasit",
+    "ur": "واسط"
+   },
+   "pieces": [
+    "IQ-WA#1"
+   ]
+  }
+ }
+}

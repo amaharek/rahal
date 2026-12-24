@@ -1,0 +1,154 @@
+# Hand-made decisions on top of the source maps. This is the published border
+# rule set of PRD R-07, in data form. Change a decision here, run `make data`.
+
+switches:
+  # PRD Q-1. Joined: naming Palestine connects Egypt to Jordan.
+  palestine_joined: true
+  # PRD Q-1, still open. "separate" or "morocco".
+  western_sahara: separate
+
+# Regional maps that players can see. Morocco waits for the Q-1 decision.
+released_maps: [world, egypt, saudi, iraq, tunisia]
+
+world:
+  # Not countries a player would name: Antarctica, reefs, bases, uninhabited land.
+  exclude: [ATA, ATC, CLP, CSI, HMD, BJN, SCR, SER, PGA, SPI, BRI, BRT, KAS, UMI, IOA, IOT, SGS, ATF, PCN]
+  # Drawn as part of the country they are inside of, as Travle does.
+  merge: {CYN: CYP, SOL: SOM, KAB: KAZ, USG: CUB, CNM: CYP, ESB: CYP, WSB: CYP}
+  # Far-away territories that are their own entry.
+  territories: [GUF, MTQ, GLP, REU, MYT]
+  rename: {PSX: PSE, SDS: SSD, SAH: ESH, KOS: XKX, ALD: ALA}
+  # Land pieces that are not joined to each other (codes before rename).
+  split: [AGO, AZE, RUS]
+  add_edges:
+    # Bridges, tunnels and causeways
+    - [FRA, GBR]
+    - [DNK, SWE]
+    - [SAU, BHR]
+    - [MYS, SGP]
+    - [CHN, MAC]
+    # Island links
+    - [GRL, CAN]
+    - [IDN, MYS]
+    - [IRL, GBR]
+  drop_edges:
+    - [ESP, MAR]   # Ceuta and Melilla are separate pieces
+    - [NAM, ZWE]   # They do not touch; the source map is too coarse here
+  landlocked: [AFG, AND, ARM, AUT, AZE, BLR, BTN, BOL, BWA, BFA, BDI, CAF, TCD, CZE, SWZ, ETH, HUN, KAZ, XKX, KGZ, LAO, LSO, LIE, LUX, MKD, MWI, MLI, MDA, MNG, NPL, NER, PRY, RWA, SMR, SRB, SVK, SSD, CHE, TJK, TKM, UGA, UZB, VAT, ZMB, ZWE]
+  # Never a start or an end: territories and microstates few players know.
+  not_endpoints: [GUF, ESH, HKG, MAC, GIB, MAF, SXM, GRL, VAT, SMR, AND, LIE, MCO, LUX, BRN, BHR, SGP, TLS, PNG, HTI, DOM, GBR, IRL, XKX]
+
+names:
+  CHN: {ar: الصين, en: China, ur: چین, fa: چین, es: China, tr: Çin, fr: Chine, id: Tiongkok}
+  TWN: {es: Taiwán, tr: Tayvan}
+  OMN: {ar: عمان}
+  MAF: {ar: سان مارتن, fa: سن مارتن}
+  SXM: {es: Sint Maarten, fr: Sint Maarten}
+  GIN: {ur: گنی}
+  GMB: {en: Gambia}
+  BHS: {en: Bahamas}
+  USA: {en: United States}
+  IRL: {ar: أيرلندا}
+  SWZ: {es: Esuatini}
+  TUR: {ur: ترکیہ}
+  REU: {ar: ريونيون}
+
+aliases:
+  USA: {ar: [أمريكا, أميركا, الولايات المتحدة الأمريكية], en: [USA, US, America, United States of America], es: [EEUU, Estados Unidos de América], tr: [ABD, Amerika], fr: [USA, Amérique], id: [AS, Amerika], fa: [آمریکا], ur: [امریکہ, امریکا]}
+  GBR: {ar: [بريطانيا, إنجلترا], en: [UK, Britain, Great Britain, England], es: [Gran Bretaña, Inglaterra], tr: [İngiltere, Britanya], fr: [Grande-Bretagne, Angleterre], id: [Inggris], fa: [انگلستان, انگلیس], ur: [برطانیہ]}
+  ARE: {ar: [الإمارات], en: [UAE, Emirates], es: [Emiratos], tr: [BAE], fr: [Émirats], id: [UEA], fa: [امارات], ur: [امارات]}
+  SAU: {ar: [المملكة العربية السعودية], en: [KSA]}
+  OMN: {ar: [سلطنة عمان]}
+  CHN: {en: [People's Republic of China], ar: [الصين الشعبية], id: [Cina, China]}
+  COD: {ar: [الكونغو الديمقراطية, الكونغو كينشاسا, زائير], en: [DRC, DR Congo, Congo Kinshasa, Zaire], fr: [RDC, Congo Kinshasa], es: [RDC], tr: [KDC]}
+  COG: {ar: [الكونغو, الكونغو برازافيل], en: [Congo, Congo Brazzaville], fr: [Congo], es: [Congo], tr: [Kongo], id: [Kongo], fa: [کنگو], ur: [کانگو]}
+  CIV: {ar: [كوت ديفوار], en: [Cote d'Ivoire]}
+  CZE: {ar: [جمهورية التشيك], en: [Czechia], es: [Chequia], tr: [Çekya], fr: [République tchèque], id: [Ceko], fa: [چک]}
+  NLD: {ar: [الأراضي المنخفضة], en: [Holland], es: [Holanda], tr: [Hollanda], fr: [Hollande]}
+  MMR: {ar: [بورما], en: [Burma], fr: [Birmanie], es: [Birmania], tr: [Burma], id: [Burma]}
+  SWZ: {ar: [سوازيلاند], en: [Swaziland], es: [Suazilandia]}
+  TUR: {en: [Turkiye], ur: [ترکی]}
+  CPV: {en: [Cabo Verde], ar: [كاب فيردي]}
+  TLS: {en: [Timor-Leste], ar: [تيمور ليشتي]}
+  MKD: {ar: [مقدونيا], en: [Macedonia]}
+  KOR: {en: [Korea, ROK], ar: [كوريا]}
+  PRK: {en: [DPRK]}
+  BIH: {ar: [البوسنة], en: [Bosnia]}
+  HUN: {ar: [هنغاريا]}
+  AUT: {ar: [أوستريا]}
+  GRL: {ar: [غرينلاند]}
+  DOM: {ar: [الدومينيكان]}
+  CAF: {ar: [أفريقيا الوسطى], en: [CAR]}
+  ZAF: {ar: [جنوب إفريقيا]}
+  PSE: {en: [State of Palestine, West Bank, Gaza], ar: [دولة فلسطين, الضفة الغربية, غزة]}
+  VAT: {ar: [الفاتيكان], en: [Holy See, Vatican]}
+  IRL: {ar: [جمهورية أيرلندا, إيرلندا]}
+  LKA: {ar: [سيريلانكا]}
+  BLR: {ar: [روسيا البيضاء]}
+  MDV: {ar: [جزر المالديف]}
+  NZL: {ar: [نيوزيلاندا]}
+  KGZ: {ar: [قرغيزستان, قيرغيزيا]}
+  TKM: {ar: [تركمنستان]}
+  GMB: {en: [The Gambia]}
+  BHS: {en: [The Bahamas], ar: [جزر البهاما, البهاما]}
+
+regional:
+  egypt: {country: EGY, source: natural_earth, count: 27}
+  saudi: {country: SAU, source: natural_earth, count: 13}
+  iraq:
+    country: IRQ
+    source: natural_earth
+    count: 19
+    # Halabja became the 19th governorate in 2025. Cut from Sulaymaniyah.
+    carve: {from: IQ-SU, id: IQ-HA, source: gb_irq_adm2, shape: Halabcha}
+  tunisia: {country: TUN, source: gb_tun_adm1, count: 24}
+  morocco: {country: MAR, source: gb_mar_adm1, count: 12}
+
+regional_names:
+  # Partial entries only fix the languages they list.
+  EG-C: {fr: Le Caire, id: Kairo}
+  EG-KFS: {fr: Kafr el-Cheik, id: Kafr el-Sheikh}
+  EG-ALX: {id: Aleksandria}
+  EG-BA: {id: Laut Merah}
+  EG-BH: {id: Beheira}
+  EG-BNS: {id: Beni Suef, ur: بنی سویف}
+  EG-DK: {id: Dakahlia}
+  EG-DT: {id: Damietta}
+  EG-FYM: {id: Faiyum}
+  EG-GH: {id: Gharbia, es: Garbia}
+  EG-GZ: {id: Giza}
+  EG-IS: {id: Ismailia}
+  EG-JS: {id: Sinai Selatan}
+  EG-SIN: {id: Sinai Utara}
+  EG-KB: {id: Qalyubia}
+  EG-KN: {id: Qena}
+  EG-MN: {id: Minya}
+  EG-MNF: {id: Monufia}
+  EG-PTS: {id: Port Said}
+  EG-SHG: {id: Sohag}
+  EG-SHR: {en: Sharqia, id: Sharqia, es: Sarquía, fr: Charqiya}
+  EG-SUZ: {id: Suez}
+  EG-WAD: {id: Lembah Baru}
+  SA-02: {ur: مکہ مکرمہ}
+  SA-03: {ur: مدینہ منورہ, en: Madinah}
+  SA-08: {ur: شمالی سرحدیں, es: Frontera del Norte, fr: Frontières du Nord, id: Perbatasan Utara}
+  SA-12: {en: Al-Jawf}
+  SA-14: {en: Asir, id: Asir}
+  IQ-QA: {en: Al-Qadisiyah, id: Al-Qadisiyah}
+  TN-22: {ur: زغوان, id: Zaghouan}
+  TN-43: {id: Sidi Bouzid}
+  IQ-HA: {ar: حلبجة, en: Halabja, ur: حلبجہ, fa: حلبچه, es: Halabja, tr: Halepçe, fr: Halabja, id: Halabja}
+  TN-12: {ar: أريانة, en: Ariana, ur: اریانہ, fa: آریانه, es: Ariana, tr: Aryana, fr: Ariana, id: Ariana}
+  SA-04: {ar: الشرقية, en: Eastern Province, ur: الشرقیہ, fa: الشرقیه, es: Provincia Oriental, tr: Doğu Bölgesi, fr: Province orientale, id: Provinsi Timur}
+  MA-01: {ar: طنجة تطوان الحسيمة, en: Tangier-Tetouan-Al Hoceima, ur: طنجہ تطوان الحسیمہ, fa: طنجه تطوان الحسیمه, es: Tánger-Tetuán-Alhucemas, tr: Tanca-Tetuan-El Hoceima, fr: Tanger-Tétouan-Al Hoceïma, id: Tanger-Tetouan-Al Hoceima}
+  MA-02: {ar: الشرق, en: Oriental, ur: الشرق, fa: الشرق, es: Oriental, tr: Şark, fr: L'Oriental, id: Oriental}
+  MA-03: {ar: فاس مكناس, en: Fez-Meknes, ur: فاس مکناس, fa: فاس مکناس, es: Fez-Mequinez, tr: Fes-Meknes, fr: Fès-Meknès, id: Fes-Meknes}
+  MA-04: {ar: الرباط سلا القنيطرة, en: Rabat-Salé-Kénitra, ur: رباط سلا قنیطرہ, fa: رباط سلا قنیطره, es: Rabat-Salé-Kenitra, tr: Rabat-Sale-Kenitra, fr: Rabat-Salé-Kénitra, id: Rabat-Sale-Kenitra}
+  MA-05: {ar: بني ملال خنيفرة, en: Béni Mellal-Khénifra, ur: بنی ملال خنیفرہ, fa: بنی ملال خنیفره, es: Beni Melal-Jenifra, tr: Beni Mellal-Hanifra, fr: Béni Mellal-Khénifra, id: Beni Mellal-Khenifra}
+  MA-06: {ar: الدار البيضاء سطات, en: Casablanca-Settat, ur: کاسابلانکا سطات, fa: کازابلانکا سطات, es: Casablanca-Settat, tr: Kazablanka-Settat, fr: Casablanca-Settat, id: Casablanca-Settat}
+  MA-07: {ar: مراكش آسفي, en: Marrakesh-Safi, ur: مراکش آسفی, fa: مراکش آسفی, es: Marrakech-Safí, tr: Marakeş-Safi, fr: Marrakech-Safi, id: Marrakesh-Safi}
+  MA-08: {ar: درعة تافيلالت, en: Drâa-Tafilalet, ur: درعہ تافیلالت, fa: درعه تافیلالت, es: Draa-Tafilalet, tr: Dra-Tafilalt, fr: Drâa-Tafilalet, id: Draa-Tafilalet}
+  MA-09: {ar: سوس ماسة, en: Souss-Massa, ur: سوس ماسہ, fa: سوس ماسه, es: Sus-Masa, tr: Sus-Massa, fr: Souss-Massa, id: Souss-Massa}
+  MA-10: {ar: كلميم واد نون, en: Guelmim-Oued Noun, ur: کلمیم واد نون, fa: کلمیم واد نون, es: Guelmim-Río Noun, tr: Kelmim-Vadi Nun, fr: Guelmim-Oued Noun, id: Guelmim-Oued Noun}
+  MA-11: {ar: العيون الساقية الحمراء, en: Laâyoune-Sakia El Hamra, ur: العیون ساقیہ الحمراء, fa: العیون ساقیه الحمراء, es: El Aaiún-Saguía el Hamra, tr: Layun-Sakia el Hamra, fr: Laâyoune-Sakia El Hamra, id: Laayoune-Sakia El Hamra}
+  MA-12: {ar: الداخلة وادي الذهب, en: Dakhla-Oued Ed-Dahab, ur: داخلہ وادی الذہب, fa: داخله وادی الذهب, es: Dajla-Río de Oro, tr: Dahla-Vadi Zeheb, fr: Dakhla-Oued Ed-Dahab, id: Dakhla-Oued Ed-Dahab}

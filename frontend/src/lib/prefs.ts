@@ -1,0 +1,52 @@
+"use client";
+
+import { useSyncExternalStore } from "react";
+
+/** Choices kept on this device. */
+export type Prefs = {
+  theme: "auto" | "light" | "dark" | "contrast";
+  digits: "auto" | "arab" | "latn";
+  counting: "ask" | "yes" | "no";
+  introduced: boolean;
+};
+
+const DEFAULTS: Prefs = { theme: "auto", digits: "auto", counting: "ask", introduced: false };
+const listeners = new Set<() => void>();
+
+export function readPref<K extends keyof Prefs>(key: K): Prefs[K] {
+  try {
+    const saved = localStorage.getItem(`rahal.${key}`);
+    if (saved === null) return DEFAULTS[key];
+    return (typeof DEFAULTS[key] === "boolean" ? saved === "true" : saved) as Prefs[K];
+  } catch {
+    return DEFAULTS[key];
+  }
+}
+
+export function setPref<K extends keyof Prefs>(key: K, value: Prefs[K]) {
+  try {
+    localStorage.setItem(`rahal.${key}`, String(value));
+  } catch {
+    // Private windows may refuse storage. The choice then lasts until the page closes.
+  }
+  if (key === "theme") {
+    const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.dataset.theme =
+      value === "auto" ? (dark ? "dark" : "light") : String(value);
+  }
+  for (const tell of listeners) tell();
+}
+
+const subscribe = (tell: () => void) => {
+  listeners.add(tell);
+  return () => listeners.delete(tell);
+};
+
+/** The saved choice, or undefined while the server's HTML is still on screen. */
+export function usePref<K extends keyof Prefs>(key: K): Prefs[K] | undefined {
+  return useSyncExternalStore<Prefs[K] | undefined>(
+    subscribe,
+    () => readPref(key),
+    () => undefined,
+  );
+}

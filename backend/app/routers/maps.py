@@ -1,0 +1,46 @@
+from typing import Any
+
+from fastapi import APIRouter, Response
+
+from ..errors import problem
+from ..games import get_pack
+from ..packs import packs
+from ..schemas import Lang
+
+router = APIRouter(prefix="/api/maps")
+DAY = "public, max-age=86400"
+
+
+@router.get("")
+async def all_maps(response: Response) -> list[dict[str, Any]]:
+    response.headers["Cache-Control"] = "public, max-age=300"
+    return [
+        {"id": p.id, "kind": p.kind, "country": p.country, "size": len(p.units)}
+        for p in packs().values()
+    ]
+
+
+@router.get("/{map_id}/names")
+async def names(map_id: str, lang: Lang, response: Response) -> list[dict[str, Any]]:
+    """Every name on a map, in the player's language and in English, for the search box."""
+    response.headers["Cache-Control"] = DAY
+    return [
+        {
+            "id": u.id,
+            "name": u.names[lang],
+            "en": u.names["en"],
+            "also": [*u.aliases.get(lang, []), *(u.aliases.get("en", []) if lang != "en" else [])],
+            "flag": u.flag,
+            "continent": u.continent,
+            "endpoint": u.endpoint,
+        }
+        for u in get_pack(map_id).units.values()
+    ]
+
+
+@router.get("/{map_id}/shapes/{unit}")
+async def shape(map_id: str, unit: str, response: Response) -> dict[str, Any]:
+    if geometry := get_pack(map_id).shapes.get(unit):
+        response.headers["Cache-Control"] = DAY
+        return geometry
+    raise problem(404, "no_unit")

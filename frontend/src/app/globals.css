@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+/* Colour roles. Each theme fills in the same roles, so components never name a colour. */
+:root {
+  color-scheme: light;
+  --page: #f3f6f5;
+  --card: #ffffff;
+  --sea: #d5e5e8;
+  --ink: #10282b;
+  --soft: #4c6467;
+  --line: #c6d3d3;
+  --brand: #0d5c5a;
+  --on-brand: #ffffff;
+  --tint: #dfeeec;
+  --ends: #e39b2d;
+  --on-ends: #2b1a00;
+  --loose: #a9b6b8;
+  --on-track: #1c8a55;
+  --right: #63b98a;
+  --close: #dd7f1f;
+  --detour: #c43d3d;
+  --off: #263538;
+  --bad: #ab2b2b;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0c181b;
+  --card: #132428;
+  --sea: #0a1f27;
+  --ink: #e9f1f0;
+  --soft: #a5b9ba;
+  --line: #2a4146;
+  --brand: #5cc4b5;
+  --on-brand: #04201d;
+  --tint: #18343a;
+  --ends: #f0b04c;
+  --on-ends: #2b1a00;
+  --loose: #5e7175;
+  --on-track: #3fb27a;
+  --right: #8ad4ad;
+  --close: #ee9a45;
+  --detour: #e66d6d;
+  --off: #90a3a6;
+  --bad: #ff9a9a;
+}
+
+:root[data-theme="contrast"] {
+  color-scheme: light;
+  --page: #ffffff;
+  --card: #ffffff;
+  --sea: #ffffff;
+  --ink: #000000;
+  --soft: #1f1f1f;
+  --line: #000000;
+  --brand: #003b6f;
+  --on-brand: #ffffff;
+  --tint: #ffffff;
+  --ends: #ffc400;
+  --on-ends: #000000;
+  --loose: #8a8a8a;
+  --on-track: #006b34;
+  --right: #4aa870;
+  --close: #b85a00;
+  --detour: #a80000;
+  --off: #000000;
+  --bad: #a80000;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-sea: var(--sea);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-on-brand: var(--on-brand);
+  --color-tint: var(--tint);
+  --color-ends: var(--ends);
+  --color-on-ends: var(--on-ends);
+  --color-bad: var(--bad);
+  --font-sans: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-nastaliq: "Noto Nastaliq Urdu", "IBM Plex Sans Arabic", serif;
+}
+
+@layer base {
+  body {
+    @apply min-h-dvh bg-page font-sans text-ink antialiased;
+  }
+  /* Nastaliq letters hang far below the line and need more room. */
+  :lang(ur) body {
+    font-family: var(--font-nastaliq);
+    line-height: 2.1;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  button,
+  select,
+  [role="option"],
+  summary {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+  :focus-visible {
+    outline: 3px solid var(--ends);
+    outline-offset: 2px;
+  }
+}
+
+@utility btn {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-line bg-card px-4 py-2 font-semibold text-ink hover:border-brand;
+}
+@utility btn-main {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-brand bg-brand px-4 py-2 font-semibold text-on-brand hover:opacity-90;
+}
+@utility card {
+  @apply rounded-xl border border-line bg-card p-4;
+}
+@utility field {
+  @apply min-h-11 w-full rounded-lg border border-line bg-card px-3 py-2 text-ink;
+}
+@utility page {
+  @apply mx-auto w-full max-w-3xl px-4 py-6;
+}
+@utility prose-page {
+  @apply mx-auto w-full max-w-3xl space-y-4 px-4 py-6 leading-relaxed;
+  & h1 {
+    @apply text-2xl font-bold;
+  }
+  & h2 {
+    @apply pt-4 text-lg font-bold;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .land {
+    transition: fill 250ms;
+  }
+}

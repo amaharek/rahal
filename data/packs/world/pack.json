@@ -1,0 +1,6687 @@
+{
+ "edges": [
+  [
+   "AFG#1",
+   "CHN#1"
+  ],
+  [
+   "AFG#1",
+   "IRN#1"
+  ],
+  [
+   "AFG#1",
+   "PAK#1"
+  ],
+  [
+   "AFG#1",
+   "TJK#1"
+  ],
+  [
+   "AFG#1",
+   "TKM#1"
+  ],
+  [
+   "AFG#1",
+   "UZB#1"
+  ],
+  [
+   "AGO#1",
+   "COD#1"
+  ],
+  [
+   "AGO#1",
+   "NAM#1"
+  ],
+  [
+   "AGO#1",
+   "ZMB#1"
+  ],
+  [
+   "AGO#2",
+   "COD#1"
+  ],
+  [
+   "AGO#2",
+   "COG#1"
+  ],
+  [
+   "ALB#1",
+   "GRC#1"
+  ],
+  [
+   "ALB#1",
+   "MKD#1"
+  ],
+  [
+   "ALB#1",
+   "MNE#1"
+  ],
+  [
+   "ALB#1",
+   "XKX#1"
+  ],
+  [
+   "AND#1",
+   "ESP#1"
+  ],
+  [
+   "AND#1",
+   "FRA#1"
+  ],
+  [
+   "ARE#1",
+   "OMN#1"
+  ],
+  [
+   "ARE#1",
+   "SAU#1"
+  ],
+  [
+   "ARG#1",
+   "BOL#1"
+  ],
+  [
+   "ARG#1",
+   "BRA#1"
+  ],
+  [
+   "ARG#1",
+   "CHL#1"
+  ],
+  [
+   "ARG#1",
+   "PRY#1"
+  ],
+  [
+   "ARG#1",
+   "URY#1"
+  ],
+  [
+   "ARM#1",
+   "AZE#1"
+  ],
+  [
+   "ARM#1",
+   "AZE#2"
+  ],
+  [
+   "ARM#1",
+   "GEO#1"
+  ],
+  [
+   "ARM#1",
+   "IRN#1"
+  ],
+  [
+   "ARM#1",
+   "TUR#1"
+  ],
+  [
+   "AUT#1",
+   "CHE#1"
+  ],
+  [
+   "AUT#1",
+   "CZE#1"
+  ],
+  [
+   "AUT#1",
+   "DEU#1"
+  ],
+  [
+   "AUT#1",
+   "HUN#1"
+  ],
+  [
+   "AUT#1",
+   "ITA#1"
+  ],
+  [
+   "AUT#1",
+   "LIE#1"
+  ],
+  [
+   "AUT#1",
+   "SVK#1"
+  ],
+  [
+   "AUT#1",
+   "SVN#1"
+  ],
+  [
+   "AZE#1",
+   "GEO#1"
+  ],
+  [
+   "AZE#1",
+   "IRN#1"
+  ],
+  [
+   "AZE#1",
+   "RUS#1"
+  ],
+  [
+   "AZE#2",
+   "IRN#1"
+  ],
+  [
+   "AZE#2",
+   "TUR#1"
+  ],
+  [
+   "BDI#1",
+   "COD#1"
+  ],
+  [
+   "BDI#1",
+   "RWA#1"
+  ],
+  [
+   "BDI#1",
+   "TZA#1"
+  ],
+  [
+   "BEL#1",
+   "DEU#1"
+  ],
+  [
+   "BEL#1",
+   "FRA#1"
+  ],
+  [
+   "BEL#1",
+   "LUX#1"
+  ],
+  [
+   "BEL#1",
+   "NLD#1"
+  ],
+  [
+   "BEN#1",
+   "BFA#1"
+  ],
+  [
+   "BEN#1",
+   "NER#1"
+  ],
+  [
+   "BEN#1",
+   "NGA#1"
+  ],
+  [
+   "BEN#1",
+   "TGO#1"
+  ],
+  [
+   "BFA#1",
+   "CIV#1"
+  ],
+  [
+   "BFA#1",
+   "GHA#1"
+  ],
+  [
+   "BFA#1",
+   "MLI#1"
+  ],
+  [
+   "BFA#1",
+   "NER#1"
+  ],
+  [
+   "BFA#1",
+   "TGO#1"
+  ],
+  [
+   "BGD#1",
+   "IND#1"
+  ],
+  [
+   "BGD#1",
+   "MMR#1"
+  ],
+  [
+   "BGR#1",
+   "GRC#1"
+  ],
+  [
+   "BGR#1",
+   "MKD#1"
+  ],
+  [
+   "BGR#1",
+   "ROU#1"
+  ],
+  [
+   "BGR#1",
+   "SRB#1"
+  ],
+  [
+   "BGR#1",
+   "TUR#1"
+  ],
+  [
+   "BHR#1",
+   "SAU#1"
+  ],
+  [
+   "BIH#1",
+   "HRV#1"
+  ],
+  [
+   "BIH#1",
+   "MNE#1"
+  ],
+  [
+   "BIH#1",
+   "SRB#1"
+  ],
+  [
+   "BLR#1",
+   "LTU#1"
+  ],
+  [
+   "BLR#1",
+   "LVA#1"
+  ],
+  [
+   "BLR#1",
+   "POL#1"
+  ],
+  [
+   "BLR#1",
+   "RUS#1"
+  ],
+  [
+   "BLR#1",
+   "UKR#1"
+  ],
+  [
+   "BLZ#1",
+   "GTM#1"
+  ],
+  [
+   "BLZ#1",
+   "MEX#1"
+  ],
+  [
+   "BOL#1",
+   "BRA#1"
+  ],
+  [
+   "BOL#1",
+   "CHL#1"
+  ],
+  [
+   "BOL#1",
+   "PER#1"
+  ],
+  [
+   "BOL#1",
+   "PRY#1"
+  ],
+  [
+   "BRA#1",
+   "COL#1"
+  ],
+  [
+   "BRA#1",
+   "GUF#1"
+  ],
+  [
+   "BRA#1",
+   "GUY#1"
+  ],
+  [
+   "BRA#1",
+   "PER#1"
+  ],
+  [
+   "BRA#1",
+   "PRY#1"
+  ],
+  [
+   "BRA#1",
+   "SUR#1"
+  ],
+  [
+   "BRA#1",
+   "URY#1"
+  ],
+  [
+   "BRA#1",
+   "VEN#1"
+  ],
+  [
+   "BRN#1",
+   "MYS#1"
+  ],
+  [
+   "BTN#1",
+   "CHN#1"
+  ],
+  [
+   "BTN#1",
+   "IND#1"
+  ],
+  [
+   "BWA#1",
+   "NAM#1"
+  ],
+  [
+   "BWA#1",
+   "ZAF#1"
+  ],
+  [
+   "BWA#1",
+   "ZMB#1"
+  ],
+  [
+   "BWA#1",
+   "ZWE#1"
+  ],
+  [
+   "CAF#1",
+   "CMR#1"
+  ],
+  [
+   "CAF#1",
+   "COD#1"
+  ],
+  [
+   "CAF#1",
+   "COG#1"
+  ],
+  [
+   "CAF#1",
+   "SDN#1"
+  ],
+  [
+   "CAF#1",
+   "SSD#1"
+  ],
+  [
+   "CAF#1",
+   "TCD#1"
+  ],
+  [
+   "CAN#1",
+   "GRL#1"
+  ],
+  [
+   "CAN#1",
+   "USA#1"
+  ],
+  [
+   "CHE#1",
+   "DEU#1"
+  ],
+  [
+   "CHE#1",
+   "FRA#1"
+  ],
+  [
+   "CHE#1",
+   "ITA#1"
+  ],
+  [
+   "CHE#1",
+   "LIE#1"
+  ],
+  [
+   "CHL#1",
+   "PER#1"
+  ],
+  [
+   "CHN#1",
+   "HKG#1"
+  ],
+  [
+   "CHN#1",
+   "IND#1"
+  ],
+  [
+   "CHN#1",
+   "KAZ#1"
+  ],
+  [
+   "CHN#1",
+   "KGZ#1"
+  ],
+  [
+   "CHN#1",
+   "LAO#1"
+  ],
+  [
+   "CHN#1",
+   "MAC#1"
+  ],
+  [
+   "CHN#1",
+   "MMR#1"
+  ],
+  [
+   "CHN#1",
+   "MNG#1"
+  ],
+  [
+   "CHN#1",
+   "NPL#1"
+  ],
+  [
+   "CHN#1",
+   "PAK#1"
+  ],
+  [
+   "CHN#1",
+   "PRK#1"
+  ],
+  [
+   "CHN#1",
+   "RUS#1"
+  ],
+  [
+   "CHN#1",
+   "TJK#1"
+  ],
+  [
+   "CHN#1",
+   "VNM#1"
+  ],
+  [
+   "CIV#1",
+   "GHA#1"
+  ],
+  [
+   "CIV#1",
+   "GIN#1"
+  ],
+  [
+   "CIV#1",
+   "LBR#1"
+  ],
+  [
+   "CIV#1",
+   "MLI#1"
+  ],
+  [
+   "CMR#1",
+   "COG#1"
+  ],
+  [
+   "CMR#1",
+   "GAB#1"
+  ],
+  [
+   "CMR#1",
+   "GNQ#1"
+  ],
+  [
+   "CMR#1",
+   "NGA#1"
+  ],
+  [
+   "CMR#1",
+   "TCD#1"
+  ],
+  [
+   "COD#1",
+   "COG#1"
+  ],
+  [
+   "COD#1",
+   "RWA#1"
+  ],
+  [
+   "COD#1",
+   "SSD#1"
+  ],
+  [
+   "COD#1",
+   "TZA#1"
+  ],
+  [
+   "COD#1",
+   "UGA#1"
+  ],
+  [
+   "COD#1",
+   "ZMB#1"
+  ],
+  [
+   "COG#1",
+   "GAB#1"
+  ],
+  [
+   "COL#1",
+   "ECU#1"
+  ],
+  [
+   "COL#1",
+   "PAN#1"
+  ],
+  [
+   "COL#1",
+   "PER#1"
+  ],
+  [
+   "COL#1",
+   "VEN#1"
+  ],
+  [
+   "CRI#1",
+   "NIC#1"
+  ],
+  [
+   "CRI#1",
+   "PAN#1"
+  ],
+  [
+   "CZE#1",
+   "DEU#1"
+  ],
+  [
+   "CZE#1",
+   "POL#1"
+  ],
+  [
+   "CZE#1",
+   "SVK#1"
+  ],
+  [
+   "DEU#1",
+   "DNK#1"
+  ],
+  [
+   "DEU#1",
+   "FRA#1"
+  ],
+  [
+   "DEU#1",
+   "LUX#1"
+  ],
+  [
+   "DEU#1",
+   "NLD#1"
+  ],
+  [
+   "DEU#1",
+   "POL#1"
+  ],
+  [
+   "DJI#1",
+   "ERI#1"
+  ],
+  [
+   "DJI#1",
+   "ETH#1"
+  ],
+  [
+   "DJI#1",
+   "SOM#1"
+  ],
+  [
+   "DNK#1",
+   "SWE#1"
+  ],
+  [
+   "DOM#1",
+   "HTI#1"
+  ],
+  [
+   "DZA#1",
+   "ESH#1"
+  ],
+  [
+   "DZA#1",
+   "LBY#1"
+  ],
+  [
+   "DZA#1",
+   "MAR#1"
+  ],
+  [
+   "DZA#1",
+   "MLI#1"
+  ],
+  [
+   "DZA#1",
+   "MRT#1"
+  ],
+  [
+   "DZA#1",
+   "NER#1"
+  ],
+  [
+   "DZA#1",
+   "TUN#1"
+  ],
+  [
+   "ECU#1",
+   "PER#1"
+  ],
+  [
+   "EGY#1",
+   "ISR#1"
+  ],
+  [
+   "EGY#1",
+   "LBY#1"
+  ],
+  [
+   "EGY#1",
+   "PSE#1"
+  ],
+  [
+   "EGY#1",
+   "SDN#1"
+  ],
+  [
+   "ERI#1",
+   "ETH#1"
+  ],
+  [
+   "ERI#1",
+   "SDN#1"
+  ],
+  [
+   "ESH#1",
+   "MAR#1"
+  ],
+  [
+   "ESH#1",
+   "MRT#1"
+  ],
+  [
+   "ESP#1",
+   "FRA#1"
+  ],
+  [
+   "ESP#1",
+   "GIB#1"
+  ],
+  [
+   "ESP#1",
+   "PRT#1"
+  ],
+  [
+   "EST#1",
+   "LVA#1"
+  ],
+  [
+   "EST#1",
+   "RUS#1"
+  ],
+  [
+   "ETH#1",
+   "KEN#1"
+  ],
+  [
+   "ETH#1",
+   "SDN#1"
+  ],
+  [
+   "ETH#1",
+   "SOM#1"
+  ],
+  [
+   "ETH#1",
+   "SSD#1"
+  ],
+  [
+   "FIN#1",
+   "NOR#1"
+  ],
+  [
+   "FIN#1",
+   "RUS#1"
+  ],
+  [
+   "FIN#1",
+   "SWE#1"
+  ],
+  [
+   "FRA#1",
+   "GBR#1"
+  ],
+  [
+   "FRA#1",
+   "ITA#1"
+  ],
+  [
+   "FRA#1",
+   "LUX#1"
+  ],
+  [
+   "FRA#1",
+   "MCO#1"
+  ],
+  [
+   "GAB#1",
+   "GNQ#1"
+  ],
+  [
+   "GBR#1",
+   "IRL#1"
+  ],
+  [
+   "GEO#1",
+   "RUS#1"
+  ],
+  [
+   "GEO#1",
+   "TUR#1"
+  ],
+  [
+   "GHA#1",
+   "TGO#1"
+  ],
+  [
+   "GIN#1",
+   "GNB#1"
+  ],
+  [
+   "GIN#1",
+   "LBR#1"
+  ],
+  [
+   "GIN#1",
+   "MLI#1"
+  ],
+  [
+   "GIN#1",
+   "SEN#1"
+  ],
+  [
+   "GIN#1",
+   "SLE#1"
+  ],
+  [
+   "GMB#1",
+   "SEN#1"
+  ],
+  [
+   "GNB#1",
+   "SEN#1"
+  ],
+  [
+   "GRC#1",
+   "MKD#1"
+  ],
+  [
+   "GRC#1",
+   "TUR#1"
+  ],
+  [
+   "GTM#1",
+   "HND#1"
+  ],
+  [
+   "GTM#1",
+   "MEX#1"
+  ],
+  [
+   "GTM#1",
+   "SLV#1"
+  ],
+  [
+   "GUF#1",
+   "SUR#1"
+  ],
+  [
+   "GUY#1",
+   "SUR#1"
+  ],
+  [
+   "GUY#1",
+   "VEN#1"
+  ],
+  [
+   "HND#1",
+   "NIC#1"
+  ],
+  [
+   "HND#1",
+   "SLV#1"
+  ],
+  [
+   "HRV#1",
+   "HUN#1"
+  ],
+  [
+   "HRV#1",
+   "MNE#1"
+  ],
+  [
+   "HRV#1",
+   "SRB#1"
+  ],
+  [
+   "HRV#1",
+   "SVN#1"
+  ],
+  [
+   "HUN#1",
+   "ROU#1"
+  ],
+  [
+   "HUN#1",
+   "SRB#1"
+  ],
+  [
+   "HUN#1",
+   "SVK#1"
+  ],
+  [
+   "HUN#1",
+   "SVN#1"
+  ],
+  [
+   "HUN#1",
+   "UKR#1"
+  ],
+  [
+   "IDN#1",
+   "MYS#1"
+  ],
+  [
+   "IDN#1",
+   "PNG#1"
+  ],
+  [
+   "IDN#1",
+   "TLS#1"
+  ],
+  [
+   "IND#1",
+   "MMR#1"
+  ],
+  [
+   "IND#1",
+   "NPL#1"
+  ],
+  [
+   "IND#1",
+   "PAK#1"
+  ],
+  [
+   "IRN#1",
+   "IRQ#1"
+  ],
+  [
+   "IRN#1",
+   "PAK#1"
+  ],
+  [
+   "IRN#1",
+   "TKM#1"
+  ],
+  [
+   "IRN#1",
+   "TUR#1"
+  ],
+  [
+   "IRQ#1",
+   "JOR#1"
+  ],
+  [
+   "IRQ#1",
+   "KWT#1"
+  ],
+  [
+   "IRQ#1",
+   "SAU#1"
+  ],
+  [
+   "IRQ#1",
+   "SYR#1"
+  ],
+  [
+   "IRQ#1",
+   "TUR#1"
+  ],
+  [
+   "ISR#1",
+   "JOR#1"
+  ],
+  [
+   "ISR#1",
+   "LBN#1"
+  ],
+  [
+   "ISR#1",
+   "PSE#1"
+  ],
+  [
+   "ISR#1",
+   "SYR#1"
+  ],
+  [
+   "ITA#1",
+   "SMR#1"
+  ],
+  [
+   "ITA#1",
+   "SVN#1"
+  ],
+  [
+   "ITA#1",
+   "VAT#1"
+  ],
+  [
+   "JOR#1",
+   "PSE#1"
+  ],
+  [
+   "JOR#1",
+   "SAU#1"
+  ],
+  [
+   "JOR#1",
+   "SYR#1"
+  ],
+  [
+   "KAZ#1",
+   "KGZ#1"
+  ],
+  [
+   "KAZ#1",
+   "RUS#1"
+  ],
+  [
+   "KAZ#1",
+   "TKM#1"
+  ],
+  [
+   "KAZ#1",
+   "UZB#1"
+  ],
+  [
+   "KEN#1",
+   "SOM#1"
+  ],
+  [
+   "KEN#1",
+   "SSD#1"
+  ],
+  [
+   "KEN#1",
+   "TZA#1"
+  ],
+  [
+   "KEN#1",
+   "UGA#1"
+  ],
+  [
+   "KGZ#1",
+   "TJK#1"
+  ],
+  [
+   "KGZ#1",
+   "UZB#1"
+  ],
+  [
+   "KHM#1",
+   "LAO#1"
+  ],
+  [
+   "KHM#1",
+   "THA#1"
+  ],
+  [
+   "KHM#1",
+   "VNM#1"
+  ],
+  [
+   "KOR#1",
+   "PRK#1"
+  ],
+  [
+   "KWT#1",
+   "SAU#1"
+  ],
+  [
+   "LAO#1",
+   "MMR#1"
+  ],
+  [
+   "LAO#1",
+   "THA#1"
+  ],
+  [
+   "LAO#1",
+   "VNM#1"
+  ],
+  [
+   "LBN#1",
+   "SYR#1"
+  ],
+  [
+   "LBR#1",
+   "SLE#1"
+  ],
+  [
+   "LBY#1",
+   "NER#1"
+  ],
+  [
+   "LBY#1",
+   "SDN#1"
+  ],
+  [
+   "LBY#1",
+   "TCD#1"
+  ],
+  [
+   "LBY#1",
+   "TUN#1"
+  ],
+  [
+   "LSO#1",
+   "ZAF#1"
+  ],
+  [
+   "LTU#1",
+   "LVA#1"
+  ],
+  [
+   "LTU#1",
+   "POL#1"
+  ],
+  [
+   "LTU#1",
+   "RUS#2"
+  ],
+  [
+   "LVA#1",
+   "RUS#1"
+  ],
+  [
+   "MAF#1",
+   "SXM#1"
+  ],
+  [
+   "MDA#1",
+   "ROU#1"
+  ],
+  [
+   "MDA#1",
+   "UKR#1"
+  ],
+  [
+   "MEX#1",
+   "USA#1"
+  ],
+  [
+   "MKD#1",
+   "SRB#1"
+  ],
+  [
+   "MKD#1",
+   "XKX#1"
+  ],
+  [
+   "MLI#1",
+   "MRT#1"
+  ],
+  [
+   "MLI#1",
+   "NER#1"
+  ],
+  [
+   "MLI#1",
+   "SEN#1"
+  ],
+  [
+   "MMR#1",
+   "THA#1"
+  ],
+  [
+   "MNE#1",
+   "SRB#1"
+  ],
+  [
+   "MNE#1",
+   "XKX#1"
+  ],
+  [
+   "MNG#1",
+   "RUS#1"
+  ],
+  [
+   "MOZ#1",
+   "MWI#1"
+  ],
+  [
+   "MOZ#1",
+   "SWZ#1"
+  ],
+  [
+   "MOZ#1",
+   "TZA#1"
+  ],
+  [
+   "MOZ#1",
+   "ZAF#1"
+  ],
+  [
+   "MOZ#1",
+   "ZMB#1"
+  ],
+  [
+   "MOZ#1",
+   "ZWE#1"
+  ],
+  [
+   "MRT#1",
+   "SEN#1"
+  ],
+  [
+   "MWI#1",
+   "TZA#1"
+  ],
+  [
+   "MWI#1",
+   "ZMB#1"
+  ],
+  [
+   "MYS#1",
+   "SGP#1"
+  ],
+  [
+   "MYS#1",
+   "THA#1"
+  ],
+  [
+   "NAM#1",
+   "ZAF#1"
+  ],
+  [
+   "NAM#1",
+   "ZMB#1"
+  ],
+  [
+   "NER#1",
+   "NGA#1"
+  ],
+  [
+   "NER#1",
+   "TCD#1"
+  ],
+  [
+   "NGA#1",
+   "TCD#1"
+  ],
+  [
+   "NOR#1",
+   "RUS#1"
+  ],
+  [
+   "NOR#1",
+   "SWE#1"
+  ],
+  [
+   "OMN#1",
+   "SAU#1"
+  ],
+  [
+   "OMN#1",
+   "YEM#1"
+  ],
+  [
+   "POL#1",
+   "RUS#2"
+  ],
+  [
+   "POL#1",
+   "SVK#1"
+  ],
+  [
+   "POL#1",
+   "UKR#1"
+  ],
+  [
+   "PRK#1",
+   "RUS#1"
+  ],
+  [
+   "QAT#1",
+   "SAU#1"
+  ],
+  [
+   "ROU#1",
+   "SRB#1"
+  ],
+  [
+   "ROU#1",
+   "UKR#1"
+  ],
+  [
+   "RUS#1",
+   "UKR#1"
+  ],
+  [
+   "RWA#1",
+   "TZA#1"
+  ],
+  [
+   "RWA#1",
+   "UGA#1"
+  ],
+  [
+   "SAU#1",
+   "YEM#1"
+  ],
+  [
+   "SDN#1",
+   "SSD#1"
+  ],
+  [
+   "SDN#1",
+   "TCD#1"
+  ],
+  [
+   "SRB#1",
+   "XKX#1"
+  ],
+  [
+   "SSD#1",
+   "UGA#1"
+  ],
+  [
+   "SVK#1",
+   "UKR#1"
+  ],
+  [
+   "SWZ#1",
+   "ZAF#1"
+  ],
+  [
+   "SYR#1",
+   "TUR#1"
+  ],
+  [
+   "TJK#1",
+   "UZB#1"
+  ],
+  [
+   "TKM#1",
+   "UZB#1"
+  ],
+  [
+   "TZA#1",
+   "UGA#1"
+  ],
+  [
+   "TZA#1",
+   "ZMB#1"
+  ],
+  [
+   "ZAF#1",
+   "ZWE#1"
+  ],
+  [
+   "ZMB#1",
+   "ZWE#1"
+  ]
+ ],
+ "id": "world",
+ "kind": "world",
+ "released": true,
+ "units": {
+  "ABW": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "aw",
+   "names": {
+    "ar": "أروبا",
+    "en": "Aruba",
+    "es": "Aruba",
+    "fa": "آروبا",
+    "fr": "Aruba",
+    "id": "Aruba",
+    "tr": "Aruba",
+    "ur": "اروبا"
+   },
+   "pieces": [
+    "ABW#1"
+   ],
+   "population": 106314
+  },
+  "AFG": {
+   "aliases": {},
+   "coast": false,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "af",
+   "names": {
+    "ar": "أفغانستان",
+    "en": "Afghanistan",
+    "es": "Afganistán",
+    "fa": "افغانستان",
+    "fr": "Afghanistan",
+    "id": "Afganistan",
+    "tr": "Afganistan",
+    "ur": "افغانستان"
+   },
+   "pieces": [
+    "AFG#1"
+   ],
+   "population": 38041754
+  },
+  "AGO": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "ao",
+   "names": {
+    "ar": "أنغولا",
+    "en": "Angola",
+    "es": "Angola",
+    "fa": "آنگولا",
+    "fr": "Angola",
+    "id": "Angola",
+    "tr": "Angola",
+    "ur": "انگولا"
+   },
+   "pieces": [
+    "AGO#1",
+    "AGO#2"
+   ],
+   "population": 31825295
+  },
+  "AIA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "ai",
+   "names": {
+    "ar": "أنغويلا",
+    "en": "Anguilla",
+    "es": "Anguila",
+    "fa": "آنگویلا",
+    "fr": "Anguilla",
+    "id": "Anguilla",
+    "tr": "Anguilla",
+    "ur": "اینگویلا"
+   },
+   "pieces": [
+    "AIA#1"
+   ],
+   "population": 14731
+  },
+  "ALA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "ax",
+   "names": {
+    "ar": "جزر أولاند",
+    "en": "Åland",
+    "es": "Åland",
+    "fa": "جزایر الند",
+    "fr": "Åland",
+    "id": "Åland",
+    "tr": "Åland",
+    "ur": "جزائر ایلانڈ"
+   },
+   "pieces": [
+    "ALA#1"
+   ],
+   "population": 29884
+  },
+  "ALB": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "al",
+   "names": {
+    "ar": "ألبانيا",
+    "en": "Albania",
+    "es": "Albania",
+    "fa": "آلبانی",
+    "fr": "Albanie",
+    "id": "Albania",
+    "tr": "Arnavutluk",
+    "ur": "البانیا"
+   },
+   "pieces": [
+    "ALB#1"
+   ],
+   "population": 2854191
+  },
+  "AND": {
+   "aliases": {},
+   "coast": false,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "ad",
+   "names": {
+    "ar": "أندورا",
+    "en": "Andorra",
+    "es": "Andorra",
+    "fa": "آندورا",
+    "fr": "Andorre",
+    "id": "Andorra",
+    "tr": "Andorra",
+    "ur": "انڈورا"
+   },
+   "pieces": [
+    "AND#1"
+   ],
+   "population": 77142
+  },
+  "ARE": {
+   "aliases": {
+    "ar": [
+     "الإمارات"
+    ],
+    "en": [
+     "UAE",
+     "Emirates"
+    ],
+    "es": [
+     "Emiratos"
+    ],
+    "fa": [
+     "امارات"
+    ],
+    "fr": [
+     "Émirats"
+    ],
+    "id": [
+     "UEA"
+    ],
+    "tr": [
+     "BAE"
+    ],
+    "ur": [
+     "امارات"
+    ]
+   },
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "ae",
+   "names": {
+    "ar": "الإمارات العربية المتحدة",
+    "en": "United Arab Emirates",
+    "es": "Emiratos Árabes Unidos",
+    "fa": "امارات متحده عربی",
+    "fr": "Émirats arabes unis",
+    "id": "Uni Emirat Arab",
+    "tr": "Birleşik Arap Emirlikleri",
+    "ur": "متحدہ عرب امارات"
+   },
+   "pieces": [
+    "ARE#1"
+   ],
+   "population": 9770529
+  },
+  "ARG": {
+   "aliases": {},
+   "coast": true,
+   "continent": "south_america",
+   "endpoint": true,
+   "flag": "ar",
+   "names": {
+    "ar": "الأرجنتين",
+    "en": "Argentina",
+    "es": "Argentina",
+    "fa": "آرژانتین",
+    "fr": "Argentine",
+    "id": "Argentina",
+    "tr": "Arjantin",
+    "ur": "ارجنٹائن"
+   },
+   "pieces": [
+    "ARG#1"
+   ],
+   "population": 44938712
+  },
+  "ARM": {
+   "aliases": {},
+   "coast": false,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "am",
+   "names": {
+    "ar": "أرمينيا",
+    "en": "Armenia",
+    "es": "Armenia",
+    "fa": "ارمنستان",
+    "fr": "Arménie",
+    "id": "Armenia",
+    "tr": "Ermenistan",
+    "ur": "آرمینیا"
+   },
+   "pieces": [
+    "ARM#1"
+   ],
+   "population": 2957731
+  },
+  "ASM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "as",
+   "names": {
+    "ar": "ساموا الأمريكية",
+    "en": "American Samoa",
+    "es": "Samoa Estadounidense",
+    "fa": "ساموآی آمریکا",
+    "fr": "Samoa américaines",
+    "id": "Samoa Amerika",
+    "tr": "Amerikan Samoası",
+    "ur": "امریکی سمووا"
+   },
+   "pieces": [
+    "ASM#1"
+   ],
+   "population": 55312
+  },
+  "ATG": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "ag",
+   "names": {
+    "ar": "أنتيغوا وباربودا",
+    "en": "Antigua and Barbuda",
+    "es": "Antigua y Barbuda",
+    "fa": "آنتیگوا و باربودا",
+    "fr": "Antigua-et-Barbuda",
+    "id": "Antigua dan Barbuda",
+    "tr": "Antigua ve Barbuda",
+    "ur": "اینٹیگوا و باربوڈا"
+   },
+   "pieces": [
+    "ATG#1"
+   ],
+   "population": 97118
+  },
+  "AUS": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "au",
+   "names": {
+    "ar": "أستراليا",
+    "en": "Australia",
+    "es": "Australia",
+    "fa": "استرالیا",
+    "fr": "Australie",
+    "id": "Australia",
+    "tr": "Avustralya",
+    "ur": "آسٹریلیا"
+   },
+   "pieces": [
+    "AUS#1"
+   ],
+   "population": 25364307
+  },
+  "AUT": {
+   "aliases": {
+    "ar": [
+     "أوستريا"
+    ]
+   },
+   "coast": false,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "at",
+   "names": {
+    "ar": "النمسا",
+    "en": "Austria",
+    "es": "Austria",
+    "fa": "اتریش",
+    "fr": "Autriche",
+    "id": "Austria",
+    "tr": "Avusturya",
+    "ur": "آسٹریا"
+   },
+   "pieces": [
+    "AUT#1"
+   ],
+   "population": 8877067
+  },
+  "AZE": {
+   "aliases": {},
+   "coast": false,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "az",
+   "names": {
+    "ar": "أذربيجان",
+    "en": "Azerbaijan",
+    "es": "Azerbaiyán",
+    "fa": "جمهوری آذربایجان",
+    "fr": "Azerbaïdjan",
+    "id": "Azerbaijan",
+    "tr": "Azerbaycan",
+    "ur": "آذربائیجان"
+   },
+   "pieces": [
+    "AZE#1",
+    "AZE#2"
+   ],
+   "population": 10023318
+  },
+  "BDI": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "bi",
+   "names": {
+    "ar": "بوروندي",
+    "en": "Burundi",
+    "es": "Burundi",
+    "fa": "بوروندی",
+    "fr": "Burundi",
+    "id": "Burundi",
+    "tr": "Burundi",
+    "ur": "برونڈی"
+   },
+   "pieces": [
+    "BDI#1"
+   ],
+   "population": 11530580
+  },
+  "BEL": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "be",
+   "names": {
+    "ar": "بلجيكا",
+    "en": "Belgium",
+    "es": "Bélgica",
+    "fa": "بلژیک",
+    "fr": "Belgique",
+    "id": "Belgia",
+    "tr": "Belçika",
+    "ur": "بلجئیم"
+   },
+   "pieces": [
+    "BEL#1"
+   ],
+   "population": 11484055
+  },
+  "BEN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "bj",
+   "names": {
+    "ar": "بنين",
+    "en": "Benin",
+    "es": "Benín",
+    "fa": "بنین",
+    "fr": "Bénin",
+    "id": "Benin",
+    "tr": "Benin",
+    "ur": "بینن"
+   },
+   "pieces": [
+    "BEN#1"
+   ],
+   "population": 11801151
+  },
+  "BFA": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "bf",
+   "names": {
+    "ar": "بوركينا فاسو",
+    "en": "Burkina Faso",
+    "es": "Burkina Faso",
+    "fa": "بورکینافاسو",
+    "fr": "Burkina Faso",
+    "id": "Burkina Faso",
+    "tr": "Burkina Faso",
+    "ur": "برکینا فاسو"
+   },
+   "pieces": [
+    "BFA#1"
+   ],
+   "population": 20321378
+  },
+  "BGD": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "bd",
+   "names": {
+    "ar": "بنغلاديش",
+    "en": "Bangladesh",
+    "es": "Bangladés",
+    "fa": "بنگلادش",
+    "fr": "Bangladesh",
+    "id": "Bangladesh",
+    "tr": "Bangladeş",
+    "ur": "بنگلہ دیش"
+   },
+   "pieces": [
+    "BGD#1"
+   ],
+   "population": 163046161
+  },
+  "BGR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "bg",
+   "names": {
+    "ar": "بلغاريا",
+    "en": "Bulgaria",
+    "es": "Bulgaria",
+    "fa": "بلغارستان",
+    "fr": "Bulgarie",
+    "id": "Bulgaria",
+    "tr": "Bulgaristan",
+    "ur": "بلغاریہ"
+   },
+   "pieces": [
+    "BGR#1"
+   ],
+   "population": 6975761
+  },
+  "BHR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": false,
+   "flag": "bh",
+   "names": {
+    "ar": "البحرين",
+    "en": "Bahrain",
+    "es": "Baréin",
+    "fa": "بحرین",
+    "fr": "Bahreïn",
+    "id": "Bahrain",
+    "tr": "Bahreyn",
+    "ur": "بحرین"
+   },
+   "pieces": [
+    "BHR#1"
+   ],
+   "population": 1641172
+  },
+  "BHS": {
+   "aliases": {
+    "ar": [
+     "جزر البهاما",
+     "البهاما"
+    ],
+    "en": [
+     "The Bahamas"
+    ]
+   },
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "bs",
+   "names": {
+    "ar": "باهاماس",
+    "en": "Bahamas",
+    "es": "Bahamas",
+    "fa": "باهاما",
+    "fr": "Bahamas",
+    "id": "Bahama",
+    "tr": "Bahamalar",
+    "ur": "بہاماس"
+   },
+   "pieces": [
+    "BHS#1"
+   ],
+   "population": 389482
+  },
+  "BIH": {
+   "aliases": {
+    "ar": [
+     "البوسنة"
+    ],
+    "en": [
+     "Bosnia"
+    ]
+   },
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "ba",
+   "names": {
+    "ar": "البوسنة والهرسك",
+    "en": "Bosnia and Herzegovina",
+    "es": "Bosnia y Herzegovina",
+    "fa": "بوسنی و هرزگوین",
+    "fr": "Bosnie-Herzégovine",
+    "id": "Bosnia dan Herzegovina",
+    "tr": "Bosna-Hersek",
+    "ur": "بوسنیا و ہرزیگووینا"
+   },
+   "pieces": [
+    "BIH#1"
+   ],
+   "population": 3301000
+  },
+  "BLM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "bl",
+   "names": {
+    "ar": "سان بارتيلمي",
+    "en": "Saint Barthélemy",
+    "es": "San Bartolomé",
+    "fa": "سنت بارثلمی",
+    "fr": "Saint-Barthélemy",
+    "id": "Saint-Barthélemy",
+    "tr": "Saint Barthélemy",
+    "ur": "سینٹ بارتھیملے"
+   },
+   "pieces": [
+    "BLM#1"
+   ],
+   "population": 9961
+  },
+  "BLR": {
+   "aliases": {
+    "ar": [
+     "روسيا البيضاء"
+    ]
+   },
+   "coast": false,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "by",
+   "names": {
+    "ar": "بيلاروسيا",
+    "en": "Belarus",
+    "es": "Bielorrusia",
+    "fa": "بلاروس",
+    "fr": "Biélorussie",
+    "id": "Belarus",
+    "tr": "Beyaz Rusya",
+    "ur": "بیلاروس"
+   },
+   "pieces": [
+    "BLR#1"
+   ],
+   "population": 9466856
+  },
+  "BLZ": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": true,
+   "flag": "bz",
+   "names": {
+    "ar": "بليز",
+    "en": "Belize",
+    "es": "Belice",
+    "fa": "بلیز",
+    "fr": "Belize",
+    "id": "Belize",
+    "tr": "Belize",
+    "ur": "بیلیز"
+   },
+   "pieces": [
+    "BLZ#1"
+   ],
+   "population": 390353
+  },
+  "BMU": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "bm",
+   "names": {
+    "ar": "برمودا",
+    "en": "Bermuda",
+    "es": "Bermudas",
+    "fa": "برمودا",
+    "fr": "Bermudes",
+    "id": "Bermuda",
+    "tr": "Bermuda",
+    "ur": "برمودا"
+   },
+   "pieces": [
+    "BMU#1"
+   ],
+   "population": 63918
+  },
+  "BOL": {
+   "aliases": {},
+   "coast": false,
+   "continent": "south_america",
+   "endpoint": true,
+   "flag": "bo",
+   "names": {
+    "ar": "بوليفيا",
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "fa": "بولیوی",
+    "fr": "Bolivie",
+    "id": "Bolivia",
+    "tr": "Bolivya",
+    "ur": "بولیویا"
+   },
+   "pieces": [
+    "BOL#1"
+   ],
+   "population": 11513100
+  },
+  "BRA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "south_america",
+   "endpoint": true,
+   "flag": "br",
+   "names": {
+    "ar": "البرازيل",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fa": "برزیل",
+    "fr": "Brésil",
+    "id": "Brasil",
+    "tr": "Brezilya",
+    "ur": "برازیل"
+   },
+   "pieces": [
+    "BRA#1"
+   ],
+   "population": 211049527
+  },
+  "BRB": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "bb",
+   "names": {
+    "ar": "باربادوس",
+    "en": "Barbados",
+    "es": "Barbados",
+    "fa": "باربادوس",
+    "fr": "Barbade",
+    "id": "Barbados",
+    "tr": "Barbados",
+    "ur": "بارباڈوس"
+   },
+   "pieces": [
+    "BRB#1"
+   ],
+   "population": 287025
+  },
+  "BRN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": false,
+   "flag": "bn",
+   "names": {
+    "ar": "بروناي",
+    "en": "Brunei",
+    "es": "Brunéi",
+    "fa": "برونئی",
+    "fr": "Brunei",
+    "id": "Brunei Darussalam",
+    "tr": "Brunei",
+    "ur": "برونائی دار السلام"
+   },
+   "pieces": [
+    "BRN#1"
+   ],
+   "population": 433285
+  },
+  "BTN": {
+   "aliases": {},
+   "coast": false,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "bt",
+   "names": {
+    "ar": "بوتان",
+    "en": "Bhutan",
+    "es": "Bután",
+    "fa": "بوتان",
+    "fr": "Bhoutan",
+    "id": "Bhutan",
+    "tr": "Bhutan",
+    "ur": "بھوٹان"
+   },
+   "pieces": [
+    "BTN#1"
+   ],
+   "population": 763092
+  },
+  "BWA": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "bw",
+   "names": {
+    "ar": "بوتسوانا",
+    "en": "Botswana",
+    "es": "Botsuana",
+    "fa": "بوتسوانا",
+    "fr": "Botswana",
+    "id": "Botswana",
+    "tr": "Botsvana",
+    "ur": "بوٹسوانا"
+   },
+   "pieces": [
+    "BWA#1"
+   ],
+   "population": 2303697
+  },
+  "CAF": {
+   "aliases": {
+    "ar": [
+     "أفريقيا الوسطى"
+    ],
+    "en": [
+     "CAR"
+    ]
+   },
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "cf",
+   "names": {
+    "ar": "جمهورية أفريقيا الوسطى",
+    "en": "Central African Republic",
+    "es": "República Centroafricana",
+    "fa": "جمهوری آفریقای مرکزی",
+    "fr": "République centrafricaine",
+    "id": "Republik Afrika Tengah",
+    "tr": "Orta Afrika Cumhuriyeti",
+    "ur": "وسطی افریقی جمہوریہ"
+   },
+   "pieces": [
+    "CAF#1"
+   ],
+   "population": 4745185
+  },
+  "CAN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": true,
+   "flag": "ca",
+   "names": {
+    "ar": "كندا",
+    "en": "Canada",
+    "es": "Canadá",
+    "fa": "کانادا",
+    "fr": "Canada",
+    "id": "Kanada",
+    "tr": "Kanada",
+    "ur": "کینیڈا"
+   },
+   "pieces": [
+    "CAN#1"
+   ],
+   "population": 37589262
+  },
+  "CHE": {
+   "aliases": {},
+   "coast": false,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "ch",
+   "names": {
+    "ar": "سويسرا",
+    "en": "Switzerland",
+    "es": "Suiza",
+    "fa": "سوئیس",
+    "fr": "Suisse",
+    "id": "Swiss",
+    "tr": "İsviçre",
+    "ur": "سویٹزرلینڈ"
+   },
+   "pieces": [
+    "CHE#1"
+   ],
+   "population": 8574832
+  },
+  "CHL": {
+   "aliases": {},
+   "coast": true,
+   "continent": "south_america",
+   "endpoint": true,
+   "flag": "cl",
+   "names": {
+    "ar": "تشيلي",
+    "en": "Chile",
+    "es": "Chile",
+    "fa": "شیلی",
+    "fr": "Chili",
+    "id": "Chili",
+    "tr": "Şili",
+    "ur": "چلی"
+   },
+   "pieces": [
+    "CHL#1"
+   ],
+   "population": 18952038
+  },
+  "CHN": {
+   "aliases": {
+    "ar": [
+     "الصين الشعبية"
+    ],
+    "en": [
+     "People's Republic of China"
+    ],
+    "id": [
+     "Cina",
+     "China"
+    ]
+   },
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "cn",
+   "names": {
+    "ar": "الصين",
+    "en": "China",
+    "es": "China",
+    "fa": "چین",
+    "fr": "Chine",
+    "id": "Tiongkok",
+    "tr": "Çin",
+    "ur": "چین"
+   },
+   "pieces": [
+    "CHN#1"
+   ],
+   "population": 1397715000
+  },
+  "CIV": {
+   "aliases": {
+    "ar": [
+     "كوت ديفوار"
+    ],
+    "en": [
+     "Cote d'Ivoire"
+    ]
+   },
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "ci",
+   "names": {
+    "ar": "ساحل العاج",
+    "en": "Ivory Coast",
+    "es": "Costa de Marfil",
+    "fa": "ساحل عاج",
+    "fr": "Côte d'Ivoire",
+    "id": "Pantai Gading",
+    "tr": "Fildişi Sahili",
+    "ur": "کوت داوواغ"
+   },
+   "pieces": [
+    "CIV#1"
+   ],
+   "population": 25716544
+  },
+  "CMR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "cm",
+   "names": {
+    "ar": "الكاميرون",
+    "en": "Cameroon",
+    "es": "Camerún",
+    "fa": "کامرون",
+    "fr": "Cameroun",
+    "id": "Kamerun",
+    "tr": "Kamerun",
+    "ur": "کیمرون"
+   },
+   "pieces": [
+    "CMR#1"
+   ],
+   "population": 25876380
+  },
+  "COD": {
+   "aliases": {
+    "ar": [
+     "الكونغو الديمقراطية",
+     "الكونغو كينشاسا",
+     "زائير"
+    ],
+    "en": [
+     "DRC",
+     "DR Congo",
+     "Congo Kinshasa",
+     "Zaire"
+    ],
+    "es": [
+     "RDC"
+    ],
+    "fr": [
+     "RDC",
+     "Congo Kinshasa"
+    ],
+    "tr": [
+     "KDC"
+    ]
+   },
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "cd",
+   "names": {
+    "ar": "جمهورية الكونغو الديمقراطية",
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "fa": "جمهوری دموکراتیک کنگو",
+    "fr": "République démocratique du Congo",
+    "id": "Republik Demokratik Kongo",
+    "tr": "Demokratik Kongo Cumhuriyeti",
+    "ur": "جمہوری جمہوریہ کانگو"
+   },
+   "pieces": [
+    "COD#1"
+   ],
+   "population": 86790567
+  },
+  "COG": {
+   "aliases": {
+    "ar": [
+     "الكونغو",
+     "الكونغو برازافيل"
+    ],
+    "en": [
+     "Congo",
+     "Congo Brazzaville"
+    ],
+    "es": [
+     "Congo"
+    ],
+    "fa": [
+     "کنگو"
+    ],
+    "fr": [
+     "Congo"
+    ],
+    "id": [
+     "Kongo"
+    ],
+    "tr": [
+     "Kongo"
+    ],
+    "ur": [
+     "کانگو"
+    ]
+   },
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "cg",
+   "names": {
+    "ar": "جمهورية الكونغو",
+    "en": "Republic of the Congo",
+    "es": "República del Congo",
+    "fa": "جمهوری کنگو",
+    "fr": "République du Congo",
+    "id": "Republik Kongo",
+    "tr": "Kongo Cumhuriyeti",
+    "ur": "جمہوریہ کانگو"
+   },
+   "pieces": [
+    "COG#1"
+   ],
+   "population": 5380508
+  },
+  "COK": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "ck",
+   "names": {
+    "ar": "جزر كوك",
+    "en": "Cook Islands",
+    "es": "Islas Cook",
+    "fa": "جزایر کوک",
+    "fr": "Îles Cook",
+    "id": "Kepulauan Cook",
+    "tr": "Cook Adaları",
+    "ur": "جزائر کک"
+   },
+   "pieces": [
+    "COK#1"
+   ],
+   "population": 17459
+  },
+  "COL": {
+   "aliases": {},
+   "coast": true,
+   "continent": "south_america",
+   "endpoint": true,
+   "flag": "co",
+   "names": {
+    "ar": "كولومبيا",
+    "en": "Colombia",
+    "es": "Colombia",
+    "fa": "کلمبیا",
+    "fr": "Colombie",
+    "id": "Kolombia",
+    "tr": "Kolombiya",
+    "ur": "کولمبیا"
+   },
+   "pieces": [
+    "COL#1"
+   ],
+   "population": 50339443
+  },
+  "COM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": false,
+   "flag": "km",
+   "names": {
+    "ar": "جزر القمر",
+    "en": "Comoros",
+    "es": "Comoras",
+    "fa": "مجمعالجزایر قمر",
+    "fr": "Comores",
+    "id": "Komoro",
+    "tr": "Komorlar",
+    "ur": "اتحاد القمری"
+   },
+   "pieces": [
+    "COM#1"
+   ],
+   "population": 850886
+  },
+  "CPV": {
+   "aliases": {
+    "ar": [
+     "كاب فيردي"
+    ],
+    "en": [
+     "Cabo Verde"
+    ]
+   },
+   "coast": true,
+   "continent": "africa",
+   "endpoint": false,
+   "flag": "cv",
+   "names": {
+    "ar": "الرأس الأخضر",
+    "en": "Cape Verde",
+    "es": "Cabo Verde",
+    "fa": "کیپ ورد",
+    "fr": "Cap-Vert",
+    "id": "Tanjung Verde",
+    "tr": "Yeşil Burun Adaları",
+    "ur": "کیپ ورڈی"
+   },
+   "pieces": [
+    "CPV#1"
+   ],
+   "population": 549935
+  },
+  "CRI": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": true,
+   "flag": "cr",
+   "names": {
+    "ar": "كوستاريكا",
+    "en": "Costa Rica",
+    "es": "Costa Rica",
+    "fa": "کاستاریکا",
+    "fr": "Costa Rica",
+    "id": "Kosta Rika",
+    "tr": "Kosta Rika",
+    "ur": "کوسٹاریکا"
+   },
+   "pieces": [
+    "CRI#1"
+   ],
+   "population": 5047561
+  },
+  "CUB": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "cu",
+   "names": {
+    "ar": "كوبا",
+    "en": "Cuba",
+    "es": "Cuba",
+    "fa": "کوبا",
+    "fr": "Cuba",
+    "id": "Kuba",
+    "tr": "Küba",
+    "ur": "کیوبا"
+   },
+   "pieces": [
+    "CUB#1"
+   ],
+   "population": 11333483
+  },
+  "CUW": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "cw",
+   "names": {
+    "ar": "كوراساو",
+    "en": "Curaçao",
+    "es": "Curazao",
+    "fa": "کوراسائو",
+    "fr": "Curaçao",
+    "id": "Curaçao",
+    "tr": "Curaçao",
+    "ur": "کیوراساؤ"
+   },
+   "pieces": [
+    "CUW#1"
+   ],
+   "population": 157538
+  },
+  "CYM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "ky",
+   "names": {
+    "ar": "جزر كايمان",
+    "en": "Cayman Islands",
+    "es": "Islas Caimán",
+    "fa": "جزایر کیمن",
+    "fr": "îles Caïmans",
+    "id": "Kepulauan Cayman",
+    "tr": "Cayman Adaları",
+    "ur": "جزائر کیمین"
+   },
+   "pieces": [
+    "CYM#1"
+   ],
+   "population": 64948
+  },
+  "CYP": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": false,
+   "flag": "cy",
+   "names": {
+    "ar": "قبرص",
+    "en": "Cyprus",
+    "es": "Chipre",
+    "fa": "قبرس",
+    "fr": "Chypre",
+    "id": "Siprus",
+    "tr": "Kıbrıs Cumhuriyeti",
+    "ur": "قبرص"
+   },
+   "pieces": [
+    "CYP#1"
+   ],
+   "population": 1198575
+  },
+  "CZE": {
+   "aliases": {
+    "ar": [
+     "جمهورية التشيك"
+    ],
+    "en": [
+     "Czechia"
+    ],
+    "es": [
+     "Chequia"
+    ],
+    "fa": [
+     "چک"
+    ],
+    "fr": [
+     "République tchèque"
+    ],
+    "id": [
+     "Ceko"
+    ],
+    "tr": [
+     "Çekya"
+    ]
+   },
+   "coast": false,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "cz",
+   "names": {
+    "ar": "التشيك",
+    "en": "Czech Republic",
+    "es": "República Checa",
+    "fa": "جمهوری چک",
+    "fr": "Tchéquie",
+    "id": "Republik Ceko",
+    "tr": "Çek Cumhuriyeti",
+    "ur": "چیک جمہوریہ"
+   },
+   "pieces": [
+    "CZE#1"
+   ],
+   "population": 10669709
+  },
+  "DEU": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "de",
+   "names": {
+    "ar": "ألمانيا",
+    "en": "Germany",
+    "es": "Alemania",
+    "fa": "آلمان",
+    "fr": "Allemagne",
+    "id": "Jerman",
+    "tr": "Almanya",
+    "ur": "جرمنی"
+   },
+   "pieces": [
+    "DEU#1"
+   ],
+   "population": 83132799
+  },
+  "DJI": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "dj",
+   "names": {
+    "ar": "جيبوتي",
+    "en": "Djibouti",
+    "es": "Yibuti",
+    "fa": "جیبوتی",
+    "fr": "Djibouti",
+    "id": "Djibouti",
+    "tr": "Cibuti",
+    "ur": "جبوتی"
+   },
+   "pieces": [
+    "DJI#1"
+   ],
+   "population": 973560
+  },
+  "DMA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "dm",
+   "names": {
+    "ar": "دومينيكا",
+    "en": "Dominica",
+    "es": "Dominica",
+    "fa": "دومینیکا",
+    "fr": "Dominique",
+    "id": "Dominika",
+    "tr": "Dominika",
+    "ur": "ڈومینیکا"
+   },
+   "pieces": [
+    "DMA#1"
+   ],
+   "population": 71808
+  },
+  "DNK": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "dk",
+   "names": {
+    "ar": "الدنمارك",
+    "en": "Denmark",
+    "es": "Dinamarca",
+    "fa": "دانمارک",
+    "fr": "Danemark",
+    "id": "Denmark",
+    "tr": "Danimarka",
+    "ur": "ڈنمارک"
+   },
+   "pieces": [
+    "DNK#1"
+   ],
+   "population": 5818553
+  },
+  "DOM": {
+   "aliases": {
+    "ar": [
+     "الدومينيكان"
+    ]
+   },
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "do",
+   "names": {
+    "ar": "جمهورية الدومينيكان",
+    "en": "Dominican Republic",
+    "es": "República Dominicana",
+    "fa": "جمهوری دومینیکن",
+    "fr": "République dominicaine",
+    "id": "Republik Dominika",
+    "tr": "Dominik Cumhuriyeti",
+    "ur": "جمہوریہ ڈومینیکن"
+   },
+   "pieces": [
+    "DOM#1"
+   ],
+   "population": 10738958
+  },
+  "DZA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "dz",
+   "names": {
+    "ar": "الجزائر",
+    "en": "Algeria",
+    "es": "Argelia",
+    "fa": "الجزایر",
+    "fr": "Algérie",
+    "id": "Aljazair",
+    "tr": "Cezayir",
+    "ur": "الجزائر"
+   },
+   "pieces": [
+    "DZA#1"
+   ],
+   "population": 43053054
+  },
+  "ECU": {
+   "aliases": {},
+   "coast": true,
+   "continent": "south_america",
+   "endpoint": true,
+   "flag": "ec",
+   "names": {
+    "ar": "الإكوادور",
+    "en": "Ecuador",
+    "es": "Ecuador",
+    "fa": "اکوادور",
+    "fr": "Équateur",
+    "id": "Ekuador",
+    "tr": "Ekvador",
+    "ur": "ایکواڈور"
+   },
+   "pieces": [
+    "ECU#1"
+   ],
+   "population": 17373662
+  },
+  "EGY": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "eg",
+   "names": {
+    "ar": "مصر",
+    "en": "Egypt",
+    "es": "Egipto",
+    "fa": "مصر",
+    "fr": "Égypte",
+    "id": "Mesir",
+    "tr": "Mısır",
+    "ur": "مصر"
+   },
+   "pieces": [
+    "EGY#1"
+   ],
+   "population": 100388073
+  },
+  "ERI": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "er",
+   "names": {
+    "ar": "إريتريا",
+    "en": "Eritrea",
+    "es": "Eritrea",
+    "fa": "اریتره",
+    "fr": "Érythrée",
+    "id": "Eritrea",
+    "tr": "Eritre",
+    "ur": "اریتریا"
+   },
+   "pieces": [
+    "ERI#1"
+   ],
+   "population": 6081196
+  },
+  "ESH": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": false,
+   "flag": "eh",
+   "names": {
+    "ar": "الصحراء الغربية",
+    "en": "Western Sahara",
+    "es": "Sahara Occidental",
+    "fa": "صحرای غربی",
+    "fr": "Sahara occidental",
+    "id": "Sahara Barat",
+    "tr": "Batı Sahra",
+    "ur": "مغربی صحارا"
+   },
+   "pieces": [
+    "ESH#1"
+   ],
+   "population": 603253
+  },
+  "ESP": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "es",
+   "names": {
+    "ar": "إسبانيا",
+    "en": "Spain",
+    "es": "España",
+    "fa": "اسپانیا",
+    "fr": "Espagne",
+    "id": "Spanyol",
+    "tr": "İspanya",
+    "ur": "ہسپانیہ"
+   },
+   "pieces": [
+    "ESP#1"
+   ],
+   "population": 47076781
+  },
+  "EST": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "ee",
+   "names": {
+    "ar": "إستونيا",
+    "en": "Estonia",
+    "es": "Estonia",
+    "fa": "استونی",
+    "fr": "Estonie",
+    "id": "Estonia",
+    "tr": "Estonya",
+    "ur": "استونیا"
+   },
+   "pieces": [
+    "EST#1"
+   ],
+   "population": 1326590
+  },
+  "ETH": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "et",
+   "names": {
+    "ar": "إثيوبيا",
+    "en": "Ethiopia",
+    "es": "Etiopía",
+    "fa": "اتیوپی",
+    "fr": "Éthiopie",
+    "id": "Ethiopia",
+    "tr": "Etiyopya",
+    "ur": "ایتھوپیا"
+   },
+   "pieces": [
+    "ETH#1"
+   ],
+   "population": 112078730
+  },
+  "FIN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "fi",
+   "names": {
+    "ar": "فنلندا",
+    "en": "Finland",
+    "es": "Finlandia",
+    "fa": "فنلاند",
+    "fr": "Finlande",
+    "id": "Finlandia",
+    "tr": "Finlandiya",
+    "ur": "فن لینڈ"
+   },
+   "pieces": [
+    "FIN#1"
+   ],
+   "population": 5520314
+  },
+  "FJI": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "fj",
+   "names": {
+    "ar": "فيجي",
+    "en": "Fiji",
+    "es": "Fiyi",
+    "fa": "فیجی",
+    "fr": "Fidji",
+    "id": "Fiji",
+    "tr": "Fiji",
+    "ur": "فجی"
+   },
+   "pieces": [
+    "FJI#1"
+   ],
+   "population": 889953
+  },
+  "FLK": {
+   "aliases": {},
+   "coast": true,
+   "continent": "south_america",
+   "endpoint": false,
+   "flag": "fk",
+   "names": {
+    "ar": "جزر فوكلاند",
+    "en": "Falkland Islands",
+    "es": "Islas Malvinas",
+    "fa": "جزایر فالکلند",
+    "fr": "îles Malouines",
+    "id": "Kepulauan Falkland",
+    "tr": "Falkland Adaları",
+    "ur": "جزائر فاکلینڈ"
+   },
+   "pieces": [
+    "FLK#1"
+   ],
+   "population": 3398
+  },
+  "FRA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "fr",
+   "names": {
+    "ar": "فرنسا",
+    "en": "France",
+    "es": "Francia",
+    "fa": "فرانسه",
+    "fr": "France",
+    "id": "Prancis",
+    "tr": "Fransa",
+    "ur": "فرانس"
+   },
+   "pieces": [
+    "FRA#1"
+   ],
+   "population": 67059887
+  },
+  "FRO": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "fo",
+   "names": {
+    "ar": "جزر فارو",
+    "en": "Faroe Islands",
+    "es": "Islas Feroe",
+    "fa": "جزایر فارو",
+    "fr": "îles Féroé",
+    "id": "Kepulauan Faroe",
+    "tr": "Faroe Adaları",
+    "ur": "جزائرفارو"
+   },
+   "pieces": [
+    "FRO#1"
+   ],
+   "population": 48678
+  },
+  "FSM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "fm",
+   "names": {
+    "ar": "ولايات ميكرونيسيا المتحدة",
+    "en": "Federated States of Micronesia",
+    "es": "Estados Federados de Micronesia",
+    "fa": "میکرونزی",
+    "fr": "États fédérés de Micronésie",
+    "id": "Mikronesia",
+    "tr": "Mikronezya",
+    "ur": "مائیکرونیشیا"
+   },
+   "pieces": [
+    "FSM#1"
+   ],
+   "population": 113815
+  },
+  "GAB": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "ga",
+   "names": {
+    "ar": "الغابون",
+    "en": "Gabon",
+    "es": "Gabón",
+    "fa": "گابن",
+    "fr": "Gabon",
+    "id": "Gabon",
+    "tr": "Gabon",
+    "ur": "گیبون"
+   },
+   "pieces": [
+    "GAB#1"
+   ],
+   "population": 2172579
+  },
+  "GBR": {
+   "aliases": {
+    "ar": [
+     "بريطانيا",
+     "إنجلترا"
+    ],
+    "en": [
+     "UK",
+     "Britain",
+     "Great Britain",
+     "England"
+    ],
+    "es": [
+     "Gran Bretaña",
+     "Inglaterra"
+    ],
+    "fa": [
+     "انگلستان",
+     "انگلیس"
+    ],
+    "fr": [
+     "Grande-Bretagne",
+     "Angleterre"
+    ],
+    "id": [
+     "Inggris"
+    ],
+    "tr": [
+     "İngiltere",
+     "Britanya"
+    ],
+    "ur": [
+     "برطانیہ"
+    ]
+   },
+   "coast": true,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "gb",
+   "names": {
+    "ar": "المملكة المتحدة",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fa": "بریتانیا",
+    "fr": "Royaume-Uni",
+    "id": "Britania Raya",
+    "tr": "Birleşik Krallık",
+    "ur": "مملکت متحدہ"
+   },
+   "pieces": [
+    "GBR#1"
+   ],
+   "population": 66834405
+  },
+  "GEO": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "ge",
+   "names": {
+    "ar": "جورجيا",
+    "en": "Georgia",
+    "es": "Georgia",
+    "fa": "گرجستان",
+    "fr": "Géorgie",
+    "id": "Georgia",
+    "tr": "Gürcistan",
+    "ur": "جارجیا"
+   },
+   "pieces": [
+    "GEO#1"
+   ],
+   "population": 3720382
+  },
+  "GGY": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "gg",
+   "names": {
+    "ar": "غيرنزي",
+    "en": "Guernsey",
+    "es": "Guernsey",
+    "fa": "گرنزی",
+    "fr": "Guernesey",
+    "id": "Guernsey",
+    "tr": "Guernsey",
+    "ur": "گرنزی"
+   },
+   "pieces": [
+    "GGY#1"
+   ],
+   "population": 62792
+  },
+  "GHA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "gh",
+   "names": {
+    "ar": "غانا",
+    "en": "Ghana",
+    "es": "Ghana",
+    "fa": "غنا",
+    "fr": "Ghana",
+    "id": "Ghana",
+    "tr": "Gana",
+    "ur": "گھانا"
+   },
+   "pieces": [
+    "GHA#1"
+   ],
+   "population": 30417856
+  },
+  "GIB": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "gi",
+   "names": {
+    "ar": "جبل طارق",
+    "en": "Gibraltar",
+    "es": "Gibraltar",
+    "fa": "جبل طارق",
+    "fr": "Gibraltar",
+    "id": "Gibraltar",
+    "tr": "Cebelitarık",
+    "ur": "جبل الطارق"
+   },
+   "pieces": [
+    "GIB#1"
+   ],
+   "population": 33701
+  },
+  "GIN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "gn",
+   "names": {
+    "ar": "غينيا",
+    "en": "Guinea",
+    "es": "Guinea",
+    "fa": "گینه",
+    "fr": "Guinée",
+    "id": "Guinea",
+    "tr": "Gine",
+    "ur": "گنی"
+   },
+   "pieces": [
+    "GIN#1"
+   ],
+   "population": 12771246
+  },
+  "GLP": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "gp",
+   "names": {
+    "ar": "غوادلوب",
+    "en": "Guadeloupe",
+    "es": "Guadalupe",
+    "fa": "جزیره گوادلوپ",
+    "fr": "Guadeloupe",
+    "id": "Guadeloupe",
+    "tr": "Guadeloupe",
+    "ur": "گواڈیلوپ"
+   },
+   "pieces": [
+    "GLP#1"
+   ],
+   "population": 395700
+  },
+  "GMB": {
+   "aliases": {
+    "en": [
+     "The Gambia"
+    ]
+   },
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "gm",
+   "names": {
+    "ar": "غامبيا",
+    "en": "Gambia",
+    "es": "Gambia",
+    "fa": "گامبیا",
+    "fr": "Gambie",
+    "id": "Gambia",
+    "tr": "Gambiya",
+    "ur": "گیمبیا"
+   },
+   "pieces": [
+    "GMB#1"
+   ],
+   "population": 2347706
+  },
+  "GNB": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "gw",
+   "names": {
+    "ar": "غينيا بيساو",
+    "en": "Guinea-Bissau",
+    "es": "Guinea-Bisáu",
+    "fa": "گینه بیسائو",
+    "fr": "Guinée-Bissau",
+    "id": "Guinea-Bissau",
+    "tr": "Gine-Bissau",
+    "ur": "گنی بساؤ"
+   },
+   "pieces": [
+    "GNB#1"
+   ],
+   "population": 1920922
+  },
+  "GNQ": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "gq",
+   "names": {
+    "ar": "غينيا الاستوائية",
+    "en": "Equatorial Guinea",
+    "es": "Guinea Ecuatorial",
+    "fa": "گینه استوایی",
+    "fr": "Guinée équatoriale",
+    "id": "Guinea Khatulistiwa",
+    "tr": "Ekvator Ginesi",
+    "ur": "استوائی گنی"
+   },
+   "pieces": [
+    "GNQ#1"
+   ],
+   "population": 1355986
+  },
+  "GRC": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "gr",
+   "names": {
+    "ar": "اليونان",
+    "en": "Greece",
+    "es": "Grecia",
+    "fa": "یونان",
+    "fr": "Grèce",
+    "id": "Yunani",
+    "tr": "Yunanistan",
+    "ur": "یونان"
+   },
+   "pieces": [
+    "GRC#1"
+   ],
+   "population": 10716322
+  },
+  "GRD": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "gd",
+   "names": {
+    "ar": "غرينادا",
+    "en": "Grenada",
+    "es": "Granada",
+    "fa": "گرنادا",
+    "fr": "Grenade",
+    "id": "Grenada",
+    "tr": "Grenada",
+    "ur": "گریناڈا"
+   },
+   "pieces": [
+    "GRD#1"
+   ],
+   "population": 112003
+  },
+  "GRL": {
+   "aliases": {
+    "ar": [
+     "غرينلاند"
+    ]
+   },
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "gl",
+   "names": {
+    "ar": "جرينلاند",
+    "en": "Greenland",
+    "es": "Groenlandia",
+    "fa": "گرینلند",
+    "fr": "Groenland",
+    "id": "Greenland",
+    "tr": "Grönland",
+    "ur": "گرین لینڈ"
+   },
+   "pieces": [
+    "GRL#1"
+   ],
+   "population": 56225
+  },
+  "GTM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": true,
+   "flag": "gt",
+   "names": {
+    "ar": "غواتيمالا",
+    "en": "Guatemala",
+    "es": "Guatemala",
+    "fa": "گواتمالا",
+    "fr": "Guatemala",
+    "id": "Guatemala",
+    "tr": "Guatemala",
+    "ur": "گواتیمالا"
+   },
+   "pieces": [
+    "GTM#1"
+   ],
+   "population": 16604026
+  },
+  "GUF": {
+   "aliases": {},
+   "coast": true,
+   "continent": "south_america",
+   "endpoint": false,
+   "flag": "gf",
+   "names": {
+    "ar": "غويانا الفرنسية",
+    "en": "French Guiana",
+    "es": "Guayana Francesa",
+    "fa": "گویان فرانسه",
+    "fr": "Guyane",
+    "id": "Guyana Perancis",
+    "tr": "Fransız Guyanası",
+    "ur": "فرانسیسی گیانا"
+   },
+   "pieces": [
+    "GUF#1"
+   ],
+   "population": 294071
+  },
+  "GUM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "gu",
+   "names": {
+    "ar": "غوام",
+    "en": "Guam",
+    "es": "Guam",
+    "fa": "گوآم",
+    "fr": "Guam",
+    "id": "Guam",
+    "tr": "Guam",
+    "ur": "گوام"
+   },
+   "pieces": [
+    "GUM#1"
+   ],
+   "population": 167294
+  },
+  "GUY": {
+   "aliases": {},
+   "coast": true,
+   "continent": "south_america",
+   "endpoint": true,
+   "flag": "gy",
+   "names": {
+    "ar": "غيانا",
+    "en": "Guyana",
+    "es": "Guyana",
+    "fa": "گویان",
+    "fr": "Guyana",
+    "id": "Guyana",
+    "tr": "Guyana",
+    "ur": "گیانا"
+   },
+   "pieces": [
+    "GUY#1"
+   ],
+   "population": 782766
+  },
+  "HKG": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": false,
+   "flag": "hk",
+   "names": {
+    "ar": "هونغ كونغ",
+    "en": "Hong Kong",
+    "es": "Hong Kong",
+    "fa": "هنگ کنگ",
+    "fr": "Hong Kong",
+    "id": "Hong Kong",
+    "tr": "Hong Kong",
+    "ur": "ہانگ کانگ"
+   },
+   "pieces": [
+    "HKG#1"
+   ],
+   "population": 7507400
+  },
+  "HND": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": true,
+   "flag": "hn",
+   "names": {
+    "ar": "هندوراس",
+    "en": "Honduras",
+    "es": "Honduras",
+    "fa": "هندوراس",
+    "fr": "Honduras",
+    "id": "Honduras",
+    "tr": "Honduras",
+    "ur": "ہونڈوراس"
+   },
+   "pieces": [
+    "HND#1"
+   ],
+   "population": 9746117
+  },
+  "HRV": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "hr",
+   "names": {
+    "ar": "كرواتيا",
+    "en": "Croatia",
+    "es": "Croacia",
+    "fa": "کرواسی",
+    "fr": "Croatie",
+    "id": "Kroasia",
+    "tr": "Hırvatistan",
+    "ur": "کروشیا"
+   },
+   "pieces": [
+    "HRV#1"
+   ],
+   "population": 4067500
+  },
+  "HTI": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "ht",
+   "names": {
+    "ar": "هايتي",
+    "en": "Haiti",
+    "es": "Haití",
+    "fa": "هائیتی",
+    "fr": "Haïti",
+    "id": "Haiti",
+    "tr": "Haiti",
+    "ur": "ہیٹی"
+   },
+   "pieces": [
+    "HTI#1"
+   ],
+   "population": 11263077
+  },
+  "HUN": {
+   "aliases": {
+    "ar": [
+     "هنغاريا"
+    ]
+   },
+   "coast": false,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "hu",
+   "names": {
+    "ar": "المجر",
+    "en": "Hungary",
+    "es": "Hungría",
+    "fa": "مجارستان",
+    "fr": "Hongrie",
+    "id": "Hongaria",
+    "tr": "Macaristan",
+    "ur": "ہنگری"
+   },
+   "pieces": [
+    "HUN#1"
+   ],
+   "population": 9769949
+  },
+  "IDN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "id",
+   "names": {
+    "ar": "إندونيسيا",
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "fa": "اندونزی",
+    "fr": "Indonésie",
+    "id": "Indonesia",
+    "tr": "Endonezya",
+    "ur": "انڈونیشیا"
+   },
+   "pieces": [
+    "IDN#1"
+   ],
+   "population": 270625568
+  },
+  "IMN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "im",
+   "names": {
+    "ar": "جزيرة مان",
+    "en": "Isle of Man",
+    "es": "Isla de Man",
+    "fa": "جزیره من",
+    "fr": "île de Man",
+    "id": "Pulau Man",
+    "tr": "Man Adası",
+    "ur": "آئل آف مین"
+   },
+   "pieces": [
+    "IMN#1"
+   ],
+   "population": 84584
+  },
+  "IND": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "in",
+   "names": {
+    "ar": "الهند",
+    "en": "India",
+    "es": "India",
+    "fa": "هند",
+    "fr": "Inde",
+    "id": "India",
+    "tr": "Hindistan",
+    "ur": "بھارت"
+   },
+   "pieces": [
+    "IND#1"
+   ],
+   "population": 1366417754
+  },
+  "IRL": {
+   "aliases": {
+    "ar": [
+     "جمهورية أيرلندا",
+     "إيرلندا"
+    ]
+   },
+   "coast": true,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "ie",
+   "names": {
+    "ar": "أيرلندا",
+    "en": "Ireland",
+    "es": "Irlanda",
+    "fa": "ایرلند",
+    "fr": "Irlande",
+    "id": "Republik Irlandia",
+    "tr": "İrlanda",
+    "ur": "جمہوریہ آئرلینڈ"
+   },
+   "pieces": [
+    "IRL#1"
+   ],
+   "population": 4941444
+  },
+  "IRN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "ir",
+   "names": {
+    "ar": "إيران",
+    "en": "Iran",
+    "es": "Irán",
+    "fa": "ایران",
+    "fr": "Iran",
+    "id": "Iran",
+    "tr": "İran",
+    "ur": "ایران"
+   },
+   "pieces": [
+    "IRN#1"
+   ],
+   "population": 82913906
+  },
+  "IRQ": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "iq",
+   "names": {
+    "ar": "العراق",
+    "en": "Iraq",
+    "es": "Irak",
+    "fa": "عراق",
+    "fr": "Irak",
+    "id": "Irak",
+    "tr": "Irak",
+    "ur": "عراق"
+   },
+   "pieces": [
+    "IRQ#1"
+   ],
+   "population": 39309783
+  },
+  "ISL": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "is",
+   "names": {
+    "ar": "آيسلندا",
+    "en": "Iceland",
+    "es": "Islandia",
+    "fa": "ایسلند",
+    "fr": "Islande",
+    "id": "Islandia",
+    "tr": "İzlanda",
+    "ur": "آئس لینڈ"
+   },
+   "pieces": [
+    "ISL#1"
+   ],
+   "population": 361313
+  },
+  "ISR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "il",
+   "names": {
+    "ar": "إسرائيل",
+    "en": "Israel",
+    "es": "Israel",
+    "fa": "اسرائیل",
+    "fr": "Israël",
+    "id": "Israel",
+    "tr": "İsrail",
+    "ur": "اسرائیل"
+   },
+   "pieces": [
+    "ISR#1"
+   ],
+   "population": 9053300
+  },
+  "ITA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "it",
+   "names": {
+    "ar": "إيطاليا",
+    "en": "Italy",
+    "es": "Italia",
+    "fa": "ایتالیا",
+    "fr": "Italie",
+    "id": "Italia",
+    "tr": "İtalya",
+    "ur": "اطالیہ"
+   },
+   "pieces": [
+    "ITA#1"
+   ],
+   "population": 60297396
+  },
+  "JAM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "jm",
+   "names": {
+    "ar": "جامايكا",
+    "en": "Jamaica",
+    "es": "Jamaica",
+    "fa": "جامائیکا",
+    "fr": "Jamaïque",
+    "id": "Jamaika",
+    "tr": "Jamaika",
+    "ur": "جمیکا"
+   },
+   "pieces": [
+    "JAM#1"
+   ],
+   "population": 2948279
+  },
+  "JEY": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "je",
+   "names": {
+    "ar": "جيرزي",
+    "en": "Jersey",
+    "es": "Jersey",
+    "fa": "جرزی",
+    "fr": "Jersey",
+    "id": "Jersey",
+    "tr": "Jersey",
+    "ur": "جرزی"
+   },
+   "pieces": [
+    "JEY#1"
+   ],
+   "population": 107800
+  },
+  "JOR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "jo",
+   "names": {
+    "ar": "الأردن",
+    "en": "Jordan",
+    "es": "Jordania",
+    "fa": "اردن",
+    "fr": "Jordanie",
+    "id": "Yordania",
+    "tr": "Ürdün",
+    "ur": "اردن"
+   },
+   "pieces": [
+    "JOR#1"
+   ],
+   "population": 10101694
+  },
+  "JPN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": false,
+   "flag": "jp",
+   "names": {
+    "ar": "اليابان",
+    "en": "Japan",
+    "es": "Japón",
+    "fa": "ژاپن",
+    "fr": "Japon",
+    "id": "Jepang",
+    "tr": "Japonya",
+    "ur": "جاپان"
+   },
+   "pieces": [
+    "JPN#1"
+   ],
+   "population": 126264931
+  },
+  "KAZ": {
+   "aliases": {},
+   "coast": false,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "kz",
+   "names": {
+    "ar": "كازاخستان",
+    "en": "Kazakhstan",
+    "es": "Kazajistán",
+    "fa": "قزاقستان",
+    "fr": "Kazakhstan",
+    "id": "Kazakhstan",
+    "tr": "Kazakistan",
+    "ur": "قازقستان"
+   },
+   "pieces": [
+    "KAZ#1"
+   ],
+   "population": 18513930
+  },
+  "KEN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "ke",
+   "names": {
+    "ar": "كينيا",
+    "en": "Kenya",
+    "es": "Kenia",
+    "fa": "کنیا",
+    "fr": "Kenya",
+    "id": "Kenya",
+    "tr": "Kenya",
+    "ur": "کینیا"
+   },
+   "pieces": [
+    "KEN#1"
+   ],
+   "population": 52573973
+  },
+  "KGZ": {
+   "aliases": {
+    "ar": [
+     "قرغيزستان",
+     "قيرغيزيا"
+    ]
+   },
+   "coast": false,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "kg",
+   "names": {
+    "ar": "قيرغيزستان",
+    "en": "Kyrgyzstan",
+    "es": "Kirguistán",
+    "fa": "قرقیزستان",
+    "fr": "Kirghizistan",
+    "id": "Kirgizstan",
+    "tr": "Kırgızistan",
+    "ur": "کرغیزستان"
+   },
+   "pieces": [
+    "KGZ#1"
+   ],
+   "population": 6456900
+  },
+  "KHM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "kh",
+   "names": {
+    "ar": "كمبوديا",
+    "en": "Cambodia",
+    "es": "Camboya",
+    "fa": "کامبوج",
+    "fr": "Cambodge",
+    "id": "Kamboja",
+    "tr": "Kamboçya",
+    "ur": "کمبوڈیا"
+   },
+   "pieces": [
+    "KHM#1"
+   ],
+   "population": 16486542
+  },
+  "KIR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "ki",
+   "names": {
+    "ar": "كيريباتي",
+    "en": "Kiribati",
+    "es": "Kiribati",
+    "fa": "کیریباتی",
+    "fr": "Kiribati",
+    "id": "Kiribati",
+    "tr": "Kiribati",
+    "ur": "کیریباتی"
+   },
+   "pieces": [
+    "KIR#1"
+   ],
+   "population": 117606
+  },
+  "KNA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "kn",
+   "names": {
+    "ar": "سانت كيتس ونيفيس",
+    "en": "Saint Kitts and Nevis",
+    "es": "San Cristóbal y Nieves",
+    "fa": "سنت کیتس و نویس",
+    "fr": "Saint-Christophe-et-Niévès",
+    "id": "Saint Kitts dan Nevis",
+    "tr": "Saint Kitts ve Nevis",
+    "ur": "سینٹ کیٹز و ناویس"
+   },
+   "pieces": [
+    "KNA#1"
+   ],
+   "population": 52834
+  },
+  "KOR": {
+   "aliases": {
+    "ar": [
+     "كوريا"
+    ],
+    "en": [
+     "Korea",
+     "ROK"
+    ]
+   },
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "kr",
+   "names": {
+    "ar": "كوريا الجنوبية",
+    "en": "South Korea",
+    "es": "Corea del Sur",
+    "fa": "کره جنوبی",
+    "fr": "Corée du Sud",
+    "id": "Korea Selatan",
+    "tr": "Güney Kore",
+    "ur": "جنوبی کوریا"
+   },
+   "pieces": [
+    "KOR#1"
+   ],
+   "population": 51709098
+  },
+  "KWT": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "kw",
+   "names": {
+    "ar": "الكويت",
+    "en": "Kuwait",
+    "es": "Kuwait",
+    "fa": "کویت",
+    "fr": "Koweït",
+    "id": "Kuwait",
+    "tr": "Kuveyt",
+    "ur": "کویت"
+   },
+   "pieces": [
+    "KWT#1"
+   ],
+   "population": 4207083
+  },
+  "LAO": {
+   "aliases": {},
+   "coast": false,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "la",
+   "names": {
+    "ar": "لاوس",
+    "en": "Laos",
+    "es": "Laos",
+    "fa": "لائوس",
+    "fr": "Laos",
+    "id": "Laos",
+    "tr": "Laos",
+    "ur": "لاؤس"
+   },
+   "pieces": [
+    "LAO#1"
+   ],
+   "population": 7169455
+  },
+  "LBN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "lb",
+   "names": {
+    "ar": "لبنان",
+    "en": "Lebanon",
+    "es": "Líbano",
+    "fa": "لبنان",
+    "fr": "Liban",
+    "id": "Lebanon",
+    "tr": "Lübnan",
+    "ur": "لبنان"
+   },
+   "pieces": [
+    "LBN#1"
+   ],
+   "population": 6855713
+  },
+  "LBR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "lr",
+   "names": {
+    "ar": "ليبيريا",
+    "en": "Liberia",
+    "es": "Liberia",
+    "fa": "لیبریا",
+    "fr": "Liberia",
+    "id": "Liberia",
+    "tr": "Liberya",
+    "ur": "لائبیریا"
+   },
+   "pieces": [
+    "LBR#1"
+   ],
+   "population": 4937374
+  },
+  "LBY": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "ly",
+   "names": {
+    "ar": "ليبيا",
+    "en": "Libya",
+    "es": "Libia",
+    "fa": "لیبی",
+    "fr": "Libye",
+    "id": "Libya",
+    "tr": "Libya",
+    "ur": "لیبیا"
+   },
+   "pieces": [
+    "LBY#1"
+   ],
+   "population": 6777452
+  },
+  "LCA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "lc",
+   "names": {
+    "ar": "سانت لوسيا",
+    "en": "Saint Lucia",
+    "es": "Santa Lucía",
+    "fa": "سنت لوسیا",
+    "fr": "Sainte-Lucie",
+    "id": "Saint Lucia",
+    "tr": "Saint Lucia",
+    "ur": "سینٹ لوسیا"
+   },
+   "pieces": [
+    "LCA#1"
+   ],
+   "population": 182790
+  },
+  "LIE": {
+   "aliases": {},
+   "coast": false,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "li",
+   "names": {
+    "ar": "ليختنشتاين",
+    "en": "Liechtenstein",
+    "es": "Liechtenstein",
+    "fa": "لیختناشتاین",
+    "fr": "Liechtenstein",
+    "id": "Liechtenstein",
+    "tr": "Lihtenştayn",
+    "ur": "لیختینستائن"
+   },
+   "pieces": [
+    "LIE#1"
+   ],
+   "population": 38019
+  },
+  "LKA": {
+   "aliases": {
+    "ar": [
+     "سيريلانكا"
+    ]
+   },
+   "coast": true,
+   "continent": "asia",
+   "endpoint": false,
+   "flag": "lk",
+   "names": {
+    "ar": "سريلانكا",
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "fa": "سریلانکا",
+    "fr": "Sri Lanka",
+    "id": "Sri Lanka",
+    "tr": "Sri Lanka",
+    "ur": "سری لنکا"
+   },
+   "pieces": [
+    "LKA#1"
+   ],
+   "population": 21803000
+  },
+  "LSO": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "ls",
+   "names": {
+    "ar": "ليسوتو",
+    "en": "Lesotho",
+    "es": "Lesoto",
+    "fa": "لسوتو",
+    "fr": "Lesotho",
+    "id": "Lesotho",
+    "tr": "Lesotho",
+    "ur": "لیسوتھو"
+   },
+   "pieces": [
+    "LSO#1"
+   ],
+   "population": 2125268
+  },
+  "LTU": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "lt",
+   "names": {
+    "ar": "ليتوانيا",
+    "en": "Lithuania",
+    "es": "Lituania",
+    "fa": "لیتوانی",
+    "fr": "Lituanie",
+    "id": "Lituania",
+    "tr": "Litvanya",
+    "ur": "لتھووینیا"
+   },
+   "pieces": [
+    "LTU#1"
+   ],
+   "population": 2786844
+  },
+  "LUX": {
+   "aliases": {},
+   "coast": false,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "lu",
+   "names": {
+    "ar": "لوكسمبورغ",
+    "en": "Luxembourg",
+    "es": "Luxemburgo",
+    "fa": "لوکزامبورگ",
+    "fr": "Luxembourg",
+    "id": "Luksemburg",
+    "tr": "Lüksemburg",
+    "ur": "لکسمبرگ"
+   },
+   "pieces": [
+    "LUX#1"
+   ],
+   "population": 619896
+  },
+  "LVA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "lv",
+   "names": {
+    "ar": "لاتفيا",
+    "en": "Latvia",
+    "es": "Letonia",
+    "fa": "لتونی",
+    "fr": "Lettonie",
+    "id": "Latvia",
+    "tr": "Letonya",
+    "ur": "لٹویا"
+   },
+   "pieces": [
+    "LVA#1"
+   ],
+   "population": 1912789
+  },
+  "MAC": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": false,
+   "flag": "mo",
+   "names": {
+    "ar": "ماكاو",
+    "en": "Macau",
+    "es": "Macao",
+    "fa": "ماکائو",
+    "fr": "Macao",
+    "id": "Makau",
+    "tr": "Makao",
+    "ur": "مکاؤ"
+   },
+   "pieces": [
+    "MAC#1"
+   ],
+   "population": 640445
+  },
+  "MAF": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "mf",
+   "names": {
+    "ar": "سان مارتن",
+    "en": "Saint Martin",
+    "es": "San Martín",
+    "fa": "سن مارتن",
+    "fr": "Saint-Martin",
+    "id": "Saint Martin",
+    "tr": "Saint Martin",
+    "ur": "سینٹ مارٹن"
+   },
+   "pieces": [
+    "MAF#1"
+   ],
+   "population": 38002
+  },
+  "MAR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "ma",
+   "names": {
+    "ar": "المغرب",
+    "en": "Morocco",
+    "es": "Marruecos",
+    "fa": "مراکش",
+    "fr": "Maroc",
+    "id": "Maroko",
+    "tr": "Fas",
+    "ur": "مراکش"
+   },
+   "pieces": [
+    "MAR#1"
+   ],
+   "population": 36471769
+  },
+  "MCO": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "mc",
+   "names": {
+    "ar": "موناكو",
+    "en": "Monaco",
+    "es": "Mónaco",
+    "fa": "موناکو",
+    "fr": "Monaco",
+    "id": "Monako",
+    "tr": "Monako",
+    "ur": "موناکو"
+   },
+   "pieces": [
+    "MCO#1"
+   ],
+   "population": 38964
+  },
+  "MDA": {
+   "aliases": {},
+   "coast": false,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "md",
+   "names": {
+    "ar": "مولدوفا",
+    "en": "Moldova",
+    "es": "Moldavia",
+    "fa": "مولداوی",
+    "fr": "Moldavie",
+    "id": "Moldova",
+    "tr": "Moldova",
+    "ur": "مالدووا"
+   },
+   "pieces": [
+    "MDA#1"
+   ],
+   "population": 2657637
+  },
+  "MDG": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": false,
+   "flag": "mg",
+   "names": {
+    "ar": "مدغشقر",
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "fa": "ماداگاسکار",
+    "fr": "Madagascar",
+    "id": "Madagaskar",
+    "tr": "Madagaskar",
+    "ur": "مڈغاسکر"
+   },
+   "pieces": [
+    "MDG#1"
+   ],
+   "population": 26969307
+  },
+  "MDV": {
+   "aliases": {
+    "ar": [
+     "جزر المالديف"
+    ]
+   },
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "mv",
+   "names": {
+    "ar": "المالديف",
+    "en": "Maldives",
+    "es": "Maldivas",
+    "fa": "مالدیو",
+    "fr": "Maldives",
+    "id": "Maladewa",
+    "tr": "Maldivler",
+    "ur": "مالدیپ"
+   },
+   "pieces": [
+    "MDV#1"
+   ],
+   "population": 530953
+  },
+  "MEX": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": true,
+   "flag": "mx",
+   "names": {
+    "ar": "المكسيك",
+    "en": "Mexico",
+    "es": "México",
+    "fa": "مکزیک",
+    "fr": "Mexique",
+    "id": "Meksiko",
+    "tr": "Meksika",
+    "ur": "میکسیکو"
+   },
+   "pieces": [
+    "MEX#1"
+   ],
+   "population": 127575529
+  },
+  "MHL": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "mh",
+   "names": {
+    "ar": "جزر مارشال",
+    "en": "Marshall Islands",
+    "es": "Islas Marshall",
+    "fa": "جزایر مارشال",
+    "fr": "Îles Marshall",
+    "id": "Kepulauan Marshall",
+    "tr": "Marshall Adaları",
+    "ur": "جزائر مارشل"
+   },
+   "pieces": [
+    "MHL#1"
+   ],
+   "population": 58791
+  },
+  "MKD": {
+   "aliases": {
+    "ar": [
+     "مقدونيا"
+    ],
+    "en": [
+     "Macedonia"
+    ]
+   },
+   "coast": false,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "mk",
+   "names": {
+    "ar": "مقدونيا الشمالية",
+    "en": "North Macedonia",
+    "es": "Macedonia del Norte",
+    "fa": "مقدونیه شمالی",
+    "fr": "Macédoine du Nord",
+    "id": "Republik Makedonia Utara",
+    "tr": "Kuzey Makedonya",
+    "ur": "شمالی مقدونیہ"
+   },
+   "pieces": [
+    "MKD#1"
+   ],
+   "population": 2083459
+  },
+  "MLI": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "ml",
+   "names": {
+    "ar": "مالي",
+    "en": "Mali",
+    "es": "Malí",
+    "fa": "مالی",
+    "fr": "Mali",
+    "id": "Mali",
+    "tr": "Mali",
+    "ur": "مالی"
+   },
+   "pieces": [
+    "MLI#1"
+   ],
+   "population": 19658031
+  },
+  "MLT": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "mt",
+   "names": {
+    "ar": "مالطا",
+    "en": "Malta",
+    "es": "Malta",
+    "fa": "مالت",
+    "fr": "Malte",
+    "id": "Malta",
+    "tr": "Malta",
+    "ur": "مالٹا"
+   },
+   "pieces": [
+    "MLT#1"
+   ],
+   "population": 502653
+  },
+  "MMR": {
+   "aliases": {
+    "ar": [
+     "بورما"
+    ],
+    "en": [
+     "Burma"
+    ],
+    "es": [
+     "Birmania"
+    ],
+    "fr": [
+     "Birmanie"
+    ],
+    "id": [
+     "Burma"
+    ],
+    "tr": [
+     "Burma"
+    ]
+   },
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "mm",
+   "names": {
+    "ar": "ميانمار",
+    "en": "Myanmar",
+    "es": "Birmania",
+    "fa": "میانمار",
+    "fr": "Birmanie",
+    "id": "Myanmar",
+    "tr": "Myanmar",
+    "ur": "میانمار"
+   },
+   "pieces": [
+    "MMR#1"
+   ],
+   "population": 54045420
+  },
+  "MNE": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "me",
+   "names": {
+    "ar": "الجبل الأسود",
+    "en": "Montenegro",
+    "es": "Montenegro",
+    "fa": "مونتهنگرو",
+    "fr": "Monténégro",
+    "id": "Montenegro",
+    "tr": "Karadağ",
+    "ur": "مونٹینیگرو"
+   },
+   "pieces": [
+    "MNE#1"
+   ],
+   "population": 622137
+  },
+  "MNG": {
+   "aliases": {},
+   "coast": false,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "mn",
+   "names": {
+    "ar": "منغوليا",
+    "en": "Mongolia",
+    "es": "Mongolia",
+    "fa": "مغولستان",
+    "fr": "Mongolie",
+    "id": "Mongolia",
+    "tr": "Moğolistan",
+    "ur": "منگولیا"
+   },
+   "pieces": [
+    "MNG#1"
+   ],
+   "population": 3225167
+  },
+  "MNP": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "mp",
+   "names": {
+    "ar": "جزر ماريانا الشمالية",
+    "en": "Northern Mariana Islands",
+    "es": "Islas Marianas del Norte",
+    "fa": "جزایر ماریانای شمالی",
+    "fr": "îles Mariannes du Nord",
+    "id": "Kepulauan Mariana Utara",
+    "tr": "Kuzey Mariana Adaları",
+    "ur": "جزائر شمالی ماریانا"
+   },
+   "pieces": [
+    "MNP#1"
+   ],
+   "population": 57216
+  },
+  "MOZ": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "mz",
+   "names": {
+    "ar": "موزمبيق",
+    "en": "Mozambique",
+    "es": "Mozambique",
+    "fa": "موزامبیک",
+    "fr": "Mozambique",
+    "id": "Mozambik",
+    "tr": "Mozambik",
+    "ur": "موزمبیق"
+   },
+   "pieces": [
+    "MOZ#1"
+   ],
+   "population": 30366036
+  },
+  "MRT": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "mr",
+   "names": {
+    "ar": "موريتانيا",
+    "en": "Mauritania",
+    "es": "Mauritania",
+    "fa": "موریتانی",
+    "fr": "Mauritanie",
+    "id": "Mauritania",
+    "tr": "Moritanya",
+    "ur": "موریتانیہ"
+   },
+   "pieces": [
+    "MRT#1"
+   ],
+   "population": 4525696
+  },
+  "MSR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "ms",
+   "names": {
+    "ar": "مونتسرات",
+    "en": "Montserrat",
+    "es": "Montserrat",
+    "fa": "مونتسرات",
+    "fr": "Montserrat",
+    "id": "Montserrat",
+    "tr": "Montserrat",
+    "ur": "مانٹسریٹ"
+   },
+   "pieces": [
+    "MSR#1"
+   ],
+   "population": 4649
+  },
+  "MTQ": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "mq",
+   "names": {
+    "ar": "مارتينيك",
+    "en": "Martinique",
+    "es": "Martinica",
+    "fa": "مارتینیک",
+    "fr": "Martinique",
+    "id": "Martinik",
+    "tr": "Martinik",
+    "ur": "مارٹینیک"
+   },
+   "pieces": [
+    "MTQ#1"
+   ],
+   "population": 376480
+  },
+  "MUS": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "mu",
+   "names": {
+    "ar": "موريشيوس",
+    "en": "Mauritius",
+    "es": "Mauricio",
+    "fa": "موریس",
+    "fr": "Maurice",
+    "id": "Mauritius",
+    "tr": "Mauritius",
+    "ur": "موریشس"
+   },
+   "pieces": [
+    "MUS#1"
+   ],
+   "population": 1265711
+  },
+  "MWI": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "mw",
+   "names": {
+    "ar": "مالاوي",
+    "en": "Malawi",
+    "es": "Malaui",
+    "fa": "مالاوی",
+    "fr": "Malawi",
+    "id": "Malawi",
+    "tr": "Malavi",
+    "ur": "ملاوی"
+   },
+   "pieces": [
+    "MWI#1"
+   ],
+   "population": 18628747
+  },
+  "MYS": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "my",
+   "names": {
+    "ar": "ماليزيا",
+    "en": "Malaysia",
+    "es": "Malasia",
+    "fa": "مالزی",
+    "fr": "Malaisie",
+    "id": "Malaysia",
+    "tr": "Malezya",
+    "ur": "ملائیشیا"
+   },
+   "pieces": [
+    "MYS#1"
+   ],
+   "population": 31949777
+  },
+  "MYT": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": false,
+   "flag": "yt",
+   "names": {
+    "ar": "مايوت",
+    "en": "Mayotte",
+    "es": "Mayotte",
+    "fa": "مایوت",
+    "fr": "Mayotte",
+    "id": "Mayotte",
+    "tr": "Mayotte",
+    "ur": "مایوٹ"
+   },
+   "pieces": [
+    "MYT#1"
+   ],
+   "population": 279471
+  },
+  "NAM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "na",
+   "names": {
+    "ar": "ناميبيا",
+    "en": "Namibia",
+    "es": "Namibia",
+    "fa": "نامیبیا",
+    "fr": "Namibie",
+    "id": "Namibia",
+    "tr": "Namibya",
+    "ur": "نمیبیا"
+   },
+   "pieces": [
+    "NAM#1"
+   ],
+   "population": 2494530
+  },
+  "NCL": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "nc",
+   "names": {
+    "ar": "كاليدونيا الجديدة",
+    "en": "New Caledonia",
+    "es": "Nueva Caledonia",
+    "fa": "کالدونیای جدید",
+    "fr": "Nouvelle-Calédonie",
+    "id": "Kaledonia Baru",
+    "tr": "Yeni Kaledonya",
+    "ur": "نیو کیلیڈونیا"
+   },
+   "pieces": [
+    "NCL#1"
+   ],
+   "population": 287800
+  },
+  "NER": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "ne",
+   "names": {
+    "ar": "النيجر",
+    "en": "Niger",
+    "es": "Níger",
+    "fa": "نیجر",
+    "fr": "Niger",
+    "id": "Niger",
+    "tr": "Nijer",
+    "ur": "نائجر"
+   },
+   "pieces": [
+    "NER#1"
+   ],
+   "population": 23310715
+  },
+  "NFK": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "nf",
+   "names": {
+    "ar": "جزيرة نورفولك",
+    "en": "Norfolk Island",
+    "es": "Isla Norfolk",
+    "fa": "جزیره نورفک",
+    "fr": "Île Norfolk",
+    "id": "Pulau Norfolk",
+    "tr": "Norfolk Adası",
+    "ur": "جزیرہ نارفولک"
+   },
+   "pieces": [
+    "NFK#1"
+   ],
+   "population": 2169
+  },
+  "NGA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "ng",
+   "names": {
+    "ar": "نيجيريا",
+    "en": "Nigeria",
+    "es": "Nigeria",
+    "fa": "نیجریه",
+    "fr": "Nigeria",
+    "id": "Nigeria",
+    "tr": "Nijerya",
+    "ur": "نائجیریا"
+   },
+   "pieces": [
+    "NGA#1"
+   ],
+   "population": 200963599
+  },
+  "NIC": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": true,
+   "flag": "ni",
+   "names": {
+    "ar": "نيكاراغوا",
+    "en": "Nicaragua",
+    "es": "Nicaragua",
+    "fa": "نیکاراگوئه",
+    "fr": "Nicaragua",
+    "id": "Nikaragua",
+    "tr": "Nikaragua",
+    "ur": "نکاراگوا"
+   },
+   "pieces": [
+    "NIC#1"
+   ],
+   "population": 6545502
+  },
+  "NIU": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "nu",
+   "names": {
+    "ar": "نييوي",
+    "en": "Niue",
+    "es": "Niue",
+    "fa": "نیووی",
+    "fr": "Niue",
+    "id": "Niue",
+    "tr": "Niue",
+    "ur": "نیووے"
+   },
+   "pieces": [
+    "NIU#1"
+   ],
+   "population": 1620
+  },
+  "NLD": {
+   "aliases": {
+    "ar": [
+     "الأراضي المنخفضة"
+    ],
+    "en": [
+     "Holland"
+    ],
+    "es": [
+     "Holanda"
+    ],
+    "fr": [
+     "Hollande"
+    ],
+    "tr": [
+     "Hollanda"
+    ]
+   },
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "nl",
+   "names": {
+    "ar": "هولندا",
+    "en": "Netherlands",
+    "es": "Países Bajos",
+    "fa": "هلند",
+    "fr": "Pays-Bas",
+    "id": "Belanda",
+    "tr": "Hollanda",
+    "ur": "نیدرلینڈز"
+   },
+   "pieces": [
+    "NLD#1"
+   ],
+   "population": 17332850
+  },
+  "NOR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "no",
+   "names": {
+    "ar": "النرويج",
+    "en": "Norway",
+    "es": "Noruega",
+    "fa": "نروژ",
+    "fr": "Norvège",
+    "id": "Norwegia",
+    "tr": "Norveç",
+    "ur": "ناروے"
+   },
+   "pieces": [
+    "NOR#1"
+   ],
+   "population": 5347896
+  },
+  "NPL": {
+   "aliases": {},
+   "coast": false,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "np",
+   "names": {
+    "ar": "نيبال",
+    "en": "Nepal",
+    "es": "Nepal",
+    "fa": "نپال",
+    "fr": "Népal",
+    "id": "Nepal",
+    "tr": "Nepal",
+    "ur": "نیپال"
+   },
+   "pieces": [
+    "NPL#1"
+   ],
+   "population": 28608710
+  },
+  "NRU": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "nr",
+   "names": {
+    "ar": "ناورو",
+    "en": "Nauru",
+    "es": "Nauru",
+    "fa": "نائورو",
+    "fr": "Nauru",
+    "id": "Nauru",
+    "tr": "Nauru",
+    "ur": "ناورو"
+   },
+   "pieces": [
+    "NRU#1"
+   ],
+   "population": 12581
+  },
+  "NZL": {
+   "aliases": {
+    "ar": [
+     "نيوزيلاندا"
+    ]
+   },
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "nz",
+   "names": {
+    "ar": "نيوزيلندا",
+    "en": "New Zealand",
+    "es": "Nueva Zelanda",
+    "fa": "نیوزیلند",
+    "fr": "Nouvelle-Zélande",
+    "id": "Selandia Baru",
+    "tr": "Yeni Zelanda",
+    "ur": "نیوزی لینڈ"
+   },
+   "pieces": [
+    "NZL#1"
+   ],
+   "population": 4917000
+  },
+  "OMN": {
+   "aliases": {
+    "ar": [
+     "سلطنة عمان"
+    ]
+   },
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "om",
+   "names": {
+    "ar": "عمان",
+    "en": "Oman",
+    "es": "Omán",
+    "fa": "عمان",
+    "fr": "Oman",
+    "id": "Oman",
+    "tr": "Umman",
+    "ur": "عمان"
+   },
+   "pieces": [
+    "OMN#1"
+   ],
+   "population": 4974986
+  },
+  "PAK": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "pk",
+   "names": {
+    "ar": "باكستان",
+    "en": "Pakistan",
+    "es": "Pakistán",
+    "fa": "پاکستان",
+    "fr": "Pakistan",
+    "id": "Pakistan",
+    "tr": "Pakistan",
+    "ur": "پاکستان"
+   },
+   "pieces": [
+    "PAK#1"
+   ],
+   "population": 216565318
+  },
+  "PAN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": true,
+   "flag": "pa",
+   "names": {
+    "ar": "بنما",
+    "en": "Panama",
+    "es": "Panamá",
+    "fa": "پاناما",
+    "fr": "Panama",
+    "id": "Panama",
+    "tr": "Panama",
+    "ur": "پاناما"
+   },
+   "pieces": [
+    "PAN#1"
+   ],
+   "population": 4246439
+  },
+  "PER": {
+   "aliases": {},
+   "coast": true,
+   "continent": "south_america",
+   "endpoint": true,
+   "flag": "pe",
+   "names": {
+    "ar": "بيرو",
+    "en": "Peru",
+    "es": "Perú",
+    "fa": "پرو",
+    "fr": "Pérou",
+    "id": "Peru",
+    "tr": "Peru",
+    "ur": "پیرو"
+   },
+   "pieces": [
+    "PER#1"
+   ],
+   "population": 32510453
+  },
+  "PHL": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": false,
+   "flag": "ph",
+   "names": {
+    "ar": "الفلبين",
+    "en": "Philippines",
+    "es": "Filipinas",
+    "fa": "فیلیپین",
+    "fr": "Philippines",
+    "id": "Filipina",
+    "tr": "Filipinler",
+    "ur": "فلپائن"
+   },
+   "pieces": [
+    "PHL#1"
+   ],
+   "population": 108116615
+  },
+  "PLW": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "pw",
+   "names": {
+    "ar": "بالاو",
+    "en": "Palau",
+    "es": "Palaos",
+    "fa": "پالائو",
+    "fr": "Palaos",
+    "id": "Palau",
+    "tr": "Palau",
+    "ur": "پلاؤ"
+   },
+   "pieces": [
+    "PLW#1"
+   ],
+   "population": 18008
+  },
+  "PNG": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "pg",
+   "names": {
+    "ar": "بابوا غينيا الجديدة",
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "fa": "پاپوآ گینه نو",
+    "fr": "Papouasie-Nouvelle-Guinée",
+    "id": "Papua Nugini",
+    "tr": "Papua Yeni Gine",
+    "ur": "پاپوا نیو گنی"
+   },
+   "pieces": [
+    "PNG#1"
+   ],
+   "population": 8776109
+  },
+  "POL": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "pl",
+   "names": {
+    "ar": "بولندا",
+    "en": "Poland",
+    "es": "Polonia",
+    "fa": "لهستان",
+    "fr": "Pologne",
+    "id": "Polandia",
+    "tr": "Polonya",
+    "ur": "پولینڈ"
+   },
+   "pieces": [
+    "POL#1"
+   ],
+   "population": 37970874
+  },
+  "PRI": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "pr",
+   "names": {
+    "ar": "بورتوريكو",
+    "en": "Puerto Rico",
+    "es": "Puerto Rico",
+    "fa": "پورتوریکو",
+    "fr": "Porto Rico",
+    "id": "Puerto Riko",
+    "tr": "Porto Riko",
+    "ur": "پورٹو ریکو"
+   },
+   "pieces": [
+    "PRI#1"
+   ],
+   "population": 3193694
+  },
+  "PRK": {
+   "aliases": {
+    "en": [
+     "DPRK"
+    ]
+   },
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "kp",
+   "names": {
+    "ar": "كوريا الشمالية",
+    "en": "North Korea",
+    "es": "Corea del Norte",
+    "fa": "کره شمالی",
+    "fr": "Corée du Nord",
+    "id": "Korea Utara",
+    "tr": "Kuzey Kore",
+    "ur": "شمالی کوریا"
+   },
+   "pieces": [
+    "PRK#1"
+   ],
+   "population": 25666161
+  },
+  "PRT": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "pt",
+   "names": {
+    "ar": "البرتغال",
+    "en": "Portugal",
+    "es": "Portugal",
+    "fa": "پرتغال",
+    "fr": "Portugal",
+    "id": "Portugal",
+    "tr": "Portekiz",
+    "ur": "پرتگال"
+   },
+   "pieces": [
+    "PRT#1"
+   ],
+   "population": 10269417
+  },
+  "PRY": {
+   "aliases": {},
+   "coast": false,
+   "continent": "south_america",
+   "endpoint": true,
+   "flag": "py",
+   "names": {
+    "ar": "باراغواي",
+    "en": "Paraguay",
+    "es": "Paraguay",
+    "fa": "پاراگوئه",
+    "fr": "Paraguay",
+    "id": "Paraguay",
+    "tr": "Paraguay",
+    "ur": "پیراگوئے"
+   },
+   "pieces": [
+    "PRY#1"
+   ],
+   "population": 7044636
+  },
+  "PSE": {
+   "aliases": {
+    "ar": [
+     "دولة فلسطين",
+     "الضفة الغربية",
+     "غزة"
+    ],
+    "en": [
+     "State of Palestine",
+     "West Bank",
+     "Gaza"
+    ]
+   },
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "ps",
+   "names": {
+    "ar": "فلسطين",
+    "en": "Palestine",
+    "es": "Palestina",
+    "fa": "فلسطین",
+    "fr": "Palestine",
+    "id": "Palestina",
+    "tr": "Filistin",
+    "ur": "فلسطین"
+   },
+   "pieces": [
+    "PSE#1"
+   ],
+   "population": 4685306
+  },
+  "PYF": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "pf",
+   "names": {
+    "ar": "بولينزيا الفرنسية",
+    "en": "French Polynesia",
+    "es": "Polinesia Francesa",
+    "fa": "پلینزی فرانسه",
+    "fr": "Polynésie française",
+    "id": "Polinesia Prancis",
+    "tr": "Fransız Polinezyası",
+    "ur": "فرانسیسی پولینیشیا"
+   },
+   "pieces": [
+    "PYF#1"
+   ],
+   "population": 279287
+  },
+  "QAT": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "qa",
+   "names": {
+    "ar": "قطر",
+    "en": "Qatar",
+    "es": "Catar",
+    "fa": "قطر",
+    "fr": "Qatar",
+    "id": "Qatar",
+    "tr": "Katar",
+    "ur": "قطر"
+   },
+   "pieces": [
+    "QAT#1"
+   ],
+   "population": 2832067
+  },
+  "REU": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "re",
+   "names": {
+    "ar": "ريونيون",
+    "en": "Réunion",
+    "es": "Reunión",
+    "fa": "رئونیون",
+    "fr": "La Réunion",
+    "id": "Réunion",
+    "tr": "Réunion",
+    "ur": "غے یونیوں"
+   },
+   "pieces": [
+    "REU#1"
+   ],
+   "population": 859959
+  },
+  "ROU": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "ro",
+   "names": {
+    "ar": "رومانيا",
+    "en": "Romania",
+    "es": "Rumania",
+    "fa": "رومانی",
+    "fr": "Roumanie",
+    "id": "Rumania",
+    "tr": "Romanya",
+    "ur": "رومانیہ"
+   },
+   "pieces": [
+    "ROU#1"
+   ],
+   "population": 19356544
+  },
+  "RUS": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "ru",
+   "names": {
+    "ar": "روسيا",
+    "en": "Russia",
+    "es": "Rusia",
+    "fa": "روسیه",
+    "fr": "Russie",
+    "id": "Rusia",
+    "tr": "Rusya",
+    "ur": "روس"
+   },
+   "pieces": [
+    "RUS#1",
+    "RUS#2"
+   ],
+   "population": 144373535
+  },
+  "RWA": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "rw",
+   "names": {
+    "ar": "رواندا",
+    "en": "Rwanda",
+    "es": "Ruanda",
+    "fa": "رواندا",
+    "fr": "Rwanda",
+    "id": "Rwanda",
+    "tr": "Ruanda",
+    "ur": "روانڈا"
+   },
+   "pieces": [
+    "RWA#1"
+   ],
+   "population": 12626950
+  },
+  "SAU": {
+   "aliases": {
+    "ar": [
+     "المملكة العربية السعودية"
+    ],
+    "en": [
+     "KSA"
+    ]
+   },
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "sa",
+   "names": {
+    "ar": "السعودية",
+    "en": "Saudi Arabia",
+    "es": "Arabia Saudita",
+    "fa": "عربستان سعودی",
+    "fr": "Arabie saoudite",
+    "id": "Arab Saudi",
+    "tr": "Suudi Arabistan",
+    "ur": "سعودی عرب"
+   },
+   "pieces": [
+    "SAU#1"
+   ],
+   "population": 34268528
+  },
+  "SDN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "sd",
+   "names": {
+    "ar": "السودان",
+    "en": "Sudan",
+    "es": "Sudán",
+    "fa": "سودان",
+    "fr": "Soudan",
+    "id": "Sudan",
+    "tr": "Sudan",
+    "ur": "سوڈان"
+   },
+   "pieces": [
+    "SDN#1"
+   ],
+   "population": 42813238
+  },
+  "SEN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "sn",
+   "names": {
+    "ar": "السنغال",
+    "en": "Senegal",
+    "es": "Senegal",
+    "fa": "سنگال",
+    "fr": "Sénégal",
+    "id": "Senegal",
+    "tr": "Senegal",
+    "ur": "سینیگال"
+   },
+   "pieces": [
+    "SEN#1"
+   ],
+   "population": 16296364
+  },
+  "SGP": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": false,
+   "flag": "sg",
+   "names": {
+    "ar": "سنغافورة",
+    "en": "Singapore",
+    "es": "Singapur",
+    "fa": "سنگاپور",
+    "fr": "Singapour",
+    "id": "Singapura",
+    "tr": "Singapur",
+    "ur": "سنگاپور"
+   },
+   "pieces": [
+    "SGP#1"
+   ],
+   "population": 5703569
+  },
+  "SHN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "sh",
+   "names": {
+    "ar": "سانت هيلينا",
+    "en": "Saint Helena",
+    "es": "Isla Santa Elena",
+    "fa": "سینت هلینا",
+    "fr": "Sainte-Hélène",
+    "id": "Saint Helena",
+    "tr": "Saint Helena",
+    "ur": "سینٹ ہلینا"
+   },
+   "pieces": [
+    "SHN#1"
+   ],
+   "population": 4534
+  },
+  "SLB": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "sb",
+   "names": {
+    "ar": "جزر سليمان",
+    "en": "Solomon Islands",
+    "es": "Islas Salomón",
+    "fa": "جزایر سلیمان",
+    "fr": "Îles Salomon",
+    "id": "Kepulauan Solomon",
+    "tr": "Solomon Adaları",
+    "ur": "جزائر سلیمان"
+   },
+   "pieces": [
+    "SLB#1"
+   ],
+   "population": 669823
+  },
+  "SLE": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "sl",
+   "names": {
+    "ar": "سيراليون",
+    "en": "Sierra Leone",
+    "es": "Sierra Leona",
+    "fa": "سیرالئون",
+    "fr": "Sierra Leone",
+    "id": "Sierra Leone",
+    "tr": "Sierra Leone",
+    "ur": "سیرالیون"
+   },
+   "pieces": [
+    "SLE#1"
+   ],
+   "population": 7813215
+  },
+  "SLV": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": true,
+   "flag": "sv",
+   "names": {
+    "ar": "السلفادور",
+    "en": "El Salvador",
+    "es": "El Salvador",
+    "fa": "السالوادور",
+    "fr": "Salvador",
+    "id": "El Salvador",
+    "tr": "El Salvador",
+    "ur": "ایل سیلواڈور"
+   },
+   "pieces": [
+    "SLV#1"
+   ],
+   "population": 6453553
+  },
+  "SMR": {
+   "aliases": {},
+   "coast": false,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "sm",
+   "names": {
+    "ar": "سان مارينو",
+    "en": "San Marino",
+    "es": "San Marino",
+    "fa": "سان مارینو",
+    "fr": "Saint-Marin",
+    "id": "San Marino",
+    "tr": "San Marino",
+    "ur": "سان مارینو"
+   },
+   "pieces": [
+    "SMR#1"
+   ],
+   "population": 33860
+  },
+  "SOM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "so",
+   "names": {
+    "ar": "الصومال",
+    "en": "Somalia",
+    "es": "Somalia",
+    "fa": "سومالی",
+    "fr": "Somalie",
+    "id": "Somalia",
+    "tr": "Somali",
+    "ur": "صومالیہ"
+   },
+   "pieces": [
+    "SOM#1"
+   ],
+   "population": 10192317
+  },
+  "SPM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "pm",
+   "names": {
+    "ar": "سان بيير وميكلون",
+    "en": "Saint Pierre and Miquelon",
+    "es": "San Pedro y Miquelón",
+    "fa": "سن پیر و میکلن",
+    "fr": "Saint-Pierre-et-Miquelon",
+    "id": "Saint Pierre dan Miquelon",
+    "tr": "Saint Pierre ve Miquelon",
+    "ur": "سینٹ پیئر و میکیلون"
+   },
+   "pieces": [
+    "SPM#1"
+   ],
+   "population": 5997
+  },
+  "SRB": {
+   "aliases": {},
+   "coast": false,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "rs",
+   "names": {
+    "ar": "صربيا",
+    "en": "Serbia",
+    "es": "Serbia",
+    "fa": "صربستان",
+    "fr": "Serbie",
+    "id": "Serbia",
+    "tr": "Sırbistan",
+    "ur": "سربیا"
+   },
+   "pieces": [
+    "SRB#1"
+   ],
+   "population": 6944975
+  },
+  "SSD": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "ss",
+   "names": {
+    "ar": "جنوب السودان",
+    "en": "South Sudan",
+    "es": "Sudán del Sur",
+    "fa": "سودان جنوبی",
+    "fr": "Soudan du Sud",
+    "id": "Sudan Selatan",
+    "tr": "Güney Sudan",
+    "ur": "جنوبی سوڈان"
+   },
+   "pieces": [
+    "SSD#1"
+   ],
+   "population": 11062113
+  },
+  "STP": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": false,
+   "flag": "st",
+   "names": {
+    "ar": "ساو تومي وبرينسيب",
+    "en": "São Tomé and Príncipe",
+    "es": "Santo Tomé y Príncipe",
+    "fa": "سائوتومه و پرینسیپ",
+    "fr": "Sao Tomé-et-Principe",
+    "id": "Sao Tome dan Principe",
+    "tr": "São Tomé ve Príncipe",
+    "ur": "ساؤ ٹومے و پرنسپے"
+   },
+   "pieces": [
+    "STP#1"
+   ],
+   "population": 215056
+  },
+  "SUR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "south_america",
+   "endpoint": true,
+   "flag": "sr",
+   "names": {
+    "ar": "سورينام",
+    "en": "Suriname",
+    "es": "Surinam",
+    "fa": "سورینام",
+    "fr": "Suriname",
+    "id": "Suriname",
+    "tr": "Surinam",
+    "ur": "سرینام"
+   },
+   "pieces": [
+    "SUR#1"
+   ],
+   "population": 581363
+  },
+  "SVK": {
+   "aliases": {},
+   "coast": false,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "sk",
+   "names": {
+    "ar": "سلوفاكيا",
+    "en": "Slovakia",
+    "es": "Eslovaquia",
+    "fa": "اسلواکی",
+    "fr": "Slovaquie",
+    "id": "Slowakia",
+    "tr": "Slovakya",
+    "ur": "سلوواکیہ"
+   },
+   "pieces": [
+    "SVK#1"
+   ],
+   "population": 5454073
+  },
+  "SVN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "si",
+   "names": {
+    "ar": "سلوفينيا",
+    "en": "Slovenia",
+    "es": "Eslovenia",
+    "fa": "اسلوونی",
+    "fr": "Slovénie",
+    "id": "Slovenia",
+    "tr": "Slovenya",
+    "ur": "سلووینیا"
+   },
+   "pieces": [
+    "SVN#1"
+   ],
+   "population": 2087946
+  },
+  "SWE": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "se",
+   "names": {
+    "ar": "السويد",
+    "en": "Sweden",
+    "es": "Suecia",
+    "fa": "سوئد",
+    "fr": "Suède",
+    "id": "Swedia",
+    "tr": "İsveç",
+    "ur": "سویڈن"
+   },
+   "pieces": [
+    "SWE#1"
+   ],
+   "population": 10285453
+  },
+  "SWZ": {
+   "aliases": {
+    "ar": [
+     "سوازيلاند"
+    ],
+    "en": [
+     "Swaziland"
+    ],
+    "es": [
+     "Suazilandia"
+    ]
+   },
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "sz",
+   "names": {
+    "ar": "إسواتيني",
+    "en": "Eswatini",
+    "es": "Esuatini",
+    "fa": "اسواتینی",
+    "fr": "Eswatini",
+    "id": "Eswatini",
+    "tr": "Esvatini",
+    "ur": "اسواتینی"
+   },
+   "pieces": [
+    "SWZ#1"
+   ],
+   "population": 1148130
+  },
+  "SXM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "sx",
+   "names": {
+    "ar": "سينت مارتن",
+    "en": "Sint Maarten",
+    "es": "Sint Maarten",
+    "fa": "سینت مارتن",
+    "fr": "Sint Maarten",
+    "id": "Sint Maarten",
+    "tr": "Sint Maarten",
+    "ur": "سنٹ مارٹن"
+   },
+   "pieces": [
+    "SXM#1"
+   ],
+   "population": 40733
+  },
+  "SYC": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "sc",
+   "names": {
+    "ar": "سيشل",
+    "en": "Seychelles",
+    "es": "Seychelles",
+    "fa": "سیشل",
+    "fr": "Seychelles",
+    "id": "Seychelles",
+    "tr": "Seyşeller",
+    "ur": "سیشیلز"
+   },
+   "pieces": [
+    "SYC#1"
+   ],
+   "population": 97625
+  },
+  "SYR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "sy",
+   "names": {
+    "ar": "سوريا",
+    "en": "Syria",
+    "es": "Siria",
+    "fa": "سوریه",
+    "fr": "Syrie",
+    "id": "Suriah",
+    "tr": "Suriye",
+    "ur": "سوریہ"
+   },
+   "pieces": [
+    "SYR#1"
+   ],
+   "population": 17070135
+  },
+  "TCA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "tc",
+   "names": {
+    "ar": "جزر توركس وكايكوس",
+    "en": "Turks and Caicos Islands",
+    "es": "Islas Turcas y Caicos",
+    "fa": "جزایر تورکس و کایکوس",
+    "fr": "îles Turques-et-Caïques",
+    "id": "Kepulauan Turks dan Caicos",
+    "tr": "Turks ve Caicos Adaları",
+    "ur": "جزائر کیکس و ترکیہ"
+   },
+   "pieces": [
+    "TCA#1"
+   ],
+   "population": 38191
+  },
+  "TCD": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "td",
+   "names": {
+    "ar": "تشاد",
+    "en": "Chad",
+    "es": "Chad",
+    "fa": "چاد",
+    "fr": "Tchad",
+    "id": "Chad",
+    "tr": "Çad",
+    "ur": "چاڈ"
+   },
+   "pieces": [
+    "TCD#1"
+   ],
+   "population": 15946876
+  },
+  "TGO": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "tg",
+   "names": {
+    "ar": "توغو",
+    "en": "Togo",
+    "es": "Togo",
+    "fa": "توگو",
+    "fr": "Togo",
+    "id": "Togo",
+    "tr": "Togo",
+    "ur": "ٹوگو"
+   },
+   "pieces": [
+    "TGO#1"
+   ],
+   "population": 8082366
+  },
+  "THA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "th",
+   "names": {
+    "ar": "تايلاند",
+    "en": "Thailand",
+    "es": "Tailandia",
+    "fa": "تایلند",
+    "fr": "Thaïlande",
+    "id": "Thailand",
+    "tr": "Tayland",
+    "ur": "تھائی لینڈ"
+   },
+   "pieces": [
+    "THA#1"
+   ],
+   "population": 69625582
+  },
+  "TJK": {
+   "aliases": {},
+   "coast": false,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "tj",
+   "names": {
+    "ar": "طاجيكستان",
+    "en": "Tajikistan",
+    "es": "Tayikistán",
+    "fa": "تاجیکستان",
+    "fr": "Tadjikistan",
+    "id": "Tajikistan",
+    "tr": "Tacikistan",
+    "ur": "تاجکستان"
+   },
+   "pieces": [
+    "TJK#1"
+   ],
+   "population": 9321018
+  },
+  "TKM": {
+   "aliases": {
+    "ar": [
+     "تركمنستان"
+    ]
+   },
+   "coast": false,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "tm",
+   "names": {
+    "ar": "تركمانستان",
+    "en": "Turkmenistan",
+    "es": "Turkmenistán",
+    "fa": "ترکمنستان",
+    "fr": "Turkménistan",
+    "id": "Turkmenistan",
+    "tr": "Türkmenistan",
+    "ur": "ترکمانستان"
+   },
+   "pieces": [
+    "TKM#1"
+   ],
+   "population": 5942089
+  },
+  "TLS": {
+   "aliases": {
+    "ar": [
+     "تيمور ليشتي"
+    ],
+    "en": [
+     "Timor-Leste"
+    ]
+   },
+   "coast": true,
+   "continent": "asia",
+   "endpoint": false,
+   "flag": "tl",
+   "names": {
+    "ar": "تيمور الشرقية",
+    "en": "East Timor",
+    "es": "Timor Oriental",
+    "fa": "تیمور شرقی",
+    "fr": "Timor oriental",
+    "id": "Timor Leste",
+    "tr": "Doğu Timor",
+    "ur": "مشرقی تیمور"
+   },
+   "pieces": [
+    "TLS#1"
+   ],
+   "population": 1293119
+  },
+  "TON": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "to",
+   "names": {
+    "ar": "تونغا",
+    "en": "Tonga",
+    "es": "Tonga",
+    "fa": "تونگا",
+    "fr": "Tonga",
+    "id": "Tonga",
+    "tr": "Tonga",
+    "ur": "ٹونگا"
+   },
+   "pieces": [
+    "TON#1"
+   ],
+   "population": 104494
+  },
+  "TTO": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "tt",
+   "names": {
+    "ar": "ترينيداد وتوباغو",
+    "en": "Trinidad and Tobago",
+    "es": "Trinidad y Tobago",
+    "fa": "ترینیداد و توباگو",
+    "fr": "Trinité-et-Tobago",
+    "id": "Trinidad dan Tobago",
+    "tr": "Trinidad ve Tobago",
+    "ur": "ٹرینیڈاڈ و ٹوباگو"
+   },
+   "pieces": [
+    "TTO#1"
+   ],
+   "population": 1394973
+  },
+  "TUN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "tn",
+   "names": {
+    "ar": "تونس",
+    "en": "Tunisia",
+    "es": "Túnez",
+    "fa": "تونس",
+    "fr": "Tunisie",
+    "id": "Tunisia",
+    "tr": "Tunus",
+    "ur": "تونس"
+   },
+   "pieces": [
+    "TUN#1"
+   ],
+   "population": 11694719
+  },
+  "TUR": {
+   "aliases": {
+    "en": [
+     "Turkiye"
+    ],
+    "ur": [
+     "ترکی"
+    ]
+   },
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "tr",
+   "names": {
+    "ar": "تركيا",
+    "en": "Turkey",
+    "es": "Turquía",
+    "fa": "ترکیه",
+    "fr": "Turquie",
+    "id": "Turki",
+    "tr": "Türkiye",
+    "ur": "ترکیہ"
+   },
+   "pieces": [
+    "TUR#1"
+   ],
+   "population": 83429615
+  },
+  "TUV": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "tv",
+   "names": {
+    "ar": "توفالو",
+    "en": "Tuvalu",
+    "es": "Tuvalu",
+    "fa": "تووالو",
+    "fr": "Tuvalu",
+    "id": "Tuvalu",
+    "tr": "Tuvalu",
+    "ur": "تووالو"
+   },
+   "pieces": [
+    "TUV#1"
+   ],
+   "population": 11646
+  },
+  "TWN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": false,
+   "flag": "tw",
+   "names": {
+    "ar": "تايوان",
+    "en": "Taiwan",
+    "es": "Taiwán",
+    "fa": "تایوان",
+    "fr": "Taïwan",
+    "id": "Taiwan",
+    "tr": "Tayvan",
+    "ur": "تائیوان"
+   },
+   "pieces": [
+    "TWN#1"
+   ],
+   "population": 23568378
+  },
+  "TZA": {
+   "aliases": {},
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "tz",
+   "names": {
+    "ar": "تنزانيا",
+    "en": "Tanzania",
+    "es": "Tanzania",
+    "fa": "تانزانیا",
+    "fr": "Tanzanie",
+    "id": "Tanzania",
+    "tr": "Tanzanya",
+    "ur": "تنزانیہ"
+   },
+   "pieces": [
+    "TZA#1"
+   ],
+   "population": 58005463
+  },
+  "UGA": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "ug",
+   "names": {
+    "ar": "أوغندا",
+    "en": "Uganda",
+    "es": "Uganda",
+    "fa": "اوگاندا",
+    "fr": "Ouganda",
+    "id": "Uganda",
+    "tr": "Uganda",
+    "ur": "یوگنڈا"
+   },
+   "pieces": [
+    "UGA#1"
+   ],
+   "population": 44269594
+  },
+  "UKR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "europe",
+   "endpoint": true,
+   "flag": "ua",
+   "names": {
+    "ar": "أوكرانيا",
+    "en": "Ukraine",
+    "es": "Ucrania",
+    "fa": "اوکراین",
+    "fr": "Ukraine",
+    "id": "Ukraina",
+    "tr": "Ukrayna",
+    "ur": "یوکرین"
+   },
+   "pieces": [
+    "UKR#1"
+   ],
+   "population": 44385155
+  },
+  "URY": {
+   "aliases": {},
+   "coast": true,
+   "continent": "south_america",
+   "endpoint": true,
+   "flag": "uy",
+   "names": {
+    "ar": "الأوروغواي",
+    "en": "Uruguay",
+    "es": "Uruguay",
+    "fa": "اروگوئه",
+    "fr": "Uruguay",
+    "id": "Uruguay",
+    "tr": "Uruguay",
+    "ur": "یوراگوئے"
+   },
+   "pieces": [
+    "URY#1"
+   ],
+   "population": 3461734
+  },
+  "USA": {
+   "aliases": {
+    "ar": [
+     "أمريكا",
+     "أميركا",
+     "الولايات المتحدة الأمريكية"
+    ],
+    "en": [
+     "USA",
+     "US",
+     "America",
+     "United States of America"
+    ],
+    "es": [
+     "EEUU",
+     "Estados Unidos de América"
+    ],
+    "fa": [
+     "آمریکا"
+    ],
+    "fr": [
+     "USA",
+     "Amérique"
+    ],
+    "id": [
+     "AS",
+     "Amerika"
+    ],
+    "tr": [
+     "ABD",
+     "Amerika"
+    ],
+    "ur": [
+     "امریکہ",
+     "امریکا"
+    ]
+   },
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": true,
+   "flag": "us",
+   "names": {
+    "ar": "الولايات المتحدة",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fa": "ایالات متحده آمریکا",
+    "fr": "États-Unis",
+    "id": "Amerika Serikat",
+    "tr": "Amerika Birleşik Devletleri",
+    "ur": "ریاستہائے متحدہ امریکا"
+   },
+   "pieces": [
+    "USA#1"
+   ],
+   "population": 328239523
+  },
+  "UZB": {
+   "aliases": {},
+   "coast": false,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "uz",
+   "names": {
+    "ar": "أوزبكستان",
+    "en": "Uzbekistan",
+    "es": "Uzbekistán",
+    "fa": "ازبکستان",
+    "fr": "Ouzbékistan",
+    "id": "Uzbekistan",
+    "tr": "Özbekistan",
+    "ur": "ازبکستان"
+   },
+   "pieces": [
+    "UZB#1"
+   ],
+   "population": 33580650
+  },
+  "VAT": {
+   "aliases": {
+    "ar": [
+     "الفاتيكان"
+    ],
+    "en": [
+     "Holy See",
+     "Vatican"
+    ]
+   },
+   "coast": false,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "va",
+   "names": {
+    "ar": "الفاتيكان",
+    "en": "Vatican City",
+    "es": "Ciudad del Vaticano",
+    "fa": "واتیکان",
+    "fr": "Cité du Vatican",
+    "id": "Vatikan",
+    "tr": "Vatikan",
+    "ur": "ویٹیکن سٹی"
+   },
+   "pieces": [
+    "VAT#1"
+   ],
+   "population": 825
+  },
+  "VCT": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "vc",
+   "names": {
+    "ar": "سانت فينسنت والغرينادين",
+    "en": "Saint Vincent and the Grenadines",
+    "es": "San Vicente y las Granadinas",
+    "fa": "سنت وینسنت و گرنادینها",
+    "fr": "Saint-Vincent-et-les-Grenadines",
+    "id": "Saint Vincent dan Grenadine",
+    "tr": "Saint Vincent ve Grenadinler",
+    "ur": "سینٹ وینسینٹ و گریناڈائنز"
+   },
+   "pieces": [
+    "VCT#1"
+   ],
+   "population": 110589
+  },
+  "VEN": {
+   "aliases": {},
+   "coast": true,
+   "continent": "south_america",
+   "endpoint": true,
+   "flag": "ve",
+   "names": {
+    "ar": "فنزويلا",
+    "en": "Venezuela",
+    "es": "Venezuela",
+    "fa": "ونزوئلا",
+    "fr": "Venezuela",
+    "id": "Venezuela",
+    "tr": "Venezuela",
+    "ur": "وینیزویلا"
+   },
+   "pieces": [
+    "VEN#1"
+   ],
+   "population": 28515829
+  },
+  "VGB": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "vg",
+   "names": {
+    "ar": "جزر العذراء البريطانية",
+    "en": "British Virgin Islands",
+    "es": "Islas Vírgenes Británicas",
+    "fa": "جزایر ویرجین بریتانیا",
+    "fr": "îles Vierges britanniques",
+    "id": "Kepulauan Virgin Britania Raya",
+    "tr": "Britanya Virjin Adaları",
+    "ur": "برطانوی جزائر ورجن"
+   },
+   "pieces": [
+    "VGB#1"
+   ],
+   "population": 30030
+  },
+  "VIR": {
+   "aliases": {},
+   "coast": true,
+   "continent": "north_america",
+   "endpoint": false,
+   "flag": "vi",
+   "names": {
+    "ar": "جزر العذراء الأمريكية",
+    "en": "United States Virgin Islands",
+    "es": "Islas Vírgenes de los Estados Unidos",
+    "fa": "جزایر ویرجین ایالات متحده",
+    "fr": "îles Vierges des États-Unis",
+    "id": "Kepulauan Virgin Amerika Serikat",
+    "tr": "ABD Virjin Adaları",
+    "ur": "امریکی جزائر ورجن"
+   },
+   "pieces": [
+    "VIR#1"
+   ],
+   "population": 106631
+  },
+  "VNM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "vn",
+   "names": {
+    "ar": "فيتنام",
+    "en": "Vietnam",
+    "es": "Vietnam",
+    "fa": "ویتنام",
+    "fr": "Viêt Nam",
+    "id": "Vietnam",
+    "tr": "Vietnam",
+    "ur": "ویتنام"
+   },
+   "pieces": [
+    "VNM#1"
+   ],
+   "population": 96462106
+  },
+  "VUT": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "vu",
+   "names": {
+    "ar": "فانواتو",
+    "en": "Vanuatu",
+    "es": "Vanuatu",
+    "fa": "وانواتو",
+    "fr": "Vanuatu",
+    "id": "Vanuatu",
+    "tr": "Vanuatu",
+    "ur": "وانواتو"
+   },
+   "pieces": [
+    "VUT#1"
+   ],
+   "population": 299882
+  },
+  "WLF": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "wf",
+   "names": {
+    "ar": "واليس وفوتونا",
+    "en": "Wallis and Futuna",
+    "es": "Wallis y Futuna",
+    "fa": "والیس و فوتونا",
+    "fr": "Wallis-et-Futuna",
+    "id": "Wallis dan Futuna",
+    "tr": "Wallis ve Futuna Adaları",
+    "ur": "والس و فتونہ"
+   },
+   "pieces": [
+    "WLF#1"
+   ],
+   "population": 11558
+  },
+  "WSM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "oceania",
+   "endpoint": false,
+   "flag": "ws",
+   "names": {
+    "ar": "ساموا",
+    "en": "Samoa",
+    "es": "Samoa",
+    "fa": "ساموآ",
+    "fr": "Samoa",
+    "id": "Samoa",
+    "tr": "Samoa",
+    "ur": "سامووا"
+   },
+   "pieces": [
+    "WSM#1"
+   ],
+   "population": 197097
+  },
+  "XKX": {
+   "aliases": {},
+   "coast": false,
+   "continent": "europe",
+   "endpoint": false,
+   "flag": "xk",
+   "names": {
+    "ar": "كوسوفو",
+    "en": "Kosovo",
+    "es": "Kosovo",
+    "fa": "کوزووو",
+    "fr": "Kosovo",
+    "id": "Kosovo",
+    "tr": "Kosova",
+    "ur": "کوسووہ"
+   },
+   "pieces": [
+    "XKX#1"
+   ],
+   "population": 1794248
+  },
+  "YEM": {
+   "aliases": {},
+   "coast": true,
+   "continent": "asia",
+   "endpoint": true,
+   "flag": "ye",
+   "names": {
+    "ar": "اليمن",
+    "en": "Yemen",
+    "es": "Yemen",
+    "fa": "یمن",
+    "fr": "Yémen",
+    "id": "Yaman",
+    "tr": "Yemen",
+    "ur": "یمن"
+   },
+   "pieces": [
+    "YEM#1"
+   ],
+   "population": 29161922
+  },
+  "ZAF": {
+   "aliases": {
+    "ar": [
+     "جنوب إفريقيا"
+    ]
+   },
+   "coast": true,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "za",
+   "names": {
+    "ar": "جنوب أفريقيا",
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "fa": "آفریقای جنوبی",
+    "fr": "Afrique du Sud",
+    "id": "Afrika Selatan",
+    "tr": "Güney Afrika Cumhuriyeti",
+    "ur": "جنوبی افریقا"
+   },
+   "pieces": [
+    "ZAF#1"
+   ],
+   "population": 58558270
+  },
+  "ZMB": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "zm",
+   "names": {
+    "ar": "زامبيا",
+    "en": "Zambia",
+    "es": "Zambia",
+    "fa": "زامبیا",
+    "fr": "Zambie",
+    "id": "Zambia",
+    "tr": "Zambiya",
+    "ur": "زیمبیا"
+   },
+   "pieces": [
+    "ZMB#1"
+   ],
+   "population": 17861030
+  },
+  "ZWE": {
+   "aliases": {},
+   "coast": false,
+   "continent": "africa",
+   "endpoint": true,
+   "flag": "zw",
+   "names": {
+    "ar": "زيمبابوي",
+    "en": "Zimbabwe",
+    "es": "Zimbabue",
+    "fa": "زیمبابوه",
+    "fr": "Zimbabwe",
+    "id": "Zimbabwe",
+    "tr": "Zimbabve",
+    "ur": "زمبابوے"
+   },
+   "pieces": [
+    "ZWE#1"
+   ],
+   "population": 14645468
+  }
+ }
+}

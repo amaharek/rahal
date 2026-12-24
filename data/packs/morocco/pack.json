@@ -1,0 +1,294 @@
+{
+ "country": "MAR",
+ "edges": [
+  [
+   "MA-01#1",
+   "MA-02#1"
+  ],
+  [
+   "MA-01#1",
+   "MA-03#1"
+  ],
+  [
+   "MA-01#1",
+   "MA-04#1"
+  ],
+  [
+   "MA-02#1",
+   "MA-03#1"
+  ],
+  [
+   "MA-02#1",
+   "MA-08#1"
+  ],
+  [
+   "MA-03#1",
+   "MA-04#1"
+  ],
+  [
+   "MA-03#1",
+   "MA-05#1"
+  ],
+  [
+   "MA-03#1",
+   "MA-08#1"
+  ],
+  [
+   "MA-04#1",
+   "MA-05#1"
+  ],
+  [
+   "MA-04#1",
+   "MA-06#1"
+  ],
+  [
+   "MA-05#1",
+   "MA-06#1"
+  ],
+  [
+   "MA-05#1",
+   "MA-07#1"
+  ],
+  [
+   "MA-05#1",
+   "MA-08#1"
+  ],
+  [
+   "MA-06#1",
+   "MA-07#1"
+  ],
+  [
+   "MA-07#1",
+   "MA-08#1"
+  ],
+  [
+   "MA-07#1",
+   "MA-09#1"
+  ],
+  [
+   "MA-08#1",
+   "MA-09#1"
+  ],
+  [
+   "MA-09#1",
+   "MA-10#1"
+  ],
+  [
+   "MA-10#1",
+   "MA-11#1"
+  ],
+  [
+   "MA-11#1",
+   "MA-12#1"
+  ]
+ ],
+ "id": "morocco",
+ "kind": "region",
+ "released": false,
+ "units": {
+  "MA-01": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "طنجة تطوان الحسيمة",
+    "en": "Tangier-Tetouan-Al Hoceima",
+    "es": "Tánger-Tetuán-Alhucemas",
+    "fa": "طنجه تطوان الحسیمه",
+    "fr": "Tanger-Tétouan-Al Hoceïma",
+    "id": "Tanger-Tetouan-Al Hoceima",
+    "tr": "Tanca-Tetuan-El Hoceima",
+    "ur": "طنجہ تطوان الحسیمہ"
+   },
+   "pieces": [
+    "MA-01#1"
+   ]
+  },
+  "MA-02": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الشرق",
+    "en": "Oriental",
+    "es": "Oriental",
+    "fa": "الشرق",
+    "fr": "L'Oriental",
+    "id": "Oriental",
+    "tr": "Şark",
+    "ur": "الشرق"
+   },
+   "pieces": [
+    "MA-02#1"
+   ]
+  },
+  "MA-03": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "فاس مكناس",
+    "en": "Fez-Meknes",
+    "es": "Fez-Mequinez",
+    "fa": "فاس مکناس",
+    "fr": "Fès-Meknès",
+    "id": "Fes-Meknes",
+    "tr": "Fes-Meknes",
+    "ur": "فاس مکناس"
+   },
+   "pieces": [
+    "MA-03#1"
+   ]
+  },
+  "MA-04": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الرباط سلا القنيطرة",
+    "en": "Rabat-Salé-Kénitra",
+    "es": "Rabat-Salé-Kenitra",
+    "fa": "رباط سلا قنیطره",
+    "fr": "Rabat-Salé-Kénitra",
+    "id": "Rabat-Sale-Kenitra",
+    "tr": "Rabat-Sale-Kenitra",
+    "ur": "رباط سلا قنیطرہ"
+   },
+   "pieces": [
+    "MA-04#1"
+   ]
+  },
+  "MA-05": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "بني ملال خنيفرة",
+    "en": "Béni Mellal-Khénifra",
+    "es": "Beni Melal-Jenifra",
+    "fa": "بنی ملال خنیفره",
+    "fr": "Béni Mellal-Khénifra",
+    "id": "Beni Mellal-Khenifra",
+    "tr": "Beni Mellal-Hanifra",
+    "ur": "بنی ملال خنیفرہ"
+   },
+   "pieces": [
+    "MA-05#1"
+   ]
+  },
+  "MA-06": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الدار البيضاء سطات",
+    "en": "Casablanca-Settat",
+    "es": "Casablanca-Settat",
+    "fa": "کازابلانکا سطات",
+    "fr": "Casablanca-Settat",
+    "id": "Casablanca-Settat",
+    "tr": "Kazablanka-Settat",
+    "ur": "کاسابلانکا سطات"
+   },
+   "pieces": [
+    "MA-06#1"
+   ]
+  },
+  "MA-07": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "مراكش آسفي",
+    "en": "Marrakesh-Safi",
+    "es": "Marrakech-Safí",
+    "fa": "مراکش آسفی",
+    "fr": "Marrakech-Safi",
+    "id": "Marrakesh-Safi",
+    "tr": "Marakeş-Safi",
+    "ur": "مراکش آسفی"
+   },
+   "pieces": [
+    "MA-07#1"
+   ]
+  },
+  "MA-08": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "درعة تافيلالت",
+    "en": "Drâa-Tafilalet",
+    "es": "Draa-Tafilalet",
+    "fa": "درعه تافیلالت",
+    "fr": "Drâa-Tafilalet",
+    "id": "Draa-Tafilalet",
+    "tr": "Dra-Tafilalt",
+    "ur": "درعہ تافیلالت"
+   },
+   "pieces": [
+    "MA-08#1"
+   ]
+  },
+  "MA-09": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "سوس ماسة",
+    "en": "Souss-Massa",
+    "es": "Sus-Masa",
+    "fa": "سوس ماسه",
+    "fr": "Souss-Massa",
+    "id": "Souss-Massa",
+    "tr": "Sus-Massa",
+    "ur": "سوس ماسہ"
+   },
+   "pieces": [
+    "MA-09#1"
+   ]
+  },
+  "MA-10": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "كلميم واد نون",
+    "en": "Guelmim-Oued Noun",
+    "es": "Guelmim-Río Noun",
+    "fa": "کلمیم واد نون",
+    "fr": "Guelmim-Oued Noun",
+    "id": "Guelmim-Oued Noun",
+    "tr": "Kelmim-Vadi Nun",
+    "ur": "کلمیم واد نون"
+   },
+   "pieces": [
+    "MA-10#1"
+   ]
+  },
+  "MA-11": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "العيون الساقية الحمراء",
+    "en": "Laâyoune-Sakia El Hamra",
+    "es": "El Aaiún-Saguía el Hamra",
+    "fa": "العیون ساقیه الحمراء",
+    "fr": "Laâyoune-Sakia El Hamra",
+    "id": "Laayoune-Sakia El Hamra",
+    "tr": "Layun-Sakia el Hamra",
+    "ur": "العیون ساقیہ الحمراء"
+   },
+   "pieces": [
+    "MA-11#1"
+   ]
+  },
+  "MA-12": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الداخلة وادي الذهب",
+    "en": "Dakhla-Oued Ed-Dahab",
+    "es": "Dajla-Río de Oro",
+    "fa": "داخله وادی الذهب",
+    "fr": "Dakhla-Oued Ed-Dahab",
+    "id": "Dakhla-Oued Ed-Dahab",
+    "tr": "Dahla-Vadi Zeheb",
+    "ur": "داخلہ وادی الذہب"
+   },
+   "pieces": [
+    "MA-12#1"
+   ]
+  }
+ }
+}

@@ -156,11 +156,12 @@ They unlock one after another, in this order: the outline of the next country, t
 | Bridges, tunnels and causeways count, once built | UK–France, Denmark–Sweden, **Saudi Arabia–Bahrain**, Malaysia–Singapore |
 | Touching at a point counts | — |
 | Separate pieces of a country are not joined to each other | No Spain–Morocco through Ceuta. Russia's Kaliningrad gives no path from Russia to Poland |
+| Palestine is the one exception: it is joined ([D-15](#d-15)) | Egypt–Palestine–Jordan is a path |
 | Island links are allowed in three named cases | Ireland–UK, Indonesia–Malaysia, Greenland–Canada |
 | Far-away territories are their own entry | French Guiana is separate from France |
 | Planned bridges don't count | Egypt–Saudi Arabia |
 
-How disputed areas appear is open: [Q-1](#q-1). The help page ([R-10](#r-10)) shows these rules.
+How Western Sahara appears is open: [Q-1](#q-1). The help page ([R-10](#r-10)) shows these rules.
 
 <a id="r-08"></a>
 **R-08 · You find a country the way you'd naturally type it** · *Phase 1*
@@ -245,17 +246,17 @@ The start and end countries share two facts. Players find other countries that s
 Maps are grouped, searchable and can be pinned to the top. Each map has its own daily route, archive and stats. Adding a map means adding data, not code.
 
 <a id="r-24"></a>
-**R-24 · Six Arab countries get their own maps** · *Phase 3*
+**R-24 · Arab countries get their own maps** · *Phase 3*
 A map ships only when its regions match the country's current official list ([D-10](#d-10)).
 
 | Map | Regions in the free data | Official now | Ready? |
 |---|---|---|---|
 | Egypt | 27 | 27 | Yes |
 | Saudi Arabia | 13 | 13 | Yes |
-| Iraq | 18 | [19](https://www.thenationalnews.com/news/mena/2025/04/14/iraq-declares-halabja-scene-of-saddams-gas-attack-on-kurds-as-19th-province) | Add Halabja |
-| Tunisia | 23 | [24](https://en.wikipedia.org/wiki/Governorates_of_Tunisia) | Add Ariana |
-| Morocco | 16 | [12](https://en.wikipedia.org/wiki/Regions_of_Morocco) | Redraw; depends on [Q-1](#q-1) |
-| Algeria | 48 | [69](https://www.algerie360.com/organisation-territoriale-lalgerie-passe-officiellement-a-69-wilayas/) | Redraw; law passed in 2026 |
+| Iraq | 18 | [19](https://www.thenationalnews.com/news/mena/2025/04/14/iraq-declares-halabja-scene-of-saddams-gas-attack-on-kurds-as-19th-province) | Yes, Halabja added |
+| Tunisia | 23 | [24](https://en.wikipedia.org/wiki/Governorates_of_Tunisia) | Yes, Ariana added |
+| Morocco | 16 | [12](https://en.wikipedia.org/wiki/Regions_of_Morocco) | Built, switched off until [Q-1](#q-1) is decided |
+| Algeria | 48 | [69](https://www.algerie360.com/organisation-territoriale-lalgerie-passe-officiellement-a-69-wilayas/) | After the MVP ([D-16](#d-16)) |
 
 ### Settings
 
@@ -427,7 +428,7 @@ Each phase ends with a check that either passes or doesn't. There are no dates, 
 <a id="phase-3"></a>
 ### Phase 3 · Modes and maps
 
-**Build:** [R-18](#r-18) to [R-24](#r-24). Egypt and Saudi Arabia first, then the four maps that need corrected data.
+**Build:** [R-18](#r-18) to [R-24](#r-24). Egypt, Saudi Arabia, Iraq and Tunisia. Morocco waits for [Q-1](#q-1), Algeria for [Phase 6](#phase-6).
 
 **Done when**
 - Every row marked Phase 0–3 in the [feature table](#travle-feature-table) passes.
@@ -525,12 +526,20 @@ Likely order, to be decided with real numbers: racing strangers; more Arab maps;
 **D-14 · Guests can play everything except global and country rankings.**
 *Why:* asking people to sign up before their first game loses them. Rankings need an account to limit each person to one try.
 
+<a id="d-15"></a>
+**D-15 · Palestine is one joined country.** Naming it connects Egypt to Jordan. Palestine and Israel both appear.
+*Why:* the owner's decision, 2026-12-24. It is a named exception to the rule on separate pieces in [R-07](#r-07).
+
+<a id="d-16"></a>
+**D-16 · Algeria's regional map comes after the MVP.**
+*Why:* the open map sources we checked still have the old 48 provinces, and [D-10](#d-10) needs today's 69.
+
 ## Open questions
 
 <a id="q-1"></a>
-**Q-1 · How do we show Palestine, Israel and Western Sahara?** — Owner: Abdelrahman Maharek · Needed by: before the Phase 1 beta. Blocks [R-07](#r-07) and the Morocco map in [R-24](#r-24).
-This changes real routes and is the choice Arab players will judge first. It decides three things: which names and borders appear, whether Gaza and the West Bank are joined, and whether Morocco borders Mauritania.
-*Until decided:* all three appear, drawn by who controls the land today, as Travle does. One thing to settle with care: Travle's FAQ says Gaza and the West Bank are not connected, yet its map data links one part of Palestine to both Egypt and Jordan.
+**Q-1 · How do we show Western Sahara?** — Owner: Abdelrahman Maharek · Needed by: before the public beta. Blocks the Morocco map in [R-24](#r-24).
+It decides whether Morocco borders Mauritania, and whether we release a Morocco map whose 12 official regions include two that cover Western Sahara.
+*Until decided:* it is its own entry on the world map, and the finished Morocco map stays switched off. Both are one-line changes in `data/overrides.yaml`. Palestine is settled in [D-15](#d-15).
 
 <a id="q-2"></a>
 **Q-2 · Who reviews each language?** — Owner: **needs one** · Needed by: Arabic before Phase 1 ends, the rest before Phase 2 ends. Blocks [R-27](#r-27), [R-29](#r-29).

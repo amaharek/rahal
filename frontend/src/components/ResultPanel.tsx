@@ -1,0 +1,113 @@
+"use client";
+
+import { useLocale, useTranslations } from "next-intl";
+import type { ReactNode } from "react";
+import { LANGUAGES, type Locale } from "@/i18n/languages";
+import { useNumber } from "@/lib/numbers";
+import { isolate, shareText } from "@/lib/share";
+import type { Game } from "@/lib/types";
+import { useGameTitle, useResultName } from "@/lib/words";
+import { Countdown } from "./Countdown";
+import { Reminder } from "./Reminder";
+import { ShareButtons } from "./ShareButtons";
+
+type Props = {
+  game: Game;
+  nameOf: (id: string) => string;
+  onAgain: () => void;
+  children?: ReactNode;
+};
+
+/** What the player learns at the end, and how they tell their friends (R-11 to R-14). */
+export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
+  const t = useTranslations();
+  const n = useNumber();
+  const locale = useLocale() as Locale;
+  const nameResult = useResultName();
+  const titleOf = useGameTitle();
+  const result = game.result;
+  if (!result) return null;
+
+  const used = game.guesses.length;
+  const site = typeof window === "undefined" ? "" : window.location.origin;
+  const avoid = game.blocked.length ? `?avoid=${game.blocked.join(",")}` : "";
+  const routeLink = `${site}/r/${game.map}/${game.start}-${game.end}${avoid}`;
+  const score = isolate(`${n(used)}/${game.limit === null ? "∞" : n(game.limit)}`);
+  const text = shareText({
+    heading: `${titleOf(game)} · ${nameResult(result)} · ${score}`,
+    guesses: game.guesses,
+    notes: [game.hints.used ? `💡 ${t("share.hints", { count: n(game.hints.used) })}` : ""],
+    url: game.mode === "daily" && game.map === "world" ? site : routeLink,
+    rtl: LANGUAGES[locale].dir === "rtl",
+  });
+
+  return (
+    <section className="card space-y-4" aria-labelledby="result">
+      <div>
+        <h2 id="result" className="font-bold text-2xl" data-testid="result">
+          {nameResult(result)}
+        </h2>
+        <p className="mt-1">
+          {result.won
+            ? t(result.perfect ? "result.perfectNote" : "result.wonNote", {
+                count: n(used),
+                shortest: n(result.path.length),
+              })
+            : t("result.failedNote", { count: n(result.missing) })}
+        </p>
+      </div>
+
+      <div>
+        <h3 className="font-semibold">{t("result.shortest")}</h3>
+        <ol className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1" data-testid="answer">
+          {[game.start, ...result.path, game.end].map((id, i) => (
+            <li key={id} className="flex items-center gap-2">
+              {i > 0 && (
+                <span aria-hidden className="text-soft rtl:-scale-x-100">
+                  →
+                </span>
+              )}
+              <span
+                className={
+                  result.missed.includes(id)
+                    ? "font-semibold text-bad underline decoration-dashed underline-offset-4"
+                    : "font-semibold"
+                }
+              >
+                {nameOf(id)}
+              </span>
+            </li>
+          ))}
+        </ol>
+        {result.missed.length > 0 && (
+          <p className="mt-2 text-soft">
+            {t("result.missed", { names: result.missed.map(nameOf).join(t("list.comma")) })}
+          </p>
+        )}
+      </div>
+
+      <ShareButtons text={text} main label={t("share.result")} />
+
+      <details>
+        <summary className="font-semibold">{t("share.route")}</summary>
+        <p className="my-2 text-soft">{t("share.routeNote")}</p>
+        <ShareButtons
+          text={`${t("share.dare", { start: nameOf(game.start), end: nameOf(game.end) })}\n${routeLink}`}
+        />
+      </details>
+
+      {children}
+
+      {game.next_at ? (
+        <div className="space-y-3 border-line border-t pt-4">
+          <Countdown until={game.next_at} onDone={onAgain} />
+          <Reminder />
+        </div>
+      ) : (
+        <button type="button" className="btn" onClick={onAgain}>
+          {t("result.again")}
+        </button>
+      )}
+    </section>
+  );
+}

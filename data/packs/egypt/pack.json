@@ -1,0 +1,713 @@
+{
+ "country": "EGY",
+ "edges": [
+  [
+   "EG-ALX#1",
+   "EG-BH#1"
+  ],
+  [
+   "EG-ALX#1",
+   "EG-MT#1"
+  ],
+  [
+   "EG-ASN#1",
+   "EG-BA#1"
+  ],
+  [
+   "EG-ASN#1",
+   "EG-KN#1"
+  ],
+  [
+   "EG-ASN#1",
+   "EG-WAD#1"
+  ],
+  [
+   "EG-AST#1",
+   "EG-BA#1"
+  ],
+  [
+   "EG-AST#1",
+   "EG-MN#1"
+  ],
+  [
+   "EG-AST#1",
+   "EG-SHG#1"
+  ],
+  [
+   "EG-AST#1",
+   "EG-WAD#1"
+  ],
+  [
+   "EG-BA#1",
+   "EG-BNS#1"
+  ],
+  [
+   "EG-BA#1",
+   "EG-GZ#1"
+  ],
+  [
+   "EG-BA#1",
+   "EG-KN#1"
+  ],
+  [
+   "EG-BA#1",
+   "EG-MN#1"
+  ],
+  [
+   "EG-BA#1",
+   "EG-SHG#1"
+  ],
+  [
+   "EG-BA#1",
+   "EG-SUZ#1"
+  ],
+  [
+   "EG-BH#1",
+   "EG-GH#1"
+  ],
+  [
+   "EG-BH#1",
+   "EG-GZ#1"
+  ],
+  [
+   "EG-BH#1",
+   "EG-KFS#1"
+  ],
+  [
+   "EG-BH#1",
+   "EG-MNF#1"
+  ],
+  [
+   "EG-BH#1",
+   "EG-MT#1"
+  ],
+  [
+   "EG-BNS#1",
+   "EG-FYM#1"
+  ],
+  [
+   "EG-BNS#1",
+   "EG-GZ#1"
+  ],
+  [
+   "EG-BNS#1",
+   "EG-MN#1"
+  ],
+  [
+   "EG-C#1",
+   "EG-GZ#1"
+  ],
+  [
+   "EG-C#1",
+   "EG-IS#1"
+  ],
+  [
+   "EG-C#1",
+   "EG-KB#1"
+  ],
+  [
+   "EG-C#1",
+   "EG-SHR#1"
+  ],
+  [
+   "EG-C#1",
+   "EG-SUZ#1"
+  ],
+  [
+   "EG-DK#1",
+   "EG-DT#1"
+  ],
+  [
+   "EG-DK#1",
+   "EG-GH#1"
+  ],
+  [
+   "EG-DK#1",
+   "EG-KB#1"
+  ],
+  [
+   "EG-DK#1",
+   "EG-KFS#1"
+  ],
+  [
+   "EG-DK#1",
+   "EG-PTS#1"
+  ],
+  [
+   "EG-DK#1",
+   "EG-SHR#1"
+  ],
+  [
+   "EG-FYM#1",
+   "EG-GZ#1"
+  ],
+  [
+   "EG-GH#1",
+   "EG-KB#1"
+  ],
+  [
+   "EG-GH#1",
+   "EG-KFS#1"
+  ],
+  [
+   "EG-GH#1",
+   "EG-MNF#1"
+  ],
+  [
+   "EG-GZ#1",
+   "EG-KB#1"
+  ],
+  [
+   "EG-GZ#1",
+   "EG-MN#1"
+  ],
+  [
+   "EG-GZ#1",
+   "EG-MNF#1"
+  ],
+  [
+   "EG-GZ#1",
+   "EG-MT#1"
+  ],
+  [
+   "EG-GZ#1",
+   "EG-SUZ#1"
+  ],
+  [
+   "EG-GZ#1",
+   "EG-WAD#1"
+  ],
+  [
+   "EG-IS#1",
+   "EG-PTS#1"
+  ],
+  [
+   "EG-IS#1",
+   "EG-SHR#1"
+  ],
+  [
+   "EG-IS#1",
+   "EG-SIN#1"
+  ],
+  [
+   "EG-IS#1",
+   "EG-SUZ#1"
+  ],
+  [
+   "EG-JS#1",
+   "EG-SIN#1"
+  ],
+  [
+   "EG-JS#1",
+   "EG-SUZ#1"
+  ],
+  [
+   "EG-KB#1",
+   "EG-MNF#1"
+  ],
+  [
+   "EG-KB#1",
+   "EG-SHR#1"
+  ],
+  [
+   "EG-KN#1",
+   "EG-LX#1"
+  ],
+  [
+   "EG-KN#1",
+   "EG-SHG#1"
+  ],
+  [
+   "EG-KN#1",
+   "EG-WAD#1"
+  ],
+  [
+   "EG-MN#1",
+   "EG-WAD#1"
+  ],
+  [
+   "EG-MT#1",
+   "EG-WAD#1"
+  ],
+  [
+   "EG-PTS#1",
+   "EG-SHR#1"
+  ],
+  [
+   "EG-PTS#1",
+   "EG-SIN#1"
+  ],
+  [
+   "EG-SHG#1",
+   "EG-WAD#1"
+  ],
+  [
+   "EG-SIN#1",
+   "EG-SUZ#1"
+  ]
+ ],
+ "id": "egypt",
+ "kind": "region",
+ "released": true,
+ "units": {
+  "EG-ALX": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria",
+    "es": "Alejandría",
+    "fa": "اسکندریه",
+    "fr": "Alexandrie",
+    "id": "Aleksandria",
+    "tr": "İskenderiye",
+    "ur": "اسکندریہ"
+   },
+   "pieces": [
+    "EG-ALX#1"
+   ]
+  },
+  "EG-ASN": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "أسوان",
+    "en": "Aswan",
+    "es": "Asuán",
+    "fa": "اسوان",
+    "fr": "Assouan",
+    "id": "Aswan",
+    "tr": "Asvan",
+    "ur": "اسوان"
+   },
+   "pieces": [
+    "EG-ASN#1"
+   ]
+  },
+  "EG-AST": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "أسيوط",
+    "en": "Asyut",
+    "es": "Asiut",
+    "fa": "اسیوط",
+    "fr": "Assiout",
+    "id": "Asyut",
+    "tr": "Asyut",
+    "ur": "اسیوط"
+   },
+   "pieces": [
+    "EG-AST#1"
+   ]
+  },
+  "EG-BA": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea",
+    "es": "Mar Rojo",
+    "fa": "بحرالاحمر",
+    "fr": "Mer-Rouge",
+    "id": "Laut Merah",
+    "tr": "Kızıldeniz",
+    "ur": "بحر احمر"
+   },
+   "pieces": [
+    "EG-BA#1"
+   ]
+  },
+  "EG-BH": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "البحيرة",
+    "en": "Beheira",
+    "es": "Behera",
+    "fa": "بحیره",
+    "fr": "Beheira",
+    "id": "Beheira",
+    "tr": "Buheyre",
+    "ur": "بحیرہ"
+   },
+   "pieces": [
+    "EG-BH#1"
+   ]
+  },
+  "EG-BNS": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "بني سويف",
+    "en": "Beni Suef",
+    "es": "Beni Suef",
+    "fa": "بنیسویف",
+    "fr": "Beni Souef",
+    "id": "Beni Suef",
+    "tr": "Beni Suveyf",
+    "ur": "بنی سویف"
+   },
+   "pieces": [
+    "EG-BNS#1"
+   ]
+  },
+  "EG-C": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "القاهرة",
+    "en": "Cairo",
+    "es": "El Cairo",
+    "fa": "قاهره",
+    "fr": "Le Caire",
+    "id": "Kairo",
+    "tr": "Kahire",
+    "ur": "قاہرہ"
+   },
+   "pieces": [
+    "EG-C#1"
+   ]
+  },
+  "EG-DK": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia",
+    "es": "Dacalia",
+    "fa": "دقهلیه",
+    "fr": "Dakahleya",
+    "id": "Dakahlia",
+    "tr": "Dekahliye",
+    "ur": "دقہلیہ"
+   },
+   "pieces": [
+    "EG-DK#1"
+   ]
+  },
+  "EG-DT": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "دمياط",
+    "en": "Damietta",
+    "es": "Damieta",
+    "fa": "دمیاط",
+    "fr": "Damiette",
+    "id": "Damietta",
+    "tr": "Dimyat",
+    "ur": "دمیاط"
+   },
+   "pieces": [
+    "EG-DT#1"
+   ]
+  },
+  "EG-FYM": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الفيوم",
+    "en": "Faiyum",
+    "es": "Fayún",
+    "fa": "فیوم",
+    "fr": "Fayoum",
+    "id": "Faiyum",
+    "tr": "Feyyum",
+    "ur": "فیوم"
+   },
+   "pieces": [
+    "EG-FYM#1"
+   ]
+  },
+  "EG-GH": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الغربية",
+    "en": "Gharbia",
+    "es": "Garbia",
+    "fa": "غربیه",
+    "fr": "Gharbeya",
+    "id": "Gharbia",
+    "tr": "Garbiya",
+    "ur": "غربیہ"
+   },
+   "pieces": [
+    "EG-GH#1"
+   ]
+  },
+  "EG-GZ": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الجيزة",
+    "en": "Giza",
+    "es": "Guiza",
+    "fa": "جیزه",
+    "fr": "Gizeh",
+    "id": "Giza",
+    "tr": "Gize",
+    "ur": "جیزہ"
+   },
+   "pieces": [
+    "EG-GZ#1"
+   ]
+  },
+  "EG-IS": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia",
+    "es": "Ismailia",
+    "fa": "اسماعیلیه",
+    "fr": "Ismaïlia",
+    "id": "Ismailia",
+    "tr": "İsmailiye",
+    "ur": "اسماعیلیہ"
+   },
+   "pieces": [
+    "EG-IS#1"
+   ]
+  },
+  "EG-JS": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai",
+    "es": "Sinaí del Sur",
+    "fa": "سینای جنوبی",
+    "fr": "Sinaï Sud",
+    "id": "Sinai Selatan",
+    "tr": "Güney Sina",
+    "ur": "جنوبی سینا"
+   },
+   "pieces": [
+    "EG-JS#1"
+   ]
+  },
+  "EG-KB": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "القليوبية",
+    "en": "Qalyubia",
+    "es": "Caliubia",
+    "fa": "قلیوبیه",
+    "fr": "Qalyubiya",
+    "id": "Qalyubia",
+    "tr": "Kalyubiye",
+    "ur": "قلیوبیہ"
+   },
+   "pieces": [
+    "EG-KB#1"
+   ]
+  },
+  "EG-KFS": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr el-Sheikh",
+    "es": "Kafr el Sheij",
+    "fa": "کفرالشیخ",
+    "fr": "Kafr el-Cheik",
+    "id": "Kafr el-Sheikh",
+    "tr": "Kafrü'ş-Şeyh",
+    "ur": "کفر الشیخ"
+   },
+   "pieces": [
+    "EG-KFS#1"
+   ]
+  },
+  "EG-KN": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "قنا",
+    "en": "Qena",
+    "es": "Quena",
+    "fa": "قنا",
+    "fr": "Qena",
+    "id": "Qena",
+    "tr": "Kina",
+    "ur": "قنا"
+   },
+   "pieces": [
+    "EG-KN#1"
+   ]
+  },
+  "EG-LX": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الأقصر",
+    "en": "Luxor",
+    "es": "Lúxor",
+    "fa": "اقصر",
+    "fr": "Louxor",
+    "id": "Luxor",
+    "tr": "Luksor",
+    "ur": "الاقصر"
+   },
+   "pieces": [
+    "EG-LX#1"
+   ]
+  },
+  "EG-MN": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "المنيا",
+    "en": "Minya",
+    "es": "Menia",
+    "fa": "منیا",
+    "fr": "Minya",
+    "id": "Minya",
+    "tr": "Minye",
+    "ur": "منیا"
+   },
+   "pieces": [
+    "EG-MN#1"
+   ]
+  },
+  "EG-MNF": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "المنوفية",
+    "en": "Monufia",
+    "es": "Menufia",
+    "fa": "منوفیه",
+    "fr": "Menufeya",
+    "id": "Monufia",
+    "tr": "Minufiye",
+    "ur": "منوفیہ"
+   },
+   "pieces": [
+    "EG-MNF#1"
+   ]
+  },
+  "EG-MT": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "مطروح",
+    "en": "Matrouh",
+    "es": "Matrú",
+    "fa": "مطروح",
+    "fr": "Marsa-Matruh",
+    "id": "Matruh",
+    "tr": "Matruh",
+    "ur": "مطروح"
+   },
+   "pieces": [
+    "EG-MT#1"
+   ]
+  },
+  "EG-PTS": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "بورسعيد",
+    "en": "Port Said",
+    "es": "Puerto Saíd",
+    "fa": "پورتسعید",
+    "fr": "Port-Saïd",
+    "id": "Port Said",
+    "tr": "Port Said",
+    "ur": "پورٹ سعید"
+   },
+   "pieces": [
+    "EG-PTS#1"
+   ]
+  },
+  "EG-SHG": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "سوهاج",
+    "en": "Sohag",
+    "es": "Suhag",
+    "fa": "سوهاج",
+    "fr": "Sohag",
+    "id": "Sohag",
+    "tr": "Sevhac",
+    "ur": "سوہاج"
+   },
+   "pieces": [
+    "EG-SHG#1"
+   ]
+  },
+  "EG-SHR": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الشرقية",
+    "en": "Sharqia",
+    "es": "Sarquía",
+    "fa": "شرقیه",
+    "fr": "Charqiya",
+    "id": "Sharqia",
+    "tr": "Şarkiye",
+    "ur": "الشرقیہ"
+   },
+   "pieces": [
+    "EG-SHR#1"
+   ]
+  },
+  "EG-SIN": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "شمال سيناء",
+    "en": "North Sinai",
+    "es": "Sinaí del Norte",
+    "fa": "سینای شمالی",
+    "fr": "Sinaï Nord",
+    "id": "Sinai Utara",
+    "tr": "Kuzey Sina",
+    "ur": "شمالی سینا"
+   },
+   "pieces": [
+    "EG-SIN#1"
+   ]
+  },
+  "EG-SUZ": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "السويس",
+    "en": "Suez",
+    "es": "Suez",
+    "fa": "سوئز",
+    "fr": "Suez",
+    "id": "Suez",
+    "tr": "Süveyş",
+    "ur": "سوئیز"
+   },
+   "pieces": [
+    "EG-SUZ#1"
+   ]
+  },
+  "EG-WAD": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley",
+    "es": "Nuevo Valle",
+    "fa": "وادیالجدید",
+    "fr": "La Nouvelle-Vallée",
+    "id": "Lembah Baru",
+    "tr": "Yeni Vadi",
+    "ur": "وادی جدید"
+   },
+   "pieces": [
+    "EG-WAD#1"
+   ]
+  }
+ }
+}

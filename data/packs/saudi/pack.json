@@ -1,0 +1,335 @@
+{
+ "country": "SAU",
+ "edges": [
+  [
+   "SA-01#1",
+   "SA-02#1"
+  ],
+  [
+   "SA-01#1",
+   "SA-03#1"
+  ],
+  [
+   "SA-01#1",
+   "SA-04#1"
+  ],
+  [
+   "SA-01#1",
+   "SA-05#1"
+  ],
+  [
+   "SA-01#1",
+   "SA-06#1"
+  ],
+  [
+   "SA-01#1",
+   "SA-08#1"
+  ],
+  [
+   "SA-01#1",
+   "SA-10#1"
+  ],
+  [
+   "SA-01#1",
+   "SA-14#1"
+  ],
+  [
+   "SA-02#1",
+   "SA-03#1"
+  ],
+  [
+   "SA-02#1",
+   "SA-09#1"
+  ],
+  [
+   "SA-02#1",
+   "SA-11#1"
+  ],
+  [
+   "SA-02#1",
+   "SA-14#1"
+  ],
+  [
+   "SA-03#1",
+   "SA-05#1"
+  ],
+  [
+   "SA-03#1",
+   "SA-06#1"
+  ],
+  [
+   "SA-03#1",
+   "SA-07#1"
+  ],
+  [
+   "SA-04#1",
+   "SA-08#1"
+  ],
+  [
+   "SA-04#1",
+   "SA-10#1"
+  ],
+  [
+   "SA-05#1",
+   "SA-06#1"
+  ],
+  [
+   "SA-06#1",
+   "SA-07#1"
+  ],
+  [
+   "SA-06#1",
+   "SA-08#1"
+  ],
+  [
+   "SA-06#1",
+   "SA-12#1"
+  ],
+  [
+   "SA-07#1",
+   "SA-12#1"
+  ],
+  [
+   "SA-08#1",
+   "SA-12#1"
+  ],
+  [
+   "SA-09#1",
+   "SA-14#1"
+  ],
+  [
+   "SA-10#1",
+   "SA-14#1"
+  ],
+  [
+   "SA-11#1",
+   "SA-14#1"
+  ]
+ ],
+ "id": "saudi",
+ "kind": "region",
+ "released": true,
+ "units": {
+  "SA-01": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الرياض",
+    "en": "Riyadh",
+    "es": "Riad",
+    "fa": "ریاض",
+    "fr": "Riyad",
+    "id": "Riyadh",
+    "tr": "Riyad",
+    "ur": "الرياض"
+   },
+   "pieces": [
+    "SA-01#1"
+   ]
+  },
+  "SA-02": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "مكة المكرمة",
+    "en": "Makkah",
+    "es": "La Meca",
+    "fa": "مکه",
+    "fr": "La Mecque",
+    "id": "Makkah",
+    "tr": "Mekke",
+    "ur": "مکہ مکرمہ"
+   },
+   "pieces": [
+    "SA-02#1"
+   ]
+  },
+  "SA-03": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "المدينة المنورة",
+    "en": "Madinah",
+    "es": "Medina",
+    "fa": "مدینه",
+    "fr": "Médine",
+    "id": "Madinah",
+    "tr": "Medine",
+    "ur": "مدینہ منورہ"
+   },
+   "pieces": [
+    "SA-03#1"
+   ]
+  },
+  "SA-04": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الشرقية",
+    "en": "Eastern Province",
+    "es": "Provincia Oriental",
+    "fa": "الشرقیه",
+    "fr": "Province orientale",
+    "id": "Provinsi Timur",
+    "tr": "Doğu Bölgesi",
+    "ur": "الشرقیہ"
+   },
+   "pieces": [
+    "SA-04#1"
+   ]
+  },
+  "SA-05": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "القصيم",
+    "en": "Al-Qassim",
+    "es": "Casim",
+    "fa": "قصیم",
+    "fr": "Qasim",
+    "id": "Qasim",
+    "tr": "El Kasım",
+    "ur": "القصيم"
+   },
+   "pieces": [
+    "SA-05#1"
+   ]
+  },
+  "SA-06": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "حائل",
+    "en": "Ha'il",
+    "es": "Haíl",
+    "fa": "حائل",
+    "fr": "Haïl",
+    "id": "Ha'il",
+    "tr": "Hail",
+    "ur": "حائل"
+   },
+   "pieces": [
+    "SA-06#1"
+   ]
+  },
+  "SA-07": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "تبوك",
+    "en": "Tabuk",
+    "es": "Tabuk",
+    "fa": "تبوک",
+    "fr": "Tabuk",
+    "id": "Tabuk",
+    "tr": "Tebük",
+    "ur": "تبوک"
+   },
+   "pieces": [
+    "SA-07#1"
+   ]
+  },
+  "SA-08": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الحدود الشمالية",
+    "en": "Northern Borders",
+    "es": "Frontera del Norte",
+    "fa": "مرزهای شمالی",
+    "fr": "Frontières du Nord",
+    "id": "Perbatasan Utara",
+    "tr": "Kuzey Sınır",
+    "ur": "شمالی سرحدیں"
+   },
+   "pieces": [
+    "SA-08#1"
+   ]
+  },
+  "SA-09": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "جازان",
+    "en": "Jazan",
+    "es": "Jizán",
+    "fa": "جازان",
+    "fr": "Jizan",
+    "id": "Jizan",
+    "tr": "Cizan",
+    "ur": "جیزان"
+   },
+   "pieces": [
+    "SA-09#1"
+   ]
+  },
+  "SA-10": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "نجران",
+    "en": "Najran",
+    "es": "Najrán",
+    "fa": "نجران",
+    "fr": "Najran",
+    "id": "Najran",
+    "tr": "Necran",
+    "ur": "نجران"
+   },
+   "pieces": [
+    "SA-10#1"
+   ]
+  },
+  "SA-11": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الباحة",
+    "en": "Al-Baha",
+    "es": "Baha",
+    "fa": "باحه",
+    "fr": "Al Bahah",
+    "id": "Bahah",
+    "tr": "El Baha",
+    "ur": "الباحہ"
+   },
+   "pieces": [
+    "SA-11#1"
+   ]
+  },
+  "SA-12": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الجوف",
+    "en": "Al-Jawf",
+    "es": "Yauf",
+    "fa": "جوف",
+    "fr": "Jawf",
+    "id": "Jauf",
+    "tr": "Cevf",
+    "ur": "الجوف"
+   },
+   "pieces": [
+    "SA-12#1"
+   ]
+  },
+  "SA-14": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "عسير",
+    "en": "Asir",
+    "es": "Asir",
+    "fa": "عسیر",
+    "fr": "Asir",
+    "id": "Asir",
+    "tr": "Asir",
+    "ur": "عسير"
+   },
+   "pieces": [
+    "SA-14#1"
+   ]
+  }
+ }
+}

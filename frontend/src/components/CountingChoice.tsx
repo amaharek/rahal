@@ -1,0 +1,38 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+import { useEffect } from "react";
+import { Link } from "@/i18n/routing";
+import { count } from "@/lib/counting";
+import { setPref, usePref } from "@/lib/prefs";
+
+/** Asks once whether we may count usage. Nothing is counted before a yes. */
+export function CountingChoice() {
+  const t = useTranslations("counting");
+  const choice = usePref("counting");
+  useEffect(() => {
+    if (choice === "yes") count("visit");
+  }, [choice]);
+  if (choice !== "ask") return null;
+  return (
+    <section
+      aria-label={t("title")}
+      className="sticky bottom-0 z-20 border-line border-t bg-card px-4 py-3"
+    >
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3">
+        <p className="min-w-60 flex-1 text-sm">
+          {t("ask")}{" "}
+          <Link href="/privacy" className="underline">
+            {t("more")}
+          </Link>
+        </p>
+        <button type="button" className="btn" onClick={() => setPref("counting", "no")}>
+          {t("no")}
+        </button>
+        <button type="button" className="btn" onClick={() => setPref("counting", "yes")}>
+          {t("yes")}
+        </button>
+      </div>
+    </section>
+  );
+}

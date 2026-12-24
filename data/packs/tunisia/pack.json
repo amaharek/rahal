@@ -1,0 +1,618 @@
+{
+ "country": "TUN",
+ "edges": [
+  [
+   "TN-11#1",
+   "TN-12#1"
+  ],
+  [
+   "TN-11#1",
+   "TN-13#1"
+  ],
+  [
+   "TN-11#1",
+   "TN-14#1"
+  ],
+  [
+   "TN-12#1",
+   "TN-14#1"
+  ],
+  [
+   "TN-12#1",
+   "TN-23#1"
+  ],
+  [
+   "TN-13#1",
+   "TN-14#1"
+  ],
+  [
+   "TN-13#1",
+   "TN-21#1"
+  ],
+  [
+   "TN-13#1",
+   "TN-22#1"
+  ],
+  [
+   "TN-14#1",
+   "TN-22#1"
+  ],
+  [
+   "TN-14#1",
+   "TN-23#1"
+  ],
+  [
+   "TN-14#1",
+   "TN-31#1"
+  ],
+  [
+   "TN-21#1",
+   "TN-22#1"
+  ],
+  [
+   "TN-21#1",
+   "TN-51#1"
+  ],
+  [
+   "TN-22#1",
+   "TN-31#1"
+  ],
+  [
+   "TN-22#1",
+   "TN-34#1"
+  ],
+  [
+   "TN-22#1",
+   "TN-41#1"
+  ],
+  [
+   "TN-22#1",
+   "TN-51#1"
+  ],
+  [
+   "TN-23#1",
+   "TN-31#1"
+  ],
+  [
+   "TN-31#1",
+   "TN-32#1"
+  ],
+  [
+   "TN-31#1",
+   "TN-34#1"
+  ],
+  [
+   "TN-32#1",
+   "TN-33#1"
+  ],
+  [
+   "TN-32#1",
+   "TN-34#1"
+  ],
+  [
+   "TN-33#1",
+   "TN-34#1"
+  ],
+  [
+   "TN-33#1",
+   "TN-42#1"
+  ],
+  [
+   "TN-34#1",
+   "TN-41#1"
+  ],
+  [
+   "TN-34#1",
+   "TN-42#1"
+  ],
+  [
+   "TN-34#1",
+   "TN-43#1"
+  ],
+  [
+   "TN-41#1",
+   "TN-43#1"
+  ],
+  [
+   "TN-41#1",
+   "TN-51#1"
+  ],
+  [
+   "TN-41#1",
+   "TN-53#1"
+  ],
+  [
+   "TN-41#1",
+   "TN-61#1"
+  ],
+  [
+   "TN-42#1",
+   "TN-43#1"
+  ],
+  [
+   "TN-42#1",
+   "TN-71#1"
+  ],
+  [
+   "TN-43#1",
+   "TN-61#1"
+  ],
+  [
+   "TN-43#1",
+   "TN-71#1"
+  ],
+  [
+   "TN-43#1",
+   "TN-81#1"
+  ],
+  [
+   "TN-51#1",
+   "TN-52#1"
+  ],
+  [
+   "TN-51#1",
+   "TN-53#1"
+  ],
+  [
+   "TN-52#1",
+   "TN-53#1"
+  ],
+  [
+   "TN-53#1",
+   "TN-61#1"
+  ],
+  [
+   "TN-61#1",
+   "TN-81#1"
+  ],
+  [
+   "TN-71#1",
+   "TN-72#1"
+  ],
+  [
+   "TN-71#1",
+   "TN-73#1"
+  ],
+  [
+   "TN-71#1",
+   "TN-81#1"
+  ],
+  [
+   "TN-72#1",
+   "TN-73#1"
+  ],
+  [
+   "TN-73#1",
+   "TN-81#1"
+  ],
+  [
+   "TN-73#1",
+   "TN-82#1"
+  ],
+  [
+   "TN-73#1",
+   "TN-83#1"
+  ],
+  [
+   "TN-81#1",
+   "TN-82#1"
+  ],
+  [
+   "TN-82#1",
+   "TN-83#1"
+  ]
+ ],
+ "id": "tunisia",
+ "kind": "region",
+ "released": true,
+ "units": {
+  "TN-11": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "تونس",
+    "en": "Tunis",
+    "es": "Túnez",
+    "fa": "تونس",
+    "fr": "Tunis",
+    "id": "Tunis",
+    "tr": "Tunus",
+    "ur": "تونس"
+   },
+   "pieces": [
+    "TN-11#1"
+   ]
+  },
+  "TN-12": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "أريانة",
+    "en": "Ariana",
+    "es": "Ariana",
+    "fa": "آریانه",
+    "fr": "Ariana",
+    "id": "Ariana",
+    "tr": "Aryana",
+    "ur": "اریانہ"
+   },
+   "pieces": [
+    "TN-12#1"
+   ]
+  },
+  "TN-13": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "بن عروس",
+    "en": "Ben Arous",
+    "es": "Ben Arous",
+    "fa": "بن عروس",
+    "fr": "Ben Arous",
+    "id": "Ben Arous",
+    "tr": "Ben Arus",
+    "ur": "بن عروس"
+   },
+   "pieces": [
+    "TN-13#1"
+   ]
+  },
+  "TN-14": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "منوبة",
+    "en": "Manouba",
+    "es": "Manouba",
+    "fa": "منوبه",
+    "fr": "La Manouba",
+    "id": "Manouba",
+    "tr": "Manuba",
+    "ur": "منوبہ"
+   },
+   "pieces": [
+    "TN-14#1"
+   ]
+  },
+  "TN-21": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "نابل",
+    "en": "Nabeul",
+    "es": "Nabeul",
+    "fa": "نابل",
+    "fr": "Nabeul",
+    "id": "Nabeul",
+    "tr": "Nabil",
+    "ur": "نابل"
+   },
+   "pieces": [
+    "TN-21#1"
+   ]
+  },
+  "TN-22": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "زغوان",
+    "en": "Zaghouan",
+    "es": "Zaghouan",
+    "fa": "زغوان",
+    "fr": "Zaghouan",
+    "id": "Zaghouan",
+    "tr": "Zağvan",
+    "ur": "زغوان"
+   },
+   "pieces": [
+    "TN-22#1"
+   ]
+  },
+  "TN-23": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "بنزرت",
+    "en": "Bizerte",
+    "es": "Bizerta",
+    "fa": "بنزرت",
+    "fr": "Bizerte",
+    "id": "Bizerte",
+    "tr": "Binzert",
+    "ur": "بنزرت"
+   },
+   "pieces": [
+    "TN-23#1"
+   ]
+  },
+  "TN-31": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "باجة",
+    "en": "Beja",
+    "es": "Béja",
+    "fa": "باجه",
+    "fr": "Béja",
+    "id": "Béja",
+    "tr": "Bace",
+    "ur": "باجہ"
+   },
+   "pieces": [
+    "TN-31#1"
+   ]
+  },
+  "TN-32": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "جندوبة",
+    "en": "Jendouba",
+    "es": "Jendouba",
+    "fa": "جندوبه",
+    "fr": "Jendouba",
+    "id": "Jendouba",
+    "tr": "Cendube",
+    "ur": "جندوبہ"
+   },
+   "pieces": [
+    "TN-32#1"
+   ]
+  },
+  "TN-33": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "الكاف",
+    "en": "Kef",
+    "es": "Al-Kāf",
+    "fa": "کاف",
+    "fr": "Le Kef",
+    "id": "Kef",
+    "tr": "Kâf",
+    "ur": "کاف"
+   },
+   "pieces": [
+    "TN-33#1"
+   ]
+  },
+  "TN-34": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "سليانة",
+    "en": "Siliana",
+    "es": "Siliana",
+    "fa": "سلیانه",
+    "fr": "Siliana",
+    "id": "Siliana",
+    "tr": "Silyana",
+    "ur": "سلیانہ"
+   },
+   "pieces": [
+    "TN-34#1"
+   ]
+  },
+  "TN-41": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "القيروان",
+    "en": "Kairouan",
+    "es": "Kairuán",
+    "fa": "قیروان",
+    "fr": "Kairouan",
+    "id": "Kairouan",
+    "tr": "Kayravan",
+    "ur": "قیروان"
+   },
+   "pieces": [
+    "TN-41#1"
+   ]
+  },
+  "TN-42": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "القصرين",
+    "en": "Kasserine",
+    "es": "Kasserine",
+    "fa": "قصرین",
+    "fr": "Kasserine",
+    "id": "Kasserine",
+    "tr": "Kassarin",
+    "ur": "قصرین"
+   },
+   "pieces": [
+    "TN-42#1"
+   ]
+  },
+  "TN-43": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "سيدي بوزيد",
+    "en": "Sidi Bouzid",
+    "es": "Sidi Bouzid",
+    "fa": "سیدی بوزید",
+    "fr": "Sidi Bouzid",
+    "id": "Sidi Bouzid",
+    "tr": "Sidi Bu Zeyd",
+    "ur": "سیدی بوزید"
+   },
+   "pieces": [
+    "TN-43#1"
+   ]
+  },
+  "TN-51": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "سوسة",
+    "en": "Sousse",
+    "es": "Susa",
+    "fa": "سوسه",
+    "fr": "Sousse",
+    "id": "Sousse",
+    "tr": "Susa",
+    "ur": "سوسہ"
+   },
+   "pieces": [
+    "TN-51#1"
+   ]
+  },
+  "TN-52": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "المنستير",
+    "en": "Monastir",
+    "es": "Monastir",
+    "fa": "منستیر",
+    "fr": "Monastir",
+    "id": "Monastir",
+    "tr": "Munastır",
+    "ur": "منستر"
+   },
+   "pieces": [
+    "TN-52#1"
+   ]
+  },
+  "TN-53": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "المهدية",
+    "en": "Mahdia",
+    "es": "Mahdia",
+    "fa": "مهدیه",
+    "fr": "Mahdia",
+    "id": "Mahdia",
+    "tr": "Mehdiye",
+    "ur": "مہدیہ"
+   },
+   "pieces": [
+    "TN-53#1"
+   ]
+  },
+  "TN-61": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "صفاقس",
+    "en": "Sfax",
+    "es": "Sfax",
+    "fa": "صفاقس",
+    "fr": "Sfax",
+    "id": "Sfax",
+    "tr": "Sfaks",
+    "ur": "صفاقس"
+   },
+   "pieces": [
+    "TN-61#1"
+   ]
+  },
+  "TN-71": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "قفصة",
+    "en": "Gafsa",
+    "es": "Gafsa",
+    "fa": "قفصه",
+    "fr": "Gafsa",
+    "id": "Gafsa",
+    "tr": "Kafsa",
+    "ur": "قفصہ"
+   },
+   "pieces": [
+    "TN-71#1"
+   ]
+  },
+  "TN-72": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "توزر",
+    "en": "Tozeur",
+    "es": "Tozeur",
+    "fa": "توزر",
+    "fr": "Tozeur",
+    "id": "Tozeur",
+    "tr": "Tuzer",
+    "ur": "توزر"
+   },
+   "pieces": [
+    "TN-72#1"
+   ]
+  },
+  "TN-73": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "قبلي",
+    "en": "Kebili",
+    "es": "Kebili",
+    "fa": "قبلی",
+    "fr": "Kébili",
+    "id": "Kebili",
+    "tr": "Kabili",
+    "ur": "قبلی"
+   },
+   "pieces": [
+    "TN-73#1"
+   ]
+  },
+  "TN-81": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "قابس",
+    "en": "Gabès",
+    "es": "Gabès",
+    "fa": "قابس",
+    "fr": "Gabès",
+    "id": "Gabès",
+    "tr": "Gabes",
+    "ur": "گابس"
+   },
+   "pieces": [
+    "TN-81#1"
+   ]
+  },
+  "TN-82": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "مدنين",
+    "en": "Medenine",
+    "es": "Medenine",
+    "fa": "مدنین",
+    "fr": "Médenine",
+    "id": "Medenine",
+    "tr": "Medenin",
+    "ur": "مدنین"
+   },
+   "pieces": [
+    "TN-82#1"
+   ]
+  },
+  "TN-83": {
+   "aliases": {},
+   "endpoint": true,
+   "names": {
+    "ar": "تطاوين",
+    "en": "Tataouine",
+    "es": "Tataouine",
+    "fa": "تطاوین",
+    "fr": "Tataouine",
+    "id": "Tataouine",
+    "tr": "Tatavin",
+    "ur": "تطاوین"
+   },
+   "pieces": [
+    "TN-83#1"
+   ]
+  }
+ }
+}

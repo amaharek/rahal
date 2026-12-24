@@ -1,0 +1,21 @@
+# Hot reload on top of compose.yaml. Start it with `make dev`.
+services:
+  api:
+    volumes:
+      - ./backend/app:/srv/backend/app:ro
+      - ./backend/rahal_engine:/srv/backend/rahal_engine:ro
+      - ./data/packs:/srv/data/packs:ro
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+  web:
+    build: {context: frontend, target: dev}
+    image: rahal/web:dev
+    volumes:
+      - ./frontend:/srv/web
+      - web_modules:/srv/web/node_modules
+      - web_next:/srv/web/.next
+  db:
+    ports: ["127.0.0.1:${RAHAL_DB_PORT:-5433}:5432"]
+
+volumes:
+  web_modules:
+  web_next:

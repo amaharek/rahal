@@ -1,0 +1,35 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+import { useEffect, useState } from "react";
+import { useNumber } from "@/lib/numbers";
+
+export function Countdown({ until, onDone }: { until: string; onDone: () => void }) {
+  const t = useTranslations("result");
+  const n = useNumber();
+  const [left, setLeft] = useState<number | null>(null);
+  useEffect(() => {
+    const tick = () => setLeft(Math.max(0, Math.ceil((Date.parse(until) - Date.now()) / 1000)));
+    tick();
+    const timer = setInterval(tick, 1000);
+    return () => clearInterval(timer);
+  }, [until]);
+
+  if (left === null) return null;
+  if (left === 0) {
+    return (
+      <button type="button" className="btn-main" onClick={onDone}>
+        {t("nextReady")}
+      </button>
+    );
+  }
+  const two = (value: number) => (value < 10 ? n(0) : "") + n(value);
+  return (
+    <p className="text-soft">
+      {t("next")}{" "}
+      <bdi dir="ltr" className="font-bold text-ink tabular-nums">
+        {two(Math.floor(left / 3600))}:{two(Math.floor(left / 60) % 60)}:{two(left % 60)}
+      </bdi>
+    </p>
+  );
+}

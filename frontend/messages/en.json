@@ -1,0 +1,203 @@
+{
+  "app": {
+    "name": "Rahal",
+    "tagline": "The daily geography puzzle",
+    "description": "Connect two countries by naming the ones between them. A new route every day."
+  },
+  "nav": {
+    "main": "Main menu",
+    "more": "More links",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "language": "Language",
+    "daily": "Today's route",
+    "help": "How to play",
+    "settings": "Settings",
+    "feedback": "Contact us",
+    "privacy": "Privacy"
+  },
+  "list": { "comma": ", " },
+  "maps": {
+    "world": "World",
+    "egypt": "Egypt",
+    "saudi": "Saudi Arabia",
+    "iraq": "Iraq",
+    "tunisia": "Tunisia"
+  },
+  "game": {
+    "loading": "Getting the route ready…",
+    "route": "{start} to {end}",
+    "avoid": "Without going through: {names}",
+    "placeholder": "Type a place name",
+    "suggestions": "Suggestions",
+    "guess": "Guess",
+    "guesses": "Your guesses",
+    "count": "Guess {used} of {total}",
+    "countOnly": "Guesses: {used}"
+  },
+  "marks": {
+    "on_track": "On track",
+    "right": "Right, but not next",
+    "close": "Close",
+    "detour": "Detour",
+    "off_land": "No land path there"
+  },
+  "map": {
+    "label": "Map of the route: the start, the end and your guesses so far",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "reset": "Reset the map"
+  },
+  "hints": {
+    "title": "Hints",
+    "note": "Hints don't use up guesses, but they show in your result.",
+    "nextShown": "The next place is outlined on the map with a dashed line.",
+    "allShown": "Every remaining place is outlined on the map with a dashed line.",
+    "initials": "First letters, in order:",
+    "take1": "Outline the next place",
+    "take2": "Outline every remaining place",
+    "take3": "Show the first letters"
+  },
+  "intro": {
+    "title": "First time here?",
+    "one": "Name the countries that join the start to the end by land, in any order.",
+    "two": "After each guess, a mark tells you how good it was.",
+    "three": "A mistyped or repeated name never costs a guess.",
+    "ok": "Let's play",
+    "more": "See an example"
+  },
+  "result": {
+    "perfect": "Perfect",
+    "failed": "Out of guesses",
+    "perfectNote": "The shortest route, in order from start to end. Guesses: {count}. Shortest answer: {shortest}.",
+    "wonNote": "You made it! Guesses: {count}. Shortest answer: {shortest}.",
+    "failedNote": "Places still missing to complete the route: {count}.",
+    "shortest": "Shortest route",
+    "missed": "You missed: {names}",
+    "again": "Play again",
+    "next": "Next route in",
+    "nextReady": "A new route is ready"
+  },
+  "share": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "send": "Share",
+    "manual": "Copy this text",
+    "result": "Copy result",
+    "hints": "Hints: {count}",
+    "route": "Send this route to a friend",
+    "routeNote": "The link opens the same start and end, in your friend's language.",
+    "dare": "Do you know the way from {start} to {end}?"
+  },
+  "reminder": {
+    "title": "Remind me every day",
+    "note": "This adds a daily entry to your device's calendar.",
+    "time": "Time",
+    "add": "Add to calendar"
+  },
+  "counting": {
+    "title": "Usage counts",
+    "ask": "May we count your visits and what you use in Rahal? No ads, and we share it with no one. The game works fully either way.",
+    "more": "Details",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": {
+      "title": "Look",
+      "note": "High contrast makes borders and marks clearer.",
+      "auto": "Same as device",
+      "light": "Light",
+      "dark": "Dark",
+      "contrast": "High contrast"
+    },
+    "digits": {
+      "title": "Digits",
+      "note": "Choose the ones you are used to.",
+      "auto": "Same as device",
+      "arab": "٤٢",
+      "latn": "42"
+    },
+    "counting": {
+      "title": "Usage counts",
+      "note": "We count visits and shares only if you agree.",
+      "ask": "Not chosen yet",
+      "yes": "Yes",
+      "no": "No"
+    }
+  },
+  "feedback": {
+    "title": "Contact us",
+    "note": "Found a wrong name or border? Have an idea? We read every message.",
+    "message": "Your message",
+    "contact": "Your email, if you want a reply (optional)",
+    "send": "Send",
+    "thanks": "We got your message. Thank you."
+  },
+  "privacy": {
+    "title": "Privacy",
+    "gamesTitle": "Your games",
+    "games": "We save your guesses and results to score them and show your stats. We use two necessary cookies: one recognises your games and does not hold your name, the other remembers your language.",
+    "accountTitle": "Your account",
+    "account": "An account is optional. If you make one, we keep your email for signing in, and nothing else.",
+    "countingTitle": "Usage counts",
+    "counting": "If you agree, we count visits, shares and opening certain pages. If you say no, or don't choose, we count none of that.",
+    "neverTitle": "What we don't do",
+    "never": "We don't sell your data, show ads, or use other companies' tracking tools.",
+    "dataTitle": "Map sources",
+    "data": "Borders and names come from Natural Earth (public domain), geoBoundaries (Iraq Central Statistics Office and OCHA, CC BY 3.0 IGO) and OpenStreetMap contributors (ODbL), with changes of our own."
+  },
+  "help": {
+    "title": "How to play",
+    "goal": "You get a start country and an end country. Name the ones between them until an unbroken land route joins the two. If there is more than one shortest route, they are all right.",
+    "exampleTitle": "Example: Libya to Iraq",
+    "exampleRoute": "Say you guess in this order:",
+    "example": {
+      "jordan": "Jordan: right, but it doesn't connect to Libya yet.",
+      "egypt": "Egypt: on track. It comes straight after Libya.",
+      "syria": "Syria: close. Going through it makes the route one country longer.",
+      "iran": "Iran: a detour. Going through it adds more than one country.",
+      "japan": "Japan: no land path from here reaches it.",
+      "palestine": "Palestine: on track, and done! Egypt, then Palestine, then Jordan."
+    },
+    "anyOrder": "Order doesn't matter for winning. But the shortest route, guessed in order from start to end, is a “Perfect”. +1 means one extra guess, and so on.",
+    "hintsTitle": "Hints",
+    "hints": "Three hints open one after another: the outline of the next place, the outlines of all remaining places, then their first letters. They don't use up guesses, but they show in your result.",
+    "limitTitle": "How many guesses?",
+    "limit": "You get as many as the shortest answer needs, plus some extra: 4 for an answer of 3 countries, growing to 8 for the longest routes. Unknown or repeated names don't count.",
+    "bordersTitle": "What counts as a border?",
+    "rules": {
+      "bridges": "Bridges and tunnels that exist count: Saudi Arabia and Bahrain, the UK and France, Denmark and Sweden, Malaysia and Singapore.",
+      "points": "Touching at a single point counts.",
+      "pieces": "Separate pieces of a country are not joined: no Spain to Morocco through Ceuta, and no Russia to Poland through Kaliningrad.",
+      "palestine": "Palestine is one joined country: it borders Egypt and Jordan.",
+      "islands": "Three island links are allowed: Ireland and the UK, Indonesia and Malaysia, Greenland and Canada.",
+      "far": "Far-away territories have their own name: French Guiana is not France.",
+      "planned": "Bridges that aren't built yet don't count, such as Egypt to Saudi Arabia.",
+      "disputed": "In disputed areas we draw who controls the land today. That describes the map; it isn't a position."
+    },
+    "dayTitle": "When does the route change?",
+    "day": "At midnight UTC, at the same moment for everyone in the world."
+  },
+  "errors": {
+    "unknown": "We don't know that name. Pick one from the list.",
+    "repeated": "You already guessed that.",
+    "is_start": "That's the start.",
+    "is_end": "That's the end. Name what comes before it.",
+    "not_allowed": "That place isn't allowed on this route.",
+    "finished": "This game is over.",
+    "no_more_hints": "You have used every hint.",
+    "no_route": "No land route fits those settings.",
+    "no_map": "That map isn't available.",
+    "no_game": "We couldn't find that game.",
+    "no_player": "Reload the page to start again.",
+    "no_day": "There is no route for that day.",
+    "no_page": "This page is off the map",
+    "slow_down": "That's a lot of tries. Wait a little, then try again.",
+    "offline": "No connection. Check your network and try again.",
+    "unexpected": "Something went wrong on our side. Try again.",
+    "retry": "Try again",
+    "home": "Go to today's route"
+  }
+}
