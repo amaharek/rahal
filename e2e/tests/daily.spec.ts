@@ -105,3 +105,18 @@ test("nothing is counted before a yes", async ({ page }) => {
   const ours = ["rahal_player", "NEXT_LOCALE"];
   for (const cookie of await page.context().cookies()) expect(ours).toContain(cookie.name);
 });
+
+for (const route of ["MAR-MKD", "PRT-BIH", "ZAF-CAF"]) {
+  test(`names on the map stay clear of its edge and buttons: ${route}`, async ({ page }) => {
+    await openGame(page, `/ar/r/world/${route}`);
+    const buttons = await page.locator("svg + div button").first().boundingBox();
+    const map = await page.locator('svg[role="img"]').boundingBox();
+    const names = page.locator("svg text");
+    await expect(names).toHaveCount(2);
+    for (const name of await names.all()) {
+      const box = await name.boundingBox();
+      expect(box?.x).toBeGreaterThanOrEqual(map?.x ?? 0);
+      expect((box?.x ?? 0) + (box?.width ?? 0)).toBeLessThanOrEqual(buttons?.x ?? 0);
+    }
+  });
+}

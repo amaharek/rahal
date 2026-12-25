@@ -11,7 +11,7 @@ from .codes import new_code
 from .config import settings
 from .db import Db
 from .errors import problem
-from .models import Event, Game, Player, Transfer, now
+from .models import Event, Game, Player, Room, Seat, Transfer, now
 
 CODE_LIFE = timedelta(minutes=15)
 
@@ -62,6 +62,7 @@ async def _merge(db: Db, guest: Player, account: Player) -> None:
                     theirs.day == Game.day,
                 ),
                 theirs.challenge == Game.challenge,
+                and_(theirs.room == Game.room, theirs.race == Game.race),
             ),
         )
         .exists()
@@ -69,6 +70,14 @@ async def _merge(db: Db, guest: Player, account: Player) -> None:
     await db.execute(
         update(Game)
         .where(Game.player_id == guest.id, ~played)
+        .values(player_id=account.id)
+        .execution_options(synchronize_session=False)
+    )
+    await db.execute(update(Room).where(Room.host_id == guest.id).values(host_id=account.id))
+    seated = select(Seat.room).where(Seat.player_id == account.id)
+    await db.execute(
+        update(Seat)
+        .where(Seat.player_id == guest.id, Seat.room.not_in(seated))
         .values(player_id=account.id)
         .execution_options(synchronize_session=False)
     )

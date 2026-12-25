@@ -21,7 +21,8 @@
     "archive": "Arsip",
     "weekly": "Tantangan Mingguan",
     "maps": "Peta",
-    "rankings": "Peringkat"
+    "rankings": "Peringkat",
+    "race": "Balapan langsung"
   },
   "list": {
     "comma": ", "
@@ -239,7 +240,15 @@
     "country_locked": "Negara bisa diganti sekali tiap 30 hari.",
     "need_nickname": "Pilih nama panggilan dan bendera dulu.",
     "no_challenge": "Tantangan itu tidak ditemukan. Periksa tautannya.",
-    "not_practice": "Hanya rute latihan yang bisa menjadi tantangan."
+    "not_practice": "Hanya rute latihan yang bisa menjadi tantangan.",
+    "no_room": "Ruang itu tidak ditemukan. Periksa kodenya. Ruang ditutup setelah sehari.",
+    "room_full": "Ruang penuh. Muat 8 pemain.",
+    "not_host": "Hanya tuan rumah yang bisa melakukannya.",
+    "race_on": "Tunggu sampai balapan selesai.",
+    "too_few_players": "Perlu sedikitnya 2 pemain.",
+    "not_started": "Balapan belum dimulai.",
+    "time_up": "Waktu habis.",
+    "no_hints": "Petunjuk dimatikan di ruang ini."
   },
   "stats": {
     "title": "Statistik saya",
@@ -390,7 +399,8 @@
   "modes": {
     "weekly": "Tantangan Mingguan",
     "practice": "Latihan",
-    "challenge": "Tantangan teman"
+    "challenge": "Tantangan teman",
+    "race": "Balapan langsung"
   },
   "ranking": {
     "who": "Siapa",
@@ -445,5 +455,41 @@
     "welcome": "Seorang teman menantang Anda di Rahal. Anda punya satu kesempatan, dan waktu mulai saat tombol ditekan.",
     "guesses": "Jatah tebakan: {count}",
     "play": "Mulai tantangan"
+  },
+  "race": {
+    "intro": "Buka ruang dan undang satu sampai tujuh teman. Semua mendapat rute yang sama pada saat yang sama, dan yang pertama menghubungkan kedua negara menang. Satu balapan paling lama 5 menit.",
+    "haveCode": "Punya kode ruang?",
+    "open": "Ke ruang itu",
+    "create": "Ruang baru",
+    "createNow": "Buka ruang",
+    "allowHints": "Izinkan petunjuk",
+    "withHints": "Dengan petunjuk",
+    "noHints": "Tanpa petunjuk",
+    "code": "Kode ruang",
+    "invite": "Ayo balapan langsung di Rahal!",
+    "copy": "Salin undangan",
+    "join": "Masuk ke ruang",
+    "next": "Balapan sedang berjalan. Anda ikut yang berikutnya.",
+    "players": "Pemain: {count}",
+    "host": "Tuan rumah",
+    "you": "Anda",
+    "away": "Pergi",
+    "wins": "Menang: {count}",
+    "start": "Mulai balapan",
+    "rematch": "Balapan lagi",
+    "needTwo": "Balapan perlu sedikitnya 2 pemain.",
+    "waiting": "Menunggu {name} memulai balapan.",
+    "settings": "Pengaturan ruang",
+    "change": "Ubah pengaturan",
+    "leave": "Tinggalkan ruang",
+    "lost": "Koneksi terputus. Mencoba lagi. Tebakan Anda aman.",
+    "ready": "Bersiap",
+    "same": "Rute yang sama untuk semua, pada saat yang sama.",
+    "everyone": "Peserta balapan",
+    "results": "Hasil balapan",
+    "left": "Sisa waktu",
+    "first": "{name} menghubungkan lebih dulu!",
+    "out": "Tidak terhubung",
+    "guesses": "Tebakan: {count}"
   }
 }

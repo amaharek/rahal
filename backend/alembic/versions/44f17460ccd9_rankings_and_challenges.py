@@ -53,7 +53,7 @@ def upgrade() -> None:
     )
     op.add_column("games", sa.Column("challenge", sa.String(length=8), nullable=True))
     op.create_index("one_try_per_challenge", "games", ["challenge", "player_id"], unique=True)
-    op.create_foreign_key(None, "games", "challenges", ["challenge"], ["code"])
+    op.create_foreign_key("games_challenge_fkey", "games", "challenges", ["challenge"], ["code"])
     op.add_column("players", sa.Column("nickname", sa.String(length=20), nullable=True))
     op.add_column("players", sa.Column("country", sa.String(length=3), nullable=True))
     op.add_column(
@@ -77,10 +77,7 @@ def downgrade() -> None:
     op.drop_column("players", "country_since")
     op.drop_column("players", "country")
     op.drop_column("players", "nickname")
-    # WARNING: constraint name is None; this directive will fail as
-    # rendered.  Add a name, or use a naming convention; see
-    # https://alembic.sqlalchemy.org/en/latest/naming.html
-    op.drop_constraint(None, "games", type_="foreignkey")
+    op.drop_constraint("games_challenge_fkey", "games", type_="foreignkey")
     op.drop_index("one_try_per_challenge", table_name="games")
     op.drop_column("games", "challenge")
     op.drop_index("best_first", table_name="standings")

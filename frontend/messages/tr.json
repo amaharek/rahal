@@ -21,7 +21,8 @@
     "archive": "Arşiv",
     "weekly": "Haftanın meydan okuması",
     "maps": "Haritalar",
-    "rankings": "Sıralama"
+    "rankings": "Sıralama",
+    "race": "Canlı yarış"
   },
   "list": {
     "comma": ", "
@@ -239,7 +240,15 @@
     "country_locked": "Ülkeni 30 günde bir değiştirebilirsin.",
     "need_nickname": "Önce bir takma ad ve bayrak seç.",
     "no_challenge": "Bu meydan okumayı bulamadık. Bağlantıyı denetle.",
-    "not_practice": "Yalnızca alıştırma rotaları meydan okumaya dönüşebilir."
+    "not_practice": "Yalnızca alıştırma rotaları meydan okumaya dönüşebilir.",
+    "no_room": "Bu odayı bulamadık. Kodu denetle. Odalar bir gün sonra kapanır.",
+    "room_full": "Oda dolu. 8 oyuncu alır.",
+    "not_host": "Bunu yalnızca odayı kuran yapabilir.",
+    "race_on": "Yarış bitene kadar bekle.",
+    "too_few_players": "En az 2 oyuncu gerekir.",
+    "not_started": "Yarış henüz başlamadı.",
+    "time_up": "Süre doldu.",
+    "no_hints": "Bu odada ipuçları kapalı."
   },
   "stats": {
     "title": "İstatistiklerim",
@@ -390,7 +399,8 @@
   "modes": {
     "weekly": "Haftanın meydan okuması",
     "practice": "Alıştırma",
-    "challenge": "Arkadaş meydan okuması"
+    "challenge": "Arkadaş meydan okuması",
+    "race": "Canlı yarış"
   },
   "ranking": {
     "who": "Kim",
@@ -445,5 +455,41 @@
     "welcome": "Bir arkadaşın sana Rahal'da meydan okuyor. Tek hakkın var, süre düğmeye basınca başlar.",
     "guesses": "Tahmin hakkı: {count}",
     "play": "Meydan okumaya başla"
+  },
+  "race": {
+    "intro": "Bir oda aç ve bir ile yedi arasında arkadaşını davet et. Herkes aynı rotayı aynı anda alır, iki ülkeyi ilk bağlayan kazanır. Bir yarış en çok 5 dakika sürer.",
+    "haveCode": "Oda kodun var mı?",
+    "open": "Odaya git",
+    "create": "Yeni oda",
+    "createNow": "Odayı aç",
+    "allowHints": "İpuçlarına izin ver",
+    "withHints": "İpuçlu",
+    "noHints": "İpuçsuz",
+    "code": "Oda kodu",
+    "invite": "Rahal'da benimle canlı yarış!",
+    "copy": "Daveti kopyala",
+    "join": "Odaya katıl",
+    "next": "Şu an bir yarış var. Sıradakine katılırsın.",
+    "players": "Oyuncular: {count}",
+    "host": "Kurucu",
+    "you": "sen",
+    "away": "Uzakta",
+    "wins": "Galibiyet: {count}",
+    "start": "Yarışı başlat",
+    "rematch": "Yeniden yarış",
+    "needTwo": "Yarış için en az 2 oyuncu gerekir.",
+    "waiting": "{name} yarışı başlatacak, bekleniyor.",
+    "settings": "Oda ayarları",
+    "change": "Ayarları değiştir",
+    "leave": "Odadan ayrıl",
+    "lost": "Bağlantı koptu. Yeniden deneniyor. Tahminlerin güvende.",
+    "ready": "Hazırlan",
+    "same": "Herkese aynı rota, aynı anda.",
+    "everyone": "Yarıştakiler",
+    "results": "Yarış sonucu",
+    "left": "Kalan süre",
+    "first": "İlk bağlayan: {name}!",
+    "out": "Bağlayamadı",
+    "guesses": "Tahminler: {count}"
   }
 }

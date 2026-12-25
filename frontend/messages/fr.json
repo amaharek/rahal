@@ -21,7 +21,8 @@
     "archive": "Archives",
     "weekly": "Défi de la semaine",
     "maps": "Cartes",
-    "rankings": "Classement"
+    "rankings": "Classement",
+    "race": "Course en direct"
   },
   "list": {
     "comma": ", "
@@ -239,7 +240,15 @@
     "country_locked": "Vous pouvez changer de pays une fois tous les 30 jours.",
     "need_nickname": "Choisissez d’abord un pseudo et un drapeau.",
     "no_challenge": "Défi introuvable. Vérifiez le lien.",
-    "not_practice": "Seules les routes d’entraînement peuvent devenir un défi."
+    "not_practice": "Seules les routes d’entraînement peuvent devenir un défi.",
+    "no_room": "Salle introuvable. Vérifiez le code. Les salles ferment au bout d’un jour.",
+    "room_full": "La salle est pleine. Elle accueille 8 joueurs.",
+    "not_host": "Seul l’hôte peut faire cela.",
+    "race_on": "Attendez la fin de la course.",
+    "too_few_players": "Il faut au moins 2 joueurs.",
+    "not_started": "La course n’a pas encore commencé.",
+    "time_up": "Le temps est écoulé.",
+    "no_hints": "Les indices sont désactivés dans cette salle."
   },
   "stats": {
     "title": "Mes statistiques",
@@ -390,7 +399,8 @@
   "modes": {
     "weekly": "Défi de la semaine",
     "practice": "Entraînement",
-    "challenge": "Défi entre amis"
+    "challenge": "Défi entre amis",
+    "race": "Course en direct"
   },
   "ranking": {
     "who": "Qui",
@@ -445,5 +455,41 @@
     "welcome": "Un ami vous défie sur une route dans Rahal. Vous avez une seule partie, et le temps part quand vous appuyez sur le bouton.",
     "guesses": "Essais permis : {count}",
     "play": "Commencer le défi"
+  },
+  "race": {
+    "intro": "Ouvrez une salle et invitez de un à sept amis. Tout le monde reçoit la même route au même moment, et le premier à relier les deux pays gagne. Une course dure 5 minutes au plus.",
+    "haveCode": "Vous avez un code de salle ?",
+    "open": "Aller à la salle",
+    "create": "Nouvelle salle",
+    "createNow": "Ouvrir la salle",
+    "allowHints": "Autoriser les indices",
+    "withHints": "Avec indices",
+    "noHints": "Sans indices",
+    "code": "Code de la salle",
+    "invite": "Affrontez-moi en direct sur Rahal !",
+    "copy": "Copier l’invitation",
+    "join": "Rejoindre la salle",
+    "next": "Une course est en cours. Vous serez dans la prochaine.",
+    "players": "Joueurs : {count}",
+    "host": "Hôte",
+    "you": "vous",
+    "away": "Absent",
+    "wins": "Victoires : {count}",
+    "start": "Lancer la course",
+    "rematch": "Refaire une course",
+    "needTwo": "Il faut au moins 2 joueurs pour une course.",
+    "waiting": "En attente de {name} pour lancer la course.",
+    "settings": "Réglages de la salle",
+    "change": "Changer les réglages",
+    "leave": "Quitter la salle",
+    "lost": "Connexion perdue. Nouvel essai en cours. Vos essais sont conservés.",
+    "ready": "Préparez-vous",
+    "same": "La même route pour tous, au même moment.",
+    "everyone": "Dans la course",
+    "results": "Résultat de la course",
+    "left": "Temps restant",
+    "first": "{name} les a reliés en premier !",
+    "out": "N’a pas relié",
+    "guesses": "Essais : {count}"
   }
 }

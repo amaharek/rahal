@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import AxeBuilder from "@axe-core/playwright";
 import { expect, type Page } from "@playwright/test";
 
 type Unit = { flag: string | null; names: Record<string, string>; pieces: string[]; endpoint: boolean; coast?: boolean };
@@ -46,7 +47,7 @@ export function solve(start: string, end: string, blocked: string[] = [], map = 
 export function watchGame(page: Page) {
   const seen: Record<string, unknown>[] = [];
   page.on("response", async (r) => {
-    if (r.request().method() !== "POST" || !/\/api\/(games|daily)/.test(r.url())) return;
+    if (r.request().method() !== "POST" || !/\/api\/(games|daily|rooms\/\w+\/game)/.test(r.url())) return;
     const body = await r.json().catch(() => null);
     if (body?.start) seen.push(body);
   });
@@ -64,6 +65,18 @@ export async function guess(page: Page, text: string) {
     const boxes = document.querySelectorAll<HTMLInputElement>('input[role="combobox"]');
     return at("result") || at("problem")?.textContent || [...boxes].at(-1)?.value === "";
   });
+}
+
+export async function noViolations(page: Page) {
+  const { violations } = await new AxeBuilder({ page }).analyze();
+  expect(violations.map((v) => `${v.id} ${v.nodes[0]?.html}`)).toEqual([]);
+}
+
+export async function nameMyself(page: Page, nickname: string, country: string, button: string) {
+  const form = page.locator('form:has(input[autocomplete="nickname"])');
+  await form.locator("input").fill(nickname);
+  await form.locator("select").selectOption(country);
+  await form.getByRole("button", { name: button, exact: true }).click();
 }
 
 export async function openGame(page: Page, path: string) {

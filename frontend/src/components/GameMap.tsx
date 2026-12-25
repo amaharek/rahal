@@ -16,6 +16,9 @@ export type Land = {
 
 const WIDTH = 800;
 const HEIGHT = 520;
+/** Label size in screen pixels, and about half the width of a letter compared to it. */
+const SIZE = 13;
+const LETTER = 0.27;
 const FILL: Record<Land["look"], string> = {
   end: "var(--ends)",
   joined: "var(--on-track)",
@@ -45,14 +48,26 @@ function project(lands: Land[], mercator: boolean, unit: number): GeoProjection 
     }
   }
   projection.rotate([(-Math.atan2(y, x) * 180) / Math.PI, 0]);
-  return projection.fitExtent(
-    [
-      [36, 30],
-      // Room for the zoom buttons.
-      [WIDTH - 62 * unit, HEIGHT - 30],
-    ],
-    { type: "GeometryCollection", geometries: mains },
-  );
+  const buttons = WIDTH - 62 * unit;
+  const frame = (left: number, right: number) =>
+    projection.fitExtent(
+      [
+        [36 + left, 30],
+        [buttons - right, HEIGHT - 30],
+      ],
+      { type: "GeometryCollection", geometries: mains },
+    );
+  frame(0, 0);
+  // A small country at the edge can have a long name. Move in until the names fit as well.
+  const path = geoPath(projection);
+  let [left, right] = [0, 0];
+  lands.forEach(({ name }, i) => {
+    const half = (name?.length ?? 0) * SIZE * unit * LETTER;
+    const at = path.centroid(mains[i] as Polygon)[0];
+    left = Math.min(200, Math.max(left, half - at));
+    right = Math.min(200, Math.max(right, at + half - buttons));
+  });
+  return left || right ? frame(left, right) : projection;
 }
 
 type Label = { id: string; name: string; at: [number, number]; look: Land["look"] };
@@ -63,7 +78,8 @@ function readable(labels: Label[], size: number): Label[] {
   const placed: Label[] = [];
   for (const label of [...labels].sort((a, b) => first(a) - first(b))) {
     const covers = (other: Label) =>
-      Math.abs(label.at[0] - other.at[0]) < (label.name.length + other.name.length) * size * 0.27 &&
+      Math.abs(label.at[0] - other.at[0]) <
+        (label.name.length + other.name.length) * size * LETTER &&
       Math.abs(label.at[1] - other.at[1]) < size;
     if (!placed.some(covers)) placed.push(label);
   }
@@ -96,7 +112,7 @@ export function GameMap({ lands, mercator = false }: { lands: Land[]; mercator?:
     }));
   }, [lands, mercator, unit]);
 
-  const size = (13 * unit) / view.k;
+  const size = (SIZE * unit) / view.k;
   const labels = drawn.flatMap(({ id, name, at, look }) =>
     name && Number.isFinite(at[0]) ? [{ id, name, at, look }] : [],
   );

@@ -21,7 +21,8 @@
     "archive": "Archive",
     "weekly": "Weekly Challenge",
     "maps": "Maps",
-    "rankings": "Rankings"
+    "rankings": "Rankings",
+    "race": "Live race"
   },
   "list": {
     "comma": ", "
@@ -239,7 +240,15 @@
     "country_locked": "You can change country once every 30 days.",
     "need_nickname": "Pick a nickname and a flag first.",
     "no_challenge": "We couldn't find that challenge. Check the link.",
-    "not_practice": "Only practice routes can become a challenge."
+    "not_practice": "Only practice routes can become a challenge.",
+    "no_room": "We couldn't find that room. Check the code. Rooms close after a day.",
+    "room_full": "The room is full. It holds 8 players.",
+    "not_host": "Only the host can do that.",
+    "race_on": "Wait until the race is over.",
+    "too_few_players": "At least 2 players are needed.",
+    "not_started": "The race hasn't started yet.",
+    "time_up": "Time is up.",
+    "no_hints": "Hints are off in this room."
   },
   "stats": {
     "title": "My stats",
@@ -390,7 +399,8 @@
   "modes": {
     "weekly": "Weekly Challenge",
     "practice": "Practice",
-    "challenge": "Friends' challenge"
+    "challenge": "Friends' challenge",
+    "race": "Live race"
   },
   "ranking": {
     "who": "Who",
@@ -445,5 +455,41 @@
     "welcome": "A friend challenges you to a route in Rahal. You get one try, and the clock starts when you press the button.",
     "guesses": "Guesses allowed: {count}",
     "play": "Start the challenge"
+  },
+  "race": {
+    "intro": "Open a room and invite one to seven friends. Everyone gets the same route at the same moment, and the first to connect the two countries wins. A race lasts 5 minutes at most.",
+    "haveCode": "Have a room code?",
+    "open": "Go to the room",
+    "create": "New room",
+    "createNow": "Open the room",
+    "allowHints": "Allow hints",
+    "withHints": "With hints",
+    "noHints": "No hints",
+    "code": "Room code",
+    "invite": "Race me live on Rahal!",
+    "copy": "Copy the invitation",
+    "join": "Join the room",
+    "next": "A race is on. You join the next one.",
+    "players": "Players: {count}",
+    "host": "Host",
+    "you": "you",
+    "away": "Away",
+    "wins": "Wins: {count}",
+    "start": "Start the race",
+    "rematch": "Race again",
+    "needTwo": "A race needs at least 2 players.",
+    "waiting": "Waiting for {name} to start the race.",
+    "settings": "Room settings",
+    "change": "Change the settings",
+    "leave": "Leave the room",
+    "lost": "Connection lost. Trying again. Your guesses are safe.",
+    "ready": "Get ready",
+    "same": "The same route for everyone, at the same moment.",
+    "everyone": "In the race",
+    "results": "Race result",
+    "left": "Time left",
+    "first": "{name} connected them first!",
+    "out": "Didn't connect",
+    "guesses": "Guesses: {count}"
   }
 }

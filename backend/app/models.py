@@ -61,6 +61,7 @@ class Game(Base):
         ),
         Index("games_by_day", "mode", "map_id", "day", "status"),
         Index("one_try_per_challenge", "challenge", "player_id", unique=True),
+        Index("one_try_per_race", "room", "race", "player_id", unique=True),
     )
 
     id: Mapped[uuid.UUID] = mapped_column(primary_key=True, default=uuid.uuid4)
@@ -69,6 +70,8 @@ class Game(Base):
     map_id: Mapped[str] = mapped_column(String(24))
     day: Mapped[date | None]
     challenge: Mapped[str | None] = mapped_column(ForeignKey("challenges.code"))
+    room: Mapped[str | None] = mapped_column(ForeignKey("rooms.code"))
+    race: Mapped[int | None]
     start: Mapped[str] = mapped_column(String(8))
     end: Mapped[str] = mapped_column(String(8))
     blocked: Mapped[list[str]] = mapped_column(JSONB, default=list)
@@ -100,6 +103,45 @@ class Challenge(Base):
     limit: Mapped[int | None]
     hard: Mapped[bool] = mapped_column(default=False)
     created_at: Mapped[datetime] = mapped_column(TIMESTAMP(timezone=True), default=now)
+
+
+class Room(Base):
+    """A private room for live races, with the settings for its next race (R-36)."""
+
+    __tablename__ = "rooms"
+
+    code: Mapped[str] = mapped_column(String(6), primary_key=True)
+    host_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("players.id"))
+    map_id: Mapped[str] = mapped_column(String(24))
+    continent: Mapped[str | None] = mapped_column(String(16))
+    extra: Mapped[str] = mapped_column(String(10))
+    hard: Mapped[bool]
+    hints: Mapped[bool]
+    # Races so far, and how many of them already have their winner counted.
+    race: Mapped[int] = mapped_column(default=0)
+    scored: Mapped[int] = mapped_column(default=0)
+    starts_at: Mapped[datetime | None] = mapped_column(TIMESTAMP(timezone=True))
+    ends_at: Mapped[datetime | None] = mapped_column(TIMESTAMP(timezone=True))
+    created_at: Mapped[datetime] = mapped_column(TIMESTAMP(timezone=True), default=now)
+
+
+class Seat(Base):
+    """A player in a room."""
+
+    __tablename__ = "seats"
+
+    room: Mapped[str] = mapped_column(
+        ForeignKey("rooms.code", ondelete="CASCADE"), primary_key=True
+    )
+    player_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("players.id", ondelete="CASCADE"), primary_key=True
+    )
+    # What the others know a player by. Player ids stay on the server.
+    number: Mapped[int]
+    wins: Mapped[int] = mapped_column(default=0)
+    left: Mapped[bool] = mapped_column(default=False)
+    # Kept fresh for as long as they are connected.
+    seen_at: Mapped[datetime] = mapped_column(TIMESTAMP(timezone=True), default=now)
 
 
 class Standing(Base):

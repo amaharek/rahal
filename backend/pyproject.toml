@@ -51,6 +51,10 @@ ignore = ["RUF001", "RUF002", "RUF003", "S101", "S311", "B008"]
 "tests/*" = ["E402", "S105", "S106"]
 "alembic/versions/*" = ["E501"]
 
+[[tool.mypy.overrides]]
+module = "asyncpg.*"
+ignore_missing_imports = true
+
 [tool.mypy]
 strict = true
 packages = ["rahal_engine", "app"]

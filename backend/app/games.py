@@ -89,7 +89,7 @@ async def open_game(db: Db, player: Player, asked: NewGame, moment: datetime) ->
             db, "weekly" if asked.mode == "weekly" else "daily", pack, day
         )
     elif asked.mode == "practice":
-        route = _practice(pack, asked)
+        route = practice_route(pack, asked)
     else:
         found = route_for(pack, asked.start or "", asked.end or "", asked.blocked)
         if found is None:
@@ -150,7 +150,7 @@ async def _challenge_game(db: Db, player: Player, asked: NewGame) -> Game:
     return (await db.scalars(mine)).one()
 
 
-def _practice(pack: MapPack, asked: NewGame) -> Route:
+def practice_route(pack: MapPack, asked: NewGame) -> Route:
     if len(asked.blocked) > 2 or any(u not in pack.units for u in asked.blocked):
         raise problem(422, "no_route")
     if any(u is not None and u not in pack.units for u in (asked.start, asked.end)):
@@ -234,7 +234,9 @@ def load(game: Game) -> Play:
     return Play(route, game.limit, guesses)
 
 
-def guess(game: Game, unit: str) -> Refusal | None:
+def guess(game: Game, unit: str, at: datetime | None = None) -> Refusal | None:
+    if game.status != "playing":
+        return Refusal.FINISHED
     play = load(game)
     outcome = play.guess(unit)
     if isinstance(outcome, Refusal):
@@ -244,8 +246,16 @@ def guess(game: Game, unit: str) -> Refusal | None:
         result = play.result
         game.status = "won" if result.won else "lost"
         game.perfect, game.extra, game.missing = result.perfect, result.extra, result.missing
-        game.finished_at = now()
+        game.finished_at = at or now()
     return None
+
+
+def give_up(game: Game, at: datetime) -> None:
+    """Ends an unfinished game, such as when a race runs out of time."""
+    result = load(game).result
+    game.status = "lost"
+    game.perfect, game.extra, game.missing = False, result.extra, result.missing
+    game.finished_at = at
 
 
 def hint(game: Game) -> None:

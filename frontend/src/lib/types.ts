@@ -97,6 +97,42 @@ export type Me = {
   country_free_at: string | null;
 };
 
+export type RoomSettings = {
+  map: string;
+  continent: string | null;
+  extra: "default" | "none" | "unlimited";
+  hard: boolean;
+  hints: boolean;
+};
+export type Racer = {
+  number: number;
+  nickname: string;
+  country: string;
+  online: boolean;
+  wins: number;
+  racing: boolean;
+  marks: Mark[];
+  status: Status | null;
+  place: number | null;
+  seconds: number | null;
+  hints: number;
+  /** Only once the race is over. */
+  route: string[] | null;
+};
+export type Room = {
+  code: string;
+  settings: RoomSettings;
+  race: number;
+  phase: "lobby" | "countdown" | "racing" | "over";
+  /** Milliseconds from the moment this was sent. */
+  starts_in: number | null;
+  ends_in: number | null;
+  host: number | null;
+  you: number | null;
+  players: Racer[];
+  answer: { map: string; start: string; end: string; path: string[] } | null;
+};
+
 export type RankedPlayer = {
   place: number;
   player: string;

@@ -25,6 +25,10 @@ type Props = {
   /** Shown inside the result, such as bonus rounds. */
   after?: (game: Game) => ReactNode;
   onAgain?: () => void;
+  /** Shown before the guesses, such as the other players in a race. */
+  aside?: ReactNode;
+  /** Whether hints may be taken at all. */
+  hints?: boolean;
 };
 
 /** One playable game. Every mode uses this screen. */
@@ -38,6 +42,8 @@ export function Board({
   heading,
   after,
   onAgain,
+  aside,
+  hints = true,
 }: Omit<Props, "request"> & { handle: GameHandle }) {
   const { game, error, busy, guess, hint, reopen, clearError } = handle;
   const t = useTranslations();
@@ -98,7 +104,8 @@ export function Board({
       </div>
 
       <div className="space-y-4">
-        {!over && <Intro />}
+        {aside}
+        {!over && !aside && <Intro />}
         {over ? (
           <ResultPanel game={game} nameOf={nameOf} onAgain={onAgain ?? reopen}>
             {(game.mode === "daily" || game.mode === "weekly") && <WorldChart game={game} />}
@@ -138,7 +145,7 @@ export function Board({
           </div>
         )}
         <GuessList guesses={game.guesses} nameOf={nameOf} />
-        {!over && <Hints game={game} busy={busy} onHint={hint} />}
+        {!over && hints && <Hints game={game} busy={busy} onHint={hint} />}
         {(game.mode === "practice" || game.mode === "shared") && <ChallengeMaker game={game} />}
       </div>
     </div>
@@ -176,11 +183,11 @@ function useLands(game: Game | null, nameOf: (id: string) => string): Land[] {
   }, [game, shapes, names, quiet]);
 }
 
-export function MarkBadge({ mark }: { mark: Guess["mark"] }) {
+export function MarkBadge({ mark, small }: { mark: Guess["mark"]; small?: boolean }) {
   return (
     <span
       aria-hidden
-      className="grid size-7 shrink-0 place-items-center rounded-md font-bold text-card"
+      className={`grid shrink-0 place-items-center rounded-md font-bold text-card ${small ? "size-5 text-xs" : "size-7"}`}
       style={{ background: COLOUR[mark] }}
     >
       {SIGN[mark]}

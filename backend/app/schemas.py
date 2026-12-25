@@ -18,7 +18,7 @@ class Asked(BaseModel):
 class NewGame(Asked):
     """Which game to open. Only practice uses everything; a daily needs just the map."""
 
-    mode: Literal["daily", "shared", "practice", "archive", "weekly", "challenge"]
+    mode: Literal["daily", "shared", "practice", "archive", "weekly", "challenge", "race"]
     map: str = "world"
     lang: Lang = "ar"
     start: str | None = None
@@ -145,6 +145,52 @@ class RankedCountry(BaseModel):
 class CountriesOut(BaseModel):
     fewest: int
     countries: list[RankedCountry]
+
+
+class RoomSettings(Asked):
+    map: str = "world"
+    continent: str | None = Field(None, max_length=16)
+    extra: Literal["default", "none", "unlimited"] = "default"
+    hard: bool = False
+    hints: bool = False
+
+
+class Racer(BaseModel):
+    number: int
+    nickname: str
+    country: str
+    online: bool
+    wins: int
+    # Whether they are part of the current race. Someone who joins late waits for the next.
+    racing: bool
+    # Marks only, never names, until the race is over (R-36).
+    marks: list[str]
+    status: str | None
+    place: int | None
+    seconds: int | None
+    hints: int
+    route: list[str] | None
+
+
+class RaceAnswer(BaseModel):
+    map: str
+    start: str
+    end: str
+    path: list[str]
+
+
+class RoomOut(BaseModel):
+    code: str
+    settings: RoomSettings
+    race: int
+    phase: Literal["lobby", "countdown", "racing", "over"]
+    # Milliseconds from now, so that a wrong clock on a phone doesn't matter.
+    starts_in: int | None
+    ends_in: int | None
+    host: int | None
+    you: int | None = None
+    players: list[Racer]
+    answer: RaceAnswer | None
 
 
 class NewChallenge(Asked):

@@ -16,7 +16,7 @@ export function useResultName(): (result: Pick<Result, "won" | "perfect" | "extr
   };
 }
 
-const NAMED = new Set(["weekly", "practice", "challenge"]);
+const NAMED = new Set(["weekly", "practice", "challenge", "race"]);
 
 /** A game's title, such as "رحّال #24". */
 export function useGameTitle(): (game: Game) => string {

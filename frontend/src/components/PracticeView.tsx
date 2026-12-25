@@ -7,10 +7,7 @@ import { usePref } from "@/lib/prefs";
 import type { GameRequest, Place } from "@/lib/types";
 import { GameScreen } from "./GameScreen";
 import { MapSelect } from "./MapSelect";
-import { Choice } from "./SettingsForm";
-
-const CONTINENTS = ["africa", "asia", "europe", "north_america", "south_america"] as const;
-type Extra = NonNullable<GameRequest["extra"]>;
+import { ContinentSelect, type Extra, ExtraChoice, Tick } from "./RouteFields";
 
 /** Unlimited games, set up any way the player likes (R-18). */
 export function PracticeView() {
@@ -88,25 +85,14 @@ export function PracticeView() {
           onChange={setEnd}
         />
         {map === "world" && (
-          <label className="grid gap-1 font-semibold sm:col-span-2">
-            {t("practice.continent")}
-            <select
-              className="field font-normal"
-              value={continent}
-              onChange={(e) => {
-                setContinent(e.target.value);
-                setStart("");
-                setEnd("");
-              }}
-            >
-              <option value="">{t("practice.anywhere")}</option>
-              {CONTINENTS.map((c) => (
-                <option key={c} value={c}>
-                  {t(`continents.${c}`)}
-                </option>
-              ))}
-            </select>
-          </label>
+          <ContinentSelect
+            value={continent}
+            onChange={(id) => {
+              setContinent(id);
+              setStart("");
+              setEnd("");
+            }}
+          />
         )}
         {[0, 1].map((i) => (
           <PlaceSelect
@@ -120,25 +106,8 @@ export function PracticeView() {
           />
         ))}
       </div>
-      <Choice
-        title={t("practice.extra")}
-        note={t("practice.extraNote")}
-        options={(["default", "none", "unlimited"] as const).map((value) => ({
-          value,
-          label: t(`practice.${value}`),
-        }))}
-        value={extra}
-        onChange={setExtra}
-      />
-      <label className="card flex items-center gap-3 font-semibold">
-        <input
-          type="checkbox"
-          className="size-5 accent-brand"
-          checked={hard}
-          onChange={(e) => setHard(e.target.checked)}
-        />
-        {t("settings.level.hard")}
-      </label>
+      <ExtraChoice value={extra} onChange={setExtra} />
+      <Tick label={t("settings.level.hard")} value={hard} onChange={setHard} />
       <button type="submit" className="btn-main w-full sm:w-auto">
         {t("practice.begin")}
       </button>

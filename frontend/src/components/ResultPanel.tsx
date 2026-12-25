@@ -39,6 +39,7 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
     archive: `/archive/${game.map}/${game.day}`,
     weekly: "/weekly",
     challenge: `/c/${game.challenge}`,
+    race: "/race",
   };
   const link = game.mode in shared ? `${site}${shared[game.mode]}` : routeLink;
   const score = isolate(`${n(used)}/${game.limit === null ? "∞" : n(game.limit)}`);
@@ -100,13 +101,15 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
 
       <ShareButtons text={text} main label={t("share.result")} />
 
-      <details>
-        <summary className="font-semibold">{t("share.route")}</summary>
-        <p className="my-2 text-soft">{t("share.routeNote")}</p>
-        <ShareButtons
-          text={`${t("share.dare", { start: nameOf(game.start), end: nameOf(game.end) })}\n${game.mode === "weekly" ? link : routeLink}`}
-        />
-      </details>
+      {game.mode !== "race" && (
+        <details>
+          <summary className="font-semibold">{t("share.route")}</summary>
+          <p className="my-2 text-soft">{t("share.routeNote")}</p>
+          <ShareButtons
+            text={`${t("share.dare", { start: nameOf(game.start), end: nameOf(game.end) })}\n${game.mode === "weekly" ? link : routeLink}`}
+          />
+        </details>
+      )}
 
       {children}
 
@@ -119,7 +122,7 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
         <Link href={`/archive?map=${game.map}`} className="btn">
           {t("archive.another")}
         </Link>
-      ) : game.mode === "challenge" ? null : (
+      ) : game.mode === "challenge" || game.mode === "race" ? null : (
         <button type="button" className="btn" onClick={onAgain}>
           {t("result.again")}
         </button>

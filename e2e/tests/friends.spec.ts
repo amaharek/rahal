@@ -1,12 +1,5 @@
-import AxeBuilder from "@axe-core/playwright";
-import { expect, type Page, test } from "@playwright/test";
-import { guess, nameOf, openGame, signIn, solve } from "./helpers";
-
-async function name(page: Page, nickname: string, country: string, button: string) {
-  await page.getByRole("textbox").first().fill(nickname);
-  await page.locator("form select").selectOption(country);
-  await page.getByRole("button", { name: button, exact: true }).click();
-}
+import { expect, test } from "@playwright/test";
+import { guess, nameMyself, nameOf, noViolations, openGame, signIn, solve } from "./helpers";
 
 test("two guests on two devices finish one challenge", async ({ browser }) => {
   const [first, second] = [
@@ -19,7 +12,7 @@ test("two guests on two devices finish one challenge", async ({ browser }) => {
   await guess(host, "إيطاليا");
   await expect(host.getByTestId("result")).toBeVisible();
   await host.getByRole("button", { name: "أنشئ رابط التحدي" }).click();
-  await name(host, "سلمى", "MAR", "أنشئ رابط التحدي");
+  await nameMyself(host, "سلمى", "MAR", "أنشئ رابط التحدي");
   const link = await host.getByTestId("challenge-link").innerText();
   expect(link).toMatch(/\/c\/[A-Z2-9]{8}$/);
 
@@ -29,9 +22,8 @@ test("two guests on two devices finish one challenge", async ({ browser }) => {
   await expect(friend.getByTestId("entries")).toContainText("سلمى");
   const told = await (await friend.request.get(`/api/challenges/${link.slice(-8)}`)).text();
   expect(told).not.toMatch(/AUT|ESP|start|end/);
-  const { violations } = await new AxeBuilder({ page: friend }).analyze();
-  expect(violations.map((v) => `${v.id} ${v.nodes[0]?.html}`)).toEqual([]);
-  await name(friend, "Theo", "FRA", "Start the challenge");
+  await noViolations(friend);
+  await nameMyself(friend, "Theo", "FRA", "Start the challenge");
   await expect(friend.locator('input[role="combobox"]')).toBeVisible();
   await guess(friend, "France");
   await guess(friend, "Portugal");
@@ -57,9 +49,9 @@ test("joining the ranking counts today's daily", async ({ page }) => {
   await expect(page.getByRole("main").getByRole("link", { name: "Sign in" })).toBeVisible();
   await signIn(page);
   await page.goto("/en/rankings");
-  await name(page, "kontol", "JOR", "Join");
+  await nameMyself(page, "kontol", "JOR", "Join");
   await expect(page.getByRole("main").getByRole("alert")).toContainText("another nickname");
-  await name(page, "Marco Polo", "JOR", "Join");
+  await nameMyself(page, "Marco Polo", "JOR", "Join");
   await expect(page.getByTestId("my-place")).toBeVisible();
   const mine = page.locator('tr[aria-current="true"]').first();
   await expect(mine).toContainText("Marco Polo");

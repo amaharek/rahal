@@ -1,12 +1,25 @@
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
 from sqlalchemy import text
 
 from .db import Db
+from .live import hub
 from .packs import packs
-from .routers import account, archive, bonus, extras, games, maps, social
+from .routers import account, archive, bonus, extras, games, maps, rooms, social
 
-app = FastAPI(title="Rahal", docs_url="/api/docs", openapi_url="/api/openapi.json")
-for part in (maps, games, archive, bonus, account, social, extras):
+
+@asynccontextmanager
+async def lifespan(_: FastAPI) -> AsyncIterator[None]:
+    async with hub.running():
+        yield
+
+
+app = FastAPI(
+    title="Rahal", lifespan=lifespan, docs_url="/api/docs", openapi_url="/api/openapi.json"
+)
+for part in (maps, games, archive, bonus, account, social, rooms, extras):
     app.include_router(part.router)
 
 

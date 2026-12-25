@@ -21,7 +21,8 @@
     "archive": "Archivo",
     "weekly": "Reto semanal",
     "maps": "Mapas",
-    "rankings": "Clasificación"
+    "rankings": "Clasificación",
+    "race": "Carrera en vivo"
   },
   "list": {
     "comma": ", "
@@ -239,7 +240,15 @@
     "country_locked": "Puedes cambiar de país una vez cada 30 días.",
     "need_nickname": "Elige antes un apodo y una bandera.",
     "no_challenge": "No encontramos ese reto. Revisa el enlace.",
-    "not_practice": "Solo las rutas de práctica pueden ser un reto."
+    "not_practice": "Solo las rutas de práctica pueden ser un reto.",
+    "no_room": "No encontramos esa sala. Revisa el código. Las salas se cierran tras un día.",
+    "room_full": "La sala está llena. Caben 8 jugadores.",
+    "not_host": "Solo el anfitrión puede hacerlo.",
+    "race_on": "Espera a que termine la carrera.",
+    "too_few_players": "Hacen falta al menos 2 jugadores.",
+    "not_started": "La carrera aún no ha empezado.",
+    "time_up": "Se acabó el tiempo.",
+    "no_hints": "Las pistas están desactivadas en esta sala."
   },
   "stats": {
     "title": "Mis datos",
@@ -390,7 +399,8 @@
   "modes": {
     "weekly": "Reto semanal",
     "practice": "Práctica",
-    "challenge": "Reto entre amigos"
+    "challenge": "Reto entre amigos",
+    "race": "Carrera en vivo"
   },
   "ranking": {
     "who": "Quién",
@@ -445,5 +455,41 @@
     "welcome": "Un amigo te reta a una ruta en Rahal. Tienes una sola oportunidad y el tiempo empieza al pulsar el botón.",
     "guesses": "Intentos permitidos: {count}",
     "play": "Empezar el reto"
+  },
+  "race": {
+    "intro": "Abre una sala e invita de uno a siete amigos. Todos reciben la misma ruta en el mismo momento y gana quien conecte antes los dos países. Una carrera dura 5 minutos como máximo.",
+    "haveCode": "¿Tienes un código de sala?",
+    "open": "Ir a la sala",
+    "create": "Sala nueva",
+    "createNow": "Abrir la sala",
+    "allowHints": "Permitir pistas",
+    "withHints": "Con pistas",
+    "noHints": "Sin pistas",
+    "code": "Código de la sala",
+    "invite": "¡Compite conmigo en directo en Rahal!",
+    "copy": "Copiar la invitación",
+    "join": "Entrar en la sala",
+    "next": "Hay una carrera en marcha. Entras en la siguiente.",
+    "players": "Jugadores: {count}",
+    "host": "Anfitrión",
+    "you": "tú",
+    "away": "Ausente",
+    "wins": "Victorias: {count}",
+    "start": "Empezar la carrera",
+    "rematch": "Otra carrera",
+    "needTwo": "Una carrera necesita al menos 2 jugadores.",
+    "waiting": "Esperando a que {name} empiece la carrera.",
+    "settings": "Ajustes de la sala",
+    "change": "Cambiar los ajustes",
+    "leave": "Salir de la sala",
+    "lost": "Se perdió la conexión. Reintentando. Tus intentos están a salvo.",
+    "ready": "Prepárate",
+    "same": "La misma ruta para todos, en el mismo momento.",
+    "everyone": "En la carrera",
+    "results": "Resultado de la carrera",
+    "left": "Tiempo restante",
+    "first": "¡{name} los conectó primero!",
+    "out": "No llegó",
+    "guesses": "Intentos: {count}"
   }
 }

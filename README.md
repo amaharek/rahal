@@ -51,6 +51,10 @@ browser ── Caddy :8088 ─┬─ /          web    Next.js
   knows nothing about the web or the database, and every mode uses it.
 - **`backend/app`** is the API. The server scores every guess. The browser never gets the answer
   before the game ends.
+- **Live races** are ordinary games on one shared route. Guesses go through the API like any other
+  and everything is saved in Postgres, so a dropped phone or a restarted server loses nothing. A
+  WebSocket only tells players that something changed, and Postgres (`LISTEN`/`NOTIFY`) carries that
+  news between API processes.
 - **`frontend`** is the website. Words live in `messages/`, one file per language, and a missing
   translation fails the tests.
 - **`data`** turns public map sources into map packs. Border decisions, names and switches are in
