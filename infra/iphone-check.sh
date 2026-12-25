@@ -40,7 +40,6 @@ until_at_least "the app opened in Arabic" 1 heard "lang=ar"
 until_at_least "it started today's game" 1 count games
 sleep 3
 picture arabic
-swift infra/read-picture.swift "$pictures/arabic.png" ar-SA
 
 before=$(heard "POST /api/games")
 xcrun simctl terminate booted "$app"

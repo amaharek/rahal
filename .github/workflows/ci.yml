@@ -67,6 +67,8 @@ jobs:
     timeout-minutes: 35
     env:
       IMAGE: system-images;android-37.0;google_apis;x86_64
+      # Without this, the tool that makes the phone and the one that runs it look in different places.
+      ANDROID_AVD_HOME: /home/runner/.android/avd
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -91,6 +93,7 @@ jobs:
           server=$!
           tools=$ANDROID_HOME/cmdline-tools/latest/bin
           $tools/sdkmanager emulator platform-tools "platforms;android-37.0" "$IMAGE" >/dev/null
+          mkdir -p "$ANDROID_AVD_HOME"
           echo no | $tools/avdmanager create avd -n rahal -d pixel_7 -k "$IMAGE"
           wait $browser && wait $pages && wait $server
       - name: Build the app and open it

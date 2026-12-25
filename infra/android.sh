@@ -18,9 +18,19 @@ command -v adb >/dev/null && [ -d "${JAVA_HOME:-/nowhere}" ] || {
 if ! adb devices | grep -q 'device$'; then
   echo "Starting the emulator..."
   # shellcheck disable=SC2086 # The options are meant to split.
-  nohup emulator -avd rahal -no-metrics ${EMULATOR_OPTIONS:-} >/dev/null 2>&1 &
-  adb wait-for-device
-  until [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ]; do sleep 1; done
+  log="${TMPDIR:-/tmp}/rahal-emulator.log"
+  nohup emulator -avd rahal -no-metrics ${EMULATOR_OPTIONS:-} >"$log" 2>&1 &
+  emulator=$!
+  waited=0
+  until [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ]; do
+    if ! kill -0 "$emulator" 2>/dev/null || [ "$waited" -ge 300 ]; then
+      tail -20 "$log" >&2
+      echo "The emulator didn't start. Its messages are above and in $log." >&2
+      exit 1
+    fi
+    sleep 1
+    waited=$((waited + 1))
+  done
 fi
 
 (cd frontend && npx cap sync android)

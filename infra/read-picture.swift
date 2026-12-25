@@ -1,14 +1,15 @@
 // Prints the words in a picture of a phone's screen, each with how far down it is, from 0 to 100.
-// Usage: swift read-picture.swift picture.png [language]
+// It uses the simple reader, which knows no Arabic but runs on GitHub's Macs too.
+// Usage: swift read-picture.swift picture.png
 import AppKit
 import Vision
 
 let file = CommandLine.arguments[1]
-let language = CommandLine.arguments.count > 2 ? CommandLine.arguments[2] : "en-US"
 guard let image = NSImage(contentsOfFile: file)?.cgImage(forProposedRect: nil, context: nil, hints: nil)
 else { fatalError("No picture at \(file)") }
 let request = VNRecognizeTextRequest()
-request.recognitionLanguages = [language]
+request.recognitionLevel = .fast
+request.usesCPUOnly = true
 try VNImageRequestHandler(cgImage: image).perform([request])
 for line in request.results ?? [] {
   guard let words = line.topCandidates(1).first?.string else { continue }
