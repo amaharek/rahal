@@ -3,6 +3,7 @@
 import { useLocale } from "next-intl";
 import { useCallback } from "react";
 import { usePref } from "./prefs";
+import { isolate } from "./share";
 
 /** Egypt and the Gulf mostly write ٤٢, the Maghreb writes 42 (R-29). The phone knows which. */
 function deviceDigits(): string {
@@ -29,6 +30,18 @@ export function useNumber(): (value: number, signed?: boolean) => string {
       }).format(value),
     [locale, numberingSystem],
   );
+}
+
+/** Solving time as minutes and seconds, such as 2:05. */
+export function useClock(): (seconds: number) => string {
+  const n = useNumber();
+  return (seconds) => {
+    const [hours, rest] = [Math.floor(seconds / 3600), seconds % 3600];
+    const two = (value: number) => (value < 10 ? n(0) : "") + n(value);
+    const minutes = Math.floor(rest / 60);
+    const tail = `${hours ? two(minutes) : n(minutes)}:${two(rest % 60)}`;
+    return isolate(hours ? `${n(hours)}:${tail}` : tail);
+  };
 }
 
 /** "3 days", with the right word form in every language. */

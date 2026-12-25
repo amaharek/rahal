@@ -3,21 +3,34 @@ from typing import Literal
 
 from fastapi import APIRouter, Response
 
-from .. import accounts, stats
+from .. import accounts, ranking, stats
 from ..clock import Today, week_of
 from ..db import Db
 from ..games import get_pack, own_game
 from ..limits import at_most
+from ..models import Player
 from ..players import COOKIE, AnyPlayer, KnownPlayer, MaybePlayer, set_cookie
+from ..profiles import country_free_at
 from ..schemas import Me, NewSession, Standing, StatsOut, TransferOut, TransferPreview
 
 router = APIRouter(prefix="/api")
 
 
+def describe(player: Player, games: int) -> Me:
+    return Me(
+        signed_in=player.user_id is not None,
+        games=games,
+        nickname=player.nickname,
+        country=player.country,
+        ranked=player.ranked,
+        country_free_at=country_free_at(player),
+    )
+
+
 async def _me(db: Db, player: MaybePlayer) -> Me:
     if player is None:
         return Me(signed_in=False, games=0)
-    return Me(signed_in=player.user_id is not None, games=await accounts.count_games(db, player))
+    return describe(player, await accounts.count_games(db, player))
 
 
 @router.get("/me")
@@ -26,8 +39,11 @@ async def me(db: Db, player: MaybePlayer) -> Me:
 
 
 @router.post("/session")
-async def sign_in(asked: NewSession, db: Db, player: MaybePlayer, response: Response) -> Me:
+async def sign_in(
+    asked: NewSession, db: Db, player: MaybePlayer, today: Today, response: Response
+) -> Me:
     account = await accounts.sign_in(db, player, accounts.user_from_token(asked.access_token))
+    await ranking.record_today(db, account, today)
     set_cookie(response, account)
     return await _me(db, account)
 

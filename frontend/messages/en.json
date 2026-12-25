@@ -20,7 +20,8 @@
     "practice": "Practice",
     "archive": "Archive",
     "weekly": "Weekly Challenge",
-    "maps": "Maps"
+    "maps": "Maps",
+    "rankings": "Rankings"
   },
   "list": {
     "comma": ", "
@@ -231,7 +232,14 @@
     "already_signed_in": "You are signed in, so your stats are already safe.",
     "bad_code": "That code is wrong or has expired.",
     "not_finished": "Finish the game first.",
-    "link_expired": "That link has expired. Ask for a new one."
+    "link_expired": "That link has expired. Ask for a new one.",
+    "bad_nickname": "Pick another nickname: 2 to 20 characters, nothing offensive.",
+    "bad_country": "Pick a country from the list.",
+    "sign_in_first": "Sign in first.",
+    "country_locked": "You can change country once every 30 days.",
+    "need_nickname": "Pick a nickname and a flag first.",
+    "no_challenge": "We couldn't find that challenge. Check the link.",
+    "not_practice": "Only practice routes can become a challenge."
   },
   "stats": {
     "title": "My stats",
@@ -378,5 +386,64 @@
     "neighbours": "Has 6 or more neighbours",
     "big": "Has 50 million people or more",
     "small": "Has 5 million people or fewer"
+  },
+  "modes": {
+    "weekly": "Weekly Challenge",
+    "practice": "Practice",
+    "challenge": "Friends' challenge"
+  },
+  "ranking": {
+    "who": "Who",
+    "when": "When",
+    "world": "World",
+    "mine": "My country",
+    "countries": "Country against country",
+    "day": "Today",
+    "week": "This week",
+    "all": "All time",
+    "place": "You are number {place} of {players}",
+    "see": "See the ranking",
+    "invite": "Join the ranking",
+    "join": "Join the ranking",
+    "joinNote": "Pick a nickname and the country you represent. Your daily route counts from today.",
+    "joinNow": "Join",
+    "near": "Around you",
+    "none": "No results yet.",
+    "rank": "Place",
+    "player": "Player",
+    "points": "Points",
+    "time": "Time",
+    "country": "Country",
+    "average": "Average points",
+    "players": "Players",
+    "fewest": "A country appears once at least {count} of its players have a result.",
+    "share": "Share the ranking",
+    "report": "Report",
+    "reportSure": "Confirm report",
+    "reported": "Thank you. You won't see {name} again.",
+    "scoring": "Perfect is 100 points, +0 is 90, each extra guess takes off 10 and each hint 5. On equal points, the faster player comes first."
+  },
+  "profile": {
+    "title": "Your name and flag",
+    "nickname": "Nickname",
+    "country": "Your flag",
+    "represent": "Country you represent",
+    "choose": "Choose a country",
+    "locked": "You can change country from {date}.",
+    "note": "Other players see your nickname and flag. Don't use your full name.",
+    "save": "Save"
+  },
+  "challenge": {
+    "title": "Challenge your friends",
+    "note": "Send this route and its settings to friends. They need a nickname and a flag, no account.",
+    "make": "Make a challenge link",
+    "ready": "Your link is ready. Each friend gets one try, whenever they like.",
+    "invite": "Can you beat me at Rahal?",
+    "board": "Challenge ranking",
+    "playing": "Playing now",
+    "usedHints": "Hints used: {count}",
+    "welcome": "A friend challenges you to a route in Rahal. You get one try, and the clock starts when you press the button.",
+    "guesses": "Guesses allowed: {count}",
+    "play": "Start the challenge"
   }
 }

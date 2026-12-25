@@ -1,0 +1,800 @@
+# Words that can't be part of a nickname (PRD R-34). Lower case, one per line. Read by app/nicknames.py.
+# Arabic, English, French, Persian, Spanish and Turkish come from "List of Dirty, Naughty, Obscene,
+# and Otherwise Bad Words" at commit 5faf2ba42d7b1c0977169ec3611df25a3c08eb13, licence CC BY 4.0,
+# https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words
+# Changes: merged, everyday words removed, and Urdu, Indonesian and other words added.
+2 girls 1 cup
+2g1c
+acrotomophilia
+alabama hot pocket
+alaskan pipeline
+amcık
+amcıklar
+amcıklara
+amcıklarda
+amcıklardan
+amcıkları
+amcıkların
+amcıkta
+amcıktan
+amcığa
+amcığı
+amcığın
+amlar
+amı
+anal
+anilingus
+anus
+apeshit
+arsehole
+asesinato
+asno
+ass
+asshole
+assmunch
+auto erotic
+autoerotic
+babeland
+baby batter
+baby juice
+baiser
+bajingan
+ball gag
+ball gravy
+ball kicking
+ball licking
+ball sack
+ball sucking
+bander
+bangbros
+bangbus
+bangsat
+bareback
+barely legal
+bastard
+bastardo
+bastinado
+bbw
+bdsm
+beaner
+beaners
+beastiality
+beaver cleaver
+beaver lips
+behenchod
+bestiality
+bhenchod
+bhosdike
+big black
+big breasts
+big knockers
+big tits
+bigornette
+bimbos
+birdlock
+bitch
+bitches
+bite
+bitte
+black cock
+bloblos
+blonde action
+blonde on blonde action
+blow job
+blow your load
+blowjob
+blue waffle
+blumpkin
+bollera
+bollocks
+boner
+boob
+boobs
+booty call
+bordel
+bourré
+bourrée
+brackmard
+branlage
+branler
+branlette
+branleur
+branleuse
+brouter le cresson
+brown showers
+brunette action
+bukkake
+bulldyke
+bullet vibe
+bullshit
+bung hole
+bunghole
+busty
+butt
+buttcheeks
+butthole
+cabrón
+caca
+camel toe
+camgirl
+camslut
+camwhore
+carpet muncher
+carpetmuncher
+chatte
+chiasse
+chier
+chiottes
+chocolate rosebuds
+chupada
+chupapollas
+chupetón
+chutiya
+cialis
+circlejerk
+cleveland steamer
+clit
+clito
+clitoris
+clover clamps
+clusterfuck
+cock
+cocks
+con
+concha
+concha de tu madre
+connard
+connasse
+conne
+coon
+coons
+coprofagía
+coprolagnia
+coprophilia
+cornhole
+couilles
+coño
+cramouille
+creampie
+cul
+culo
+cum
+cumming
+cumshot
+cumshots
+cunnilingus
+cunt
+darkie
+date rape
+daterape
+deep throat
+deepthroat
+dendrophilia
+dick
+dildo
+dingleberries
+dingleberry
+dirty pillows
+dirty sanchez
+dog style
+doggie style
+doggiestyle
+doggy style
+doggystyle
+dolcett
+dominatrix
+dommes
+donkey punch
+double dong
+double penetration
+dp action
+drogas
+dry hump
+dvda
+déconne
+déconner
+eat my ass
+ecchi
+ejaculation
+emmerdant
+emmerder
+emmerdeur
+emmerdeuse
+enculeur
+enculeurs
+enculé
+enculée
+enfoiré
+enfoirée
+erotic
+erotism
+esperma
+eunuch
+fag
+faggot
+fecal
+felch
+fellatio
+feltch
+female squirting
+femdom
+fiesta de salchichas
+figging
+fille de pute
+fils de pute
+fingerbang
+fingering
+fisting
+follador
+follar
+folle
+foot fetish
+footjob
+foutre
+frotting
+fuck
+fuck buttons
+fuckin
+fucking
+fucktards
+fudge packer
+fudgepacker
+futanari
+g-spot
+gandu
+gang bang
+gangbang
+gay sex
+genitals
+gerbe
+gerber
+giant cock
+gilipichis
+gilipollas
+girl on
+girl on top
+girls gone wild
+goatcx
+god damn
+gokkun
+golden shower
+goo girl
+goodpoop
+goregasm
+gouine
+grande folle
+grogniasse
+grope
+group sex
+gueule
+guro
+göt
+göte
+götler
+götlerde
+götlerden
+götlere
+götleri
+götlerin
+götte
+götten
+götveren
+götverende
+götverenden
+götverene
+götvereni
+götverenin
+götverenler
+götverenlerde
+götverenlerden
+götverenlere
+götverenleri
+götverenlerin
+götü
+götün
+hacer una paja
+haciendo el amor
+hand job
+handjob
+harami
+hard core
+hardcore
+hentai
+heroína
+hija de puta
+hijaputa
+hijo de puta
+hijoputa
+hitler
+homoerotic
+honkey
+hooker
+horny
+hot carl
+hot chick
+how to kill
+how to murder
+huge fat
+humping
+hurensohn
+idiota
+imbécil
+incest
+infierno
+intercourse
+jack off
+jail bait
+jailbait
+jancok
+jelly donut
+jembut
+jerk off
+jigaboo
+jiggaboo
+jiggerboo
+jilipollas
+jizz
+jouir
+kaltak
+kaltaklar
+kaltaklara
+kaltaklarda
+kaltaklardan
+kaltakları
+kaltakların
+kaltakta
+kaltaktan
+kaltağa
+kaltağı
+kaltağın
+kanker
+kapullo
+kike
+kinbaku
+kinkster
+knobbing
+kontol
+la putain de ta mère
+lameculos
+leather restraint
+leather straight jacket
+lemon party
+livesex
+lovemaking
+maciza
+macizorra
+madarchod
+make me come
+maldito
+male squirting
+malpt
+mamada
+marica
+mariconazo
+maricón
+martillo
+masturbate
+masturbating
+masturbation
+memek
+menage a trois
+merde
+merdeuse
+merdeux
+meuf
+mierda
+milf
+missionary position
+mong
+motherfucker
+mound of venus
+mr hands
+muff diver
+muffdiving
+ménage à trois
+nambla
+nawashi
+nazi
+negro
+ngentot
+nig nog
+nigga
+nigger
+nimphomania
+nipple
+nipples
+nique ta mère
+nique ta race
+nsfw
+nsfw images
+nutten
+nympho
+nymphomania
+nègre
+octopussy
+omorashi
+one cup two girls
+one guy one jar
+orgasm
+orgy
+orina
+orospu
+orospuda
+orospudan
+orospular
+orospulara
+orospularda
+orospulardan
+orospuları
+orospuların
+orospunun
+orospuya
+orospuyu
+otuz birci
+otuz bircide
+otuz birciden
+otuz birciler
+otuz bircilerde
+otuz bircilerden
+otuz bircilere
+otuz bircileri
+otuz bircilerin
+otuz bircinin
+otuz birciye
+otuz birciyi
+paedophile
+paki
+palucher
+panties
+panty
+pedo
+pedobear
+pedophile
+pegging
+pelacur
+pendejo
+penis
+pepek
+perek
+pervertido
+pezón
+phone sex
+piece of shit
+pikey
+pinche
+pipi
+pis
+piss pig
+pisser
+pissing
+pisspig
+playboy
+pleasure chest
+pole smoker
+ponyplay
+poof
+poon
+poontang
+poop chute
+poopchute
+porn
+porno
+pornography
+pouffiasse
+pousse-crotte
+prince albert piercing
+prostituta
+pthc
+pubes
+punany
+pussy
+puta
+putain
+pute
+pédale
+pédé
+péter
+queaf
+queef
+quim
+racista
+raghead
+raging boner
+ramera
+ramoner
+rape
+raping
+rapist
+rectum
+reverse cowgirl
+rimjob
+rimming
+rosy palm
+rosy palm and her 5 sisters
+rusty trombone
+s&m
+sac à foutre
+sac à merde
+sadism
+saksocu
+saksocuda
+saksocudan
+saksocular
+saksoculara
+saksocularda
+saksoculardan
+saksocuları
+saksocuların
+saksocunun
+saksocuya
+saksocuyu
+salaud
+salope
+scat
+schlong
+scissoring
+semen
+sexcam
+sexo
+sexo oral
+sexual
+sexuality
+sexually
+shaved beaver
+shaved pussy
+shemale
+shibari
+shit
+shitblimp
+shitty
+shota
+shrimping
+sik
+sike
+siker sikmez
+siki
+sikilir sikilmez
+sikin
+sikler
+siklerde
+siklerden
+siklere
+sikleri
+siklerin
+sikmek
+sikmemek
+sikte
+sikten
+siktir
+siktirir siktirmez
+skeet
+slanteye
+slut
+smut
+snatch
+sodomize
+sodomy
+soplagaitas
+soplapollas
+spastic
+spic
+splooge
+splooge moose
+spooge
+spread legs
+spunk
+strap on
+strapon
+strip club
+style doggy
+suce
+suicide girls
+sultry women
+swastika
+swinger
+sádico
+sıçmak
+tainted love
+tanche
+tapette
+taste my
+taşak
+taşaklar
+taşaklara
+taşaklarda
+taşaklardan
+taşakları
+taşakların
+taşakta
+taşaktan
+taşağa
+taşağı
+taşağın
+tea bagging
+tetas grandes
+teuch
+threesome
+throating
+thumbzilla
+tied up
+tight white
+tit
+tits
+titties
+titty
+tongue in a
+tosser
+towelhead
+tranny
+travesti
+tribadism
+tringler
+trio
+trique
+troncher
+trou du cul
+tub girl
+tubgirl
+turlute
+tushy
+twat
+twink
+twinkie
+two girls one cup
+tía buena
+undressing
+upskirt
+urethra play
+urophilia
+vagina
+venus mound
+verga
+vete a la mierda
+viagra
+violet wand
+vorarephilia
+voyeurweb
+voyuer
+vulva
+wank
+wet dream
+wetback
+white power
+whore
+worldsex
+wrapping men
+wrinkled starfish
+yaoi
+yarak
+yaraklar
+yaraklara
+yaraklarda
+yaraklardan
+yarakları
+yarakların
+yarakta
+yaraktan
+yarağa
+yarağı
+yarağın
+yellow showers
+yiffy
+zigounette
+zizi
+zoophilia
+çingene
+çingenede
+çingeneden
+çingeneler
+çingenelerde
+çingenelerden
+çingenelere
+çingeneleri
+çingenelerin
+çingenenin
+çingeneye
+çingeneyi
+étron
+آب کیر
+احتلام
+ارگاسم
+اغتصاب
+برهنه
+بز
+بزاز
+بظر
+بيضان
+بھڑوا
+بہنچود
+تجاوز
+تخمی
+تمص
+ثدي
+جق
+جقی
+جلق
+جماع
+جنده
+حرامی
+حشر
+حشری
+حلمة
+خنثي
+خول
+داعش
+داف
+دودول
+رنڈی
+زب
+ساک زدن
+سحاق
+سحاقية
+سكس
+سوپر
+سکس
+سکس کردن
+سکسی
+شاذ
+شرج
+شرموط
+شرموطة
+شرموطه
+شق کردن
+شهوة
+شهوت
+شهوتی
+شونبول
+طيز
+عاهرة
+عاهره
+عرص
+فرج
+فیلم سوپر
+قحبة
+قحبه
+قضيب
+كس
+كسختك
+كسمك
+لاشی
+لاپا
+لاپایی
+لبوة
+لحس
+لخت
+لش
+لعق
+لواط
+لوطي
+لوڑا
+مادرچود
+مبادل
+متناك
+متناكة
+مص
+مفلقسة
+منيوك
+منيوكه
+منی
+نيك
+هتلر
+هرزه
+پورن
+پورنو
+چوتیا
+چوچول
+کتیا
+کس
+کس دادن
+کس کردن
+کسکش
+کوس
+کون
+کون دادن
+کون کردن
+کونکش
+کونی
+کیر
+کیری
+گانڈو
+🖕

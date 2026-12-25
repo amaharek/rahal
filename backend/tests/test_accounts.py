@@ -7,16 +7,7 @@ from app import limits
 from app.config import settings
 
 from .conftest import Client, NewClient
-from .helpers import finish, lose, ok
-
-
-def token(user: uuid.UUID, **claims: object) -> str:
-    body = {"sub": str(user), "aud": "authenticated", "exp": time.time() + 60, **claims}
-    return jwt.encode(body, settings().jwt_secret, algorithm="HS256")
-
-
-async def sign_in(client: Client, user: uuid.UUID) -> dict:
-    return await ok(client.post("/api/session", json={"access_token": token(user)}))
+from .helpers import finish, lose, ok, sign_in
 
 
 async def play(
@@ -71,7 +62,8 @@ async def test_guest_stats_survive_signing_in_and_a_second_device(new_client: Ne
     user = uuid.uuid4()
     phone, laptop = await new_client(), await new_client()
     await play(phone, "2027-01-02")
-    assert (await sign_in(phone, user)) == {"signed_in": True, "games": 1}
+    signed_in = await sign_in(phone, user)
+    assert (signed_in["signed_in"], signed_in["games"]) == (True, 1)
     # The laptop played as a guest too: one day the phone also played, and one it didn't.
     await play(laptop, "2027-01-02", win=False)
     await play(laptop, "2027-01-03")
@@ -89,7 +81,8 @@ async def test_signing_out_and_another_person_signing_in(client: Client) -> None
     assert (await sign_in(client, second))["games"] == 0
     assert (await sign_in(client, first))["games"] == 1
     await ok(client.delete("/api/session"))
-    assert await ok(client.get("/api/me")) == {"signed_in": False, "games": 0}
+    me = await ok(client.get("/api/me"))
+    assert (me["signed_in"], me["games"]) == (False, 0)
 
 
 async def test_bad_tokens_are_refused(client: Client) -> None:

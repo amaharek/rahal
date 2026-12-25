@@ -4,15 +4,21 @@ import uuid
 from datetime import date, datetime
 from typing import Any, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 Lang = Literal["ar", "ur", "fa", "en", "es", "tr", "fr", "id"]
 
 
-class NewGame(BaseModel):
+class Asked(BaseModel):
+    """What a browser may send. Anything extra, such as made-up points, is refused (D-07)."""
+
+    model_config = ConfigDict(extra="forbid")
+
+
+class NewGame(Asked):
     """Which game to open. Only practice uses everything; a daily needs just the map."""
 
-    mode: Literal["daily", "shared", "practice", "archive", "weekly"]
+    mode: Literal["daily", "shared", "practice", "archive", "weekly", "challenge"]
     map: str = "world"
     lang: Lang = "ar"
     start: str | None = None
@@ -22,6 +28,7 @@ class NewGame(BaseModel):
     day: date | None = None
     continent: str | None = None
     extra: Literal["default", "none", "unlimited"] = "default"
+    challenge: str | None = None
 
 
 class Rule(BaseModel):
@@ -29,7 +36,7 @@ class Rule(BaseModel):
     unit: str | None
 
 
-class NewGuess(BaseModel):
+class NewGuess(Asked):
     unit: str = Field(max_length=8)
 
 
@@ -67,6 +74,7 @@ class GameOut(BaseModel):
     end: str
     blocked: list[str]
     rule: Rule | None
+    challenge: str | None
     limit: int | None
     hard: bool
     status: str
@@ -76,24 +84,97 @@ class GameOut(BaseModel):
     next_at: datetime | None
 
 
-class NewFeedback(BaseModel):
+class NewFeedback(Asked):
     message: str = Field(min_length=3, max_length=4000)
     contact: str | None = Field(default=None, max_length=200)
     lang: Lang = "ar"
 
 
-class NewEvent(BaseModel):
+class NewEvent(Asked):
     name: Literal["visit", "share", "open_ranking", "open_challenge", "open_race"]
     lang: Lang = "ar"
 
 
-class NewSession(BaseModel):
+class NewSession(Asked):
     access_token: str = Field(max_length=8000)
 
 
 class Me(BaseModel):
     signed_in: bool
     games: int
+    nickname: str | None = None
+    country: str | None = None
+    ranked: bool = False
+    # When a ranked player may next change country.
+    country_free_at: datetime | None = None
+
+
+class NewProfile(Asked):
+    nickname: str = Field(max_length=60)
+    country: str = Field(max_length=3)
+    # Joining the ranking needs an account.
+    ranked: bool = False
+
+
+class RankedPlayer(BaseModel):
+    place: int
+    player: uuid.UUID
+    nickname: str
+    country: str
+    points: int
+    seconds: int
+    me: bool
+
+
+class RankingOut(BaseModel):
+    """The best players, and the ones around me when I am further down."""
+
+    players: int
+    top: list[RankedPlayer]
+    near: list[RankedPlayer]
+    me: RankedPlayer | None
+
+
+class RankedCountry(BaseModel):
+    place: int
+    country: str
+    average: float
+    players: int
+
+
+class CountriesOut(BaseModel):
+    fewest: int
+    countries: list[RankedCountry]
+
+
+class NewChallenge(Asked):
+    game: uuid.UUID
+
+
+class ChallengeCode(BaseModel):
+    code: str
+
+
+class Entry(BaseModel):
+    nickname: str
+    country: str
+    status: str
+    perfect: bool
+    extra: int | None
+    hints: int
+    points: int | None
+    seconds: int | None
+    me: bool
+
+
+class ChallengeOut(BaseModel):
+    """The route isn't told before the player starts, so nobody can prepare."""
+
+    code: str
+    map: str
+    limit: int | None
+    hard: bool
+    entries: list[Entry]
 
 
 class TransferOut(BaseModel):
@@ -165,7 +246,7 @@ class BonusOut(BaseModel):
     common: CommonRound | None
 
 
-class Picks(BaseModel):
+class Picks(Asked):
     kind: str
     picks: dict[str, int] = Field(max_length=10)
 

@@ -6,6 +6,7 @@ import { type FormEvent, useCallback, useEffect, useState } from "react";
 import { ApiError, api } from "@/lib/api";
 import { useNumber } from "@/lib/numbers";
 import type { Me } from "@/lib/types";
+import { ProfileForm } from "./ProfileForm";
 
 /** The sign-in service keeps no session here: our own cookie takes over once it has answered. */
 const makeAuth = () =>
@@ -73,6 +74,20 @@ export function AccountView() {
           >
             {t("account.signOut")}
           </button>
+        </section>
+      )}
+      {me && (me.signed_in || me.nickname) && (
+        <section className="card space-y-3" aria-labelledby="profile">
+          <h2 id="profile" className="font-bold text-lg">
+            {t("profile.title")}
+          </h2>
+          <ProfileForm
+            key={me.nickname}
+            me={me}
+            ranked={me.ranked}
+            label={t("profile.save")}
+            onSaved={setMe}
+          />
         </section>
       )}
       {me && !me.signed_in && (

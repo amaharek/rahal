@@ -31,6 +31,7 @@ async def all_maps(lang: Lang, response: Response) -> list[dict[str, Any]]:
 async def names(map_id: str, lang: Lang, response: Response) -> list[dict[str, Any]]:
     """Every name on a map, in the player's language and in English, for the search box."""
     response.headers["Cache-Control"] = DAY
+    pack = get_pack(map_id)
     return [
         {
             "id": u.id,
@@ -40,8 +41,9 @@ async def names(map_id: str, lang: Lang, response: Response) -> list[dict[str, A
             "flag": u.flag,
             "continent": u.continent,
             "endpoint": u.endpoint,
+            "country": pack.facts is not None and u.id in pack.facts.countries,
         }
-        for u in get_pack(map_id).units.values()
+        for u in pack.units.values()
     ]
 
 

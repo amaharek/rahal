@@ -3,10 +3,10 @@ from sqlalchemy import text
 
 from .db import Db
 from .packs import packs
-from .routers import account, archive, bonus, extras, games, maps
+from .routers import account, archive, bonus, extras, games, maps, social
 
 app = FastAPI(title="Rahal", docs_url="/api/docs", openapi_url="/api/openapi.json")
-for part in (maps, games, archive, bonus, account, extras):
+for part in (maps, games, archive, bonus, account, social, extras):
     app.include_router(part.router)
 
 

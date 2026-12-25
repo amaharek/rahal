@@ -27,8 +27,9 @@ from .config import settings
 from .db import Db
 from .errors import problem
 from .initials import initial
-from .models import Game, PlannedRoute, Player, now
+from .models import Challenge, Game, PlannedRoute, Player, now
 from .packs import packs
+from .profiles import need_nickname
 from .schemas import GameOut, GuessOut, HintsOut, NewGame, ResultOut, Rule
 
 LANGS = ("ar", "ur", "fa", "en", "es", "tr", "fr", "id")
@@ -76,6 +77,8 @@ async def open_game(db: Db, player: Player, asked: NewGame, moment: datetime) ->
             if pack.kind != "world":
                 raise problem(404, "no_map")
             day = week_of(today)
+        case "challenge":
+            return await _challenge_game(db, player, asked)
         case "archive":
             day = asked.day or today
             check_day(day, today)
@@ -120,6 +123,31 @@ async def open_game(db: Db, player: Player, asked: NewGame, moment: datetime) ->
     if not game.guesses and not game.hints and game.hard != asked.hard:
         game.hard = asked.hard
     return game
+
+
+async def _challenge_game(db: Db, player: Player, asked: NewGame) -> Game:
+    """A friend's route, with the settings they chose. One try each."""
+    need_nickname(player)
+    challenge = await db.get(Challenge, (asked.challenge or "").upper())
+    if challenge is None:
+        raise problem(404, "no_challenge")
+    values: dict[str, Any] = {
+        "id": uuid.uuid4(),
+        "player_id": player.id,
+        "mode": "challenge",
+        "map_id": challenge.map_id,
+        "day": None,
+        "challenge": challenge.code,
+        "start": challenge.start,
+        "end": challenge.end,
+        "blocked": challenge.blocked,
+        "limit": challenge.limit,
+        "lang": asked.lang,
+        "hard": challenge.hard,
+    }
+    await db.execute(insert(Game).values(**_defaults(values)).on_conflict_do_nothing())
+    mine = select(Game).where(Game.player_id == player.id, Game.challenge == challenge.code)
+    return (await db.scalars(mine)).one()
 
 
 def _practice(pack: MapPack, asked: NewGame) -> Route:
@@ -244,6 +272,7 @@ def view(game: Game) -> GameOut:
         end=game.end,
         blocked=game.blocked,
         rule=Rule(**game.rule) if game.rule else None,
+        challenge=game.challenge,
         limit=game.limit,
         hard=game.hard,
         status=game.status,

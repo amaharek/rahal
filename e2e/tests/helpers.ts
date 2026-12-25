@@ -75,3 +75,24 @@ export async function openGame(page: Page, path: string) {
   if (!game) throw new Error("no game");
   return game;
 }
+
+export const MAIL = process.env.RAHAL_MAIL_URL ?? "http://localhost:8026";
+
+/** Signs in with a fresh address, by the link in the email. */
+export async function signIn(page: Page) {
+  const email = `player-${Date.now()}-${Math.round(Math.random() * 1e6)}@example.test`;
+  await page.goto("/en/account");
+  await page.getByLabel("Your email").fill(email);
+  await page.getByRole("button", { name: "Send me a link" }).click();
+  let id = "";
+  await expect
+    .poll(async () => {
+      const url = `${MAIL}/api/v1/search?query=${encodeURIComponent(`to:${email}`)}`;
+      id = (await (await fetch(url)).json()).messages[0]?.ID ?? "";
+      return id;
+    })
+    .not.toBe("");
+  const { HTML } = (await (await fetch(`${MAIL}/api/v1/message/${id}`)).json()) as { HTML: string };
+  await page.goto(HTML.match(/href="([^"]+)"/)?.[1]?.replaceAll("&amp;", "&") as string);
+  await expect(page.getByTestId("signed-in")).toBeVisible();
+}

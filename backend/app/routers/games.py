@@ -2,7 +2,7 @@ import uuid
 
 from fastapi import APIRouter
 
-from .. import games
+from .. import games, ranking
 from ..clock import Moment
 from ..db import Db
 from ..errors import problem
@@ -29,6 +29,7 @@ async def guess(
     game = await games.game_to_play(db, player, game_id, moment)
     if refusal := games.guess(game, asked.unit):
         raise problem(422, refusal)
+    await ranking.record(db, player, game)
     return games.view(game)
 
 

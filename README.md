@@ -34,6 +34,10 @@ You also need [uv](https://docs.astral.sh/uv/) and Node 24.
 | `make data` | Rebuilds the maps from their sources |
 | `make migration name=add_x` | Writes a database migration from the models |
 
+**Moderation:** `make reported` lists reported players, `make hide player=ID` and
+`make show player=ID` hide them or bring them back. A player reported by five different accounts is
+hidden until someone runs `make show`.
+
 ## How it fits together
 
 ```

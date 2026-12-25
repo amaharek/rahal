@@ -20,7 +20,8 @@
     "practice": "Entraînement",
     "archive": "Archives",
     "weekly": "Défi de la semaine",
-    "maps": "Cartes"
+    "maps": "Cartes",
+    "rankings": "Classement"
   },
   "list": {
     "comma": ", "
@@ -231,7 +232,14 @@
     "already_signed_in": "Vous êtes connecté(e), vos statistiques sont déjà en sécurité.",
     "bad_code": "Ce code est faux ou a expiré.",
     "not_finished": "Terminez d’abord la partie.",
-    "link_expired": "Ce lien a expiré. Demandez-en un nouveau."
+    "link_expired": "Ce lien a expiré. Demandez-en un nouveau.",
+    "bad_nickname": "Choisissez un autre pseudo : 2 à 20 caractères, rien d’offensant.",
+    "bad_country": "Choisissez un pays dans la liste.",
+    "sign_in_first": "Connectez-vous d’abord.",
+    "country_locked": "Vous pouvez changer de pays une fois tous les 30 jours.",
+    "need_nickname": "Choisissez d’abord un pseudo et un drapeau.",
+    "no_challenge": "Défi introuvable. Vérifiez le lien.",
+    "not_practice": "Seules les routes d’entraînement peuvent devenir un défi."
   },
   "stats": {
     "title": "Mes statistiques",
@@ -378,5 +386,64 @@
     "neighbours": "A 6 voisins ou plus",
     "big": "A 50 millions d’habitants ou plus",
     "small": "A 5 millions d’habitants ou moins"
+  },
+  "modes": {
+    "weekly": "Défi de la semaine",
+    "practice": "Entraînement",
+    "challenge": "Défi entre amis"
+  },
+  "ranking": {
+    "who": "Qui",
+    "when": "Quand",
+    "world": "Monde",
+    "mine": "Mon pays",
+    "countries": "Pays contre pays",
+    "day": "Aujourd’hui",
+    "week": "Cette semaine",
+    "all": "Depuis le début",
+    "place": "Vous êtes numéro {place} sur {players}",
+    "see": "Voir le classement",
+    "invite": "Rejoindre le classement",
+    "join": "Rejoindre le classement",
+    "joinNote": "Choisissez un pseudo et le pays que vous représentez. Votre route du jour compte dès aujourd’hui.",
+    "joinNow": "Participer",
+    "near": "Autour de vous",
+    "none": "Pas encore de résultat.",
+    "rank": "Rang",
+    "player": "Joueur",
+    "points": "Points",
+    "time": "Temps",
+    "country": "Pays",
+    "average": "Moyenne de points",
+    "players": "Joueurs",
+    "fewest": "Un pays apparaît quand au moins {count} de ses joueurs ont un résultat.",
+    "share": "Partager le classement",
+    "report": "Signaler",
+    "reportSure": "Confirmer",
+    "reported": "Merci. Vous ne verrez plus {name}.",
+    "scoring": "Parfait vaut 100 points, +0 en vaut 90, chaque essai en trop en retire 10 et chaque indice 5. À égalité, le plus rapide passe devant."
+  },
+  "profile": {
+    "title": "Votre nom et votre drapeau",
+    "nickname": "Pseudo",
+    "country": "Votre drapeau",
+    "represent": "Pays que vous représentez",
+    "choose": "Choisissez un pays",
+    "locked": "Vous pourrez changer de pays à partir du {date}.",
+    "note": "Les autres voient votre pseudo et votre drapeau. N’utilisez pas votre nom complet.",
+    "save": "Enregistrer"
+  },
+  "challenge": {
+    "title": "Défiez vos amis",
+    "note": "Envoyez cette route et ses réglages à vos amis. Un pseudo et un drapeau suffisent, sans compte.",
+    "make": "Créer un lien de défi",
+    "ready": "Votre lien est prêt. Chaque ami a une seule partie, quand il veut.",
+    "invite": "Saurez-vous me battre à Rahal ?",
+    "board": "Classement du défi",
+    "playing": "En train de jouer",
+    "usedHints": "Indices utilisés : {count}",
+    "welcome": "Un ami vous défie sur une route dans Rahal. Vous avez une seule partie, et le temps part quand vous appuyez sur le bouton.",
+    "guesses": "Essais permis : {count}",
+    "play": "Commencer le défi"
   }
 }

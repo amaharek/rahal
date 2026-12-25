@@ -2,7 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import { guess, nameOf, openGame, solve } from "./helpers";
 
-const PAGES = ["", "/help", "/settings", "/feedback", "/privacy", "/stats", "/account", "/practice", "/archive", "/maps", "/weekly"];
+const PAGES = ["", "/help", "/settings", "/feedback", "/privacy", "/stats", "/account", "/practice", "/archive", "/maps", "/weekly", "/rankings"];
 const LANGS = ["ar", "ur", "fa", "en", "es", "tr", "fr", "id"];
 
 for (const lang of LANGS) {

@@ -20,7 +20,8 @@
     "practice": "Latihan",
     "archive": "Arsip",
     "weekly": "Tantangan Mingguan",
-    "maps": "Peta"
+    "maps": "Peta",
+    "rankings": "Peringkat"
   },
   "list": {
     "comma": ", "
@@ -231,7 +232,14 @@
     "already_signed_in": "Anda sudah masuk, jadi statistik Anda aman.",
     "bad_code": "Kode itu salah atau sudah kedaluwarsa.",
     "not_finished": "Selesaikan permainannya dulu.",
-    "link_expired": "Tautan itu sudah kedaluwarsa. Minta yang baru."
+    "link_expired": "Tautan itu sudah kedaluwarsa. Minta yang baru.",
+    "bad_nickname": "Pilih nama lain: 2 sampai 20 karakter, tanpa kata kasar.",
+    "bad_country": "Pilih negara dari daftar.",
+    "sign_in_first": "Masuk dulu.",
+    "country_locked": "Negara bisa diganti sekali tiap 30 hari.",
+    "need_nickname": "Pilih nama panggilan dan bendera dulu.",
+    "no_challenge": "Tantangan itu tidak ditemukan. Periksa tautannya.",
+    "not_practice": "Hanya rute latihan yang bisa menjadi tantangan."
   },
   "stats": {
     "title": "Statistik saya",
@@ -378,5 +386,64 @@
     "neighbours": "Punya 6 tetangga atau lebih",
     "big": "Berpenduduk 50 juta atau lebih",
     "small": "Berpenduduk 5 juta atau kurang"
+  },
+  "modes": {
+    "weekly": "Tantangan Mingguan",
+    "practice": "Latihan",
+    "challenge": "Tantangan teman"
+  },
+  "ranking": {
+    "who": "Siapa",
+    "when": "Kapan",
+    "world": "Dunia",
+    "mine": "Negara saya",
+    "countries": "Antarnegara",
+    "day": "Hari ini",
+    "week": "Minggu ini",
+    "all": "Sepanjang masa",
+    "place": "Anda nomor {place} dari {players}",
+    "see": "Lihat peringkat",
+    "invite": "Ikut peringkat",
+    "join": "Ikut peringkat",
+    "joinNote": "Pilih nama panggilan dan negara yang Anda wakili. Rute harian Anda dihitung mulai hari ini.",
+    "joinNow": "Ikut",
+    "near": "Di sekitar Anda",
+    "none": "Belum ada hasil.",
+    "rank": "Urutan",
+    "player": "Pemain",
+    "points": "Poin",
+    "time": "Waktu",
+    "country": "Negara",
+    "average": "Rata-rata poin",
+    "players": "Pemain",
+    "fewest": "Sebuah negara muncul bila sedikitnya {count} pemainnya punya hasil.",
+    "share": "Bagikan peringkat",
+    "report": "Laporkan",
+    "reportSure": "Yakin laporkan",
+    "reported": "Terima kasih. Anda tidak akan melihat {name} lagi.",
+    "scoring": "Sempurna 100 poin, +0 bernilai 90, tiap tebakan berlebih mengurangi 10 dan tiap petunjuk 5. Jika poin sama, yang lebih cepat di depan."
+  },
+  "profile": {
+    "title": "Nama dan bendera Anda",
+    "nickname": "Nama panggilan",
+    "country": "Bendera Anda",
+    "represent": "Negara yang Anda wakili",
+    "choose": "Pilih negara",
+    "locked": "Anda bisa mengganti negara mulai {date}.",
+    "note": "Pemain lain melihat nama panggilan dan bendera Anda. Jangan pakai nama lengkap.",
+    "save": "Simpan"
+  },
+  "challenge": {
+    "title": "Tantang teman",
+    "note": "Kirim rute ini beserta pengaturannya ke teman. Cukup nama panggilan dan bendera, tanpa akun.",
+    "make": "Buat tautan tantangan",
+    "ready": "Tautan siap. Setiap teman punya satu kesempatan, kapan saja.",
+    "invite": "Bisakah kamu mengalahkanku di Rahal?",
+    "board": "Peringkat tantangan",
+    "playing": "Sedang bermain",
+    "usedHints": "Petunjuk dipakai: {count}",
+    "welcome": "Seorang teman menantang Anda di Rahal. Anda punya satu kesempatan, dan waktu mulai saat tombol ditekan.",
+    "guesses": "Jatah tebakan: {count}",
+    "play": "Mulai tantangan"
   }
 }

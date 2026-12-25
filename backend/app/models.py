@@ -22,6 +22,12 @@ class Player(Base):
 
     id: Mapped[uuid.UUID] = mapped_column(primary_key=True, default=uuid.uuid4)
     user_id: Mapped[uuid.UUID | None] = mapped_column(unique=True)
+    nickname: Mapped[str | None] = mapped_column(String(20))
+    # The country whose flag they show, and once ranked, the one they represent.
+    country: Mapped[str | None] = mapped_column(String(3))
+    country_since: Mapped[datetime | None] = mapped_column(TIMESTAMP(timezone=True))
+    ranked: Mapped[bool] = mapped_column(default=False, server_default=text("false"))
+    hidden: Mapped[bool] = mapped_column(default=False, server_default=text("false"))
     created_at: Mapped[datetime] = mapped_column(TIMESTAMP(timezone=True), default=now)
 
 
@@ -54,6 +60,7 @@ class Game(Base):
             postgresql_where=text("day is not null"),
         ),
         Index("games_by_day", "mode", "map_id", "day", "status"),
+        Index("one_try_per_challenge", "challenge", "player_id", unique=True),
     )
 
     id: Mapped[uuid.UUID] = mapped_column(primary_key=True, default=uuid.uuid4)
@@ -61,6 +68,7 @@ class Game(Base):
     mode: Mapped[str] = mapped_column(String(12))
     map_id: Mapped[str] = mapped_column(String(24))
     day: Mapped[date | None]
+    challenge: Mapped[str | None] = mapped_column(ForeignKey("challenges.code"))
     start: Mapped[str] = mapped_column(String(8))
     end: Mapped[str] = mapped_column(String(8))
     blocked: Mapped[list[str]] = mapped_column(JSONB, default=list)
@@ -77,6 +85,57 @@ class Game(Base):
     missing: Mapped[int | None]
     started_at: Mapped[datetime] = mapped_column(TIMESTAMP(timezone=True), default=now)
     finished_at: Mapped[datetime | None] = mapped_column(TIMESTAMP(timezone=True))
+
+
+class Challenge(Base):
+    """A route with its settings, shared with friends by link (R-35)."""
+
+    __tablename__ = "challenges"
+
+    code: Mapped[str] = mapped_column(String(8), primary_key=True)
+    map_id: Mapped[str] = mapped_column(String(24))
+    start: Mapped[str] = mapped_column(String(8))
+    end: Mapped[str] = mapped_column(String(8))
+    blocked: Mapped[list[str]] = mapped_column(JSONB, default=list)
+    limit: Mapped[int | None]
+    hard: Mapped[bool] = mapped_column(default=False)
+    created_at: Mapped[datetime] = mapped_column(TIMESTAMP(timezone=True), default=now)
+
+
+class Standing(Base):
+    """Points a player has in one ranking (R-30 to R-32).
+
+    `period` is a day ("d:2026-12-25"), a week ("w:2026-12-21") or "all". `scope` is "*" for the
+    whole world or a country. Each result is added to six rows, so that showing a ranking never
+    has to add anything up. A hidden player's scopes start with "!", which no ranking reads.
+    """
+
+    __tablename__ = "standings"
+    __table_args__ = (
+        Index("best_first", "period", "scope", text("points desc"), "seconds", "player_id"),
+    )
+
+    period: Mapped[str] = mapped_column(String(12), primary_key=True)
+    scope: Mapped[str] = mapped_column(String(4), primary_key=True)
+    player_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("players.id", ondelete="CASCADE"), primary_key=True
+    )
+    points: Mapped[int]
+    seconds: Mapped[int]
+
+
+class Report(Base):
+    """One player reported another. The reporter stops seeing them at once (R-34)."""
+
+    __tablename__ = "reports"
+
+    reporter_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("players.id", ondelete="CASCADE"), primary_key=True
+    )
+    player_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("players.id", ondelete="CASCADE"), primary_key=True, index=True
+    )
+    created_at: Mapped[datetime] = mapped_column(TIMESTAMP(timezone=True), default=now)
 
 
 class Feedback(Base):

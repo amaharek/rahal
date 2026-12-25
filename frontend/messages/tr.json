@@ -20,7 +20,8 @@
     "practice": "Alıştırma",
     "archive": "Arşiv",
     "weekly": "Haftanın meydan okuması",
-    "maps": "Haritalar"
+    "maps": "Haritalar",
+    "rankings": "Sıralama"
   },
   "list": {
     "comma": ", "
@@ -231,7 +232,14 @@
     "already_signed_in": "Zaten giriş yaptın, istatistiklerin güvende.",
     "bad_code": "Kod yanlış ya da süresi dolmuş.",
     "not_finished": "Önce oyunu bitir.",
-    "link_expired": "Bağlantının süresi dolmuş. Yenisini iste."
+    "link_expired": "Bağlantının süresi dolmuş. Yenisini iste.",
+    "bad_nickname": "Başka bir takma ad seç: 2-20 karakter, kırıcı söz olmadan.",
+    "bad_country": "Listeden bir ülke seç.",
+    "sign_in_first": "Önce giriş yap.",
+    "country_locked": "Ülkeni 30 günde bir değiştirebilirsin.",
+    "need_nickname": "Önce bir takma ad ve bayrak seç.",
+    "no_challenge": "Bu meydan okumayı bulamadık. Bağlantıyı denetle.",
+    "not_practice": "Yalnızca alıştırma rotaları meydan okumaya dönüşebilir."
   },
   "stats": {
     "title": "İstatistiklerim",
@@ -378,5 +386,64 @@
     "neighbours": "6 ya da daha çok komşusu var",
     "big": "Nüfusu 50 milyon ya da daha çok",
     "small": "Nüfusu 5 milyon ya da daha az"
+  },
+  "modes": {
+    "weekly": "Haftanın meydan okuması",
+    "practice": "Alıştırma",
+    "challenge": "Arkadaş meydan okuması"
+  },
+  "ranking": {
+    "who": "Kim",
+    "when": "Ne zaman",
+    "world": "Dünya",
+    "mine": "Ülkem",
+    "countries": "Ülkeler arası",
+    "day": "Bugün",
+    "week": "Bu hafta",
+    "all": "Tüm zamanlar",
+    "place": "Sıran {place} / {players}",
+    "see": "Sıralamayı gör",
+    "invite": "Sıralamaya katıl",
+    "join": "Sıralamaya katıl",
+    "joinNote": "Bir takma ad ve temsil ettiğin ülkeyi seç. Günlük rotan bugünden başlayarak sayılır.",
+    "joinNow": "Katıl",
+    "near": "Çevrendekiler",
+    "none": "Henüz sonuç yok.",
+    "rank": "Sıra",
+    "player": "Oyuncu",
+    "points": "Puan",
+    "time": "Süre",
+    "country": "Ülke",
+    "average": "Ortalama puan",
+    "players": "Oyuncular",
+    "fewest": "Bir ülke, en az {count} oyuncusunun sonucu olunca görünür.",
+    "share": "Sıralamayı paylaş",
+    "report": "Bildir",
+    "reportSure": "Bildirimi onayla",
+    "reported": "Teşekkürler. {name} artık sana görünmeyecek.",
+    "scoring": "Mükemmel 100 puan, +0 90 puan; her fazla tahmin 10, her ipucu 5 puan düşürür. Eşitlikte hızlı olan öne geçer."
+  },
+  "profile": {
+    "title": "Adın ve bayrağın",
+    "nickname": "Takma ad",
+    "country": "Bayrağın",
+    "represent": "Temsil ettiğin ülke",
+    "choose": "Bir ülke seç",
+    "locked": "Ülkeni şu tarihten sonra değiştirebilirsin: {date}.",
+    "note": "Diğer oyuncular takma adını ve bayrağını görür. Tam adını kullanma.",
+    "save": "Kaydet"
+  },
+  "challenge": {
+    "title": "Arkadaşlarına meydan oku",
+    "note": "Bu rotayı ayarlarıyla arkadaşlarına gönder. Bir takma ad ve bayrak yeter, hesap gerekmez.",
+    "make": "Meydan okuma bağlantısı oluştur",
+    "ready": "Bağlantın hazır. Her arkadaşının dilediği zaman bir hakkı var.",
+    "invite": "Rahal'da beni geçebilir misin?",
+    "board": "Meydan okuma sıralaması",
+    "playing": "Şu an oynuyor",
+    "usedHints": "Kullanılan ipucu: {count}",
+    "welcome": "Bir arkadaşın sana Rahal'da meydan okuyor. Tek hakkın var, süre düğmeye basınca başlar.",
+    "guesses": "Tahmin hakkı: {count}",
+    "play": "Meydan okumaya başla"
   }
 }

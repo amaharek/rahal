@@ -1,7 +1,11 @@
+import time
+import uuid
 from typing import Any
 
 import httpx
+import jwt
 
+from app.config import settings
 from app.packs import packs
 from rahal_engine import Route
 
@@ -34,3 +38,12 @@ async def lose(client: httpx.AsyncClient, game: dict[str, Any]) -> dict[str, Any
     for unit in [u for u in islands if u not in skip][: game["limit"]]:
         game = await ok(client.post(f"/api/games/{game['id']}/guesses", json={"unit": unit}))
     return game
+
+
+def token(user: uuid.UUID, **claims: object) -> str:
+    body = {"sub": str(user), "aud": "authenticated", "exp": time.time() + 60, **claims}
+    return jwt.encode(body, settings().jwt_secret, algorithm="HS256")
+
+
+async def sign_in(client: httpx.AsyncClient, user: uuid.UUID) -> dict:
+    return await ok(client.post("/api/session", json={"access_token": token(user)}))

@@ -10,9 +10,11 @@ import type { Game, GameRequest, Guess } from "@/lib/types";
 import { type GameHandle, useGame } from "@/lib/useGame";
 import { useGameTitle } from "@/lib/words";
 import { BonusRounds } from "./BonusRounds";
+import { ChallengeBoard, ChallengeMaker } from "./Challenge";
 import { GameMap, type Land } from "./GameMap";
 import { GuessBox } from "./GuessBox";
 import { Intro } from "./Intro";
+import { MyPlace } from "./MyPlace";
 import { ResultPanel } from "./ResultPanel";
 import { WorldChart } from "./WorldChart";
 
@@ -100,6 +102,8 @@ export function Board({
         {over ? (
           <ResultPanel game={game} nameOf={nameOf} onAgain={onAgain ?? reopen}>
             {(game.mode === "daily" || game.mode === "weekly") && <WorldChart game={game} />}
+            {game.mode === "daily" && game.map === "world" && <MyPlace />}
+            {game.challenge && <ChallengeBoard code={game.challenge} />}
             {game.map === "world" && (game.mode === "daily" || game.mode === "archive") && (
               <BonusRounds game={game} places={places} />
             )}
@@ -135,6 +139,7 @@ export function Board({
         )}
         <GuessList guesses={game.guesses} nameOf={nameOf} />
         {!over && <Hints game={game} busy={busy} onHint={hint} />}
+        {(game.mode === "practice" || game.mode === "shared") && <ChallengeMaker game={game} />}
       </div>
     </div>
   );

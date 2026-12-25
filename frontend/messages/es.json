@@ -20,7 +20,8 @@
     "practice": "Práctica",
     "archive": "Archivo",
     "weekly": "Reto semanal",
-    "maps": "Mapas"
+    "maps": "Mapas",
+    "rankings": "Clasificación"
   },
   "list": {
     "comma": ", "
@@ -231,7 +232,14 @@
     "already_signed_in": "Ya has entrado, así que tus datos están a salvo.",
     "bad_code": "El código es incorrecto o ha caducado.",
     "not_finished": "Termina antes la partida.",
-    "link_expired": "El enlace ha caducado. Pide uno nuevo."
+    "link_expired": "El enlace ha caducado. Pide uno nuevo.",
+    "bad_nickname": "Elige otro apodo: de 2 a 20 caracteres y sin ofensas.",
+    "bad_country": "Elige un país de la lista.",
+    "sign_in_first": "Entra primero.",
+    "country_locked": "Puedes cambiar de país una vez cada 30 días.",
+    "need_nickname": "Elige antes un apodo y una bandera.",
+    "no_challenge": "No encontramos ese reto. Revisa el enlace.",
+    "not_practice": "Solo las rutas de práctica pueden ser un reto."
   },
   "stats": {
     "title": "Mis datos",
@@ -378,5 +386,64 @@
     "neighbours": "Tiene 6 vecinos o más",
     "big": "Tiene 50 millones de habitantes o más",
     "small": "Tiene 5 millones de habitantes o menos"
+  },
+  "modes": {
+    "weekly": "Reto semanal",
+    "practice": "Práctica",
+    "challenge": "Reto entre amigos"
+  },
+  "ranking": {
+    "who": "Quién",
+    "when": "Cuándo",
+    "world": "Mundo",
+    "mine": "Mi país",
+    "countries": "País contra país",
+    "day": "Hoy",
+    "week": "Esta semana",
+    "all": "Desde siempre",
+    "place": "Eres el número {place} de {players}",
+    "see": "Ver la clasificación",
+    "invite": "Entrar en la clasificación",
+    "join": "Entra en la clasificación",
+    "joinNote": "Elige un apodo y el país que representas. Tu ruta diaria cuenta desde hoy.",
+    "joinNow": "Participar",
+    "near": "A tu alrededor",
+    "none": "Aún no hay resultados.",
+    "rank": "Puesto",
+    "player": "Jugador",
+    "points": "Puntos",
+    "time": "Tiempo",
+    "country": "País",
+    "average": "Media de puntos",
+    "players": "Jugadores",
+    "fewest": "Un país aparece cuando al menos {count} de sus jugadores tienen resultado.",
+    "share": "Compartir la clasificación",
+    "report": "Denunciar",
+    "reportSure": "Confirmar denuncia",
+    "reported": "Gracias. No volverás a ver a {name}.",
+    "scoring": "Perfecto son 100 puntos, +0 son 90, cada intento extra resta 10 y cada pista 5. Con los mismos puntos, gana el más rápido."
+  },
+  "profile": {
+    "title": "Tu nombre y tu bandera",
+    "nickname": "Apodo",
+    "country": "Tu bandera",
+    "represent": "País que representas",
+    "choose": "Elige un país",
+    "locked": "Puedes cambiar de país a partir del {date}.",
+    "note": "Los demás ven tu apodo y tu bandera. No uses tu nombre completo.",
+    "save": "Guardar"
+  },
+  "challenge": {
+    "title": "Reta a tus amigos",
+    "note": "Envía esta ruta con sus ajustes a tus amigos. Les basta un apodo y una bandera, sin cuenta.",
+    "make": "Crear enlace del reto",
+    "ready": "El enlace está listo. Cada amigo tiene un intento, cuando quiera.",
+    "invite": "¿Me ganas en Rahal?",
+    "board": "Clasificación del reto",
+    "playing": "Jugando ahora",
+    "usedHints": "Pistas usadas: {count}",
+    "welcome": "Un amigo te reta a una ruta en Rahal. Tienes una sola oportunidad y el tiempo empieza al pulsar el botón.",
+    "guesses": "Intentos permitidos: {count}",
+    "play": "Empezar el reto"
   }
 }

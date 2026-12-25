@@ -1,20 +1,18 @@
 """Signing in, and never losing stats (R-17)."""
 
-import secrets
 import uuid
 from datetime import timedelta
 
 import jwt
-from sqlalchemy import delete, func, select, update
+from sqlalchemy import and_, delete, func, or_, select, update
 from sqlalchemy.orm import aliased
 
+from .codes import new_code
 from .config import settings
 from .db import Db
 from .errors import problem
 from .models import Event, Game, Player, Transfer, now
 
-# No 0/O or 1/I/L, so a code can be read out loud.
-LETTERS = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"
 CODE_LIFE = timedelta(minutes=15)
 
 
@@ -50,14 +48,21 @@ async def sign_in(db: Db, guest: Player | None, user_id: uuid.UUID) -> Player:
 
 async def _merge(db: Db, guest: Player, account: Player) -> None:
     """Moves a guest's games over. Where both played the same day, the account's game stays."""
+    if account.nickname is None:
+        account.nickname, account.country = guest.nickname, guest.country
     theirs = aliased(Game)
     played = (
         select(theirs.id)
         .where(
             theirs.player_id == account.id,
-            theirs.mode == Game.mode,
-            theirs.map_id == Game.map_id,
-            theirs.day == Game.day,
+            or_(
+                and_(
+                    theirs.mode == Game.mode,
+                    theirs.map_id == Game.map_id,
+                    theirs.day == Game.day,
+                ),
+                theirs.challenge == Game.challenge,
+            ),
         )
         .exists()
     )
@@ -82,8 +87,7 @@ async def make_code(db: Db, player: Player) -> Transfer:
     if player.user_id is not None:
         raise problem(409, "already_signed_in")
     await db.execute(delete(Transfer).where(Transfer.player_id == player.id))
-    code = "".join(secrets.choice(LETTERS) for _ in range(8))
-    transfer = Transfer(code=code, player_id=player.id, expires_at=now() + CODE_LIFE)
+    transfer = Transfer(code=new_code(), player_id=player.id, expires_at=now() + CODE_LIFE)
     db.add(transfer)
     await db.flush()
     return transfer

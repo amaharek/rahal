@@ -38,6 +38,7 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
     daily: game.map === "world" ? "" : `/play/${game.map}`,
     archive: `/archive/${game.map}/${game.day}`,
     weekly: "/weekly",
+    challenge: `/c/${game.challenge}`,
   };
   const link = game.mode in shared ? `${site}${shared[game.mode]}` : routeLink;
   const score = isolate(`${n(used)}/${game.limit === null ? "∞" : n(game.limit)}`);
@@ -118,7 +119,7 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
         <Link href={`/archive?map=${game.map}`} className="btn">
           {t("archive.another")}
         </Link>
-      ) : (
+      ) : game.mode === "challenge" ? null : (
         <button type="button" className="btn" onClick={onAgain}>
           {t("result.again")}
         </button>

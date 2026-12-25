@@ -16,7 +16,7 @@ export function useResultName(): (result: Pick<Result, "won" | "perfect" | "extr
   };
 }
 
-const NAMED = new Set(["weekly", "practice"]);
+const NAMED = new Set(["weekly", "practice", "challenge"]);
 
 /** A game's title, such as "رحّال #24". */
 export function useGameTitle(): (game: Game) => string {
@@ -27,7 +27,7 @@ export function useGameTitle(): (game: Game) => string {
     const name = t("app.name");
     const place = game.map === "world" ? "" : maps.find((m) => m.id === game.map)?.name;
     const map = place ? ` · ${place}` : "";
-    const mode = NAMED.has(game.mode) ? ` · ${t(`nav.${game.mode}`)}` : "";
+    const mode = NAMED.has(game.mode) ? ` · ${t(`modes.${game.mode}`)}` : "";
     const number = game.number ? ` ${isolate(`#${n(game.number)}`)}` : "";
     return `${name}${mode}${number}${map}`;
   };

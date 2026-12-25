@@ -13,6 +13,7 @@ const PAGES = [
   { href: "/archive", key: "archive" },
   { href: "/weekly", key: "weekly" },
   { href: "/maps", key: "maps" },
+  { href: "/rankings", key: "rankings" },
   { href: "/stats", key: "stats" },
   { href: "/help", key: "help" },
   { href: "/account", key: "account" },

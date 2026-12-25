@@ -10,7 +10,7 @@ WORKERS ?= 6
 
 .DEFAULT_GOAL := help
 .PHONY: help up down dev logs ps migrate migration data install lint format typecheck \
-        test test-engine test-api test-web test-db e2e check load reset
+        reported hide show test test-engine test-api test-web test-db e2e check load reset
 
 help: ## Show this list
 	@awk -F':.*## ' '/^[a-z0-9-]+:.*## / {printf "  \033[36m%-12s\033[0m %s\n", $$1, $$2}' $(MAKEFILE_LIST)
@@ -40,6 +40,17 @@ ps: ## Show what is running
 reset: ## Stop everything and delete the local database (asks first)
 	@printf "This deletes the local Rahal database. Type yes to go on: "; \
 	read answer; [ "$$answer" = yes ] && $(DEV) down --volumes --remove-orphans || echo "Nothing deleted."
+
+# --- Moderation ---------------------------------------------------------------
+
+reported: ## List the players others have reported
+	@$(COMPOSE) exec api python -m app.admin reported
+
+hide: ## Hide a player from every ranking: make hide player=ID
+	@$(COMPOSE) exec api python -m app.admin hide $(player)
+
+show: ## Bring a hidden player back: make show player=ID
+	@$(COMPOSE) exec api python -m app.admin show $(player)
 
 # --- Data --------------------------------------------------------------------
 
