@@ -1,6 +1,7 @@
 # Rahal (رحّال)
 
 An Arabic-first daily geography game: connect two countries by naming the ones between them.
+Three questions a day about Arab and Muslim history come with it.
 What we are building, and why, is in [PRD.md](PRD.md). Progress is tracked in
 [issue #40](https://github.com/amaharek/rahal/issues/40).
 
@@ -36,6 +37,10 @@ You also need [uv](https://docs.astral.sh/uv/) and Node 24.
 
 | `make android`, `make ios` | Builds a phone app and opens it |
 | `make e2e-android` | Tests the Android app on the emulator |
+
+**Daily content:** the borders, names and first 30 routes are in `data/overrides.yaml`, and the
+questions are in `data/questions.yaml`. Run `make data` after changing them. The 30 routes start on
+`RAHAL_FIRST_DAY`, so set it to the launch day.
 
 **Moderation:** `make reported` lists reported players, `make hide player=ID` and
 `make show player=ID` hide them or bring them back. A player reported by five different accounts is

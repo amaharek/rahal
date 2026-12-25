@@ -7,7 +7,7 @@
 ## TL;DR
 
 Travle is a daily puzzle where you connect two countries by naming the ones between them. It comes in 28 languages, and none of them is Arabic.
-Rahal is the same game built for Arabic first, in 8 languages, on the web and as iPhone and Android apps, with two things we did not find in Travle: live races between friends, and rankings by country.
+Rahal is the same game built for Arabic first, in 8 languages, on the web and as iPhone and Android apps, with three things we did not find in Travle: live races between friends, rankings by country, and three daily questions about Arab and Muslim history.
 We'll know it works if 40% of new players are still playing a week later ([M-1](#m-1)) and at least half of them play in Arabic ([M-2](#m-2)).
 
 ## Problem
@@ -47,12 +47,13 @@ Travle's whole game and all its modes, in Arabic and 7 other languages, plus liv
 | Compare with the world | "Top X%" chart | Leaderboards | Full ranking |
 | Live race, same moment | Not found | None listed | **Yes** |
 | Ranking by country | Not found | None listed | **Yes** |
+| Daily questions on Arab and Muslim history | Not found | None listed | **Yes** |
 
 *Checked 2026-12-24 from Travle's site and the app's store page. "Not found" means we looked and saw no sign of it.*
 
 ## Travle feature table
 
-Every feature we found in Travle, and what we do with it. Phases are defined [below](#phases). The MVP is Phases 0–5.
+Every feature we found in Travle, and what we do with it. Phases are defined [below](#phases). The MVP is Phases 0–5c.
 
 | Travle feature | In Rahal | Phase | Where |
 |---|---|---|---|
@@ -62,7 +63,7 @@ Every feature we found in Travle, and what we do with it. Phases are defined [be
 | Warnings for unknown, repeated or not-allowed guesses | Yes | 1 | [R-03](#r-03) |
 | Five levels of guess feedback | Yes | 1 | [R-04](#r-04) |
 | Guess limit based on route length | Yes | 1 | [R-05](#r-05) |
-| Three hints: next outline, all outlines, initials | Yes | 1 | [R-06](#r-06) |
+| Three hints: one outline, all outlines, initials | Yes | 1 | [R-06](#r-06) |
 | Border rules for bridges, exclaves, islands, territories | Yes | 0 | [R-07](#r-07) |
 | Country search box | Yes, better for Arabic | 1 | [R-08](#r-08) |
 | Map of guesses, zoom, past-guess list | Yes | 1 | [R-09](#r-09) |
@@ -128,10 +129,12 @@ The game refuses unknown names, repeats, the start country, the end country, and
 | Mark | Meaning | Rule |
 |---|---|---|
 | ✅ | On track | Remaining drops, and the country connects to the start through your guesses |
-| 🟩 | Right, but not next | Remaining drops, but it doesn't connect to the start yet |
-| 🟧 | Close | Remaining doesn't drop; the best path through it is at most 1 guess longer than the best path |
-| 🟥 | Detour | The best path through it is longer than that |
+| 🟩 | Right, not joined yet | Remaining drops, but it doesn't connect to the start yet |
+| 🟧 | Close | Remaining doesn't drop. The way from the start to this country, plus the way on to the end, is at most 1 guess longer than the best path |
+| 🟥 | Detour | It is longer than that |
 | ⬛ | Different landmass | No land path reaches it |
+
+The two ways are counted separately, as Travle does, so a country both ways pass through counts twice. This matches the example in Travle's help and the 16 marks we saw there, all from one route.
 
 Marks depend on earlier guesses. Example, Spain to Austria: Germany first is 🟩. Italy after that is 🟧, because Germany already got you closer. ⬛ is about land, not continents: many good routes cross from Africa to Asia to Europe.
 
@@ -146,7 +149,7 @@ A 6-country answer gives 11 guesses. The counter shows guesses used and the tota
 
 <a id="r-06"></a>
 **R-06 · Stuck players can use three hints** · *Phase 1*
-They unlock one after another, in this order: the outline of the next country, the outlines of all remaining countries, the initials of the remaining countries. Hints don't use up guesses, but they show in the shared result and lower ranking points ([R-30](#r-30)).
+They unlock one after another, in this order: the outline of a country on the way, the outlines of all remaining countries, the initials of the remaining countries. Hints don't use up guesses, but they show in the shared result and lower ranking points ([R-30](#r-30)).
 
 <a id="r-07"></a>
 **R-07 · Borders follow one published set of rules** · *Phase 0*
@@ -156,7 +159,7 @@ They unlock one after another, in this order: the outline of the next country, t
 | Bridges, tunnels and causeways count, once built | UK–France, Denmark–Sweden, **Saudi Arabia–Bahrain**, Malaysia–Singapore |
 | Touching at a point counts | — |
 | Separate pieces of a country are not joined to each other | No Spain–Morocco through Ceuta. Russia's Kaliningrad gives no path from Russia to Poland |
-| Palestine is the one exception: it is joined ([D-15](#d-15)) | Egypt–Palestine–Jordan is a path |
+| Palestine is one country, from the sea to the river, and the Golan is Syrian ([D-15](#d-15)) | Palestine borders Egypt, Jordan, Lebanon and Syria |
 | Island links are allowed in three named cases | Ireland–UK, Indonesia–Malaysia, Greenland–Canada |
 | Far-away territories are their own entry | French Guiana is separate from France |
 | Planned bridges don't count | Egypt–Saudi Arabia |
@@ -176,11 +179,11 @@ Search works in the player's language and in English at the same time. It ignore
 
 <a id="r-09"></a>
 **R-09 · The map shows your progress** · *Phase 1*
-Start, end and guessed countries are drawn and named. Guesses not yet connected to the start are grey. Players can zoom and move the map, and open a list of past guesses with their marks. The map itself never flips for right-to-left languages.
+Every guess appears at once in its real place, whatever the order, named and in the colour of its mark. The map moves so that all guesses stay in view. Countries joined to the start get a dark border. On a phone, the map and the guess box stay on screen together while the keyboard is open. Past guesses are listed with their marks. Winning draws the route from start to end and stamps it. Players can zoom and move the map. It never flips for right-to-left languages.
 
 <a id="r-10"></a>
 **R-10 · A new player understands the game in under a minute** · *Phase 1*
-Help covers the goal, the marks, the hints and the border rules, using one worked example with countries the player is likely to know.
+The first screen has one line of help above the guess box, and asks nothing else until a game is finished. The first 30 daily routes are picked by hand: familiar countries, 3 to 5 between start and end. Help covers the goal, the marks, the hints and the border rules, using one worked example with countries the player is likely to know.
 
 ### After the game
 
@@ -350,12 +353,23 @@ Install to the home screen. A feedback form in every language. A privacy page an
 **R-41 · Rahal is on the phone, not only in the browser** · *Phase 5b*
 An iPhone app and an Android app with every MVP feature, in all 8 languages. They add what a website can't do well: a daily notification, the phone's share menu, vibration on a guess, and links that open the app. Players in the app, on the website and in both play the same routes, race each other and share one set of stats when signed in. Without a connection the app still opens and says what is wrong.
 
+<a id="r-42"></a>
+**R-42 · Three questions a day about our cities and history** · *Phase 5c*
+Such as: which city was Salah al-Din born in? Everyone gets the same three: one easy, one medium, one harder. They cover Arab and Muslim history and geography from the dawn of Islam to today. There is no timer.
+
+- Four cities to choose from and two tries. A wrong city is pinned on the map, with the distance and direction to the right one.
+- After each question the map shows the city, its country today and one fact. Every question has a "report a mistake" link.
+- ✅ first try, 🟧 second try, 🟥 missed. The line can be shared and joins the daily result ([R-12](#r-12)). There are no points and no effect on streaks or rankings.
+- As with routes, the answer never reaches the player's device before the question is over ([D-07](#d-07)).
+
+The questions are in `data/questions.yaml`: 92 of them, enough for about a month. Each names its source. **None has been checked by a historian yet** ([Q-6](#q-6)).
+
 ## Non-goals
 
 - **Payments, ads and memberships.** See [D-11](#d-11) and [Q-3](#q-3).
 - **Playing without a connection.** The server checks every guess ([D-07](#d-07)).
 - **Racing strangers.** Private rooms come first ([D-06](#d-06)).
-- **A standalone quiz, achievements or an admin tool for quiz questions.** See [D-05](#d-05).
+- **Achievements, endless quizzes or an admin tool for questions.** Questions are three a day, kept in one file. See [D-05](#d-05).
 - **Chat.** Rooms show marks only, so there is nothing to moderate but nicknames.
 
 ## Success metrics
@@ -393,6 +407,7 @@ Each phase ends with a check that either passes or doesn't. There are no dates, 
 | [4 · Rankings and links](#phase-4) | Global and country rankings, challenge links | Faked results are rejected |
 | [5 · Live races](#phase-5) | Private rooms | **MVP launch** |
 | [5b · iPhone and Android apps](#phase-5b) | Both apps, from the same screens | Both apps pass the checks below on real phones |
+| [5c · Worth coming back to](#phase-5c) | The map as the heart of the game, three daily questions | Ten people play it on a private address |
 | [6 · After the MVP](#phase-6) | The rest of Travle, matchmaking, income | Planned after launch |
 
 <a id="phase-0"></a>
@@ -473,6 +488,31 @@ Part of the MVP. It has its own number so the phases after it keep theirs.
 - A link sent by a friend opens the right screen in the app.
 - Both apps are ready to send to the stores. Sending them waits for [Q-4](#q-4) and [Q-5](#q-5).
 
+<a id="phase-5c"></a>
+### Phase 5c · Worth coming back to
+
+Part of the MVP. It comes from the reviews by a UX designer and a game designer on 2026-12-25 (both AI reviewers), ranked by the product review after them.
+
+**Now, before anyone outside sees it**
+1. The map stays in view, and every guess lands on it in its mark's colour ([R-09](#r-09)). *Built.*
+2. Maps from an Arab and Muslim point of view ([D-15](#d-15)). *Built.*
+3. Fairer "close" marks ([R-04](#r-04)) and 30 hand-picked first routes ([R-10](#r-10)). *Built.*
+4. A clear first screen and a short menu: Today, Questions, Race, My stats, Help. *Built.*
+5. Winning draws and stamps the route, then shows the streak and one Share button. *Built.*
+6. Three questions a day ([R-42](#r-42)). *Built, facts not reviewed.*
+7. A private web address with backups, error alerts and a simple daily count. *Not started: needs [Q-4](#q-4).*
+
+**Next, before a public beta and the stores:** better races (3–5 familiar countries, 45 seconds left once someone wins, quick rematch); deleting an account from inside the app, which the stores require; native reviewers and real phones; weeks that go from easy to hard; more Arab character in the design, and the app's four tabs on the phone website too.
+
+**Later:** questions tied to today's route, race points, hint costs.
+
+**Suggested to hide at launch, not decided:** weekly, bonus rounds, regional maps, rankings, the world chart, map settings, and each language until a native speaker approves it.
+
+**Done when**
+- Five first-time Arabic players finish a game without help.
+- Four in ten of the first players play again a week later ([M-1](#m-1)).
+- Half of those who finish the route also finish the questions.
+
 <a id="phase-6"></a>
 ### Phase 6 · After the MVP
 
@@ -501,9 +541,10 @@ Likely order, to be decided with real numbers: racing strangers; more Arab maps;
 *Why:* copying Travle's text, data files or name invites a legal claim. Its public files are fine to check our rules against, not to ship.
 
 <a id="d-05"></a>
-**D-05 · No standalone quiz or achievements in the MVP**, although the old version has both.
-*Why:* Travle has neither, and they would split a small audience. The bonus rounds ([R-21](#r-21), [R-22](#r-22)) cover the same interest.
-*Revisit if:* more than half of daily players finish a bonus round.
+**D-05 · Three daily questions, but no achievements in the MVP.**
+*Why:* the owner's decision, 2026-12-25: questions about our own history give people a second reason to come back, and Travle has nothing like it. Three a day keep them small enough not to split the audience.
+*Replaces:* "no standalone quiz".
+*Revisit if:* fewer than half of those who finish the route finish the questions.
 
 <a id="d-06"></a>
 **D-06 · Links first, then private rooms, then strangers.**
@@ -546,8 +587,9 @@ Likely order, to be decided with real numbers: racing strangers; more Arab maps;
 *Why:* asking people to sign up before their first game loses them. Rankings need an account to limit each person to one try.
 
 <a id="d-15"></a>
-**D-15 · Palestine is one joined country.** Naming it connects Egypt to Jordan. Palestine and Israel both appear.
-*Why:* the owner's decision, 2026-12-24. It is a named exception to the rule on separate pieces in [R-07](#r-07).
+**D-15 · Our maps show the world from an Arab and Muslim point of view.** Palestine is one country from the sea to the river, and there is no Israel on the map, in the search box or in the questions. The Golan is part of Syria.
+*Why:* the owner's decision, 2026-12-25. It replaces the one from the day before, where both appeared.
+*How:* `cede` and `merge` in `data/overrides.yaml`. Other lands can follow the same way once [Q-7](#q-7) is answered.
 
 <a id="d-16"></a>
 **D-16 · Algeria's regional map comes after the MVP.**
@@ -580,6 +622,14 @@ Travle uses ads plus a paid ad-free membership. A classroom version for schools 
 <a id="q-5"></a>
 **Q-5 · Who publishes the apps?** — Owner: Abdelrahman Maharek · Needed by: before the apps go to the stores. Blocks the last step of [Phase 5b](#phase-5b).
 Apple and Google each need a paid developer account in someone's name or a company's, and whoever holds the Android signing key controls every update.
+
+<a id="q-6"></a>
+**Q-6 · Who checks the history questions?** — Owner: **needs one** · Needed by: before the first players. Blocks [R-42](#r-42).
+Someone who knows Arab and Muslim history should read at least the first 42 questions, their facts and their Arabic. Dates and birthplaces in old sources often disagree.
+
+<a id="q-7"></a>
+**Q-7 · Which other lands need their original name or borders?** — Owner: Abdelrahman Maharek · Needed by: before the public beta.
+Palestine and the Golan are done ([D-15](#d-15)). Not decided: Kashmir, East Turkestan, Ceuta and Melilla, Mayotte, Crimea, Chechnya, and Western Sahara ([Q-1](#q-1)). They stay as the map source shows them until then.
 
 ## References
 
