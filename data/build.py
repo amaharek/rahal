@@ -136,20 +136,28 @@ def build_world(src: dict, cfg: dict) -> dict:
     if cfg["switches"]["western_sahara"] == "morocco":
         merge["SAH"] = "MAR"
     split = set(rules["split"])
-    if not cfg["switches"]["palestine_joined"]:
-        split.add("PSX")
     rename = lambda c: rules["rename"].get(c, c)  # noqa: E731
 
     info = {f["properties"]["ADM0_A3"]: f["properties"] for f in load(src["ne_10m_countries"])}
     parts = defaultdict(list)
+    people = defaultdict(int)
+    for f in info.values():
+        people[merge.get(f["ADM0_A3"], f["ADM0_A3"])] += int(f["POP_EST"])
     for f in load(src["ne_10m_units"]):
         p = f["properties"]
         code = p["GU_A3"] if p["GU_A3"] in rules["territories"] else p["ADM0_A3"]
         if code in rules["territories"]:
             info[code] = p
+            people[code] = int(p["POP_EST"])
         if code in rules["exclude"]:
             continue
-        parts[merge.get(code, code)].append(shape(f["geometry"]).buffer(0))
+        geom = shape(f["geometry"]).buffer(0)
+        for cut in rules["cede"]:
+            if cut["from"] == code:
+                area = shapely.Polygon(cut["area"])
+                parts[cut["to"]].append(geom.intersection(area))
+                geom = geom.difference(area)
+        parts[merge.get(code, code)].append(geom)
     shapes = {c: unary_union(g) for c, g in parts.items()}
 
     # Each separate piece of a split country is its own node in the border graph.
@@ -195,9 +203,10 @@ def build_world(src: dict, cfg: dict) -> dict:
         units[uid] = {
             "names": names,
             "aliases": cfg["aliases"].get(uid, {}),
+            "short": rules["short"].get(uid, {}),
             "pieces": sorted(pieces[uid]),
             "continent": region,
-            "population": int(p["POP_EST"]),
+            "population": people[code],
             "coast": uid not in rules["landlocked"],
             "flag": flag,
             "endpoint": uid in linked and uid not in rules["not_endpoints"],
@@ -209,6 +218,7 @@ def build_world(src: dict, cfg: dict) -> dict:
         "released": "world" in cfg["released_maps"],
         "units": units,
         "edges": sorted(map(list, edges)),
+        "opening": [pair for week in rules["opening"] for pair in week],
     }
     write("world", pack, simplified({rename(c): g for c, g in shapes.items()}, 0.08, 2))
     write_facts(units)
@@ -300,12 +310,44 @@ def build_region(map_id: str, src: dict, cfg: dict, admin1: list[dict], world: d
     write(map_id, pack, simplified(shapes, 0.01, 3))
 
 
+ASKS = {"born", "died", "founded", "capital", "landmark", "event", "name"}
+ERAS = {"early", "golden", "empires", "modern"}
+
+
+def write_questions(world: dict) -> None:
+    """Checks the questions and turns them into what the server reads."""
+    bank = yaml.safe_load((HERE / "questions.yaml").read_text())
+    places = {}
+    for key, place in bank["places"].items():
+        country, at = place.pop("in"), place.pop("at")
+        if country not in world or set(place) != set(LANGS):
+            sys.exit(f"questions.yaml: check the place {key}")
+        places[key] = {"country": country, "at": at, "names": place}
+    seen = set()
+    for q in bank["questions"]:
+        q["not"] = q.get("not", [])
+        if not (
+            q["id"] not in seen
+            and q["ask"] in ASKS
+            and q["era"] in ERAS
+            and q["level"] in (1, 2, 3)
+            and {q["answer"], *q["not"]} <= set(places)
+            and set(q["about"]) == set(q["fact"]) == set(LANGS)
+        ):
+            sys.exit(f"questions.yaml: check the question {q['id']}")
+        seen.add(q["id"])
+    text = json.dumps({"places": places, "questions": bank["questions"]}, ensure_ascii=False, indent=1)
+    (PACKS / "questions.json").write_text(text + "\n")
+    print(f"questions: {len(seen)} about {len({q['answer'] for q in bank['questions']})} cities")
+
+
 def main() -> None:
     cfg = yaml.safe_load((HERE / "overrides.yaml").read_text())
     sources = yaml.safe_load((HERE / "sources.yaml").read_text())
     with ThreadPoolExecutor() as pool:
         paths = dict(zip(sources, pool.map(fetch, sources, sources.values()), strict=True))
     world = build_world(paths, cfg)
+    write_questions(world)
     admin1 = load(paths["ne_10m_admin1"])
     for map_id in cfg["regional"]:
         build_region(map_id, paths, cfg, admin1, world)

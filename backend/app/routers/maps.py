@@ -29,19 +29,21 @@ async def all_maps(lang: Lang, response: Response) -> list[dict[str, Any]]:
 
 @router.get("/{map_id}/names")
 async def names(map_id: str, lang: Lang, response: Response) -> list[dict[str, Any]]:
-    """Every name on a map, in the player's language and in English, for the search box."""
+    """Every place on a map, with its names in the player's language and in English."""
     response.headers["Cache-Control"] = DAY
     pack = get_pack(map_id)
     return [
         {
             "id": u.id,
             "name": u.names[lang],
+            "short": u.short.get(lang, u.names[lang]),
             "en": u.names["en"],
             "also": [*u.aliases.get(lang, []), *(u.aliases.get("en", []) if lang != "en" else [])],
             "flag": u.flag,
             "continent": u.continent,
             "endpoint": u.endpoint,
             "country": pack.facts is not None and u.id in pack.facts.countries,
+            "near": sorted(pack.unit_neighbours(u.id)),
         }
         for u in pack.units.values()
     ]

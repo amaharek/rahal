@@ -10,7 +10,18 @@ from .db import Db
 from .live import hub
 from .packs import packs
 from .players import KEY_HEADER
-from .routers import account, applinks, archive, bonus, extras, games, maps, rooms, social
+from .routers import (
+    account,
+    applinks,
+    archive,
+    bonus,
+    extras,
+    games,
+    maps,
+    questions,
+    rooms,
+    social,
+)
 
 
 @asynccontextmanager
@@ -31,7 +42,7 @@ app.add_middleware(
     expose_headers=[KEY_HEADER],
     max_age=600,
 )
-for part in (maps, games, archive, bonus, account, social, rooms, extras, applinks):
+for part in (maps, games, archive, bonus, questions, account, social, rooms, extras, applinks):
     app.include_router(part.router)
 
 

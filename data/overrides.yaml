@@ -2,8 +2,6 @@
 # rule set of PRD R-07, in data form. Change a decision here, run `make data`.
 
 switches:
-  # PRD Q-1. Joined: naming Palestine connects Egypt to Jordan.
-  palestine_joined: true
   # PRD Q-1, still open. "separate" or "morocco".
   western_sahara: separate
 
@@ -13,8 +11,12 @@ released_maps: [world, egypt, saudi, iraq, tunisia]
 world:
   # Not countries a player would name: Antarctica, reefs, bases, uninhabited land.
   exclude: [ATA, ATC, CLP, CSI, HMD, BJN, SCR, SER, PGA, SPI, BRI, BRT, KAS, UMI, IOA, IOT, SGS, ATF, PCN]
-  # Drawn as part of the country they are inside of, as Travle does.
-  merge: {CYN: CYP, SOL: SOM, KAB: KAZ, USG: CUB, CNM: CYP, ESB: CYP, WSB: CYP}
+  # The map follows an Arab and Muslim point of view (PRD D-15). Palestine is drawn whole, and the
+  # Golan is Syrian. The line follows the 1923 border: the upper Jordan and the lake's east shore.
+  cede:
+    - {from: ISR, to: SYR, area: [[35.66, 33.5], [35.66, 33.25], [35.635, 33.1], [35.625, 33.01], [35.62, 32.89], [35.65, 32.86], [35.66, 32.78], [35.68, 32.69], [35.68, 32.6], [36.1, 32.6], [36.1, 33.5]]}
+  # Drawn as part of the country they belong to.
+  merge: {ISR: PSX, CYN: CYP, SOL: SOM, KAB: KAZ, USG: CUB, CNM: CYP, ESB: CYP, WSB: CYP}
   # Far-away territories that are their own entry.
   territories: [GUF, MTQ, GLP, REU, MYT]
   rename: {PSX: PSE, SDS: SSD, SAH: ESH, KOS: XKX, ALD: ALA}
@@ -35,6 +37,23 @@ world:
     - [ESP, MAR]   # Ceuta and Melilla are separate pieces
     - [NAM, ZWE]   # They do not touch; the source map is too coarse here
   landlocked: [AFG, AND, ARM, AUT, AZE, BLR, BTN, BOL, BWA, BFA, BDI, CAF, TCD, CZE, SWZ, ETH, HUN, KAZ, XKX, KGZ, LAO, LSO, LIE, LUX, MKD, MWI, MLI, MDA, MNG, NPL, NER, PRY, RWA, SMR, SRB, SVK, SSD, CHE, TJK, TKM, UGA, UZB, VAT, ZMB, ZWE]
+  # Written on the map in place of names that would cover their neighbours.
+  short:
+    ARE: {ar: الإمارات, ur: امارات, fa: امارات, en: UAE, es: EAU, tr: BAE, fr: EAU, id: UEA}
+    USA: {ar: أمريكا, ur: امریکا, fa: آمریکا, en: USA, es: EE. UU., tr: ABD, fr: États-Unis, id: AS}
+    GBR: {ar: بريطانيا, ur: برطانیہ, fa: بریتانیا, en: UK, es: R. Unido, tr: B. Krallık, fr: R.-Uni, id: Inggris}
+    COD: {ar: الكونغو الديمقراطية, ur: جمہوری کانگو, fa: کنگو دموکراتیک, en: DR Congo, es: RD Congo, tr: DR Kongo, fr: RD Congo, id: RD Kongo}
+    CAF: {ar: أفريقيا الوسطى, ur: وسطی افریقہ, fa: آفریقای مرکزی, en: C. African Rep., es: R. Centroafricana, tr: Orta Afrika, fr: Centrafrique, id: Afrika Tengah}
+    BIH: {ar: البوسنة, ur: بوسنیا, fa: بوسنی, en: Bosnia, es: Bosnia, tr: Bosna, fr: Bosnie, id: Bosnia}
+  # The first 30 daily routes, picked by hand so that new players can win (product review, December
+  # 2026): 3 to 5 well-known countries, and an Arab country on at least four days in seven.
+  # Counted from the first day. After these, the routes are planned by rahal_engine/routes.py.
+  opening:
+    - [[LBY, SAU], [PRT, POL], [NGA, SOM], [OMN, IND], [POL, GRC], [SEN, EGY], [KOR, SYR]]
+    - [[ITA, SWE], [EGY, GRC], [TUN, KEN], [KWT, NPL], [KOR, HRV], [GHA, MAR], [ARG, CRI]]
+    - [[SAU, ROU], [FRA, FIN], [DJI, MRT], [IRN, KOR], [QAT, SDN], [SEN, CMR], [SOM, ZAF]]
+    - [[TUN, SYR], [IRL, AUT], [SAU, IND], [AZE, DEU], [DJI, ZMB], [IND, SGP], [LBN, ROU]]
+    - [[MAR, JOR], [OMN, BGD]]
   # Never a start or an end: territories and microstates few players know.
   not_endpoints: [GUF, ESH, HKG, MAC, GIB, MAF, SXM, GRL, VAT, SMR, AND, LIE, MCO, LUX, BRN, BHR, SGP, TLS, PNG, HTI, DOM, GBR, IRL, XKX]
 

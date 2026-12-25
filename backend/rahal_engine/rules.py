@@ -131,67 +131,16 @@ class Route:
     def _step(self, piece: str, guessed: frozenset[str]) -> int:
         return 0 if piece.split("#")[0] in guessed else 1
 
-    def through(self, unit: str, guessed: frozenset[str]) -> float:
-        """Fewest new units on a path that uses `unit` and visits nothing twice."""
-        return min(self._through(piece, guessed) for piece in self.pack.units[unit].pieces)
+    def by_way_of(self, unit: str, guessed: frozenset[str]) -> float:
+        """Fewest other new units needed to join `unit` to both ends.
 
-    def _through(self, middle: str, guessed: frozenset[str]) -> float:
-        """Two paths from `middle`, one to each end, that share no piece.
-
-        Two rounds of cheapest augmenting path on a graph where each piece is split into an
-        "in" and an "out" side, so that no piece can be used twice.
+        Each side is counted on its own, so stepping in and back out is allowed, as in Travle.
         """
-        if middle in self.closed:
-            return inf
-        used_edge: set[tuple[str, str]] = set()  # piece -> piece steps in the current paths
-        inside: set[str] = set()  # pieces the current paths pass through
-        total: float = self._step(middle, guessed)
-        ends = {self.first, self.last}
-        reached: set[str] = set()
-        for _ in range(2):
-            source = (middle, "out")
-            best: dict[tuple[str, str], float] = {source: 0}
-            came: dict[tuple[str, str], tuple[str, str]] = {}
-            queue = [source]
-            while queue:
-                node = queue.pop(0)
-                piece, side = node
-                cost = best[node]
-                moves: list[tuple[tuple[str, str], float]] = []
-                if side == "out":
-                    moves += [
-                        ((n, "in"), 0)
-                        for n in self.pack.neighbours[piece]
-                        if n not in self.closed and n != middle and (piece, n) not in used_edge
-                    ]
-                    if piece in inside:
-                        moves.append(((piece, "in"), -self._step(piece, guessed)))
-                else:
-                    if piece not in inside and piece not in ends:
-                        moves.append(((piece, "out"), self._step(piece, guessed)))
-                    moves += [((p, "out"), 0) for p, n in used_edge if n == piece]
-                for target, price in moves:
-                    if cost + price < best.get(target, inf):
-                        best[target] = cost + price
-                        came[target] = node
-                        queue.append(target)
-            goals = [(e, "in") for e in ends - reached if (e, "in") in best]
-            if not goals:
-                return inf
-            goal = min(goals, key=lambda g: best[g])
-            total += best[goal]
-            reached.add(goal[0])
-            node = goal
-            while node != source:
-                previous = came[node]
-                if previous[0] == node[0]:
-                    (inside.add if node[1] == "out" else inside.discard)(node[0])
-                elif previous[1] == "out":
-                    used_edge.add((previous[0], node[0]))
-                else:
-                    used_edge.discard((node[0], previous[0]))
-                node = previous
-        return total
+        ends = (self.first, self.last)
+        return min(
+            sum(self._costs(guessed, piece, end).get(end, inf) for end in ends)
+            for piece in self.pack.units[unit].pieces
+        )
 
 
 @dataclass(frozen=True)
@@ -283,7 +232,7 @@ class Game:
         if self.route.remaining(before | {unit}) < best:
             after = Game(self.route, None, [*self.guesses, Guess(unit, Mark.RIGHT)])
             return Mark.ON_TRACK if unit in after.connected else Mark.RIGHT
-        return Mark.CLOSE if self.route.through(unit, before) <= best + 1 else Mark.DETOUR
+        return Mark.CLOSE if self.route.by_way_of(unit, before) <= best + 1 else Mark.DETOUR
 
     def next_units(self) -> list[str]:
         """Units still to be named on the best path from here, in order. Used for hints."""

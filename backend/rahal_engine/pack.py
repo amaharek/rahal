@@ -22,6 +22,8 @@ class Unit:
     population: int = 0
     coast: bool = True
     flag: str | None = None
+    # A shorter name for the map, where the full one would cover its neighbours.
+    short: dict[str, str] = field(default_factory=dict)
 
     @property
     def main(self) -> str:
@@ -61,6 +63,8 @@ class MapPack:
     names: dict[str, str] = field(default_factory=dict)
     group: dict[str, Any] | None = None
     facts: Facts | None = None
+    # The first daily routes, picked by hand, as starts and ends.
+    opening: tuple[tuple[str, str], ...] = ()
 
     @classmethod
     def from_json(
@@ -85,6 +89,7 @@ class MapPack:
             names=pack.get("names", {}),
             group=pack.get("group"),
             facts=Facts.from_json(facts) if facts else None,
+            opening=tuple((start, end) for start, end in pack.get("opening", ())),
             units=units,
             neighbours={p: frozenset(n) for p, n in touching.items()},
             shapes={f["id"]: f["geometry"] for f in (shapes or {"features": []})["features"]},

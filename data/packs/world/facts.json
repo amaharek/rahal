@@ -128,9 +128,6 @@
    "ar": "موطني",
    "title": "Mawtini"
   },
-  "ISR": {
-   "title": "Hatikvah"
-  },
   "JPN": {
    "title": "Kimigayo"
   },
@@ -349,7 +346,6 @@
   "IRN",
   "IRQ",
   "ISL",
-  "ISR",
   "ITA",
   "JAM",
   "JOR",
@@ -730,9 +726,6 @@
   ],
   "ISL": [
    "is"
-  ],
-  "ISR": [
-   "he"
   ],
   "ITA": [
    "it"
@@ -1735,7 +1728,6 @@
    "FRA",
    "GRC",
    "HRV",
-   "ISR",
    "ITA",
    "LBN",
    "LBY",
@@ -1753,8 +1745,8 @@
    "DJI",
    "EGY",
    "ERI",
-   "ISR",
    "JOR",
+   "PSE",
    "SAU",
    "SDN",
    "YEM"

@@ -90,6 +90,30 @@ class Game(Base):
     finished_at: Mapped[datetime | None] = mapped_column(TIMESTAMP(timezone=True))
 
 
+class QuestionDay(Base):
+    """The questions of one day and the cities to choose from, saved like a planned route."""
+
+    __tablename__ = "question_days"
+
+    day: Mapped[date] = mapped_column(primary_key=True)
+    # [{"id": "saladin-born", "choices": ["tikrit", …]}, …]
+    questions: Mapped[list[dict[str, Any]]] = mapped_column(JSONB)
+
+
+class QuestionTries(Base):
+    """What a player answered on one day: the cities they tried, in order, for each question."""
+
+    __tablename__ = "question_tries"
+
+    player_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("players.id", ondelete="CASCADE"), primary_key=True
+    )
+    day: Mapped[date] = mapped_column(primary_key=True)
+    tries: Mapped[dict[str, list[str]]] = mapped_column(JSONB, default=dict)
+    started_at: Mapped[datetime] = mapped_column(TIMESTAMP(timezone=True), default=now)
+    finished_at: Mapped[datetime | None] = mapped_column(TIMESTAMP(timezone=True))
+
+
 class Challenge(Base):
     """A route with its settings, shared with friends by link (R-35)."""
 

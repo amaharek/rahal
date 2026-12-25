@@ -82,7 +82,6 @@ languages:
   IRN: [fa]
   IRQ: [ar, ku]
   ISL: [is]
-  ISR: [he]
   ITA: [it]
   JAM: [en]
   JOR: [ar]
@@ -238,7 +237,6 @@ anthems:
   IND: Jana Gana Mana
   IRL: Amhrán na bhFiann
   IRQ: {title: Mawtini, ar: موطني}
-  ISR: Hatikvah
   JPN: Kimigayo
   KEN: Ee Mungu Nguvu Yetu
   KHM: Nokor Reach
@@ -292,8 +290,8 @@ shared:
   org:OIC: [AFG, ALB, ARE, AZE, BEN, BFA, BGD, BHR, BRN, CIV, CMR, COM, DJI, DZA, EGY, GAB, GIN, GMB, GNB, GUY, IDN, IRN, IRQ, JOR, KAZ, KGZ, KWT, LBN, LBY, MAR, MDV, MLI, MOZ, MRT, MYS, NER, NGA, OMN, PAK, PSE, QAT, SAU, SDN, SEN, SLE, SOM, SUR, SYR, TCD, TGO, TJK, TKM, TUN, TUR, UGA, UZB, YEM]
   org:G20: [ARG, AUS, BRA, CAN, CHN, DEU, FRA, GBR, IDN, IND, ITA, JPN, KOR, MEX, RUS, SAU, TUR, USA, ZAF]
   soviet: [ARM, AZE, BLR, EST, GEO, KAZ, KGZ, LTU, LVA, MDA, RUS, TJK, TKM, UKR, UZB]
-  sea:mediterranean: [ALB, BIH, CYP, DZA, EGY, ESP, FRA, GRC, HRV, ISR, ITA, LBN, LBY, MAR, MCO, MLT, MNE, PSE, SVN, SYR, TUN, TUR]
-  sea:red: [DJI, EGY, ERI, ISR, JOR, SAU, SDN, YEM]
+  sea:mediterranean: [ALB, BIH, CYP, DZA, EGY, ESP, FRA, GRC, HRV, ITA, LBN, LBY, MAR, MCO, MLT, MNE, PSE, SVN, SYR, TUN, TUR]
+  sea:red: [DJI, EGY, ERI, JOR, PSE, SAU, SDN, YEM]
   sea:black: [BGR, GEO, ROU, RUS, TUR, UKR]
   sea:caspian: [AZE, IRN, KAZ, RUS, TKM]
   sea:baltic: [DEU, DNK, EST, FIN, LTU, LVA, POL, RUS, SWE]

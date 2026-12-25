@@ -52,7 +52,7 @@ async def planned_route(
             route, special = weekly_route(pack, day)
             rule = asdict(special)
         else:
-            route, rule = daily_route(pack, day), None
+            route, rule = daily_route(pack, day, day_number(day)), None
         plan = {
             "start": route.start,
             "end": route.end,

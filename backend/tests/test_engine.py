@@ -5,6 +5,7 @@ import random
 from datetime import date, timedelta
 from itertools import pairwise
 from pathlib import Path
+from typing import Any
 
 import pytest
 
@@ -14,9 +15,11 @@ from rahal_engine import (
     Mark,
     Refusal,
     Route,
+    apart,
     daily_route,
     extra_guesses,
     load_packs,
+    load_quiz,
     random_route,
     route_for,
     trivia,
@@ -24,7 +27,9 @@ from rahal_engine import (
     weekly_route,
 )
 
-PACKS = load_packs(Path(__file__).parents[2] / "data" / "packs")
+FOLDER = Path(__file__).parents[2] / "data" / "packs"
+PACKS = load_packs(FOLDER)
+QUIZ = load_quiz(FOLDER)
 WORLD = PACKS["world"]
 
 
@@ -50,7 +55,8 @@ def play(start: str, end: str, *guesses: str, blocked: tuple[str, ...] = ()) -> 
         ("GRL", "CAN"),
         ("PSE", "EGY"),
         ("PSE", "JOR"),
-        ("PSE", "ISR"),
+        ("PSE", "LBN"),
+        ("PSE", "SYR"),
         ("ESH", "MRT"),
         ("ESH", "MAR"),
         ("GUF", "BRA"),
@@ -89,6 +95,15 @@ def test_kaliningrad_still_joins_its_own_neighbours() -> None:
 
 def test_palestine_joins_egypt_to_jordan() -> None:
     assert play("LBY", "IRQ", "EGY", "PSE", "JOR").result.perfect
+
+
+def test_palestine_is_whole() -> None:
+    assert WORLD.unit_neighbours("PSE") == {"EGY", "JOR", "LBN", "SYR"}
+    for pack in PACKS.values():
+        assert "ISR" not in pack.units
+        for unit in pack.units.values():
+            names = [*unit.names.values(), *(a for v in unit.aliases.values() for a in v)]
+            assert not any("israel" in n.lower() or "إسرائيل" in n for n in names), unit.id
 
 
 def test_borders_go_both_ways() -> None:
@@ -144,9 +159,9 @@ def test_spain_to_austria_example() -> None:
         ("FRA", Mark.ON_TRACK),
         ("CHE", Mark.RIGHT),
         ("BEL", Mark.CLOSE),
-        ("POL", Mark.DETOUR),
-        ("PRT", Mark.DETOUR),
-        ("MCO", Mark.DETOUR),
+        ("POL", Mark.CLOSE),
+        ("PRT", Mark.CLOSE),
+        ("TUR", Mark.DETOUR),
         ("JPN", Mark.OFF_LAND),
         ("BRA", Mark.OFF_LAND),
         ("EGY", Mark.DETOUR),
@@ -154,6 +169,26 @@ def test_spain_to_austria_example() -> None:
 )
 def test_first_guess_marks(guess: str, mark: Mark) -> None:
     assert play("ESP", "AUT").guess(guess) is mark
+
+
+@pytest.mark.parametrize(
+    ("start", "end", "guesses"),
+    [
+        # From Travle's own help page.
+        ("ESP", "AUT", "DEU 🟩 ITA 🟧 SVK 🟧"),
+        # Travle's route of 24 December 2026, played four ways. It shows islands as 🟥.
+        ("GEO", "DNK", "KAZ 🟧 PRK 🟧 MNG 🟧 PRT 🟥 BRA ⬛"),
+        ("GEO", "DNK", "ARM 🟧 TKM 🟥 AUS ⬛ GRL ⬛"),
+        ("GEO", "DNK", "DEU 🟧 TUR 🟧 ITA 🟥 JPN ⬛"),
+        ("GEO", "DNK", "POL 🟧 TUR 🟧 RUS ✅"),
+    ],
+)
+def test_marks_match_travle(start: str, end: str, guesses: str) -> None:
+    signs = {"✅": "on_track", "🟩": "right", "🟧": "close", "🟥": "detour", "⬛": "off_land"}
+    words = guesses.split()
+    game = play(start, end)
+    for unit, sign in zip(words[::2], words[1::2], strict=True):
+        assert game.guess(unit) == signs[sign], unit
 
 
 def test_long_routes_may_cross_continents() -> None:
@@ -168,7 +203,7 @@ def test_the_help_page_example_is_true() -> None:
         ("JOR", Mark.RIGHT),
         ("EGY", Mark.ON_TRACK),
         ("SYR", Mark.CLOSE),
-        ("IRN", Mark.DETOUR),
+        ("AFG", Mark.DETOUR),
         ("JPN", Mark.OFF_LAND),
         ("PSE", Mark.ON_TRACK),
     ):
@@ -238,6 +273,26 @@ def test_a_year_of_daily_routes_follows_the_rules(part: int) -> None:
         used = [u for r in routes for u in r.on_shortest]
         assert len(used) == len(set(used))
         assert all(a.length != b.length for a, b in pairwise(routes))
+
+
+def test_the_opening_routes_are_easy_and_familiar() -> None:
+    """The first 30 days are picked by hand, and later map changes must not spoil them."""
+    routes = [daily_route(WORLD, date(2027, 1, 4), number) for number in range(1, 31)]
+    assert [(r.start, r.end) for r in routes] == list(WORLD.opening)
+    arab = {c for c, langs in WORLD.facts.languages.items() if "ar" in langs} | {"SOM", "DJI"}  # type: ignore[union-attr]
+    for r in routes:
+        assert r.possible
+        assert 3 <= r.length <= 6
+        # How Western Sahara is shown is still open, so no answer here depends on it.
+        assert "ESH" not in r.on_shortest
+    for week in (routes[i : i + 7] for i in range(0, 28, 7)):
+        used = [u for r in week for u in r.on_shortest]
+        assert len(used) == len(set(used))
+        assert len({r.start for r in week}) == len({r.end for r in week}) == 7
+        assert sum(bool({r.start, r.end, *r.best_path()} & arab) for r in week) >= 4
+    for a, b in pairwise(routes):
+        assert not {a.start, a.end} & {b.start, b.end, *b.on_shortest}
+        assert not {b.start, b.end} & a.on_shortest
 
 
 @pytest.mark.parametrize("map_id", [m for m in PACKS if m != "world"])
@@ -338,3 +393,60 @@ def test_trivia_can_always_be_told_apart() -> None:
     kinds = {r.kind for r in trivia(WORLD, ["LBY", "EGY", "PSE", "JOR", "IRQ"], "seed")}
     # Five Arabic-speaking countries: there is nothing to match by language.
     assert kinds == {"flag", "anthem", "population"}
+
+
+# R-42: questions
+
+
+def test_questions_do_not_repeat_for_four_weeks() -> None:
+    days = [QUIZ.of_day(n) for n in range(1, 29)]
+    asked = [q.id for day in days for q in day]
+    assert len(asked) == len(set(asked)) == 84
+    for day in days:
+        assert [q.level for q in day] == sorted(q.level for q in day)
+        assert day[0].level == 1
+        assert len({q.answer for q in day}) == len({q.subject for q in day}) == 3
+        assert len({q.era for q in day}) > 1
+    assert QUIZ.of_day(400)
+
+
+def test_choices_are_fair() -> None:
+    for q in QUIZ.questions.values():
+        choices = QUIZ.choices(q, "2027-01-06")
+        assert len(set(choices)) == 4
+        assert q.answer in choices
+        assert not q.excluded & set(choices)
+        assert choices == QUIZ.choices(q, "2027-01-06")
+    # The right city is not always on the same button.
+    places = {QUIZ.choices(q, "x").index(q.answer) for q in QUIZ.questions.values()}
+    assert places == {0, 1, 2, 3}
+
+
+def test_the_way_from_one_city_to_another() -> None:
+    cairo, baghdad = QUIZ.cities["cairo"], QUIZ.cities["baghdad"]
+    km, way = apart(cairo, baghdad)
+    assert 1270 < km < 1310
+    assert 60 < way < 80  # east, and a little north
+    assert apart(baghdad, cairo)[0] == km
+
+
+def test_every_city_is_drawn_inside_its_country() -> None:
+    for city in QUIZ.cities.values():
+        assert _inside(city.at, WORLD.shapes[city.country]), city.id
+
+
+def _inside(at: tuple[float, float], shape: dict[str, Any]) -> bool:
+    """Counts how often a line going east crosses the outline. The outlines are simplified, so
+    a city on the coast may lie a few kilometres outside."""
+    x, y = at
+    near = [(x, y), (x + 0.3, y), (x - 0.3, y), (x, y + 0.3), (x, y - 0.3)]
+    rings = [ring for polygon in shape["coordinates"] for ring in polygon]
+    return any(
+        sum(
+            (y1 > b) != (y2 > b) and a < (x2 - x1) * (b - y1) / (y2 - y1) + x1
+            for ring in rings
+            for (x1, y1), (x2, y2) in pairwise(ring)
+        )
+        % 2
+        for a, b in near
+    )

@@ -662,10 +662,6 @@
   ],
   [
    "EGY#1",
-   "ISR#1"
-  ],
-  [
-   "EGY#1",
    "LBY#1"
   ],
   [
@@ -941,22 +937,6 @@
    "TUR#1"
   ],
   [
-   "ISR#1",
-   "JOR#1"
-  ],
-  [
-   "ISR#1",
-   "LBN#1"
-  ],
-  [
-   "ISR#1",
-   "PSE#1"
-  ],
-  [
-   "ISR#1",
-   "SYR#1"
-  ],
-  [
    "ITA#1",
    "SMR#1"
   ],
@@ -1051,6 +1031,10 @@
   [
    "LAO#1",
    "VNM#1"
+  ],
+  [
+   "LBN#1",
+   "PSE#1"
   ],
   [
    "LBN#1",
@@ -1245,6 +1229,10 @@
    "RUS#1"
   ],
   [
+   "PSE#1",
+   "SYR#1"
+  ],
+  [
    "QAT#1",
    "SAU#1"
   ],
@@ -1337,6 +1325,128 @@
   "tr": "Dünya",
   "ur": "دنیا"
  },
+ "opening": [
+  [
+   "LBY",
+   "SAU"
+  ],
+  [
+   "PRT",
+   "POL"
+  ],
+  [
+   "NGA",
+   "SOM"
+  ],
+  [
+   "OMN",
+   "IND"
+  ],
+  [
+   "POL",
+   "GRC"
+  ],
+  [
+   "SEN",
+   "EGY"
+  ],
+  [
+   "KOR",
+   "SYR"
+  ],
+  [
+   "ITA",
+   "SWE"
+  ],
+  [
+   "EGY",
+   "GRC"
+  ],
+  [
+   "TUN",
+   "KEN"
+  ],
+  [
+   "KWT",
+   "NPL"
+  ],
+  [
+   "KOR",
+   "HRV"
+  ],
+  [
+   "GHA",
+   "MAR"
+  ],
+  [
+   "ARG",
+   "CRI"
+  ],
+  [
+   "SAU",
+   "ROU"
+  ],
+  [
+   "FRA",
+   "FIN"
+  ],
+  [
+   "DJI",
+   "MRT"
+  ],
+  [
+   "IRN",
+   "KOR"
+  ],
+  [
+   "QAT",
+   "SDN"
+  ],
+  [
+   "SEN",
+   "CMR"
+  ],
+  [
+   "SOM",
+   "ZAF"
+  ],
+  [
+   "TUN",
+   "SYR"
+  ],
+  [
+   "IRL",
+   "AUT"
+  ],
+  [
+   "SAU",
+   "IND"
+  ],
+  [
+   "AZE",
+   "DEU"
+  ],
+  [
+   "DJI",
+   "ZMB"
+  ],
+  [
+   "IND",
+   "SGP"
+  ],
+  [
+   "LBN",
+   "ROU"
+  ],
+  [
+   "MAR",
+   "JOR"
+  ],
+  [
+   "OMN",
+   "BGD"
+  ]
+ ],
  "released": true,
  "units": {
   "ABW": {
@@ -1358,7 +1468,8 @@
    "pieces": [
     "ABW#1"
    ],
-   "population": 106314
+   "population": 106314,
+   "short": {}
   },
   "AFG": {
    "aliases": {},
@@ -1379,7 +1490,8 @@
    "pieces": [
     "AFG#1"
    ],
-   "population": 38041754
+   "population": 38041754,
+   "short": {}
   },
   "AGO": {
    "aliases": {},
@@ -1401,7 +1513,8 @@
     "AGO#1",
     "AGO#2"
    ],
-   "population": 31825295
+   "population": 31825295,
+   "short": {}
   },
   "AIA": {
    "aliases": {},
@@ -1422,7 +1535,8 @@
    "pieces": [
     "AIA#1"
    ],
-   "population": 14731
+   "population": 14731,
+   "short": {}
   },
   "ALA": {
    "aliases": {},
@@ -1443,7 +1557,8 @@
    "pieces": [
     "ALA#1"
    ],
-   "population": 29884
+   "population": 29884,
+   "short": {}
   },
   "ALB": {
    "aliases": {},
@@ -1464,7 +1579,8 @@
    "pieces": [
     "ALB#1"
    ],
-   "population": 2854191
+   "population": 2854191,
+   "short": {}
   },
   "AND": {
    "aliases": {},
@@ -1485,7 +1601,8 @@
    "pieces": [
     "AND#1"
    ],
-   "population": 77142
+   "population": 77142,
+   "short": {}
   },
   "ARE": {
    "aliases": {
@@ -1532,7 +1649,17 @@
    "pieces": [
     "ARE#1"
    ],
-   "population": 9770529
+   "population": 9770529,
+   "short": {
+    "ar": "الإمارات",
+    "en": "UAE",
+    "es": "EAU",
+    "fa": "امارات",
+    "fr": "EAU",
+    "id": "UEA",
+    "tr": "BAE",
+    "ur": "امارات"
+   }
   },
   "ARG": {
    "aliases": {},
@@ -1553,7 +1680,8 @@
    "pieces": [
     "ARG#1"
    ],
-   "population": 44938712
+   "population": 44938712,
+   "short": {}
   },
   "ARM": {
    "aliases": {},
@@ -1574,7 +1702,8 @@
    "pieces": [
     "ARM#1"
    ],
-   "population": 2957731
+   "population": 2957731,
+   "short": {}
   },
   "ASM": {
    "aliases": {},
@@ -1595,7 +1724,8 @@
    "pieces": [
     "ASM#1"
    ],
-   "population": 55312
+   "population": 55312,
+   "short": {}
   },
   "ATG": {
    "aliases": {},
@@ -1616,7 +1746,8 @@
    "pieces": [
     "ATG#1"
    ],
-   "population": 97118
+   "population": 97118,
+   "short": {}
   },
   "AUS": {
    "aliases": {},
@@ -1637,7 +1768,8 @@
    "pieces": [
     "AUS#1"
    ],
-   "population": 25364307
+   "population": 25364307,
+   "short": {}
   },
   "AUT": {
    "aliases": {
@@ -1662,7 +1794,8 @@
    "pieces": [
     "AUT#1"
    ],
-   "population": 8877067
+   "population": 8877067,
+   "short": {}
   },
   "AZE": {
    "aliases": {},
@@ -1684,7 +1817,8 @@
     "AZE#1",
     "AZE#2"
    ],
-   "population": 10023318
+   "population": 10023318,
+   "short": {}
   },
   "BDI": {
    "aliases": {},
@@ -1705,7 +1839,8 @@
    "pieces": [
     "BDI#1"
    ],
-   "population": 11530580
+   "population": 11530580,
+   "short": {}
   },
   "BEL": {
    "aliases": {},
@@ -1726,7 +1861,8 @@
    "pieces": [
     "BEL#1"
    ],
-   "population": 11484055
+   "population": 11484055,
+   "short": {}
   },
   "BEN": {
    "aliases": {},
@@ -1747,7 +1883,8 @@
    "pieces": [
     "BEN#1"
    ],
-   "population": 11801151
+   "population": 11801151,
+   "short": {}
   },
   "BFA": {
    "aliases": {},
@@ -1768,7 +1905,8 @@
    "pieces": [
     "BFA#1"
    ],
-   "population": 20321378
+   "population": 20321378,
+   "short": {}
   },
   "BGD": {
    "aliases": {},
@@ -1789,7 +1927,8 @@
    "pieces": [
     "BGD#1"
    ],
-   "population": 163046161
+   "population": 163046161,
+   "short": {}
   },
   "BGR": {
    "aliases": {},
@@ -1810,7 +1949,8 @@
    "pieces": [
     "BGR#1"
    ],
-   "population": 6975761
+   "population": 6975761,
+   "short": {}
   },
   "BHR": {
    "aliases": {},
@@ -1831,7 +1971,8 @@
    "pieces": [
     "BHR#1"
    ],
-   "population": 1641172
+   "population": 1641172,
+   "short": {}
   },
   "BHS": {
    "aliases": {
@@ -1860,7 +2001,8 @@
    "pieces": [
     "BHS#1"
    ],
-   "population": 389482
+   "population": 389482,
+   "short": {}
   },
   "BIH": {
    "aliases": {
@@ -1888,7 +2030,17 @@
    "pieces": [
     "BIH#1"
    ],
-   "population": 3301000
+   "population": 3301000,
+   "short": {
+    "ar": "البوسنة",
+    "en": "Bosnia",
+    "es": "Bosnia",
+    "fa": "بوسنی",
+    "fr": "Bosnie",
+    "id": "Bosnia",
+    "tr": "Bosna",
+    "ur": "بوسنیا"
+   }
   },
   "BLM": {
    "aliases": {},
@@ -1909,7 +2061,8 @@
    "pieces": [
     "BLM#1"
    ],
-   "population": 9961
+   "population": 9961,
+   "short": {}
   },
   "BLR": {
    "aliases": {
@@ -1934,7 +2087,8 @@
    "pieces": [
     "BLR#1"
    ],
-   "population": 9466856
+   "population": 9466856,
+   "short": {}
   },
   "BLZ": {
    "aliases": {},
@@ -1955,7 +2109,8 @@
    "pieces": [
     "BLZ#1"
    ],
-   "population": 390353
+   "population": 390353,
+   "short": {}
   },
   "BMU": {
    "aliases": {},
@@ -1976,7 +2131,8 @@
    "pieces": [
     "BMU#1"
    ],
-   "population": 63918
+   "population": 63918,
+   "short": {}
   },
   "BOL": {
    "aliases": {},
@@ -1997,7 +2153,8 @@
    "pieces": [
     "BOL#1"
    ],
-   "population": 11513100
+   "population": 11513100,
+   "short": {}
   },
   "BRA": {
    "aliases": {},
@@ -2018,7 +2175,8 @@
    "pieces": [
     "BRA#1"
    ],
-   "population": 211049527
+   "population": 211049527,
+   "short": {}
   },
   "BRB": {
    "aliases": {},
@@ -2039,7 +2197,8 @@
    "pieces": [
     "BRB#1"
    ],
-   "population": 287025
+   "population": 287025,
+   "short": {}
   },
   "BRN": {
    "aliases": {},
@@ -2060,7 +2219,8 @@
    "pieces": [
     "BRN#1"
    ],
-   "population": 433285
+   "population": 433285,
+   "short": {}
   },
   "BTN": {
    "aliases": {},
@@ -2081,7 +2241,8 @@
    "pieces": [
     "BTN#1"
    ],
-   "population": 763092
+   "population": 763092,
+   "short": {}
   },
   "BWA": {
    "aliases": {},
@@ -2102,7 +2263,8 @@
    "pieces": [
     "BWA#1"
    ],
-   "population": 2303697
+   "population": 2303697,
+   "short": {}
   },
   "CAF": {
    "aliases": {
@@ -2130,7 +2292,17 @@
    "pieces": [
     "CAF#1"
    ],
-   "population": 4745185
+   "population": 4745185,
+   "short": {
+    "ar": "أفريقيا الوسطى",
+    "en": "C. African Rep.",
+    "es": "R. Centroafricana",
+    "fa": "آفریقای مرکزی",
+    "fr": "Centrafrique",
+    "id": "Afrika Tengah",
+    "tr": "Orta Afrika",
+    "ur": "وسطی افریقہ"
+   }
   },
   "CAN": {
    "aliases": {},
@@ -2151,7 +2323,8 @@
    "pieces": [
     "CAN#1"
    ],
-   "population": 37589262
+   "population": 37589262,
+   "short": {}
   },
   "CHE": {
    "aliases": {},
@@ -2172,7 +2345,8 @@
    "pieces": [
     "CHE#1"
    ],
-   "population": 8574832
+   "population": 8574832,
+   "short": {}
   },
   "CHL": {
    "aliases": {},
@@ -2193,7 +2367,8 @@
    "pieces": [
     "CHL#1"
    ],
-   "population": 18952038
+   "population": 18952038,
+   "short": {}
   },
   "CHN": {
    "aliases": {
@@ -2225,7 +2400,8 @@
    "pieces": [
     "CHN#1"
    ],
-   "population": 1397715000
+   "population": 1397715000,
+   "short": {}
   },
   "CIV": {
    "aliases": {
@@ -2253,7 +2429,8 @@
    "pieces": [
     "CIV#1"
    ],
-   "population": 25716544
+   "population": 25716544,
+   "short": {}
   },
   "CMR": {
    "aliases": {},
@@ -2274,7 +2451,8 @@
    "pieces": [
     "CMR#1"
    ],
-   "population": 25876380
+   "population": 25876380,
+   "short": {}
   },
   "COD": {
    "aliases": {
@@ -2317,7 +2495,17 @@
    "pieces": [
     "COD#1"
    ],
-   "population": 86790567
+   "population": 86790567,
+   "short": {
+    "ar": "الكونغو الديمقراطية",
+    "en": "DR Congo",
+    "es": "RD Congo",
+    "fa": "کنگو دموکراتیک",
+    "fr": "RD Congo",
+    "id": "RD Kongo",
+    "tr": "DR Kongo",
+    "ur": "جمہوری کانگو"
+   }
   },
   "COG": {
    "aliases": {
@@ -2365,7 +2553,8 @@
    "pieces": [
     "COG#1"
    ],
-   "population": 5380508
+   "population": 5380508,
+   "short": {}
   },
   "COK": {
    "aliases": {},
@@ -2386,7 +2575,8 @@
    "pieces": [
     "COK#1"
    ],
-   "population": 17459
+   "population": 17459,
+   "short": {}
   },
   "COL": {
    "aliases": {},
@@ -2407,7 +2597,8 @@
    "pieces": [
     "COL#1"
    ],
-   "population": 50339443
+   "population": 50339443,
+   "short": {}
   },
   "COM": {
    "aliases": {},
@@ -2428,7 +2619,8 @@
    "pieces": [
     "COM#1"
    ],
-   "population": 850886
+   "population": 850886,
+   "short": {}
   },
   "CPV": {
    "aliases": {
@@ -2456,7 +2648,8 @@
    "pieces": [
     "CPV#1"
    ],
-   "population": 549935
+   "population": 549935,
+   "short": {}
   },
   "CRI": {
    "aliases": {},
@@ -2477,7 +2670,8 @@
    "pieces": [
     "CRI#1"
    ],
-   "population": 5047561
+   "population": 5047561,
+   "short": {}
   },
   "CUB": {
    "aliases": {},
@@ -2498,7 +2692,8 @@
    "pieces": [
     "CUB#1"
    ],
-   "population": 11333483
+   "population": 11339483,
+   "short": {}
   },
   "CUW": {
    "aliases": {},
@@ -2519,7 +2714,8 @@
    "pieces": [
     "CUW#1"
    ],
-   "population": 157538
+   "population": 157538,
+   "short": {}
   },
   "CYM": {
    "aliases": {},
@@ -2540,7 +2736,8 @@
    "pieces": [
     "CYM#1"
    ],
-   "population": 64948
+   "population": 64948,
+   "short": {}
   },
   "CYP": {
    "aliases": {},
@@ -2561,7 +2758,8 @@
    "pieces": [
     "CYP#1"
    ],
-   "population": 1198575
+   "population": 1550275,
+   "short": {}
   },
   "CZE": {
    "aliases": {
@@ -2604,7 +2802,8 @@
    "pieces": [
     "CZE#1"
    ],
-   "population": 10669709
+   "population": 10669709,
+   "short": {}
   },
   "DEU": {
    "aliases": {},
@@ -2625,7 +2824,8 @@
    "pieces": [
     "DEU#1"
    ],
-   "population": 83132799
+   "population": 83132799,
+   "short": {}
   },
   "DJI": {
    "aliases": {},
@@ -2646,7 +2846,8 @@
    "pieces": [
     "DJI#1"
    ],
-   "population": 973560
+   "population": 973560,
+   "short": {}
   },
   "DMA": {
    "aliases": {},
@@ -2667,7 +2868,8 @@
    "pieces": [
     "DMA#1"
    ],
-   "population": 71808
+   "population": 71808,
+   "short": {}
   },
   "DNK": {
    "aliases": {},
@@ -2688,7 +2890,8 @@
    "pieces": [
     "DNK#1"
    ],
-   "population": 5818553
+   "population": 5818553,
+   "short": {}
   },
   "DOM": {
    "aliases": {
@@ -2713,7 +2916,8 @@
    "pieces": [
     "DOM#1"
    ],
-   "population": 10738958
+   "population": 10738958,
+   "short": {}
   },
   "DZA": {
    "aliases": {},
@@ -2734,7 +2938,8 @@
    "pieces": [
     "DZA#1"
    ],
-   "population": 43053054
+   "population": 43053054,
+   "short": {}
   },
   "ECU": {
    "aliases": {},
@@ -2755,7 +2960,8 @@
    "pieces": [
     "ECU#1"
    ],
-   "population": 17373662
+   "population": 17373662,
+   "short": {}
   },
   "EGY": {
    "aliases": {},
@@ -2776,7 +2982,8 @@
    "pieces": [
     "EGY#1"
    ],
-   "population": 100388073
+   "population": 100388073,
+   "short": {}
   },
   "ERI": {
    "aliases": {},
@@ -2797,7 +3004,8 @@
    "pieces": [
     "ERI#1"
    ],
-   "population": 6081196
+   "population": 6081196,
+   "short": {}
   },
   "ESH": {
    "aliases": {},
@@ -2818,7 +3026,8 @@
    "pieces": [
     "ESH#1"
    ],
-   "population": 603253
+   "population": 603253,
+   "short": {}
   },
   "ESP": {
    "aliases": {},
@@ -2839,7 +3048,8 @@
    "pieces": [
     "ESP#1"
    ],
-   "population": 47076781
+   "population": 47076781,
+   "short": {}
   },
   "EST": {
    "aliases": {},
@@ -2860,7 +3070,8 @@
    "pieces": [
     "EST#1"
    ],
-   "population": 1326590
+   "population": 1326590,
+   "short": {}
   },
   "ETH": {
    "aliases": {},
@@ -2881,7 +3092,8 @@
    "pieces": [
     "ETH#1"
    ],
-   "population": 112078730
+   "population": 112078730,
+   "short": {}
   },
   "FIN": {
    "aliases": {},
@@ -2902,7 +3114,8 @@
    "pieces": [
     "FIN#1"
    ],
-   "population": 5520314
+   "population": 5520314,
+   "short": {}
   },
   "FJI": {
    "aliases": {},
@@ -2923,7 +3136,8 @@
    "pieces": [
     "FJI#1"
    ],
-   "population": 889953
+   "population": 889953,
+   "short": {}
   },
   "FLK": {
    "aliases": {},
@@ -2944,7 +3158,8 @@
    "pieces": [
     "FLK#1"
    ],
-   "population": 3398
+   "population": 3398,
+   "short": {}
   },
   "FRA": {
    "aliases": {},
@@ -2965,7 +3180,8 @@
    "pieces": [
     "FRA#1"
    ],
-   "population": 67059887
+   "population": 67059887,
+   "short": {}
   },
   "FRO": {
    "aliases": {},
@@ -2986,7 +3202,8 @@
    "pieces": [
     "FRO#1"
    ],
-   "population": 48678
+   "population": 48678,
+   "short": {}
   },
   "FSM": {
    "aliases": {},
@@ -3007,7 +3224,8 @@
    "pieces": [
     "FSM#1"
    ],
-   "population": 113815
+   "population": 113815,
+   "short": {}
   },
   "GAB": {
    "aliases": {},
@@ -3028,7 +3246,8 @@
    "pieces": [
     "GAB#1"
    ],
-   "population": 2172579
+   "population": 2172579,
+   "short": {}
   },
   "GBR": {
    "aliases": {
@@ -3082,7 +3301,17 @@
    "pieces": [
     "GBR#1"
    ],
-   "population": 66834405
+   "population": 66834405,
+   "short": {
+    "ar": "بريطانيا",
+    "en": "UK",
+    "es": "R. Unido",
+    "fa": "بریتانیا",
+    "fr": "R.-Uni",
+    "id": "Inggris",
+    "tr": "B. Krallık",
+    "ur": "برطانیہ"
+   }
   },
   "GEO": {
    "aliases": {},
@@ -3103,7 +3332,8 @@
    "pieces": [
     "GEO#1"
    ],
-   "population": 3720382
+   "population": 3720382,
+   "short": {}
   },
   "GGY": {
    "aliases": {},
@@ -3124,7 +3354,8 @@
    "pieces": [
     "GGY#1"
    ],
-   "population": 62792
+   "population": 62792,
+   "short": {}
   },
   "GHA": {
    "aliases": {},
@@ -3145,7 +3376,8 @@
    "pieces": [
     "GHA#1"
    ],
-   "population": 30417856
+   "population": 30417856,
+   "short": {}
   },
   "GIB": {
    "aliases": {},
@@ -3166,7 +3398,8 @@
    "pieces": [
     "GIB#1"
    ],
-   "population": 33701
+   "population": 33701,
+   "short": {}
   },
   "GIN": {
    "aliases": {},
@@ -3187,7 +3420,8 @@
    "pieces": [
     "GIN#1"
    ],
-   "population": 12771246
+   "population": 12771246,
+   "short": {}
   },
   "GLP": {
    "aliases": {},
@@ -3208,7 +3442,8 @@
    "pieces": [
     "GLP#1"
    ],
-   "population": 395700
+   "population": 395700,
+   "short": {}
   },
   "GMB": {
    "aliases": {
@@ -3233,7 +3468,8 @@
    "pieces": [
     "GMB#1"
    ],
-   "population": 2347706
+   "population": 2347706,
+   "short": {}
   },
   "GNB": {
    "aliases": {},
@@ -3254,7 +3490,8 @@
    "pieces": [
     "GNB#1"
    ],
-   "population": 1920922
+   "population": 1920922,
+   "short": {}
   },
   "GNQ": {
    "aliases": {},
@@ -3275,7 +3512,8 @@
    "pieces": [
     "GNQ#1"
    ],
-   "population": 1355986
+   "population": 1355986,
+   "short": {}
   },
   "GRC": {
    "aliases": {},
@@ -3296,7 +3534,8 @@
    "pieces": [
     "GRC#1"
    ],
-   "population": 10716322
+   "population": 10716322,
+   "short": {}
   },
   "GRD": {
    "aliases": {},
@@ -3317,7 +3556,8 @@
    "pieces": [
     "GRD#1"
    ],
-   "population": 112003
+   "population": 112003,
+   "short": {}
   },
   "GRL": {
    "aliases": {
@@ -3342,7 +3582,8 @@
    "pieces": [
     "GRL#1"
    ],
-   "population": 56225
+   "population": 56225,
+   "short": {}
   },
   "GTM": {
    "aliases": {},
@@ -3363,7 +3604,8 @@
    "pieces": [
     "GTM#1"
    ],
-   "population": 16604026
+   "population": 16604026,
+   "short": {}
   },
   "GUF": {
    "aliases": {},
@@ -3384,7 +3626,8 @@
    "pieces": [
     "GUF#1"
    ],
-   "population": 294071
+   "population": 294071,
+   "short": {}
   },
   "GUM": {
    "aliases": {},
@@ -3405,7 +3648,8 @@
    "pieces": [
     "GUM#1"
    ],
-   "population": 167294
+   "population": 167294,
+   "short": {}
   },
   "GUY": {
    "aliases": {},
@@ -3426,7 +3670,8 @@
    "pieces": [
     "GUY#1"
    ],
-   "population": 782766
+   "population": 782766,
+   "short": {}
   },
   "HKG": {
    "aliases": {},
@@ -3447,7 +3692,8 @@
    "pieces": [
     "HKG#1"
    ],
-   "population": 7507400
+   "population": 7507400,
+   "short": {}
   },
   "HND": {
    "aliases": {},
@@ -3468,7 +3714,8 @@
    "pieces": [
     "HND#1"
    ],
-   "population": 9746117
+   "population": 9746117,
+   "short": {}
   },
   "HRV": {
    "aliases": {},
@@ -3489,7 +3736,8 @@
    "pieces": [
     "HRV#1"
    ],
-   "population": 4067500
+   "population": 4067500,
+   "short": {}
   },
   "HTI": {
    "aliases": {},
@@ -3510,7 +3758,8 @@
    "pieces": [
     "HTI#1"
    ],
-   "population": 11263077
+   "population": 11263077,
+   "short": {}
   },
   "HUN": {
    "aliases": {
@@ -3535,7 +3784,8 @@
    "pieces": [
     "HUN#1"
    ],
-   "population": 9769949
+   "population": 9769949,
+   "short": {}
   },
   "IDN": {
    "aliases": {},
@@ -3556,7 +3806,8 @@
    "pieces": [
     "IDN#1"
    ],
-   "population": 270625568
+   "population": 270625568,
+   "short": {}
   },
   "IMN": {
    "aliases": {},
@@ -3577,7 +3828,8 @@
    "pieces": [
     "IMN#1"
    ],
-   "population": 84584
+   "population": 84584,
+   "short": {}
   },
   "IND": {
    "aliases": {},
@@ -3598,7 +3850,8 @@
    "pieces": [
     "IND#1"
    ],
-   "population": 1366417754
+   "population": 1366417754,
+   "short": {}
   },
   "IRL": {
    "aliases": {
@@ -3624,7 +3877,8 @@
    "pieces": [
     "IRL#1"
    ],
-   "population": 4941444
+   "population": 4941444,
+   "short": {}
   },
   "IRN": {
    "aliases": {},
@@ -3645,7 +3899,8 @@
    "pieces": [
     "IRN#1"
    ],
-   "population": 82913906
+   "population": 82913906,
+   "short": {}
   },
   "IRQ": {
    "aliases": {},
@@ -3666,7 +3921,8 @@
    "pieces": [
     "IRQ#1"
    ],
-   "population": 39309783
+   "population": 39309783,
+   "short": {}
   },
   "ISL": {
    "aliases": {},
@@ -3687,28 +3943,8 @@
    "pieces": [
     "ISL#1"
    ],
-   "population": 361313
-  },
-  "ISR": {
-   "aliases": {},
-   "coast": true,
-   "continent": "asia",
-   "endpoint": true,
-   "flag": "il",
-   "names": {
-    "ar": "إسرائيل",
-    "en": "Israel",
-    "es": "Israel",
-    "fa": "اسرائیل",
-    "fr": "Israël",
-    "id": "Israel",
-    "tr": "İsrail",
-    "ur": "اسرائیل"
-   },
-   "pieces": [
-    "ISR#1"
-   ],
-   "population": 9053300
+   "population": 361313,
+   "short": {}
   },
   "ITA": {
    "aliases": {},
@@ -3729,7 +3965,8 @@
    "pieces": [
     "ITA#1"
    ],
-   "population": 60297396
+   "population": 60297396,
+   "short": {}
   },
   "JAM": {
    "aliases": {},
@@ -3750,7 +3987,8 @@
    "pieces": [
     "JAM#1"
    ],
-   "population": 2948279
+   "population": 2948279,
+   "short": {}
   },
   "JEY": {
    "aliases": {},
@@ -3771,7 +4009,8 @@
    "pieces": [
     "JEY#1"
    ],
-   "population": 107800
+   "population": 107800,
+   "short": {}
   },
   "JOR": {
    "aliases": {},
@@ -3792,7 +4031,8 @@
    "pieces": [
     "JOR#1"
    ],
-   "population": 10101694
+   "population": 10101694,
+   "short": {}
   },
   "JPN": {
    "aliases": {},
@@ -3813,7 +4053,8 @@
    "pieces": [
     "JPN#1"
    ],
-   "population": 126264931
+   "population": 126264931,
+   "short": {}
   },
   "KAZ": {
    "aliases": {},
@@ -3834,7 +4075,8 @@
    "pieces": [
     "KAZ#1"
    ],
-   "population": 18513930
+   "population": 18550105,
+   "short": {}
   },
   "KEN": {
    "aliases": {},
@@ -3855,7 +4097,8 @@
    "pieces": [
     "KEN#1"
    ],
-   "population": 52573973
+   "population": 52573973,
+   "short": {}
   },
   "KGZ": {
    "aliases": {
@@ -3881,7 +4124,8 @@
    "pieces": [
     "KGZ#1"
    ],
-   "population": 6456900
+   "population": 6456900,
+   "short": {}
   },
   "KHM": {
    "aliases": {},
@@ -3902,7 +4146,8 @@
    "pieces": [
     "KHM#1"
    ],
-   "population": 16486542
+   "population": 16486542,
+   "short": {}
   },
   "KIR": {
    "aliases": {},
@@ -3923,7 +4168,8 @@
    "pieces": [
     "KIR#1"
    ],
-   "population": 117606
+   "population": 117606,
+   "short": {}
   },
   "KNA": {
    "aliases": {},
@@ -3944,7 +4190,8 @@
    "pieces": [
     "KNA#1"
    ],
-   "population": 52834
+   "population": 52834,
+   "short": {}
   },
   "KOR": {
    "aliases": {
@@ -3973,7 +4220,8 @@
    "pieces": [
     "KOR#1"
    ],
-   "population": 51709098
+   "population": 51709098,
+   "short": {}
   },
   "KWT": {
    "aliases": {},
@@ -3994,7 +4242,8 @@
    "pieces": [
     "KWT#1"
    ],
-   "population": 4207083
+   "population": 4207083,
+   "short": {}
   },
   "LAO": {
    "aliases": {},
@@ -4015,7 +4264,8 @@
    "pieces": [
     "LAO#1"
    ],
-   "population": 7169455
+   "population": 7169455,
+   "short": {}
   },
   "LBN": {
    "aliases": {},
@@ -4036,7 +4286,8 @@
    "pieces": [
     "LBN#1"
    ],
-   "population": 6855713
+   "population": 6855713,
+   "short": {}
   },
   "LBR": {
    "aliases": {},
@@ -4057,7 +4308,8 @@
    "pieces": [
     "LBR#1"
    ],
-   "population": 4937374
+   "population": 4937374,
+   "short": {}
   },
   "LBY": {
    "aliases": {},
@@ -4078,7 +4330,8 @@
    "pieces": [
     "LBY#1"
    ],
-   "population": 6777452
+   "population": 6777452,
+   "short": {}
   },
   "LCA": {
    "aliases": {},
@@ -4099,7 +4352,8 @@
    "pieces": [
     "LCA#1"
    ],
-   "population": 182790
+   "population": 182790,
+   "short": {}
   },
   "LIE": {
    "aliases": {},
@@ -4120,7 +4374,8 @@
    "pieces": [
     "LIE#1"
    ],
-   "population": 38019
+   "population": 38019,
+   "short": {}
   },
   "LKA": {
    "aliases": {
@@ -4145,7 +4400,8 @@
    "pieces": [
     "LKA#1"
    ],
-   "population": 21803000
+   "population": 21803000,
+   "short": {}
   },
   "LSO": {
    "aliases": {},
@@ -4166,7 +4422,8 @@
    "pieces": [
     "LSO#1"
    ],
-   "population": 2125268
+   "population": 2125268,
+   "short": {}
   },
   "LTU": {
    "aliases": {},
@@ -4187,7 +4444,8 @@
    "pieces": [
     "LTU#1"
    ],
-   "population": 2786844
+   "population": 2786844,
+   "short": {}
   },
   "LUX": {
    "aliases": {},
@@ -4208,7 +4466,8 @@
    "pieces": [
     "LUX#1"
    ],
-   "population": 619896
+   "population": 619896,
+   "short": {}
   },
   "LVA": {
    "aliases": {},
@@ -4229,7 +4488,8 @@
    "pieces": [
     "LVA#1"
    ],
-   "population": 1912789
+   "population": 1912789,
+   "short": {}
   },
   "MAC": {
    "aliases": {},
@@ -4250,7 +4510,8 @@
    "pieces": [
     "MAC#1"
    ],
-   "population": 640445
+   "population": 640445,
+   "short": {}
   },
   "MAF": {
    "aliases": {},
@@ -4271,7 +4532,8 @@
    "pieces": [
     "MAF#1"
    ],
-   "population": 38002
+   "population": 38002,
+   "short": {}
   },
   "MAR": {
    "aliases": {},
@@ -4292,7 +4554,8 @@
    "pieces": [
     "MAR#1"
    ],
-   "population": 36471769
+   "population": 36471769,
+   "short": {}
   },
   "MCO": {
    "aliases": {},
@@ -4313,7 +4576,8 @@
    "pieces": [
     "MCO#1"
    ],
-   "population": 38964
+   "population": 38964,
+   "short": {}
   },
   "MDA": {
    "aliases": {},
@@ -4334,7 +4598,8 @@
    "pieces": [
     "MDA#1"
    ],
-   "population": 2657637
+   "population": 2657637,
+   "short": {}
   },
   "MDG": {
    "aliases": {},
@@ -4355,7 +4620,8 @@
    "pieces": [
     "MDG#1"
    ],
-   "population": 26969307
+   "population": 26969307,
+   "short": {}
   },
   "MDV": {
    "aliases": {
@@ -4380,7 +4646,8 @@
    "pieces": [
     "MDV#1"
    ],
-   "population": 530953
+   "population": 530953,
+   "short": {}
   },
   "MEX": {
    "aliases": {},
@@ -4401,7 +4668,8 @@
    "pieces": [
     "MEX#1"
    ],
-   "population": 127575529
+   "population": 127575529,
+   "short": {}
   },
   "MHL": {
    "aliases": {},
@@ -4422,7 +4690,8 @@
    "pieces": [
     "MHL#1"
    ],
-   "population": 58791
+   "population": 58791,
+   "short": {}
   },
   "MKD": {
    "aliases": {
@@ -4450,7 +4719,8 @@
    "pieces": [
     "MKD#1"
    ],
-   "population": 2083459
+   "population": 2083459,
+   "short": {}
   },
   "MLI": {
    "aliases": {},
@@ -4471,7 +4741,8 @@
    "pieces": [
     "MLI#1"
    ],
-   "population": 19658031
+   "population": 19658031,
+   "short": {}
   },
   "MLT": {
    "aliases": {},
@@ -4492,7 +4763,8 @@
    "pieces": [
     "MLT#1"
    ],
-   "population": 502653
+   "population": 502653,
+   "short": {}
   },
   "MMR": {
    "aliases": {
@@ -4532,7 +4804,8 @@
    "pieces": [
     "MMR#1"
    ],
-   "population": 54045420
+   "population": 54045420,
+   "short": {}
   },
   "MNE": {
    "aliases": {},
@@ -4553,7 +4826,8 @@
    "pieces": [
     "MNE#1"
    ],
-   "population": 622137
+   "population": 622137,
+   "short": {}
   },
   "MNG": {
    "aliases": {},
@@ -4574,7 +4848,8 @@
    "pieces": [
     "MNG#1"
    ],
-   "population": 3225167
+   "population": 3225167,
+   "short": {}
   },
   "MNP": {
    "aliases": {},
@@ -4595,7 +4870,8 @@
    "pieces": [
     "MNP#1"
    ],
-   "population": 57216
+   "population": 57216,
+   "short": {}
   },
   "MOZ": {
    "aliases": {},
@@ -4616,7 +4892,8 @@
    "pieces": [
     "MOZ#1"
    ],
-   "population": 30366036
+   "population": 30366036,
+   "short": {}
   },
   "MRT": {
    "aliases": {},
@@ -4637,7 +4914,8 @@
    "pieces": [
     "MRT#1"
    ],
-   "population": 4525696
+   "population": 4525696,
+   "short": {}
   },
   "MSR": {
    "aliases": {},
@@ -4658,7 +4936,8 @@
    "pieces": [
     "MSR#1"
    ],
-   "population": 4649
+   "population": 4649,
+   "short": {}
   },
   "MTQ": {
    "aliases": {},
@@ -4679,7 +4958,8 @@
    "pieces": [
     "MTQ#1"
    ],
-   "population": 376480
+   "population": 376480,
+   "short": {}
   },
   "MUS": {
    "aliases": {},
@@ -4700,7 +4980,8 @@
    "pieces": [
     "MUS#1"
    ],
-   "population": 1265711
+   "population": 1265711,
+   "short": {}
   },
   "MWI": {
    "aliases": {},
@@ -4721,7 +5002,8 @@
    "pieces": [
     "MWI#1"
    ],
-   "population": 18628747
+   "population": 18628747,
+   "short": {}
   },
   "MYS": {
    "aliases": {},
@@ -4742,7 +5024,8 @@
    "pieces": [
     "MYS#1"
    ],
-   "population": 31949777
+   "population": 31949777,
+   "short": {}
   },
   "MYT": {
    "aliases": {},
@@ -4763,7 +5046,8 @@
    "pieces": [
     "MYT#1"
    ],
-   "population": 279471
+   "population": 279471,
+   "short": {}
   },
   "NAM": {
    "aliases": {},
@@ -4784,7 +5068,8 @@
    "pieces": [
     "NAM#1"
    ],
-   "population": 2494530
+   "population": 2494530,
+   "short": {}
   },
   "NCL": {
    "aliases": {},
@@ -4805,7 +5090,8 @@
    "pieces": [
     "NCL#1"
    ],
-   "population": 287800
+   "population": 287800,
+   "short": {}
   },
   "NER": {
    "aliases": {},
@@ -4826,7 +5112,8 @@
    "pieces": [
     "NER#1"
    ],
-   "population": 23310715
+   "population": 23310715,
+   "short": {}
   },
   "NFK": {
    "aliases": {},
@@ -4847,7 +5134,8 @@
    "pieces": [
     "NFK#1"
    ],
-   "population": 2169
+   "population": 2169,
+   "short": {}
   },
   "NGA": {
    "aliases": {},
@@ -4868,7 +5156,8 @@
    "pieces": [
     "NGA#1"
    ],
-   "population": 200963599
+   "population": 200963599,
+   "short": {}
   },
   "NIC": {
    "aliases": {},
@@ -4889,7 +5178,8 @@
    "pieces": [
     "NIC#1"
    ],
-   "population": 6545502
+   "population": 6545502,
+   "short": {}
   },
   "NIU": {
    "aliases": {},
@@ -4910,7 +5200,8 @@
    "pieces": [
     "NIU#1"
    ],
-   "population": 1620
+   "population": 1620,
+   "short": {}
   },
   "NLD": {
    "aliases": {
@@ -4947,7 +5238,8 @@
    "pieces": [
     "NLD#1"
    ],
-   "population": 17332850
+   "population": 17332850,
+   "short": {}
   },
   "NOR": {
    "aliases": {},
@@ -4968,7 +5260,8 @@
    "pieces": [
     "NOR#1"
    ],
-   "population": 5347896
+   "population": 5347896,
+   "short": {}
   },
   "NPL": {
    "aliases": {},
@@ -4989,7 +5282,8 @@
    "pieces": [
     "NPL#1"
    ],
-   "population": 28608710
+   "population": 28608710,
+   "short": {}
   },
   "NRU": {
    "aliases": {},
@@ -5010,7 +5304,8 @@
    "pieces": [
     "NRU#1"
    ],
-   "population": 12581
+   "population": 12581,
+   "short": {}
   },
   "NZL": {
    "aliases": {
@@ -5035,7 +5330,8 @@
    "pieces": [
     "NZL#1"
    ],
-   "population": 4917000
+   "population": 4917000,
+   "short": {}
   },
   "OMN": {
    "aliases": {
@@ -5060,7 +5356,8 @@
    "pieces": [
     "OMN#1"
    ],
-   "population": 4974986
+   "population": 4974986,
+   "short": {}
   },
   "PAK": {
    "aliases": {},
@@ -5081,7 +5378,8 @@
    "pieces": [
     "PAK#1"
    ],
-   "population": 216565318
+   "population": 216565318,
+   "short": {}
   },
   "PAN": {
    "aliases": {},
@@ -5102,7 +5400,8 @@
    "pieces": [
     "PAN#1"
    ],
-   "population": 4246439
+   "population": 4246439,
+   "short": {}
   },
   "PER": {
    "aliases": {},
@@ -5123,7 +5422,8 @@
    "pieces": [
     "PER#1"
    ],
-   "population": 32510453
+   "population": 32510453,
+   "short": {}
   },
   "PHL": {
    "aliases": {},
@@ -5144,7 +5444,8 @@
    "pieces": [
     "PHL#1"
    ],
-   "population": 108116615
+   "population": 108116615,
+   "short": {}
   },
   "PLW": {
    "aliases": {},
@@ -5165,7 +5466,8 @@
    "pieces": [
     "PLW#1"
    ],
-   "population": 18008
+   "population": 18008,
+   "short": {}
   },
   "PNG": {
    "aliases": {},
@@ -5186,7 +5488,8 @@
    "pieces": [
     "PNG#1"
    ],
-   "population": 8776109
+   "population": 8776109,
+   "short": {}
   },
   "POL": {
    "aliases": {},
@@ -5207,7 +5510,8 @@
    "pieces": [
     "POL#1"
    ],
-   "population": 37970874
+   "population": 37970874,
+   "short": {}
   },
   "PRI": {
    "aliases": {},
@@ -5228,7 +5532,8 @@
    "pieces": [
     "PRI#1"
    ],
-   "population": 3193694
+   "population": 3193694,
+   "short": {}
   },
   "PRK": {
    "aliases": {
@@ -5253,7 +5558,8 @@
    "pieces": [
     "PRK#1"
    ],
-   "population": 25666161
+   "population": 25666161,
+   "short": {}
   },
   "PRT": {
    "aliases": {},
@@ -5274,7 +5580,8 @@
    "pieces": [
     "PRT#1"
    ],
-   "population": 10269417
+   "population": 10269417,
+   "short": {}
   },
   "PRY": {
    "aliases": {},
@@ -5295,7 +5602,8 @@
    "pieces": [
     "PRY#1"
    ],
-   "population": 7044636
+   "population": 7044636,
+   "short": {}
   },
   "PSE": {
    "aliases": {
@@ -5327,7 +5635,8 @@
    "pieces": [
     "PSE#1"
    ],
-   "population": 4685306
+   "population": 13738606,
+   "short": {}
   },
   "PYF": {
    "aliases": {},
@@ -5348,7 +5657,8 @@
    "pieces": [
     "PYF#1"
    ],
-   "population": 279287
+   "population": 279287,
+   "short": {}
   },
   "QAT": {
    "aliases": {},
@@ -5369,7 +5679,8 @@
    "pieces": [
     "QAT#1"
    ],
-   "population": 2832067
+   "population": 2832067,
+   "short": {}
   },
   "REU": {
    "aliases": {},
@@ -5390,7 +5701,8 @@
    "pieces": [
     "REU#1"
    ],
-   "population": 859959
+   "population": 859959,
+   "short": {}
   },
   "ROU": {
    "aliases": {},
@@ -5411,7 +5723,8 @@
    "pieces": [
     "ROU#1"
    ],
-   "population": 19356544
+   "population": 19356544,
+   "short": {}
   },
   "RUS": {
    "aliases": {},
@@ -5433,7 +5746,8 @@
     "RUS#1",
     "RUS#2"
    ],
-   "population": 144373535
+   "population": 144373535,
+   "short": {}
   },
   "RWA": {
    "aliases": {},
@@ -5454,7 +5768,8 @@
    "pieces": [
     "RWA#1"
    ],
-   "population": 12626950
+   "population": 12626950,
+   "short": {}
   },
   "SAU": {
    "aliases": {
@@ -5482,7 +5797,8 @@
    "pieces": [
     "SAU#1"
    ],
-   "population": 34268528
+   "population": 34268528,
+   "short": {}
   },
   "SDN": {
    "aliases": {},
@@ -5503,7 +5819,8 @@
    "pieces": [
     "SDN#1"
    ],
-   "population": 42813238
+   "population": 42813238,
+   "short": {}
   },
   "SEN": {
    "aliases": {},
@@ -5524,7 +5841,8 @@
    "pieces": [
     "SEN#1"
    ],
-   "population": 16296364
+   "population": 16296364,
+   "short": {}
   },
   "SGP": {
    "aliases": {},
@@ -5545,7 +5863,8 @@
    "pieces": [
     "SGP#1"
    ],
-   "population": 5703569
+   "population": 5703569,
+   "short": {}
   },
   "SHN": {
    "aliases": {},
@@ -5566,7 +5885,8 @@
    "pieces": [
     "SHN#1"
    ],
-   "population": 4534
+   "population": 4534,
+   "short": {}
   },
   "SLB": {
    "aliases": {},
@@ -5587,7 +5907,8 @@
    "pieces": [
     "SLB#1"
    ],
-   "population": 669823
+   "population": 669823,
+   "short": {}
   },
   "SLE": {
    "aliases": {},
@@ -5608,7 +5929,8 @@
    "pieces": [
     "SLE#1"
    ],
-   "population": 7813215
+   "population": 7813215,
+   "short": {}
   },
   "SLV": {
    "aliases": {},
@@ -5629,7 +5951,8 @@
    "pieces": [
     "SLV#1"
    ],
-   "population": 6453553
+   "population": 6453553,
+   "short": {}
   },
   "SMR": {
    "aliases": {},
@@ -5650,7 +5973,8 @@
    "pieces": [
     "SMR#1"
    ],
-   "population": 33860
+   "population": 33860,
+   "short": {}
   },
   "SOM": {
    "aliases": {},
@@ -5671,7 +5995,8 @@
    "pieces": [
     "SOM#1"
    ],
-   "population": 10192317
+   "population": 15288476,
+   "short": {}
   },
   "SPM": {
    "aliases": {},
@@ -5692,7 +6017,8 @@
    "pieces": [
     "SPM#1"
    ],
-   "population": 5997
+   "population": 5997,
+   "short": {}
   },
   "SRB": {
    "aliases": {},
@@ -5713,7 +6039,8 @@
    "pieces": [
     "SRB#1"
    ],
-   "population": 6944975
+   "population": 6944975,
+   "short": {}
   },
   "SSD": {
    "aliases": {},
@@ -5734,7 +6061,8 @@
    "pieces": [
     "SSD#1"
    ],
-   "population": 11062113
+   "population": 11062113,
+   "short": {}
   },
   "STP": {
    "aliases": {},
@@ -5755,7 +6083,8 @@
    "pieces": [
     "STP#1"
    ],
-   "population": 215056
+   "population": 215056,
+   "short": {}
   },
   "SUR": {
    "aliases": {},
@@ -5776,7 +6105,8 @@
    "pieces": [
     "SUR#1"
    ],
-   "population": 581363
+   "population": 581363,
+   "short": {}
   },
   "SVK": {
    "aliases": {},
@@ -5797,7 +6127,8 @@
    "pieces": [
     "SVK#1"
    ],
-   "population": 5454073
+   "population": 5454073,
+   "short": {}
   },
   "SVN": {
    "aliases": {},
@@ -5818,7 +6149,8 @@
    "pieces": [
     "SVN#1"
    ],
-   "population": 2087946
+   "population": 2087946,
+   "short": {}
   },
   "SWE": {
    "aliases": {},
@@ -5839,7 +6171,8 @@
    "pieces": [
     "SWE#1"
    ],
-   "population": 10285453
+   "population": 10285453,
+   "short": {}
   },
   "SWZ": {
    "aliases": {
@@ -5870,7 +6203,8 @@
    "pieces": [
     "SWZ#1"
    ],
-   "population": 1148130
+   "population": 1148130,
+   "short": {}
   },
   "SXM": {
    "aliases": {},
@@ -5891,7 +6225,8 @@
    "pieces": [
     "SXM#1"
    ],
-   "population": 40733
+   "population": 40733,
+   "short": {}
   },
   "SYC": {
    "aliases": {},
@@ -5912,7 +6247,8 @@
    "pieces": [
     "SYC#1"
    ],
-   "population": 97625
+   "population": 97625,
+   "short": {}
   },
   "SYR": {
    "aliases": {},
@@ -5933,7 +6269,8 @@
    "pieces": [
     "SYR#1"
    ],
-   "population": 17070135
+   "population": 17070135,
+   "short": {}
   },
   "TCA": {
    "aliases": {},
@@ -5954,7 +6291,8 @@
    "pieces": [
     "TCA#1"
    ],
-   "population": 38191
+   "population": 38191,
+   "short": {}
   },
   "TCD": {
    "aliases": {},
@@ -5975,7 +6313,8 @@
    "pieces": [
     "TCD#1"
    ],
-   "population": 15946876
+   "population": 15946876,
+   "short": {}
   },
   "TGO": {
    "aliases": {},
@@ -5996,7 +6335,8 @@
    "pieces": [
     "TGO#1"
    ],
-   "population": 8082366
+   "population": 8082366,
+   "short": {}
   },
   "THA": {
    "aliases": {},
@@ -6017,7 +6357,8 @@
    "pieces": [
     "THA#1"
    ],
-   "population": 69625582
+   "population": 69625582,
+   "short": {}
   },
   "TJK": {
    "aliases": {},
@@ -6038,7 +6379,8 @@
    "pieces": [
     "TJK#1"
    ],
-   "population": 9321018
+   "population": 9321018,
+   "short": {}
   },
   "TKM": {
    "aliases": {
@@ -6063,7 +6405,8 @@
    "pieces": [
     "TKM#1"
    ],
-   "population": 5942089
+   "population": 5942089,
+   "short": {}
   },
   "TLS": {
    "aliases": {
@@ -6091,7 +6434,8 @@
    "pieces": [
     "TLS#1"
    ],
-   "population": 1293119
+   "population": 1293119,
+   "short": {}
   },
   "TON": {
    "aliases": {},
@@ -6112,7 +6456,8 @@
    "pieces": [
     "TON#1"
    ],
-   "population": 104494
+   "population": 104494,
+   "short": {}
   },
   "TTO": {
    "aliases": {},
@@ -6133,7 +6478,8 @@
    "pieces": [
     "TTO#1"
    ],
-   "population": 1394973
+   "population": 1394973,
+   "short": {}
   },
   "TUN": {
    "aliases": {},
@@ -6154,7 +6500,8 @@
    "pieces": [
     "TUN#1"
    ],
-   "population": 11694719
+   "population": 11694719,
+   "short": {}
   },
   "TUR": {
    "aliases": {
@@ -6182,7 +6529,8 @@
    "pieces": [
     "TUR#1"
    ],
-   "population": 83429615
+   "population": 83429615,
+   "short": {}
   },
   "TUV": {
    "aliases": {},
@@ -6203,7 +6551,8 @@
    "pieces": [
     "TUV#1"
    ],
-   "population": 11646
+   "population": 11646,
+   "short": {}
   },
   "TWN": {
    "aliases": {},
@@ -6224,7 +6573,8 @@
    "pieces": [
     "TWN#1"
    ],
-   "population": 23568378
+   "population": 23568378,
+   "short": {}
   },
   "TZA": {
    "aliases": {},
@@ -6245,7 +6595,8 @@
    "pieces": [
     "TZA#1"
    ],
-   "population": 58005463
+   "population": 58005463,
+   "short": {}
   },
   "UGA": {
    "aliases": {},
@@ -6266,7 +6617,8 @@
    "pieces": [
     "UGA#1"
    ],
-   "population": 44269594
+   "population": 44269594,
+   "short": {}
   },
   "UKR": {
    "aliases": {},
@@ -6287,7 +6639,8 @@
    "pieces": [
     "UKR#1"
    ],
-   "population": 44385155
+   "population": 44385155,
+   "short": {}
   },
   "URY": {
    "aliases": {},
@@ -6308,7 +6661,8 @@
    "pieces": [
     "URY#1"
    ],
-   "population": 3461734
+   "population": 3461734,
+   "short": {}
   },
   "USA": {
    "aliases": {
@@ -6364,7 +6718,17 @@
    "pieces": [
     "USA#1"
    ],
-   "population": 328239523
+   "population": 328239523,
+   "short": {
+    "ar": "أمريكا",
+    "en": "USA",
+    "es": "EE. UU.",
+    "fa": "آمریکا",
+    "fr": "États-Unis",
+    "id": "AS",
+    "tr": "ABD",
+    "ur": "امریکا"
+   }
   },
   "UZB": {
    "aliases": {},
@@ -6385,7 +6749,8 @@
    "pieces": [
     "UZB#1"
    ],
-   "population": 33580650
+   "population": 33580650,
+   "short": {}
   },
   "VAT": {
    "aliases": {
@@ -6414,7 +6779,8 @@
    "pieces": [
     "VAT#1"
    ],
-   "population": 825
+   "population": 825,
+   "short": {}
   },
   "VCT": {
    "aliases": {},
@@ -6435,7 +6801,8 @@
    "pieces": [
     "VCT#1"
    ],
-   "population": 110589
+   "population": 110589,
+   "short": {}
   },
   "VEN": {
    "aliases": {},
@@ -6456,7 +6823,8 @@
    "pieces": [
     "VEN#1"
    ],
-   "population": 28515829
+   "population": 28515829,
+   "short": {}
   },
   "VGB": {
    "aliases": {},
@@ -6477,7 +6845,8 @@
    "pieces": [
     "VGB#1"
    ],
-   "population": 30030
+   "population": 30030,
+   "short": {}
   },
   "VIR": {
    "aliases": {},
@@ -6498,7 +6867,8 @@
    "pieces": [
     "VIR#1"
    ],
-   "population": 106631
+   "population": 106631,
+   "short": {}
   },
   "VNM": {
    "aliases": {},
@@ -6519,7 +6889,8 @@
    "pieces": [
     "VNM#1"
    ],
-   "population": 96462106
+   "population": 96462106,
+   "short": {}
   },
   "VUT": {
    "aliases": {},
@@ -6540,7 +6911,8 @@
    "pieces": [
     "VUT#1"
    ],
-   "population": 299882
+   "population": 299882,
+   "short": {}
   },
   "WLF": {
    "aliases": {},
@@ -6561,7 +6933,8 @@
    "pieces": [
     "WLF#1"
    ],
-   "population": 11558
+   "population": 11558,
+   "short": {}
   },
   "WSM": {
    "aliases": {},
@@ -6582,7 +6955,8 @@
    "pieces": [
     "WSM#1"
    ],
-   "population": 197097
+   "population": 197097,
+   "short": {}
   },
   "XKX": {
    "aliases": {},
@@ -6603,7 +6977,8 @@
    "pieces": [
     "XKX#1"
    ],
-   "population": 1794248
+   "population": 1794248,
+   "short": {}
   },
   "YEM": {
    "aliases": {},
@@ -6624,7 +6999,8 @@
    "pieces": [
     "YEM#1"
    ],
-   "population": 29161922
+   "population": 29161922,
+   "short": {}
   },
   "ZAF": {
    "aliases": {
@@ -6649,7 +7025,8 @@
    "pieces": [
     "ZAF#1"
    ],
-   "population": 58558270
+   "population": 58558270,
+   "short": {}
   },
   "ZMB": {
    "aliases": {},
@@ -6670,7 +7047,8 @@
    "pieces": [
     "ZMB#1"
    ],
-   "population": 17861030
+   "population": 17861030,
+   "short": {}
   },
   "ZWE": {
    "aliases": {},
@@ -6691,7 +7069,8 @@
    "pieces": [
     "ZWE#1"
    ],
-   "population": 14645468
+   "population": 14645468,
+   "short": {}
   }
  }
 }

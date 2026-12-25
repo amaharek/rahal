@@ -91,7 +91,7 @@ class NewFeedback(Asked):
 
 
 class NewEvent(Asked):
-    name: Literal["visit", "share", "open_ranking", "open_challenge", "open_race"]
+    name: Literal["visit", "share", "open_ranking", "open_challenge", "open_race", "open_questions"]
     lang: Lang = "ar"
 
 
@@ -308,3 +308,52 @@ class Verdict(BaseModel):
 
 class Answers(BaseModel):
     answers: list[str]
+
+
+class NewAnswer(Asked):
+    day: date
+    question: str = Field(max_length=40)
+    city: str = Field(max_length=20)
+
+
+class Choice(BaseModel):
+    id: str
+    name: str
+
+
+class Try(BaseModel):
+    """A wrong city, and how to get from there to the right one. `way` is 0 for north."""
+
+    city: str
+    name: str
+    country: str
+    at: tuple[float, float]
+    km: int
+    way: int
+
+
+class AnswerOut(BaseModel):
+    city: str
+    name: str
+    country: str
+    at: tuple[float, float]
+    right: bool
+    fact: str
+
+
+class QuestionOut(BaseModel):
+    """The answer only appears once the player found it or used both tries."""
+
+    id: str
+    ask: str
+    about: str
+    choices: list[Choice]
+    tries: list[Try]
+    answer: AnswerOut | None
+
+
+class QuestionsOut(BaseModel):
+    day: date
+    questions: list[QuestionOut]
+    done: bool
+    next_at: datetime

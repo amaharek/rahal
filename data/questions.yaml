@@ -1,0 +1,2622 @@
+# Questions about Arab and Muslim history and geography (PRD R-42).
+# A native reader or a historian can correct any line here: change it, then run `make data`.
+#
+# ask      born, died, founded, capital, landmark, event or name. The sentence for each
+#          is in frontend/messages, under questions.ask.
+# answer   One of the places below.
+# level    1 easy, 2 medium, 3 hard. A first guess, until real players show better.
+# era      early (to 750), golden (to 1258), empires (to 1800) or modern.
+# not      Places that may not be offered as a wrong choice, because someone could defend them.
+# source   The Wikidata page the place and date were checked against.
+# reviewed Who checked it, once a native reader or a historian has.
+
+places:
+  tikrit: {in: IRQ, at: [43.68, 34.6], ar: "تكريت", ur: "تکریت", fa: "تکریت", en: "Tikrit", es: "Tikrit", tr: "Tikrit", fr: "Tikrit", id: "Tikrit"}
+  tangier: {in: MAR, at: [-5.8, 35.77], ar: "طنجة", ur: "طنجہ", fa: "طنجه", en: "Tangier", es: "Tánger", tr: "Tanca", fr: "Tanger", id: "Tangier"}
+  tunis: {in: TUN, at: [10.18, 36.8], ar: "تونس العاصمة", ur: "تیونس شہر", fa: "تونس (شهر)", en: "Tunis", es: "Túnez (ciudad)", tr: "Tunus (şehir)", fr: "Tunis", id: "Tunis"}
+  cordoba: {in: ESP, at: [-4.78, 37.89], ar: "قرطبة", ur: "قرطبہ", fa: "قرطبه", en: "Córdoba", es: "Córdoba", tr: "Kurtuba", fr: "Cordoue", id: "Kordoba"}
+  bukhara: {in: UZB, at: [64.43, 39.77], ar: "بخارى", ur: "بخارا", fa: "بخارا", en: "Bukhara", es: "Bujará", tr: "Buhara", fr: "Boukhara", id: "Bukhara"}
+  gaza: {in: PSE, at: [34.46, 31.51], ar: "غزة", ur: "غزہ", fa: "غزه", en: "Gaza", es: "Gaza", tr: "Gazze", fr: "Gaza", id: "Gaza"}
+  kufa: {in: IRQ, at: [44.4, 32.03], ar: "الكوفة", ur: "کوفہ", fa: "کوفه", en: "Kufa", es: "Kufa", tr: "Kûfe", fr: "Koufa", id: "Kufah"}
+  basra: {in: IRQ, at: [47.81, 30.52], ar: "البصرة", ur: "بصرہ", fa: "بصره", en: "Basra", es: "Basora", tr: "Basra", fr: "Bassorah", id: "Basra"}
+  trabzon: {in: TUR, at: [39.72, 41.01], ar: "طربزون", ur: "طربزون", fa: "طرابزون", en: "Trabzon", es: "Trebisonda", tr: "Trabzon", fr: "Trabzon", id: "Trabzon"}
+  edirne: {in: TUR, at: [26.57, 41.67], ar: "أدرنة", ur: "ادرنہ", fa: "ادرنه", en: "Edirne", es: "Edirne", tr: "Edirne", fr: "Edirne", id: "Edirne"}
+  andijan: {in: UZB, at: [72.35, 40.78], ar: "أنديجان", ur: "اندیجان", fa: "اندیجان", en: "Andijan", es: "Andiyán", tr: "Endican", fr: "Andijan", id: "Andijan"}
+  nishapur: {in: IRN, at: [58.8, 36.21], ar: "نيسابور", ur: "نیشاپور", fa: "نیشابور", en: "Nishapur", es: "Nishapur", tr: "Nişabur", fr: "Nichapour", id: "Nisyapur"}
+  murcia: {in: ESP, at: [-1.13, 37.98], ar: "مرسية", ur: "مرسیہ", fa: "مورسیا", en: "Murcia", es: "Murcia", tr: "Mürsiye", fr: "Murcie", id: "Murcia"}
+  alexandria: {in: EGY, at: [29.89, 31.2], ar: "الإسكندرية", ur: "اسکندریہ", fa: "اسکندریه", en: "Alexandria", es: "Alejandría", tr: "İskenderiye", fr: "Alexandrie", id: "Aleksandria"}
+  cairo: {in: EGY, at: [31.24, 30.04], ar: "القاهرة", ur: "قاہرہ", fa: "قاهره", en: "Cairo", es: "El Cairo", tr: "Kahire", fr: "Le Caire", id: "Kairo"}
+  monastir: {in: TUN, at: [10.83, 35.78], ar: "المنستير", ur: "المنستیر", fa: "مناستیر", en: "Monastir", es: "Monastir", tr: "Münestir", fr: "Monastir", id: "Monastir"}
+  sialkot: {in: PAK, at: [74.53, 32.5], ar: "سيالكوت", ur: "سیالکوٹ", fa: "سیالکوت", en: "Sialkot", es: "Sialkot", tr: "Siyalkut", fr: "Sialkot", id: "Sialkot"}
+  baghdad: {in: IRQ, at: [44.37, 33.32], ar: "بغداد", ur: "بغداد", fa: "بغداد", en: "Baghdad", es: "Bagdad", tr: "Bağdat", fr: "Bagdad", id: "Bagdad"}
+  acre: {in: PSE, at: [35.08, 32.93], ar: "عكا", ur: "عکہ", fa: "عکا", en: "Akka (Acre)", es: "Akka (Acre)", tr: "Akka", fr: "Akka (Acre)", id: "Akka"}
+  kavala: {in: GRC, at: [24.41, 40.94], ar: "قوالة", ur: "کوالا", fa: "کاوالا", en: "Kavala", es: "Kavala", tr: "Kavala", fr: "Kavala", id: "Kavala"}
+  louisville: {in: USA, at: [-85.75, 38.26], ar: "لويفيل", ur: "لوئی ول", fa: "لوئیزویل", en: "Louisville", es: "Louisville", tr: "Louisville", fr: "Louisville", id: "Louisville"}
+  damanhur: {in: EGY, at: [30.47, 31.05], ar: "دمنهور", ur: "دمنہور", fa: "دمنهور", en: "Damanhur", es: "Damanhur", tr: "Demenhur", fr: "Damanhour", id: "Damanhur"}
+  ray: {in: IRN, at: [51.43, 35.6], ar: "الري", ur: "رے", fa: "ری", en: "Ray", es: "Ray", tr: "Rey", fr: "Ray", id: "Ray"}
+  damascus: {in: SYR, at: [36.29, 33.51], ar: "دمشق", ur: "دمشق", fa: "دمشق", en: "Damascus", es: "Damasco", tr: "Şam", fr: "Damas", id: "Damaskus"}
+  hamadan: {in: IRN, at: [48.52, 34.8], ar: "همدان", ur: "ہمدان", fa: "همدان", en: "Hamadan", es: "Hamadán", tr: "Hemedan", fr: "Hamadan", id: "Hamadan"}
+  konya: {in: TUR, at: [32.49, 37.87], ar: "قونية", ur: "قونیہ", fa: "قونیه", en: "Konya", es: "Konya", tr: "Konya", fr: "Konya", id: "Konya"}
+  karbala: {in: IRQ, at: [44.03, 32.62], ar: "كربلاء", ur: "کربلا", fa: "کربلا", en: "Karbala", es: "Kerbala", tr: "Kerbelâ", fr: "Kerbala", id: "Karbala"}
+  agra: {in: IND, at: [78.02, 27.18], ar: "أغرة", ur: "آگرہ", fa: "آگره", en: "Agra", es: "Agra", tr: "Agra", fr: "Agra", id: "Agra"}
+  medina: {in: SAU, at: [39.61, 24.47], ar: "المدينة المنورة", ur: "مدینہ منورہ", fa: "مدینه", en: "Medina", es: "Medina", tr: "Medine", fr: "Médine", id: "Madinah"}
+  istanbul: {in: TUR, at: [28.96, 41.01], ar: "إسطنبول", ur: "استنبول", fa: "استانبول", en: "Istanbul", es: "Estambul", tr: "İstanbul", fr: "Istanbul", id: "Istanbul"}
+  kairouan: {in: TUN, at: [10.1, 35.68], ar: "القيروان", ur: "قیروان", fa: "قیروان", en: "Kairouan", es: "Cairuán", tr: "Kayrevan", fr: "Kairouan", id: "Kairouan"}
+  samarra: {in: IRQ, at: [43.89, 34.2], ar: "سامراء", ur: "سامراء", fa: "سامرا", en: "Samarra", es: "Samarra", tr: "Sâmerrâ", fr: "Samarra", id: "Samarra"}
+  fez: {in: MAR, at: [-5.0, 34.04], ar: "فاس", ur: "فاس", fa: "فاس", en: "Fez", es: "Fez", tr: "Fes", fr: "Fès", id: "Fez"}
+  madrid: {in: ESP, at: [-3.7, 40.42], ar: "مدريد", ur: "میڈرڈ", fa: "مادرید", en: "Madrid", es: "Madrid", tr: "Madrid", fr: "Madrid", id: "Madrid"}
+  granada: {in: ESP, at: [-3.6, 37.17], ar: "غرناطة", ur: "غرناطہ", fa: "غرناطه", en: "Granada", es: "Granada", tr: "Gırnata", fr: "Grenade", id: "Granada"}
+  isfahan: {in: IRN, at: [51.67, 32.65], ar: "أصفهان", ur: "اصفہان", fa: "اصفهان", en: "Isfahan", es: "Isfahán", tr: "İsfahan", fr: "Ispahan", id: "Isfahan"}
+  samarkand: {in: UZB, at: [66.98, 39.65], ar: "سمرقند", ur: "سمرقند", fa: "سمرقند", en: "Samarkand", es: "Samarcanda", tr: "Semerkant", fr: "Samarcande", id: "Samarkand"}
+  marrakesh: {in: MAR, at: [-7.98, 31.63], ar: "مراكش", ur: "مراکش شہر", fa: "مراکش (شهر)", en: "Marrakesh", es: "Marrakech", tr: "Marakeş", fr: "Marrakech", id: "Marrakesh"}
+  gao: {in: MLI, at: [-0.05, 16.27], ar: "غاو", ur: "گاؤ", fa: "گائو", en: "Gao", es: "Gao", tr: "Gao", fr: "Gao", id: "Gao"}
+  aleppo: {in: SYR, at: [37.16, 36.2], ar: "حلب", ur: "حلب", fa: "حلب", en: "Aleppo", es: "Alepo", tr: "Halep", fr: "Alep", id: "Aleppo"}
+  bursa: {in: TUR, at: [29.08, 40.19], ar: "بورصة", ur: "بورصہ", fa: "بورسا", en: "Bursa", es: "Bursa", tr: "Bursa", fr: "Bursa", id: "Bursa"}
+  zanzibar: {in: TZA, at: [39.2, -6.17], ar: "زنجبار", ur: "زنجبار", fa: "زنگبار", en: "Zanzibar", es: "Zanzíbar", tr: "Zengibar", fr: "Zanzibar", id: "Zanzibar"}
+  jerusalem: {in: PSE, at: [35.23, 31.78], ar: "القدس", ur: "القدس (یروشلم)", fa: "قدس", en: "Al-Quds (Jerusalem)", es: "Al-Quds (Jerusalén)", tr: "Kudüs", fr: "Al-Qods (Jérusalem)", id: "Al-Quds (Yerusalem)"}
+  hebron: {in: PSE, at: [35.1, 31.54], ar: "الخليل", ur: "الخلیل", fa: "الخلیل", en: "Al-Khalil (Hebron)", es: "Al-Jalil (Hebrón)", tr: "El Halil", fr: "Al-Khalil (Hébron)", id: "Al-Khalil (Hebron)"}
+  timbuktu: {in: MLI, at: [-3.0, 16.77], ar: "تمبكتو", ur: "ٹمبکٹو", fa: "تیمبوکتو", en: "Timbuktu", es: "Tombuctú", tr: "Timbuktu", fr: "Tombouctou", id: "Timbuktu"}
+  seville: {in: ESP, at: [-6.0, 37.39], ar: "إشبيلية", ur: "اشبیلیہ", fa: "اشبیلیه", en: "Seville", es: "Sevilla", tr: "Sevilla (İşbiliye)", fr: "Séville", id: "Sevilla"}
+  casablanca: {in: MAR, at: [-7.62, 33.6], ar: "الدار البيضاء", ur: "دار البیضاء (کاسابلانکا)", fa: "کازابلانکا", en: "Casablanca", es: "Casablanca", tr: "Kazablanka", fr: "Casablanca", id: "Casablanca"}
+  islamabad: {in: PAK, at: [73.04, 33.7], ar: "إسلام آباد", ur: "اسلام آباد", fa: "اسلام‌آباد", en: "Islamabad", es: "Islamabad", tr: "İslamabad", fr: "Islamabad", id: "Islamabad"}
+  jakarta: {in: IDN, at: [106.83, -6.18], ar: "جاكرتا", ur: "جکارتہ", fa: "جاکارتا", en: "Jakarta", es: "Yakarta", tr: "Cakarta", fr: "Jakarta", id: "Jakarta"}
+  bandung: {in: IDN, at: [107.61, -6.92], ar: "باندونغ", ur: "بنڈونگ", fa: "باندونگ", en: "Bandung", es: "Bandung", tr: "Bandung", fr: "Bandung", id: "Bandung"}
+  lahore: {in: PAK, at: [74.34, 31.55], ar: "لاهور", ur: "لاہور", fa: "لاهور", en: "Lahore", es: "Lahore", tr: "Lahor", fr: "Lahore", id: "Lahore"}
+  algiers: {in: DZA, at: [3.06, 36.78], ar: "الجزائر العاصمة", ur: "الجزائر شہر", fa: "الجزیره", en: "Algiers", es: "Argel", tr: "Cezayir (şehir)", fr: "Alger", id: "Aljir"}
+  xian: {in: CHN, at: [108.94, 34.26], ar: "شيآن", ur: "شیان", fa: "شی‌آن", en: "Xi'an", es: "Xi'an", tr: "Şian (Xi'an)", fr: "Xi'an", id: "Xi'an"}
+  djenne: {in: MLI, at: [-4.55, 13.9], ar: "جنّي", ur: "جینے", fa: "جنه", en: "Djenné", es: "Djenné", tr: "Cenne", fr: "Djenné", id: "Djenné"}
+  rabat: {in: MAR, at: [-6.84, 34.02], ar: "الرباط", ur: "رباط", fa: "رباط", en: "Rabat", es: "Rabat", tr: "Rabat", fr: "Rabat", id: "Rabat"}
+  abudhabi: {in: ARE, at: [54.4, 24.45], ar: "أبو ظبي", ur: "ابوظہبی", fa: "ابوظبی", en: "Abu Dhabi", es: "Abu Dabi", tr: "Abu Dabi", fr: "Abou Dabi", id: "Abu Dhabi"}
+  sidibouzid: {in: TUN, at: [9.49, 35.04], ar: "سيدي بوزيد", ur: "سیدی بوزید", fa: "سیدی بوزید", en: "Sidi Bouzid", es: "Sidi Bouzid", tr: "Sidi Buzid", fr: "Sidi Bouzid", id: "Sidi Bouzid"}
+  lusail: {in: QAT, at: [51.51, 25.42], ar: "لوسيل", ur: "لوسیل", fa: "لوسیل", en: "Lusail", es: "Lusail", tr: "Lusail", fr: "Lusail", id: "Lusail"}
+  dubai: {in: ARE, at: [55.31, 25.27], ar: "دبي", ur: "دبئی", fa: "دبی", en: "Dubai", es: "Dubái", tr: "Dubai", fr: "Dubaï", id: "Dubai"}
+  mecca: {in: SAU, at: [39.83, 21.42], ar: "مكة المكرمة", ur: "مکہ مکرمہ", fa: "مکه", en: "Mecca", es: "La Meca", tr: "Mekke", fr: "La Mecque", id: "Makkah"}
+  mosul: {in: IRQ, at: [43.13, 36.34], ar: "الموصل", ur: "موصل", fa: "موصل", en: "Mosul", es: "Mosul", tr: "Musul", fr: "Mossoul", id: "Mosul"}
+  tripoli: {in: LBY, at: [13.19, 32.89], ar: "طرابلس الغرب", ur: "طرابلس", fa: "طرابلس (لیبی)", en: "Tripoli (Libya)", es: "Trípoli (Libia)", tr: "Trablusgarp", fr: "Tripoli (Libye)", id: "Tripoli (Libya)"}
+  benghazi: {in: LBY, at: [20.07, 32.12], ar: "بنغازي", ur: "بن غازی", fa: "بنغازی", en: "Benghazi", es: "Bengasi", tr: "Bingazi", fr: "Benghazi", id: "Benghazi"}
+  khartoum: {in: SDN, at: [32.53, 15.6], ar: "الخرطوم", ur: "خرطوم", fa: "خارطوم", en: "Khartoum", es: "Jartum", tr: "Hartum", fr: "Khartoum", id: "Khartoum"}
+  muscat: {in: OMN, at: [58.59, 23.61], ar: "مسقط", ur: "مسقط", fa: "مسقط", en: "Muscat", es: "Mascate", tr: "Maskat", fr: "Mascate", id: "Muskat"}
+  suluq: {in: LBY, at: [20.25, 31.67], ar: "سلوق", ur: "سلوق", fa: "سلوق", en: "Suluq", es: "Suluq", tr: "Suluk", fr: "Solouq", id: "Suluq"}
+  herat: {in: AFG, at: [62.2, 34.34], ar: "هراة", ur: "ہرات", fa: "هرات", en: "Herat", es: "Herat", tr: "Herat", fr: "Hérat", id: "Herat"}
+  tabriz: {in: IRN, at: [46.3, 38.07], ar: "تبريز", ur: "تبریز", fa: "تبریز", en: "Tabriz", es: "Tabriz", tr: "Tebriz", fr: "Tabriz", id: "Tabriz"}
+  beirut: {in: LBN, at: [35.51, 33.89], ar: "بيروت", ur: "بیروت", fa: "بیروت", en: "Beirut", es: "Beirut", tr: "Beyrut", fr: "Beyrouth", id: "Beirut"}
+  jeddah: {in: SAU, at: [39.16, 21.53], ar: "جدة", ur: "جدہ", fa: "جده", en: "Jeddah", es: "Yeda", tr: "Cidde", fr: "Djeddah", id: "Jeddah"}
+  tlemcen: {in: DZA, at: [-1.32, 34.88], ar: "تلمسان", ur: "تلمسان", fa: "تلمسان", en: "Tlemcen", es: "Tremecén", tr: "Tilimsan", fr: "Tlemcen", id: "Tlemcen"}
+  delhi: {in: IND, at: [77.22, 28.67], ar: "دلهي", ur: "دہلی", fa: "دهلی", en: "Delhi", es: "Delhi", tr: "Delhi", fr: "Delhi", id: "Delhi"}
+  harar: {in: ETH, at: [42.13, 9.31], ar: "هرر", ur: "ہرر", fa: "هرر", en: "Harar", es: "Harar", tr: "Harar", fr: "Harar", id: "Harar"}
+  najaf: {in: IRQ, at: [44.34, 32.03], ar: "النجف", ur: "نجف", fa: "نجف", en: "Najaf", es: "Náyaf", tr: "Necef", fr: "Najaf", id: "Najaf"}
+
+questions:
+  - id: saladin-born
+    ask: born
+    answer: tikrit
+    level: 1
+    era: golden
+    source: Q8581
+    about:
+      ar: "صلاح الدين الأيوبي"
+      ur: "صلاح الدین ایوبی"
+      fa: "صلاح‌الدین ایوبی"
+      en: "Salah al-Din (Saladin)"
+      es: "Saladino"
+      tr: "Selahaddin Eyyubi"
+      fr: "Saladin (Salah ad-Din)"
+      id: "Salahuddin al-Ayyubi"
+    fact:
+      ar: "وُلد نحو عام ١١٣٧ لأسرة كردية، وكان أبوه والي قلعة تكريت."
+      ur: "وہ تقریباً 1137ء میں ایک کرد خاندان میں پیدا ہوئے؛ ان کے والد قلعہ تکریت کے حاکم تھے۔"
+      fa: "حدود سال ۱۱۳۷ در خانواده‌ای کُرد به دنیا آمد؛ پدرش فرماندار قلعهٔ تکریت بود."
+      en: "He was born around 1137 to a Kurdish family. His father governed the castle of Tikrit."
+      es: "Nació hacia 1137 en una familia kurda. Su padre gobernaba el castillo de Tikrit."
+      tr: "1137 civarında Kürt bir ailede doğdu. Babası Tikrit Kalesi'nin valisiydi."
+      fr: "Il est né vers 1137 dans une famille kurde. Son père gouvernait la citadelle de Tikrit."
+      id: "Ia lahir sekitar 1137 dari keluarga Kurdi. Ayahnya gubernur benteng Tikrit."
+  - id: battuta-born
+    ask: born
+    answer: tangier
+    level: 1
+    era: empires
+    source: Q7331
+    about:
+      ar: "ابن بطوطة"
+      ur: "ابن بطوطہ"
+      fa: "ابن بطوطه"
+      en: "Ibn Battuta"
+      es: "Ibn Battuta"
+      tr: "İbn Battuta"
+      fr: "Ibn Battuta"
+      id: "Ibnu Batutah"
+    fact:
+      ar: "خرج من طنجة عام ١٣٢٥ وعمره ٢١ سنة، وظل يسافر قرابة ثلاثين عامًا."
+      ur: "وہ 1325ء میں 21 سال کی عمر میں طنجہ سے نکلے اور تقریباً تیس سال سفر میں رہے۔"
+      fa: "در سال ۱۳۲۵ در ۲۱ سالگی از طنجه راه افتاد و نزدیک سی سال سفر کرد."
+      en: "He left Tangier in 1325, aged 21, and travelled for almost thirty years."
+      es: "Salió de Tánger en 1325, con 21 años, y viajó durante casi treinta."
+      tr: "1325'te 21 yaşında Tanca'dan yola çıktı ve neredeyse otuz yıl gezdi."
+      fr: "Il quitte Tanger en 1325, à 21 ans, et voyage pendant près de trente ans."
+      id: "Ia meninggalkan Tangier pada 1325 di usia 21 tahun dan mengembara hampir tiga puluh tahun."
+  - id: khaldun-born
+    ask: born
+    answer: tunis
+    level: 1
+    era: empires
+    source: Q9294
+    about:
+      ar: "ابن خلدون"
+      ur: "ابن خلدون"
+      fa: "ابن خلدون"
+      en: "Ibn Khaldun"
+      es: "Ibn Jaldún"
+      tr: "İbn Haldun"
+      fr: "Ibn Khaldoun"
+      id: "Ibnu Khaldun"
+    fact:
+      ar: "وُلد عام ١٣٣٢. كتب «المقدمة» التي تشرح كيف تنهض الدول وكيف تسقط."
+      ur: "وہ 1332ء میں پیدا ہوئے۔ ان کا ’’مقدمہ‘‘ بتاتا ہے کہ ریاستیں کیسے اٹھتی اور گرتی ہیں۔"
+      fa: "سال ۱۳۳۲ به دنیا آمد. «مقدمه»ٔ او توضیح می‌دهد دولت‌ها چگونه برمی‌خیزند و فرومی‌پاشند."
+      en: "He was born in 1332. His Muqaddimah explains how states rise and fall."
+      es: "Nació en 1332. Su Muqaddima explica cómo surgen y caen los Estados."
+      tr: "1332'de doğdu. Mukaddime'si devletlerin nasıl yükselip çöktüğünü anlatır."
+      fr: "Il est né en 1332. Sa Muqaddima explique comment les États naissent et tombent."
+      id: "Ia lahir pada 1332. Kitab Mukadimah-nya menjelaskan bagaimana negara bangkit dan runtuh."
+  - id: averroes-born
+    ask: born
+    answer: cordoba
+    level: 1
+    era: golden
+    source: Q39837
+    about:
+      ar: "ابن رشد"
+      ur: "ابن رشد"
+      fa: "ابن رشد"
+      en: "Ibn Rushd (Averroes)"
+      es: "Averroes (Ibn Rushd)"
+      tr: "İbn Rüşd"
+      fr: "Averroès (Ibn Rochd)"
+      id: "Ibnu Rusyd"
+    fact:
+      ar: "وُلد عام ١١٢٦. درّس الأوروبيون شروحه على أرسطو قرونًا."
+      ur: "وہ 1126ء میں پیدا ہوئے۔ ارسطو پر ان کی شرحیں یورپ میں صدیوں پڑھائی گئیں۔"
+      fa: "سال ۱۱۲۶ به دنیا آمد. شرح‌های او بر ارسطو قرن‌ها در اروپا تدریس می‌شد."
+      en: "He was born in 1126. Europe taught his commentaries on Aristotle for centuries."
+      es: "Nació en 1126. Europa enseñó durante siglos sus comentarios a Aristóteles."
+      tr: "1126'da doğdu. Aristoteles şerhleri Avrupa'da yüzyıllarca okutuldu."
+      fr: "Il est né en 1126. L'Europe a enseigné ses commentaires d'Aristote pendant des siècles."
+      id: "Ia lahir pada 1126. Ulasannya tentang Aristoteles diajarkan di Eropa selama berabad-abad."
+  - id: bukhari-born
+    ask: born
+    answer: bukhara
+    level: 1
+    era: golden
+    source: Q241026
+    about:
+      ar: "الإمام البخاري"
+      ur: "امام بخاری"
+      fa: "امام بخاری"
+      en: "Imam al-Bukhari"
+      es: "El imán al-Bujari"
+      tr: "İmam Buhârî"
+      fr: "L'imam al-Boukhari"
+      id: "Imam al-Bukhari"
+    fact:
+      ar: "وُلد عام ٨١٠، واسمه من اسم مدينته. جمع «صحيح البخاري»."
+      ur: "وہ 810ء میں پیدا ہوئے اور اپنے شہر کے نام سے مشہور ہوئے۔ انہوں نے ’’صحیح بخاری‘‘ جمع کی۔"
+      fa: "سال ۸۱۰ به دنیا آمد و به نام شهرش شناخته شد. «صحیح بخاری» را گرد آورد."
+      en: "Born in 810, he is known by the name of his city. He compiled Sahih al-Bukhari."
+      es: "Nacido en 810, se le conoce por el nombre de su ciudad. Compiló el Sahih al-Bujari."
+      tr: "810'da doğdu ve şehrinin adıyla tanındı. Sahîh-i Buhârî'yi derledi."
+      fr: "Né en 810, il est connu par le nom de sa ville. Il a compilé le Sahih al-Boukhari."
+      id: "Lahir pada 810, ia dikenal dengan nama kotanya. Ia menyusun Sahih al-Bukhari."
+  - id: shafii-born
+    ask: born
+    answer: gaza
+    level: 2
+    era: golden
+    source: Q294281
+    about:
+      ar: "الإمام الشافعي"
+      ur: "امام شافعی"
+      fa: "امام شافعی"
+      en: "Imam al-Shafi'i"
+      es: "El imán al-Shafi'i"
+      tr: "İmam Şâfiî"
+      fr: "L'imam al-Chafii"
+      id: "Imam asy-Syafi'i"
+    fact:
+      ar: "وُلد عام ٧٦٧. إليه يُنسب المذهب الشافعي، أحد المذاهب السنية الأربعة."
+      ur: "وہ 767ء میں پیدا ہوئے۔ چار سنی مذاہب میں سے ایک، شافعی مذہب، انہی سے منسوب ہے۔"
+      fa: "سال ۷۶۷ به دنیا آمد. مذهب شافعی، یکی از چهار مذهب اهل سنت، به نام اوست."
+      en: "He was born in 767. The Shafi'i school, one of the four Sunni schools of law, is named after him."
+      es: "Nació en 767. La escuela shafií, una de las cuatro escuelas jurídicas suníes, lleva su nombre."
+      tr: "767'de doğdu. Dört Sünni mezhepten biri olan Şafiîlik onun adını taşır."
+      fr: "Il est né en 767. L'école chaféite, l'une des quatre écoles juridiques sunnites, porte son nom."
+      id: "Ia lahir pada 767. Mazhab Syafi'i, salah satu dari empat mazhab Suni, dinamai menurut namanya."
+  - id: mutanabbi-born
+    ask: born
+    answer: kufa
+    level: 2
+    era: golden
+    source: Q284542
+    about:
+      ar: "أبو الطيب المتنبي"
+      ur: "ابو الطیب متنبی"
+      fa: "متنبی"
+      en: "Al-Mutanabbi"
+      es: "Al-Mutanabbi"
+      tr: "Mütenebbî"
+      fr: "Al-Mutanabbi"
+      id: "Al-Mutanabbi"
+    fact:
+      ar: "وُلد عام ٩١٥، ويعدّه كثيرون أعظم شعراء العربية."
+      ur: "وہ 915ء میں پیدا ہوئے۔ بہت سے لوگ انہیں عربی کا سب سے بڑا شاعر مانتے ہیں۔"
+      fa: "سال ۹۱۵ به دنیا آمد. بسیاری او را بزرگ‌ترین شاعر عرب می‌دانند."
+      en: "He was born in 915. Many call him the greatest poet in Arabic."
+      es: "Nació en 915. Muchos lo consideran el mayor poeta en lengua árabe."
+      tr: "915'te doğdu. Birçoklarına göre Arapçanın en büyük şairidir."
+      fr: "Il est né en 915. Beaucoup le tiennent pour le plus grand poète de langue arabe."
+      id: "Ia lahir pada 915. Banyak orang menyebutnya penyair terbesar bahasa Arab."
+  - id: haytham-born
+    ask: born
+    answer: basra
+    level: 2
+    era: golden
+    source: Q11104
+    about:
+      ar: "ابن الهيثم"
+      ur: "ابن الہیثم"
+      fa: "ابن هیثم"
+      en: "Ibn al-Haytham"
+      es: "Alhacén (Ibn al-Haytham)"
+      tr: "İbnü'l-Heysem"
+      fr: "Ibn al-Haytham (Alhazen)"
+      id: "Ibnu al-Haitsam"
+    fact:
+      ar: "وُلد نحو عام ٩٦٥. بيّن في «كتاب المناظر» أننا نرى لأن الضوء يدخل العين."
+      ur: "وہ تقریباً 965ء میں پیدا ہوئے۔ ’’کتاب المناظر‘‘ میں بتایا کہ ہم اس لیے دیکھتے ہیں کہ روشنی آنکھ میں داخل ہوتی ہے۔"
+      fa: "حدود سال ۹۶۵ به دنیا آمد. در «المناظر» نشان داد که دیدن به‌سبب ورود نور به چشم است."
+      en: "He was born around 965. His Book of Optics showed that we see because light enters the eye."
+      es: "Nació hacia 965. Su Libro de óptica mostró que vemos porque la luz entra en el ojo."
+      tr: "965 civarında doğdu. Kitâbü'l-Menâzır'da ışık göze girdiği için gördüğümüzü gösterdi."
+      fr: "Il est né vers 965. Son Traité d'optique montre que l'on voit parce que la lumière entre dans l'œil."
+      id: "Ia lahir sekitar 965. Kitab al-Manazir-nya menunjukkan bahwa kita melihat karena cahaya masuk ke mata."
+  - id: suleiman-born
+    ask: born
+    answer: trabzon
+    level: 3
+    era: empires
+    source: Q8474
+    about:
+      ar: "سليمان القانوني"
+      ur: "سلیمان قانونی"
+      fa: "سلطان سلیمان قانونی"
+      en: "Suleiman the Magnificent"
+      es: "Solimán el Magnífico"
+      tr: "Kanuni Sultan Süleyman"
+      fr: "Soliman le Magnifique"
+      id: "Sultan Sulaiman al-Qanuni"
+    fact:
+      ar: "وُلد عام ١٤٩٤ حين كان أبوه سليم واليًا على طربزون."
+      ur: "وہ 1494ء میں پیدا ہوئے، جب ان کے والد سلیم طربزون کے حاکم تھے۔"
+      fa: "سال ۱۴۹۴ به دنیا آمد، زمانی که پدرش سلیم حاکم طرابزون بود."
+      en: "He was born in 1494, while his father Selim governed Trabzon."
+      es: "Nació en 1494, cuando su padre Selim gobernaba Trebisonda."
+      tr: "1494'te, babası Selim Trabzon valisiyken doğdu."
+      fr: "Il est né en 1494, alors que son père Selim gouvernait Trabzon."
+      id: "Ia lahir pada 1494, saat ayahnya Selim menjadi gubernur Trabzon."
+  - id: fatih-born
+    ask: born
+    answer: edirne
+    level: 2
+    era: empires
+    source: Q34503
+    about:
+      ar: "محمد الفاتح"
+      ur: "سلطان محمد فاتح"
+      fa: "سلطان محمد فاتح"
+      en: "Mehmed the Conqueror"
+      es: "Mehmed el Conquistador"
+      tr: "Fatih Sultan Mehmed"
+      fr: "Mehmed le Conquérant"
+      id: "Sultan Muhammad al-Fatih"
+    fact:
+      ar: "وُلد عام ١٤٣٢ حين كانت أدرنة عاصمة العثمانيين. فتح القسطنطينية وعمره ٢١ سنة."
+      ur: "وہ 1432ء میں پیدا ہوئے، جب ادرنہ عثمانیوں کا دارالحکومت تھا۔ 21 سال کی عمر میں قسطنطنیہ فتح کیا۔"
+      fa: "سال ۱۴۳۲ به دنیا آمد، وقتی ادرنه پایتخت عثمانی بود. در ۲۱ سالگی قسطنطنیه را گشود."
+      en: "He was born in 1432, when Edirne was the Ottoman capital. He took Constantinople at 21."
+      es: "Nació en 1432, cuando Edirne era la capital otomana. Tomó Constantinopla con 21 años."
+      tr: "1432'de, Edirne Osmanlı başkentiyken doğdu. 21 yaşında İstanbul'u fethetti."
+      fr: "Il est né en 1432, quand Edirne était la capitale ottomane. Il prit Constantinople à 21 ans."
+      id: "Ia lahir pada 1432, saat Edirne menjadi ibu kota Utsmaniyah. Ia menaklukkan Konstantinopel di usia 21."
+  - id: babur-born
+    ask: born
+    answer: andijan
+    level: 3
+    era: empires
+    source: Q797848
+    about:
+      ar: "ظهير الدين بابر"
+      ur: "ظہیر الدین بابر"
+      fa: "ظهیرالدین بابر"
+      en: "Babur"
+      es: "Babur"
+      tr: "Babür"
+      fr: "Babur"
+      id: "Babur"
+    fact:
+      ar: "وُلد عام ١٤٨٣ في أوزبكستان الحالية، ثم أسس دولة المغول في الهند."
+      ur: "وہ 1483ء میں موجودہ ازبکستان میں پیدا ہوئے، اور پھر ہندوستان میں مغل سلطنت قائم کی۔"
+      fa: "سال ۱۴۸۳ در ازبکستان امروزی به دنیا آمد و بعدها امپراتوری گورکانی هند را بنیان نهاد."
+      en: "He was born in 1483, in today's Uzbekistan, and went on to found the Mughal Empire in India."
+      es: "Nació en 1483 en el actual Uzbekistán y fundó después el Imperio mogol en la India."
+      tr: "1483'te bugünkü Özbekistan'da doğdu, sonra Hindistan'da Babür İmparatorluğu'nu kurdu."
+      fr: "Né en 1483 dans l'actuel Ouzbékistan, il fonda ensuite l'Empire moghol en Inde."
+      id: "Ia lahir pada 1483 di Uzbekistan sekarang, lalu mendirikan Kesultanan Mughal di India."
+  - id: khayyam-born
+    ask: born
+    answer: nishapur
+    level: 2
+    era: golden
+    source: Q35900
+    about:
+      ar: "عمر الخيام"
+      ur: "عمر خیام"
+      fa: "عمر خیام"
+      en: "Omar Khayyam"
+      es: "Omar Jayam"
+      tr: "Ömer Hayyam"
+      fr: "Omar Khayyam"
+      id: "Umar Khayyam"
+    fact:
+      ar: "وُلد عام ١٠٤٨. كان شاعرًا وفلكيًا شارك في وضع تقويم شمسي بالغ الدقة."
+      ur: "وہ 1048ء میں پیدا ہوئے۔ شاعر بھی تھے اور ماہر فلکیات بھی، جنہوں نے نہایت درست شمسی تقویم بنانے میں حصہ لیا۔"
+      fa: "سال ۱۰۴۸ به دنیا آمد. شاعر و ستاره‌شناس بود و در تدوین تقویم دقیق جلالی نقش داشت."
+      en: "He was born in 1048. A poet and astronomer, he helped make a remarkably exact solar calendar."
+      es: "Nació en 1048. Poeta y astrónomo, ayudó a crear un calendario solar de gran exactitud."
+      tr: "1048'de doğdu. Hem şair hem gökbilimciydi; çok hassas bir güneş takviminin yapımına katıldı."
+      fr: "Il est né en 1048. Poète et astronome, il participa à un calendrier solaire d'une grande précision."
+      id: "Ia lahir pada 1048. Penyair dan astronom ini ikut menyusun kalender matahari yang sangat akurat."
+  - id: ibnarabi-born
+    ask: born
+    answer: murcia
+    level: 3
+    era: golden
+    source: Q46420
+    about:
+      ar: "محيي الدين بن عربي"
+      ur: "محی الدین ابن عربی"
+      fa: "محیی‌الدین ابن عربی"
+      en: "Ibn Arabi"
+      es: "Ibn Arabi"
+      tr: "Muhyiddin İbnü'l-Arabî"
+      fr: "Ibn Arabi"
+      id: "Ibnu Arabi"
+    fact:
+      ar: "وُلد عام ١١٦٥ في الأندلس، ودُفن في دمشق."
+      ur: "وہ 1165ء میں اندلس میں پیدا ہوئے اور دمشق میں دفن ہیں۔"
+      fa: "سال ۱۱۶۵ در اندلس به دنیا آمد و در دمشق به خاک سپرده شد."
+      en: "The Sufi thinker was born in al-Andalus in 1165. He is buried in Damascus."
+      es: "El pensador sufí nació en al-Ándalus en 1165. Está enterrado en Damasco."
+      tr: "Mutasavvıf düşünür 1165'te Endülüs'te doğdu. Mezarı Şam'dadır."
+      fr: "Le penseur soufi est né en al-Andalus en 1165. Il est enterré à Damas."
+      id: "Pemikir sufi ini lahir di Andalusia pada 1165 dan dimakamkan di Damaskus."
+  - id: nasser-born
+    ask: born
+    answer: alexandria
+    level: 2
+    era: modern
+    source: Q39524
+    about:
+      ar: "جمال عبد الناصر"
+      ur: "جمال عبدالناصر"
+      fa: "جمال عبدالناصر"
+      en: "Gamal Abdel Nasser"
+      es: "Gamal Abdel Nasser"
+      tr: "Cemal Abdünnâsır"
+      fr: "Gamal Abdel Nasser"
+      id: "Gamal Abdul Nasser"
+    fact:
+      ar: "وُلد فيها عام ١٩١٨، ومنها أعلن تأميم قناة السويس عام ١٩٥٦."
+      ur: "وہ 1918ء میں یہیں پیدا ہوئے، اور یہیں سے 1956ء میں نہر سوئز کو قومی تحویل میں لینے کا اعلان کیا۔"
+      fa: "سال ۱۹۱۸ در همین شهر به دنیا آمد و در ۱۹۵۶ از همین‌جا ملی شدن کانال سوئز را اعلام کرد."
+      en: "He was born there in 1918. In 1956 he announced from the same city that Egypt was taking over the Suez Canal."
+      es: "Nació allí en 1918. En 1956 anunció desde esa misma ciudad la nacionalización del canal de Suez."
+      tr: "1918'de orada doğdu. 1956'da Süveyş Kanalı'nın millîleştirildiğini yine o şehirden duyurdu."
+      fr: "Il y est né en 1918. En 1956, c'est de là qu'il annonça la nationalisation du canal de Suez."
+      id: "Ia lahir di sana pada 1918. Pada 1956, dari kota yang sama ia mengumumkan nasionalisasi Terusan Suez."
+  - id: mahfouz-born
+    ask: born
+    answer: cairo
+    level: 1
+    era: modern
+    source: Q7176
+    about:
+      ar: "نجيب محفوظ"
+      ur: "نجیب محفوظ"
+      fa: "نجیب محفوظ"
+      en: "Naguib Mahfouz"
+      es: "Naguib Mahfuz"
+      tr: "Necip Mahfuz"
+      fr: "Naguib Mahfouz"
+      id: "Naguib Mahfouz"
+    fact:
+      ar: "وُلد في حي الجمالية عام ١٩١١، وكان أول عربي يفوز بنوبل في الأدب عام ١٩٨٨."
+      ur: "وہ 1911ء میں محلہ جمالیہ میں پیدا ہوئے، اور 1988ء میں ادب کا نوبیل انعام پانے والے پہلے عرب بنے۔"
+      fa: "سال ۱۹۱۱ در محلهٔ جمالیه به دنیا آمد و در ۱۹۸۸ نخستین عربی شد که نوبل ادبیات گرفت."
+      en: "Born in the old quarter of al-Gamaliya in 1911, he was the first Arab to win the Nobel Prize in Literature, in 1988."
+      es: "Nació en el viejo barrio de al-Gamaliya en 1911 y en 1988 fue el primer árabe en ganar el Nobel de Literatura."
+      tr: "1911'de Cemaliye semtinde doğdu. 1988'de Nobel Edebiyat Ödülü'nü alan ilk Arap oldu."
+      fr: "Né en 1911 dans le vieux quartier d'al-Gamaliya, il fut en 1988 le premier Arabe prix Nobel de littérature."
+      id: "Lahir di kawasan tua al-Gamaliya pada 1911, ia orang Arab pertama peraih Nobel Sastra, pada 1988."
+  - id: bourguiba-born
+    ask: born
+    answer: monastir
+    level: 2
+    era: modern
+    source: Q643348
+    about:
+      ar: "الحبيب بورقيبة"
+      ur: "حبیب بورقیبہ"
+      fa: "حبیب بورقیبه"
+      en: "Habib Bourguiba"
+      es: "Habib Burguiba"
+      tr: "Habib Burgiba"
+      fr: "Habib Bourguiba"
+      id: "Habib Bourguiba"
+    fact:
+      ar: "وُلد عام ١٩٠٣، وقاد تونس إلى الاستقلال عام ١٩٥٦، ثم صار أول رئيس لها."
+      ur: "وہ 1903ء میں پیدا ہوئے، 1956ء میں تیونس کو آزادی تک لے گئے اور پھر اس کے پہلے صدر بنے۔"
+      fa: "سال ۱۹۰۳ به دنیا آمد، تونس را در ۱۹۵۶ به استقلال رساند و نخستین رئیس‌جمهور آن شد."
+      en: "Born in 1903, he led Tunisia to independence in 1956 and became its first president."
+      es: "Nacido en 1903, llevó a Túnez a la independencia en 1956 y fue su primer presidente."
+      tr: "1903'te doğdu, 1956'da Tunus'u bağımsızlığa taşıdı ve ilk cumhurbaşkanı oldu."
+      fr: "Né en 1903, il mena la Tunisie à l'indépendance en 1956 et en fut le premier président."
+      id: "Lahir pada 1903, ia memimpin Tunisia merdeka pada 1956 dan menjadi presiden pertamanya."
+  - id: iqbal-born
+    ask: born
+    answer: sialkot
+    level: 3
+    era: modern
+    source: Q484141
+    about:
+      ar: "محمد إقبال"
+      ur: "علامہ محمد اقبال"
+      fa: "محمد اقبال لاهوری"
+      en: "Muhammad Iqbal"
+      es: "Muhammad Iqbal"
+      tr: "Muhammed İkbal"
+      fr: "Mohamed Iqbal"
+      id: "Muhammad Iqbal"
+    fact:
+      ar: "وُلد الشاعر الفيلسوف عام ١٨٧٧، ودُفن في لاهور بجوار مسجد بادشاهي."
+      ur: "شاعر اور فلسفی 1877ء میں پیدا ہوئے اور لاہور میں بادشاہی مسجد کے پہلو میں دفن ہیں۔"
+      fa: "شاعر و فیلسوف سال ۱۸۷۷ به دنیا آمد و در لاهور، کنار مسجد بادشاهی، به خاک سپرده شد."
+      en: "The poet and philosopher was born in 1877. He is buried in Lahore, beside the Badshahi Mosque."
+      es: "El poeta y filósofo nació en 1877. Está enterrado en Lahore, junto a la mezquita Badshahi."
+      tr: "Şair ve filozof 1877'de doğdu. Mezarı Lahor'da, Badşahi Camii'nin yanındadır."
+      fr: "Le poète et philosophe est né en 1877. Il repose à Lahore, près de la mosquée Badshahi."
+      id: "Penyair dan filsuf ini lahir pada 1877. Ia dimakamkan di Lahore, di samping Masjid Badshahi."
+  - id: hadid-born
+    ask: born
+    answer: baghdad
+    level: 1
+    era: modern
+    source: Q47780
+    about:
+      ar: "زها حديد"
+      ur: "زہا حدید"
+      fa: "زها حدید"
+      en: "Zaha Hadid"
+      es: "Zaha Hadid"
+      tr: "Zaha Hadid"
+      fr: "Zaha Hadid"
+      id: "Zaha Hadid"
+    fact:
+      ar: "وُلدت عام ١٩٥٠، وكانت أول امرأة تنال جائزة بريتزكر للعمارة عام ٢٠٠٤."
+      ur: "وہ 1950ء میں پیدا ہوئیں، اور 2004ء میں فن تعمیر کا پرٹزکر انعام پانے والی پہلی خاتون بنیں۔"
+      fa: "سال ۱۹۵۰ به دنیا آمد و در ۲۰۰۴ نخستین زنی شد که جایزهٔ معماری پریتزکر را گرفت."
+      en: "Born in 1950, she was the first woman to win the Pritzker Architecture Prize, in 2004."
+      es: "Nacida en 1950, fue en 2004 la primera mujer en ganar el Premio Pritzker de Arquitectura."
+      tr: "1950'de doğdu. 2004'te Pritzker Mimarlık Ödülü'nü alan ilk kadın oldu."
+      fr: "Née en 1950, elle fut en 2004 la première femme à recevoir le prix Pritzker d'architecture."
+      id: "Lahir pada 1950, ia perempuan pertama peraih Penghargaan Arsitektur Pritzker, pada 2004."
+  - id: kanafani-born
+    ask: born
+    answer: acre
+    level: 2
+    era: modern
+    source: Q369696
+    about:
+      ar: "غسان كنفاني"
+      ur: "غسان کنفانی"
+      fa: "غسان کنفانی"
+      en: "Ghassan Kanafani"
+      es: "Ghassan Kanafani"
+      tr: "Gassan Kenefani"
+      fr: "Ghassan Kanafani"
+      id: "Ghassan Kanafani"
+    fact:
+      ar: "وُلد عام ١٩٣٦، وهُجّر مع أسرته عام ١٩٤٨. من رواياته «رجال في الشمس»."
+      ur: "وہ 1936ء میں پیدا ہوئے اور 1948ء میں خاندان سمیت بے گھر کیے گئے۔ ’’رجال فی الشمس‘‘ ان کا ناول ہے۔"
+      fa: "سال ۱۹۳۶ به دنیا آمد و در ۱۹۴۸ با خانواده‌اش آواره شد. رمان «مردانی در آفتاب» از اوست."
+      en: "Born in 1936, he was driven out with his family in 1948. He wrote the novel Men in the Sun."
+      es: "Nacido en 1936, fue expulsado con su familia en 1948. Escribió la novela Hombres en el sol."
+      tr: "1936'da doğdu, 1948'de ailesiyle yurdundan sürüldü. Güneşteki Adamlar romanını yazdı."
+      fr: "Né en 1936, il fut chassé avec sa famille en 1948. Il a écrit le roman Des hommes dans le soleil."
+      id: "Lahir pada 1936, ia terusir bersama keluarganya pada 1948. Ia menulis novel Men in the Sun."
+  - id: mehmetali-born
+    ask: born
+    answer: kavala
+    level: 3
+    era: modern
+    source: Q182781
+    about:
+      ar: "محمد علي باشا"
+      ur: "محمد علی پاشا"
+      fa: "محمدعلی پاشا"
+      en: "Muhammad Ali Pasha of Egypt"
+      es: "Mehmet Alí, bajá de Egipto"
+      tr: "Kavalalı Mehmed Ali Paşa"
+      fr: "Méhémet Ali, pacha d'Égypte"
+      id: "Muhammad Ali Pasha dari Mesir"
+    fact:
+      ar: "وُلد عام ١٧٦٩ في اليونان الحالية، وحكم مصر منذ ١٨٠٥، وبقيت أسرته حتى ثورة ١٩٥٢."
+      ur: "وہ 1769ء میں موجودہ یونان میں پیدا ہوئے، 1805ء سے مصر پر حکومت کی، اور ان کا خاندان 1952ء کے انقلاب تک رہا۔"
+      fa: "سال ۱۷۶۹ در یونان امروزی به دنیا آمد، از ۱۸۰۵ بر مصر حکومت کرد و خاندانش تا انقلاب ۱۹۵۲ ماند."
+      en: "Born in 1769 in today's Greece, he ruled Egypt from 1805. His family stayed until the revolution of 1952."
+      es: "Nacido en 1769 en la actual Grecia, gobernó Egipto desde 1805. Su familia siguió hasta la revolución de 1952."
+      tr: "1769'da bugünkü Yunanistan'da doğdu, 1805'ten itibaren Mısır'ı yönetti. Hanedanı 1952 devrimine kadar sürdü."
+      fr: "Né en 1769 dans l'actuelle Grèce, il gouverna l'Égypte dès 1805. Sa famille resta jusqu'à la révolution de 1952."
+      id: "Lahir pada 1769 di Yunani sekarang, ia memerintah Mesir sejak 1805. Keluarganya bertahan hingga revolusi 1952."
+  - id: aliboxer-born
+    ask: born
+    answer: louisville
+    level: 1
+    era: modern
+    source: Q36107
+    about:
+      ar: "محمد علي كلاي، الملاكم"
+      ur: "محمد علی کلے، باکسر"
+      fa: "محمدعلی کلی، بوکسور"
+      en: "Muhammad Ali, the boxer"
+      es: "Muhammad Ali, el boxeador"
+      tr: "Boksör Muhammed Ali"
+      fr: "Mohamed Ali, le boxeur"
+      id: "Muhammad Ali, sang petinju"
+    fact:
+      ar: "وُلد عام ١٩٤٢ باسم كاسيوس كلاي، وأعلن إسلامه وغيّر اسمه عام ١٩٦٤."
+      ur: "وہ 1942ء میں کیسیئس کلے کے نام سے پیدا ہوئے، اور 1964ء میں اپنے اسلام کا اعلان کیا اور نام بدلا۔"
+      fa: "سال ۱۹۴۲ با نام کاسیوس کلی به دنیا آمد و در ۱۹۶۴ مسلمان شدنش را اعلام کرد و نامش را تغییر داد."
+      en: "Born Cassius Clay in 1942, he announced that he was a Muslim in 1964 and changed his name."
+      es: "Nació como Cassius Clay en 1942. En 1964 anunció que era musulmán y cambió de nombre."
+      tr: "1942'de Cassius Clay adıyla doğdu. 1964'te Müslüman olduğunu açıkladı ve adını değiştirdi."
+      fr: "Né Cassius Clay en 1942, il annonça en 1964 qu'il était musulman et changea de nom."
+      id: "Lahir dengan nama Cassius Clay pada 1942, ia mengumumkan keislamannya dan berganti nama pada 1964."
+  - id: zewail-born
+    ask: born
+    answer: damanhur
+    level: 3
+    era: modern
+    source: Q106624
+    about:
+      ar: "أحمد زويل"
+      ur: "احمد زویل"
+      fa: "احمد زویل"
+      en: "Ahmed Zewail"
+      es: "Ahmed Zewail"
+      tr: "Ahmed Zuveyl"
+      fr: "Ahmed Zewail"
+      id: "Ahmed Zewail"
+    fact:
+      ar: "وُلد عام ١٩٤٦، ونال نوبل في الكيمياء عام ١٩٩٩ لأنه صوّر التفاعلات بليزر فائق السرعة."
+      ur: "وہ 1946ء میں پیدا ہوئے، اور 1999ء میں تیز ترین لیزر سے کیمیائی عمل دیکھنے پر کیمیا کا نوبیل انعام پایا۔"
+      fa: "سال ۱۹۴۶ به دنیا آمد و در ۱۹۹۹ برای دیدن واکنش‌ها با لیزر بسیار سریع نوبل شیمی گرفت."
+      en: "Born in 1946, he won the 1999 Nobel Prize in Chemistry for watching reactions with ultra-fast lasers."
+      es: "Nacido en 1946, ganó el Nobel de Química de 1999 por observar reacciones con láseres ultrarrápidos."
+      tr: "1946'da doğdu. Tepkimeleri ultra hızlı lazerlerle izlediği için 1999 Nobel Kimya Ödülü'nü aldı."
+      fr: "Né en 1946, il reçut le prix Nobel de chimie 1999 pour avoir observé des réactions au laser ultrarapide."
+      id: "Lahir pada 1946, ia meraih Nobel Kimia 1999 karena mengamati reaksi dengan laser ultracepat."
+  - id: harun-born
+    ask: born
+    answer: ray
+    level: 3
+    era: golden
+    source: Q131002
+    about:
+      ar: "هارون الرشيد"
+      ur: "ہارون الرشید"
+      fa: "هارون‌الرشید"
+      en: "Harun al-Rashid"
+      es: "Harún al-Rashid"
+      tr: "Harun Reşid"
+      fr: "Haroun al-Rachid"
+      id: "Harun ar-Rasyid"
+    fact:
+      ar: "وُلد في الري، قرب طهران اليوم. في عهده كانت بغداد من أكبر مدن العالم."
+      ur: "وہ رے میں پیدا ہوئے جو آج کے تہران کے پاس ہے۔ ان کے دور میں بغداد دنیا کے بڑے شہروں میں تھا۔"
+      fa: "در ری، نزدیک تهران امروز، به دنیا آمد. در روزگار او بغداد از بزرگ‌ترین شهرهای جهان بود."
+      en: "Ray lies next to today's Tehran. Under him, Baghdad was one of the largest cities in the world."
+      es: "Ray está junto a la actual Teherán. Con él, Bagdad fue una de las mayores ciudades del mundo."
+      tr: "Rey, bugünkü Tahran'ın yanındadır. Onun döneminde Bağdat dünyanın en büyük şehirlerindendi."
+      fr: "Ray se trouve près de l'actuelle Téhéran. Sous son règne, Bagdad était l'une des plus grandes villes du monde."
+      id: "Ray terletak di dekat Teheran sekarang. Pada masanya, Bagdad termasuk kota terbesar di dunia."
+  - id: qabbani-born
+    ask: born
+    answer: damascus
+    level: 1
+    era: modern
+    source: Q382312
+    about:
+      ar: "نزار قباني"
+      ur: "نزار قبانی"
+      fa: "نزار قبانی"
+      en: "Nizar Qabbani"
+      es: "Nizar Qabbani"
+      tr: "Nizar Kabbani"
+      fr: "Nizar Kabbani"
+      id: "Nizar Qabbani"
+    fact:
+      ar: "وُلد عام ١٩٢٣، وظلت دمشق وياسمينها حاضرين في شعره."
+      ur: "وہ 1923ء میں پیدا ہوئے، اور دمشق اور اس کی چنبیلی ہمیشہ ان کی شاعری میں رہی۔"
+      fa: "سال ۱۹۲۳ به دنیا آمد و دمشق و یاسمن‌هایش همیشه در شعر او ماند."
+      en: "He was born in 1923. Damascus and its jasmine run through his poems."
+      es: "Nació en 1923. Damasco y su jazmín recorren sus poemas."
+      tr: "1923'te doğdu. Şam ve yaseminleri şiirlerinden hiç eksik olmadı."
+      fr: "Il est né en 1923. Damas et son jasmin traversent ses poèmes."
+      id: "Ia lahir pada 1923. Damaskus dan melatinya selalu hadir dalam puisinya."
+  - id: baybars-died
+    ask: died
+    answer: damascus
+    level: 1
+    era: empires
+    source: Q192960
+    about:
+      ar: "الظاهر بيبرس"
+      ur: "سلطان بیبرس"
+      fa: "سلطان بیبرس"
+      en: "Baybars"
+      es: "Baibars"
+      tr: "Sultan Baybars"
+      fr: "Baybars"
+      id: "Sultan Baibars"
+    fact:
+      ar: "توفي عام ١٢٧٧ ودُفن في المدرسة الظاهرية. وُلد في السهوب شمال البحر الأسود، ولا يُعرف المكان بدقة."
+      ur: "وہ 1277ء میں فوت ہوئے اور مدرسہ ظاہریہ میں دفن ہیں۔ پیدائش بحیرہ اسود کے شمالی میدانوں میں ہوئی، مگر جگہ یقینی نہیں۔"
+      fa: "سال ۱۲۷۷ درگذشت و در مدرسهٔ ظاهریه دفن شد. در دشت‌های شمال دریای سیاه به دنیا آمد، اما جای دقیقش معلوم نیست."
+      en: "He died in 1277 and is buried in the Zahiriyya school. He was born on the steppe north of the Black Sea, but nobody knows exactly where."
+      es: "Murió en 1277 y está enterrado en la madrasa Zahiriyya. Nació en las estepas al norte del mar Negro, no se sabe exactamente dónde."
+      tr: "1277'de öldü, Zâhiriyye Medresesi'nde gömülüdür. Karadeniz'in kuzeyindeki bozkırlarda doğdu, tam yeri bilinmiyor."
+      fr: "Mort en 1277, il est enterré dans la madrasa Zahiriyya. Il est né dans les steppes au nord de la mer Noire, on ignore où exactement."
+      id: "Ia wafat pada 1277 dan dimakamkan di Madrasah Zahiriyah. Ia lahir di padang rumput utara Laut Hitam, tempat pastinya tidak diketahui."
+  - id: saladin-died
+    ask: died
+    answer: damascus
+    level: 1
+    era: golden
+    source: Q8581
+    about:
+      ar: "صلاح الدين الأيوبي"
+      ur: "صلاح الدین ایوبی"
+      fa: "صلاح‌الدین ایوبی"
+      en: "Salah al-Din (Saladin)"
+      es: "Saladino"
+      tr: "Selahaddin Eyyubi"
+      fr: "Saladin (Salah ad-Din)"
+      id: "Salahuddin al-Ayyubi"
+    fact:
+      ar: "توفي عام ١١٩٣ بعد ست سنوات من تحرير القدس. قبره بجوار الجامع الأموي."
+      ur: "وہ القدس کی آزادی کے چھ سال بعد 1193ء میں فوت ہوئے۔ ان کی قبر جامع اموی کے پاس ہے۔"
+      fa: "سال ۱۱۹۳، شش سال پس از آزادی قدس، درگذشت. آرامگاهش کنار مسجد اموی است."
+      en: "He died in 1193, six years after taking back Al-Quds. His tomb is beside the Umayyad Mosque."
+      es: "Murió en 1193, seis años después de recuperar Al-Quds. Su tumba está junto a la mezquita Omeya."
+      tr: "Kudüs'ü geri aldıktan altı yıl sonra, 1193'te öldü. Türbesi Emevî Camii'nin yanındadır."
+      fr: "Il est mort en 1193, six ans après avoir repris Al-Qods. Son tombeau jouxte la mosquée des Omeyyades."
+      id: "Ia wafat pada 1193, enam tahun setelah merebut kembali Al-Quds. Makamnya di samping Masjid Umayyah."
+  - id: averroes-died
+    ask: died
+    answer: marrakesh
+    level: 2
+    era: golden
+    source: Q39837
+    about:
+      ar: "ابن رشد"
+      ur: "ابن رشد"
+      fa: "ابن رشد"
+      en: "Ibn Rushd (Averroes)"
+      es: "Averroes (Ibn Rushd)"
+      tr: "İbn Rüşd"
+      fr: "Averroès (Ibn Rochd)"
+      id: "Ibnu Rusyd"
+    fact:
+      ar: "توفي عام ١١٩٨، ثم نُقل رفاته إلى قرطبة مدينته."
+      ur: "وہ 1198ء میں فوت ہوئے، بعد میں ان کی میت ان کے شہر قرطبہ لے جائی گئی۔"
+      fa: "سال ۱۱۹۸ درگذشت و سپس پیکرش به زادگاهش قرطبه برده شد."
+      en: "He died in 1198. His remains were later taken home to Córdoba."
+      es: "Murió en 1198. Más tarde llevaron sus restos a su Córdoba natal."
+      tr: "1198'de öldü. Naaşı daha sonra memleketi Kurtuba'ya taşındı."
+      fr: "Il est mort en 1198. Sa dépouille fut ensuite ramenée à Cordoue, sa ville."
+      id: "Ia wafat pada 1198. Jenazahnya kemudian dibawa pulang ke Kordoba."
+  - id: shafii-died
+    ask: died
+    answer: cairo
+    level: 2
+    era: golden
+    source: Q294281
+    about:
+      ar: "الإمام الشافعي"
+      ur: "امام شافعی"
+      fa: "امام شافعی"
+      en: "Imam al-Shafi'i"
+      es: "El imán al-Shafi'i"
+      tr: "İmam Şâfiî"
+      fr: "L'imam al-Chafii"
+      id: "Imam asy-Syafi'i"
+    fact:
+      ar: "توفي عام ٨٢٠ في الفسطاط، وهي اليوم جزء من القاهرة، وضريحه فيها مشهور."
+      ur: "وہ 820ء میں فسطاط میں فوت ہوئے جو آج قاہرہ کا حصہ ہے۔ ان کا مزار وہاں مشہور ہے۔"
+      fa: "سال ۸۲۰ در فُسطاط درگذشت که امروز بخشی از قاهره است. آرامگاهش آنجا مشهور است."
+      en: "He died in 820 in Fustat, now part of Cairo. His mausoleum is one of the city's landmarks."
+      es: "Murió en 820 en Fustat, hoy parte de El Cairo. Su mausoleo es uno de los símbolos de la ciudad."
+      tr: "820'de, bugün Kahire'nin parçası olan Fustat'ta öldü. Türbesi şehrin simgelerindendir."
+      fr: "Il est mort en 820 à Fostat, aujourd'hui dans Le Caire. Son mausolée est un monument de la ville."
+      id: "Ia wafat pada 820 di Fustat, kini bagian dari Kairo. Makamnya menjadi penanda kota itu."
+  - id: avicenna-died
+    ask: died
+    answer: hamadan
+    level: 2
+    era: golden
+    source: Q8011
+    about:
+      ar: "ابن سينا"
+      ur: "ابن سینا"
+      fa: "ابن سینا"
+      en: "Ibn Sina (Avicenna)"
+      es: "Avicena (Ibn Sina)"
+      tr: "İbn Sînâ"
+      fr: "Avicenne (Ibn Sina)"
+      id: "Ibnu Sina"
+    fact:
+      ar: "توفي عام ١٠٣٧. ظل كتابه «القانون في الطب» يُدرّس في أوروبا قرونًا."
+      ur: "وہ 1037ء میں فوت ہوئے۔ ان کی کتاب ’’القانون فی الطب‘‘ یورپ میں صدیوں پڑھائی گئی۔"
+      fa: "سال ۱۰۳۷ درگذشت. کتاب «قانون» او قرن‌ها در اروپا تدریس می‌شد."
+      en: "He died in 1037. Europe used his Canon of Medicine as a textbook for centuries."
+      es: "Murió en 1037. Su Canon de medicina fue libro de texto en Europa durante siglos."
+      tr: "1037'de öldü. el-Kânûn fi't-Tıb kitabı Avrupa'da yüzyıllarca okutuldu."
+      fr: "Il est mort en 1037. Son Canon de la médecine servit de manuel en Europe pendant des siècles."
+      id: "Ia wafat pada 1037. Kitab al-Qanun fi at-Tibb-nya menjadi buku ajar di Eropa selama berabad-abad."
+  - id: rumi-died
+    ask: died
+    answer: konya
+    level: 1
+    era: empires
+    source: Q43347
+    about:
+      ar: "جلال الدين الرومي"
+      ur: "مولانا رومی"
+      fa: "مولوی (جلال‌الدین بلخی)"
+      en: "Rumi"
+      es: "Rumi"
+      tr: "Mevlânâ Celâleddîn-i Rûmî"
+      fr: "Roumi"
+      id: "Jalaluddin Rumi"
+    fact:
+      ar: "توفي عام ١٢٧٣، وضريحه ذو القبة الخضراء يزوره الملايين."
+      ur: "وہ 1273ء میں فوت ہوئے۔ سبز گنبد والے ان کے مزار پر لاکھوں لوگ آتے ہیں۔"
+      fa: "سال ۱۲۷۳ درگذشت. آرامگاهش با گنبد سبز زیارتگاه میلیون‌ها نفر است."
+      en: "He died in 1273. Millions visit his tomb with its green dome."
+      es: "Murió en 1273. Millones de personas visitan su tumba de cúpula verde."
+      tr: "1273'te öldü. Yeşil kubbeli türbesini milyonlar ziyaret eder."
+      fr: "Il est mort en 1273. Des millions de personnes visitent son tombeau au dôme vert."
+      id: "Ia wafat pada 1273. Jutaan orang mengunjungi makamnya yang berkubah hijau."
+  - id: abuhanifa-died
+    ask: died
+    answer: baghdad
+    level: 2
+    era: golden
+    source: Q190896
+    about:
+      ar: "الإمام أبو حنيفة"
+      ur: "امام ابو حنیفہ"
+      fa: "امام ابوحنیفه"
+      en: "Imam Abu Hanifa"
+      es: "El imán Abu Hanifa"
+      tr: "İmam-ı Âzam Ebû Hanîfe"
+      fr: "L'imam Abou Hanifa"
+      id: "Imam Abu Hanifah"
+    fact:
+      ar: "توفي عام ٧٦٧. حي الأعظمية في بغداد يحمل لقبه: الإمام الأعظم."
+      ur: "وہ 767ء میں فوت ہوئے۔ بغداد کا محلہ اعظمیہ ان کے لقب ’’امام اعظم‘‘ پر ہے۔"
+      fa: "سال ۷۶۷ درگذشت. محلهٔ اعظمیهٔ بغداد از لقب او، امام اعظم، نام گرفته است."
+      en: "He died in 767. The district of al-A'zamiyya is named after his title, \"the Greatest Imam\"."
+      es: "Murió en 767. El barrio de al-Adhamiya lleva su título, «el Gran Imán»."
+      tr: "767'de öldü. Bağdat'ın Âzamiye semti adını onun lakabından, İmam-ı Âzam'dan alır."
+      fr: "Il est mort en 767. Le quartier d'al-Adhamiya porte son titre, « le plus grand imam »."
+      id: "Ia wafat pada 767. Kawasan al-A'zamiyah dinamai menurut gelarnya, Imam Agung."
+  - id: husayn-died
+    ask: died
+    answer: karbala
+    level: 1
+    era: early
+    source: Q112128
+    about:
+      ar: "الحسين بن علي"
+      ur: "امام حسین بن علی"
+      fa: "امام حسین"
+      en: "Husayn ibn Ali"
+      es: "Husayn ibn Ali"
+      tr: "Hz. Hüseyin"
+      fr: "Al-Hussein ibn Ali"
+      id: "Husain bin Ali"
+    fact:
+      ar: "استُشهد حفيد النبي ﷺ في العاشر من محرم سنة ٦١ للهجرة (٦٨٠م)."
+      ur: "نبی ﷺ کے نواسے 10 محرم 61ھ (680ء) کو شہید ہوئے۔"
+      fa: "نوهٔ پیامبر ﷺ در دهم محرم سال ۶۱ هجری (۶۸۰ میلادی) به شهادت رسید."
+      en: "The grandson of the Prophet ﷺ was martyred there on 10 Muharram 61 AH (680 CE)."
+      es: "El nieto del Profeta ﷺ fue martirizado allí el 10 de muharram del año 61 de la Hégira (680)."
+      tr: "Peygamberimizin ﷺ torunu, hicrî 61 yılı 10 Muharrem'de (680) orada şehit edildi."
+      fr: "Le petit-fils du Prophète ﷺ y tomba en martyr le 10 mouharram 61 de l'Hégire (680)."
+      id: "Cucu Nabi ﷺ ini syahid di sana pada 10 Muharam 61 H (680 M)."
+  - id: ali-died
+    ask: died
+    answer: kufa
+    level: 2
+    era: early
+    not: [najaf]
+    source: Q39619
+    about:
+      ar: "علي بن أبي طالب"
+      ur: "علی بن ابی طالب"
+      fa: "علی بن ابی‌طالب"
+      en: "Ali ibn Abi Talib"
+      es: "Ali ibn Abi Talib"
+      tr: "Hz. Ali"
+      fr: "Ali ibn Abi Talib"
+      id: "Ali bin Abi Thalib"
+    fact:
+      ar: "رابع الخلفاء الراشدين، اتخذ الكوفة عاصمة، واستُشهد فيها عام ٤٠ للهجرة (٦٦١م)."
+      ur: "چوتھے خلیفہ راشد نے کوفہ کو دارالخلافہ بنایا اور 40ھ (661ء) میں وہیں شہید ہوئے۔"
+      fa: "چهارمین خلیفه، کوفه را مرکز خلافت کرد و سال ۴۰ هجری (۶۶۱ میلادی) همان‌جا به شهادت رسید."
+      en: "The fourth caliph made Kufa his capital, and was martyred there in 40 AH (661 CE)."
+      es: "El cuarto califa hizo de Kufa su capital y fue martirizado allí en el año 40 de la Hégira (661)."
+      tr: "Dördüncü halife Kûfe'yi başkent yaptı ve hicrî 40'ta (661) orada şehit edildi."
+      fr: "Le quatrième calife fit de Koufa sa capitale et y tomba en martyr en l'an 40 de l'Hégire (661)."
+      id: "Khalifah keempat ini menjadikan Kufah ibu kotanya dan syahid di sana pada 40 H (661 M)."
+  - id: malik-died
+    ask: died
+    answer: medina
+    level: 1
+    era: golden
+    source: Q312299
+    about:
+      ar: "الإمام مالك بن أنس"
+      ur: "امام مالک بن انس"
+      fa: "امام مالک بن انس"
+      en: "Imam Malik ibn Anas"
+      es: "El imán Malik ibn Anas"
+      tr: "İmam Mâlik"
+      fr: "L'imam Malik ibn Anas"
+      id: "Imam Malik bin Anas"
+    fact:
+      ar: "عاش فيها حياته كلها تقريبًا حتى وفاته عام ٧٩٥، وفيها كتب «الموطأ»."
+      ur: "انہوں نے 795ء میں وفات تک تقریباً ساری زندگی یہیں گزاری اور یہیں ’’موطأ‘‘ لکھی۔"
+      fa: "تا درگذشتش در ۷۹۵ تقریباً همهٔ عمر را همان‌جا گذراند و «موطأ» را نوشت."
+      en: "He spent almost his whole life there, until 795, and wrote al-Muwatta there."
+      es: "Pasó allí casi toda su vida, hasta 795, y allí escribió al-Muwatta."
+      tr: "795'teki ölümüne kadar neredeyse bütün ömrünü orada geçirdi ve el-Muvatta'yı yazdı."
+      fr: "Il y passa presque toute sa vie, jusqu'en 795, et y écrivit al-Mouwatta."
+      id: "Hampir seluruh hidupnya dihabiskan di sana hingga 795, dan di sana ia menulis al-Muwatta."
+  - id: khattabi-died
+    ask: died
+    answer: cairo
+    level: 3
+    era: modern
+    source: Q202650
+    about:
+      ar: "الأمير عبد الكريم الخطابي"
+      ur: "امیر عبدالکریم خطابی"
+      fa: "امیر عبدالکریم خطابی"
+      en: "Abd el-Krim al-Khattabi"
+      es: "Abd el-Krim"
+      tr: "Emir Abdülkerim el-Hattâbî"
+      fr: "Abdelkrim el-Khattabi"
+      id: "Abdul Karim al-Khattabi"
+    fact:
+      ar: "هزم الجيش الإسباني في أنوال عام ١٩٢١، وتوفي في منفاه عام ١٩٦٣."
+      ur: "انہوں نے 1921ء میں انوال میں ہسپانوی فوج کو شکست دی اور 1963ء میں جلاوطنی میں فوت ہوئے۔"
+      fa: "در ۱۹۲۱ ارتش اسپانیا را در انوال شکست داد و در ۱۹۶۳ در تبعید درگذشت."
+      en: "The leader of the Rif beat the Spanish army at Annual in 1921. He died in exile in 1963."
+      es: "El líder del Rif derrotó al ejército español en Annual en 1921. Murió en el exilio en 1963."
+      tr: "Rif'in lideri 1921'de Anvâl'de İspanyol ordusunu yendi. 1963'te sürgünde öldü."
+      fr: "Le chef du Rif vainquit l'armée espagnole à Anoual en 1921. Il mourut en exil en 1963."
+      id: "Pemimpin Rif ini mengalahkan tentara Spanyol di Annual pada 1921. Ia wafat di pengasingan pada 1963."
+  - id: dakhil-died
+    ask: died
+    answer: cordoba
+    level: 2
+    era: golden
+    source: Q29000
+    about:
+      ar: "عبد الرحمن الداخل"
+      ur: "عبدالرحمٰن الداخل"
+      fa: "عبدالرحمن داخل"
+      en: "Abd al-Rahman I"
+      es: "Abderramán I"
+      tr: "I. Abdurrahman (ed-Dâhil)"
+      fr: "Abd al-Rahman Ier"
+      id: "Abdurrahman ad-Dakhil"
+    fact:
+      ar: "«صقر قريش» نجا من العباسيين وعبر إلى الأندلس وأسس دولة فيها. توفي عام ٧٨٨."
+      ur: "’’صقر قریش‘‘ عباسیوں سے بچ کر اندلس پہنچے اور وہاں ریاست قائم کی۔ 788ء میں فوت ہوئے۔"
+      fa: "«شاهین قریش» از عباسیان گریخت، به اندلس رفت و دولتی بنا کرد. سال ۷۸۸ درگذشت."
+      en: "The \"Falcon of Quraysh\" escaped the Abbasids, crossed to al-Andalus and founded a state. He died in 788."
+      es: "El «halcón de Quraysh» escapó de los abasíes, cruzó a al-Ándalus y fundó un Estado. Murió en 788."
+      tr: "\"Kureyş'in Şahini\" Abbâsîlerden kaçtı, Endülüs'e geçip bir devlet kurdu. 788'de öldü."
+      fr: "Le « faucon de Quraych » échappa aux Abbassides, passa en al-Andalus et y fonda un État. Il mourut en 788."
+      id: "\"Elang Quraisy\" ini lolos dari Abbasiyah, menyeberang ke Andalusia, dan mendirikan negara. Ia wafat pada 788."
+  - id: barbarossa-died
+    ask: died
+    answer: istanbul
+    level: 2
+    era: empires
+    source: Q200582
+    about:
+      ar: "خير الدين بربروس"
+      ur: "خیر الدین بارباروسا"
+      fa: "خیرالدین بارباروس"
+      en: "Hayreddin Barbarossa"
+      es: "Jeireddín Barbarroja"
+      tr: "Barbaros Hayreddin Paşa"
+      fr: "Khayr ad-Din Barberousse"
+      id: "Khairuddin Barbarossa"
+    fact:
+      ar: "توفي أمير البحر العثماني عام ١٥٤٦، وضريحه في بشكطاش على البوسفور."
+      ur: "عثمانی امیر البحر 1546ء میں فوت ہوئے۔ ان کا مزار باسفورس کے کنارے بشکطاش میں ہے۔"
+      fa: "دریاسالار عثمانی سال ۱۵۴۶ درگذشت. آرامگاهش در بشیکتاش کنار بسفر است."
+      en: "The Ottoman admiral died in 1546. His tomb stands in Beşiktaş, by the Bosphorus."
+      es: "El almirante otomano murió en 1546. Su tumba está en Beşiktaş, junto al Bósforo."
+      tr: "Osmanlı amirali 1546'da öldü. Türbesi Beşiktaş'ta, Boğaz kıyısındadır."
+      fr: "L'amiral ottoman est mort en 1546. Son tombeau est à Beşiktaş, au bord du Bosphore."
+      id: "Laksamana Utsmaniyah ini wafat pada 1546. Makamnya di Beşiktaş, di tepi Bosporus."
+  - id: abdelkader-died
+    ask: died
+    answer: damascus
+    level: 2
+    era: modern
+    source: Q179825
+    about:
+      ar: "الأمير عبد القادر الجزائري"
+      ur: "امیر عبدالقادر الجزائری"
+      fa: "امیر عبدالقادر جزایری"
+      en: "Emir Abdelkader of Algeria"
+      es: "El emir Abdelkader de Argelia"
+      tr: "Emir Abdülkadir el-Cezâirî"
+      fr: "L'émir Abdelkader"
+      id: "Emir Abdul Qadir al-Jazairi"
+    fact:
+      ar: "قاوم الفرنسيين ١٥ عامًا، ومات في المنفى عام ١٨٨٣. ثم أعادت الجزائر رفاته بعد الاستقلال."
+      ur: "انہوں نے 15 سال فرانسیسیوں کا مقابلہ کیا اور 1883ء میں جلاوطنی میں وفات پائی۔ آزادی کے بعد الجزائر ان کی میت وطن لے آیا۔"
+      fa: "۱۵ سال با فرانسوی‌ها جنگید و در ۱۸۸۳ در تبعید درگذشت. الجزایر پس از استقلال پیکرش را به میهن بازگرداند."
+      en: "He fought the French for 15 years and died in exile in 1883. After independence, Algeria brought his remains home."
+      es: "Luchó contra los franceses durante 15 años y murió en el exilio en 1883. Tras la independencia, Argelia trajo sus restos a casa."
+      tr: "Fransızlara karşı 15 yıl savaştı ve 1883'te sürgünde öldü. Cezayir, bağımsızlıktan sonra naaşını yurda getirdi."
+      fr: "Il combattit les Français pendant 15 ans et mourut en exil en 1883. Après l'indépendance, l'Algérie ramena sa dépouille."
+      id: "Ia melawan Prancis selama 15 tahun dan wafat di pengasingan pada 1883. Setelah merdeka, Aljazair memulangkan jenazahnya."
+  - id: mukhtar-died
+    ask: died
+    answer: suluq
+    level: 3
+    era: modern
+    source: Q212388
+    about:
+      ar: "عمر المختار"
+      ur: "عمر مختار"
+      fa: "عمر مختار"
+      en: "Omar al-Mukhtar"
+      es: "Omar al-Mujtar"
+      tr: "Ömer Muhtar"
+      fr: "Omar al-Mokhtar"
+      id: "Umar Mukhtar"
+    fact:
+      ar: "أعدمه الإيطاليون شنقًا في ١٦ سبتمبر ١٩٣١ وعمره نحو ٧٠ سنة."
+      ur: "اطالویوں نے 16 ستمبر 1931ء کو انہیں تقریباً 70 سال کی عمر میں پھانسی دی۔"
+      fa: "ایتالیایی‌ها او را در ۱۶ سپتامبر ۱۹۳۱، در حدود ۷۰ سالگی، به دار آویختند."
+      en: "The \"Lion of the Desert\" was hanged by the Italians on 16 September 1931, aged about 70."
+      es: "Los italianos ahorcaron al «León del Desierto» el 16 de septiembre de 1931, con unos 70 años."
+      tr: "\"Çöl Aslanı\" 16 Eylül 1931'de, 70 yaşlarında, İtalyanlar tarafından asıldı."
+      fr: "Le « Lion du désert » fut pendu par les Italiens le 16 septembre 1931, à environ 70 ans."
+      id: "\"Singa Padang Pasir\" ini digantung oleh Italia pada 16 September 1931, di usia sekitar 70 tahun."
+  - id: abuayyub-died
+    ask: died
+    answer: istanbul
+    level: 2
+    era: early
+    source: Q334813
+    about:
+      ar: "أبو أيوب الأنصاري"
+      ur: "حضرت ابو ایوب انصاری"
+      fa: "ابوایوب انصاری"
+      en: "Abu Ayyub al-Ansari"
+      es: "Abu Ayyub al-Ansari"
+      tr: "Ebû Eyyûb el-Ensârî"
+      fr: "Abou Ayyoub al-Ansari"
+      id: "Abu Ayyub al-Anshari"
+    fact:
+      ar: "نزل النبي ﷺ في بيته بالمدينة. توفي نحو ٦٧٤ في حصار القسطنطينية، وحي «أيوب» باسمه."
+      ur: "مدینہ میں نبی ﷺ ان کے گھر ٹھہرے تھے۔ وہ تقریباً 674ء میں قسطنطنیہ کے محاصرے میں فوت ہوئے؛ محلہ ’’ایوب‘‘ انہی کے نام پر ہے۔"
+      fa: "پیامبر ﷺ در مدینه مهمان خانهٔ او شد. حدود ۶۷۴ در محاصرهٔ قسطنطنیه درگذشت و محلهٔ «ایوب» به نام اوست."
+      en: "The Prophet ﷺ stayed in his house in Medina. He died around 674 at the siege of Constantinople. The Eyüp district is named after him."
+      es: "El Profeta ﷺ se alojó en su casa de Medina. Murió hacia 674 en el asedio de Constantinopla. El barrio de Eyüp lleva su nombre."
+      tr: "Peygamberimiz ﷺ Medine'de onun evinde kaldı. 674 civarında Konstantinopolis kuşatmasında öldü. Eyüp semti adını ondan alır."
+      fr: "Le Prophète ﷺ logea chez lui à Médine. Il mourut vers 674 au siège de Constantinople. Le quartier d'Eyüp porte son nom."
+      id: "Nabi ﷺ tinggal di rumahnya di Madinah. Ia wafat sekitar 674 saat pengepungan Konstantinopel. Distrik Eyüp dinamai menurut namanya."
+  - id: mansur-founded
+    ask: founded
+    answer: baghdad
+    level: 1
+    era: golden
+    source: Q31066
+    about:
+      ar: "أبو جعفر المنصور"
+      ur: "ابو جعفر المنصور"
+      fa: "ابوجعفر منصور"
+      en: "Caliph al-Mansur"
+      es: "El califa al-Mansur"
+      tr: "Halife Mansûr"
+      fr: "Le calife al-Mansour"
+      id: "Khalifah al-Mansur"
+    fact:
+      ar: "بناها عام ٧٦٢ مدينةً مدوّرة، وسماها «مدينة السلام»."
+      ur: "انہوں نے 762ء میں اسے گول شہر کی شکل میں بنایا اور ’’مدینۃ السلام‘‘ نام رکھا۔"
+      fa: "در ۷۶۲ آن را به شکل شهری گرد ساخت و «مدینةالسلام» نامید."
+      en: "He built it in 762 as a round city, and called it Madinat al-Salam, the City of Peace."
+      es: "La construyó en 762 como una ciudad redonda y la llamó Madinat al-Salam, la Ciudad de la Paz."
+      tr: "762'de yuvarlak bir şehir olarak kurdu ve ona Medînetü's-Selâm, Barış Şehri dedi."
+      fr: "Il la bâtit en 762 sur un plan rond et l'appela Madinat al-Salam, la Ville de la paix."
+      id: "Ia membangunnya pada 762 sebagai kota bundar dan menamainya Madinat as-Salam, Kota Kedamaian."
+  - id: uqba-founded
+    ask: founded
+    answer: kairouan
+    level: 1
+    era: early
+    source: Q423772
+    about:
+      ar: "عقبة بن نافع"
+      ur: "عقبہ بن نافع"
+      fa: "عقبة بن نافع"
+      en: "Uqba ibn Nafi"
+      es: "Uqba ibn Nafi"
+      tr: "Ukbe bin Nâfi"
+      fr: "Oqba ibn Nafi"
+      id: "Uqbah bin Nafi"
+    fact:
+      ar: "أسسها عام ٦٧٠، وبنى فيها أول جامع كبير في المغرب الإسلامي."
+      ur: "انہوں نے 670ء میں اس کی بنیاد رکھی اور یہاں مغرب کی پہلی بڑی جامع مسجد بنائی۔"
+      fa: "در ۶۷۰ آن را بنیاد گذاشت و نخستین مسجد جامع بزرگ مغرب اسلامی را در آن ساخت."
+      en: "He founded it in 670 and built the first great mosque of the Maghreb there."
+      es: "La fundó en 670 y levantó allí la primera gran mezquita del Magreb."
+      tr: "670'te kurdu ve Mağrib'in ilk ulu camisini orada yaptırdı."
+      fr: "Il la fonda en 670 et y bâtit la première grande mosquée du Maghreb."
+      id: "Ia mendirikannya pada 670 dan membangun masjid agung pertama di Magrib di sana."
+  - id: jawhar-founded
+    ask: founded
+    answer: cairo
+    level: 2
+    era: golden
+    source: Q559554
+    about:
+      ar: "جوهر الصقلي"
+      ur: "جوہر الصقلی"
+      fa: "جوهر صقلی"
+      en: "Jawhar al-Siqilli"
+      es: "Yawhar al-Siqilli"
+      tr: "Cevher es-Sıkıllî"
+      fr: "Jawhar al-Siqilli"
+      id: "Jauhar as-Siqilli"
+    fact:
+      ar: "أسسها القائد الفاطمي عام ٩٦٩، ثم بنى الجامع الأزهر."
+      ur: "فاطمی سپہ سالار نے 969ء میں اس کی بنیاد رکھی اور پھر جامع ازہر بنائی۔"
+      fa: "سردار فاطمی در ۹۶۹ آن را بنیاد گذاشت و سپس الازهر را ساخت."
+      en: "The Fatimid general founded it in 969, then built al-Azhar Mosque."
+      es: "El general fatimí la fundó en 969 y después construyó la mezquita de al-Azhar."
+      tr: "Fâtımî komutan 969'da kurdu, ardından Ezher Camii'ni yaptırdı."
+      fr: "Le général fatimide la fonda en 969, puis bâtit la mosquée al-Azhar."
+      id: "Jenderal Fatimiyah ini mendirikannya pada 969, lalu membangun Masjid al-Azhar."
+  - id: mutasim-founded
+    ask: founded
+    answer: samarra
+    level: 2
+    era: golden
+    source: Q284550
+    about:
+      ar: "الخليفة المعتصم بالله"
+      ur: "خلیفہ معتصم باللہ"
+      fa: "خلیفه معتصم"
+      en: "Caliph al-Mu'tasim"
+      es: "El califa al-Mutásim"
+      tr: "Halife Mu'tasım"
+      fr: "Le calife al-Mutasim"
+      id: "Khalifah al-Mu'tashim"
+    fact:
+      ar: "نقل العاصمة من بغداد إليها عام ٨٣٦."
+      ur: "وہ 836ء میں دارالخلافہ بغداد سے یہاں لے آئے۔"
+      fa: "در ۸۳۶ پایتخت را از بغداد به آنجا برد."
+      en: "He moved the capital there from Baghdad in 836."
+      es: "En 836 trasladó allí la capital desde Bagdad."
+      tr: "836'da başkenti Bağdat'tan oraya taşıdı."
+      fr: "Il y transféra la capitale depuis Bagdad en 836."
+      id: "Ia memindahkan ibu kota dari Bagdad ke sana pada 836."
+  - id: idris-founded
+    ask: founded
+    answer: fez
+    level: 2
+    era: golden
+    source: Q438601
+    about:
+      ar: "المولى إدريس الأول"
+      ur: "ادریس اول"
+      fa: "ادریس اول"
+      en: "Idris I"
+      es: "Idrís I"
+      tr: "I. İdrîs"
+      fr: "Idris Ier"
+      id: "Idris I"
+    fact:
+      ar: "أسسها عام ٧٨٩، ثم وسّعها ابنه إدريس الثاني وجعلها عاصمة."
+      ur: "انہوں نے 789ء میں بنیاد رکھی، پھر ان کے بیٹے ادریس ثانی نے اسے بڑھایا اور دارالحکومت بنایا۔"
+      fa: "در ۷۸۹ آن را بنیاد گذاشت و پسرش ادریس دوم آن را گسترش داد و پایتخت کرد."
+      en: "He founded it in 789. His son Idris II enlarged it and made it his capital."
+      es: "La fundó en 789. Su hijo Idrís II la amplió y la hizo su capital."
+      tr: "789'da kurdu. Oğlu II. İdrîs genişletip başkent yaptı."
+      fr: "Il la fonda en 789. Son fils Idris II l'agrandit et en fit sa capitale."
+      id: "Ia mendirikannya pada 789. Putranya, Idris II, memperluasnya dan menjadikannya ibu kota."
+  - id: madrid-founded
+    ask: founded
+    answer: madrid
+    level: 3
+    era: golden
+    source: Q356624
+    about:
+      ar: "الأمير محمد بن عبد الرحمن، أمير قرطبة"
+      ur: "امیر قرطبہ محمد بن عبدالرحمٰن"
+      fa: "محمد بن عبدالرحمن، امیر قرطبه"
+      en: "Muhammad I, Emir of Córdoba"
+      es: "Mohamed I, emir de Córdoba"
+      tr: "Kurtuba Emiri I. Muhammed"
+      fr: "Mohammed Ier, émir de Cordoue"
+      id: "Muhammad I, Emir Kordoba"
+    fact:
+      ar: "بنى في القرن التاسع حصنًا اسمه «مجريط»، وصار اليوم عاصمة إسبانيا."
+      ur: "انہوں نے نویں صدی میں ’’مجریط‘‘ نامی قلعہ بنایا، جو آج اسپین کا دارالحکومت ہے۔"
+      fa: "در سدهٔ نهم دژی به نام «مجریط» ساخت که امروز پایتخت اسپانیاست."
+      en: "In the 9th century he built a fort called Majrit. Today it is the capital of Spain."
+      es: "En el siglo IX construyó una fortaleza llamada Mayrit. Hoy es la capital de España."
+      tr: "9. yüzyılda Mecrît adlı bir kale yaptırdı. Orası bugün İspanya'nın başkenti."
+      fr: "Au IXe siècle, il bâtit un fort appelé Majrit. C'est aujourd'hui la capitale de l'Espagne."
+      id: "Pada abad ke-9 ia membangun benteng bernama Majrit. Kini kota itu ibu kota Spanyol."
+  - id: umayyad-capital
+    ask: capital
+    answer: damascus
+    level: 1
+    era: early
+    not: [cordoba]
+    source: Q8575586
+    about:
+      ar: "الدولة الأموية"
+      ur: "خلافت امویہ"
+      fa: "خلافت اموی"
+      en: "The Umayyad Caliphate"
+      es: "El califato omeya"
+      tr: "Emevî Devleti"
+      fr: "Le califat omeyyade"
+      id: "Kekhalifahan Umayyah"
+    fact:
+      ar: "حكم الأمويون منها منذ ٦٦١ دولةً امتدت من الأندلس إلى حدود الهند."
+      ur: "امویوں نے 661ء سے یہاں سے اندلس سے ہندوستان کی سرحد تک پھیلی ریاست چلائی۔"
+      fa: "امویان از ۶۶۱ از آنجا بر سرزمینی از اندلس تا مرز هند فرمان راندند."
+      en: "From 661 the Umayyads ruled a state that came to stretch from al-Andalus to the edge of India."
+      es: "Desde 661 los omeyas gobernaron un Estado que llegó a extenderse de al-Ándalus a las puertas de la India."
+      tr: "Emevîler 661'den itibaren, Endülüs'ten Hindistan sınırına uzanan devleti oradan yönetti."
+      fr: "Dès 661, les Omeyyades y dirigèrent un État qui s'étendit d'al-Andalus aux portes de l'Inde."
+      id: "Sejak 661 Bani Umayyah memerintah dari sana negara yang membentang dari Andalusia hingga perbatasan India."
+  - id: abbasid-capital
+    ask: capital
+    answer: baghdad
+    level: 1
+    era: golden
+    not: [samarra, kufa]
+    source: Q12536
+    about:
+      ar: "الدولة العباسية في أوجها"
+      ur: "خلافت عباسیہ، اپنے عروج پر"
+      fa: "خلافت عباسی در اوج"
+      en: "The Abbasid Caliphate at its height"
+      es: "El califato abasí en su apogeo"
+      tr: "En parlak döneminde Abbâsî Devleti"
+      fr: "Le califat abbasside à son apogée"
+      id: "Kekhalifahan Abbasiyah di puncaknya"
+    fact:
+      ar: "ظلت عاصمة العباسيين معظم خمسة قرون، حتى دخلها المغول عام ١٢٥٨."
+      ur: "یہ تقریباً پانچ صدیوں تک عباسیوں کا دارالخلافہ رہا، یہاں تک کہ 1258ء میں منگول آ گئے۔"
+      fa: "در بیشتر پنج سده پایتخت عباسیان بود، تا آنکه مغول‌ها در ۱۲۵۸ به آن رسیدند."
+      en: "It was their capital for most of five centuries, until the Mongols took it in 1258."
+      es: "Fue su capital durante casi cinco siglos, hasta que la tomaron los mongoles en 1258."
+      tr: "Moğollar 1258'de alana kadar yaklaşık beş yüzyıl boyunca başkentleri oldu."
+      fr: "Elle fut leur capitale pendant près de cinq siècles, jusqu'à l'arrivée des Mongols en 1258."
+      id: "Kota ini ibu kota mereka selama hampir lima abad, sampai direbut Mongol pada 1258."
+  - id: nasrid-capital
+    ask: capital
+    answer: granada
+    level: 1
+    era: empires
+    source: Q238445
+    about:
+      ar: "دولة بني الأحمر، آخر دول الأندلس"
+      ur: "بنو احمر، اندلس کی آخری مسلم ریاست"
+      fa: "بنی‌احمر، آخرین دولت اندلس"
+      en: "The Nasrids, the last Muslim state of al-Andalus"
+      es: "Los nazaríes, último Estado de al-Ándalus"
+      tr: "Endülüs'ün son devleti Nasrîler"
+      fr: "Les Nasrides, dernier État d'al-Andalus"
+      id: "Bani Nasri, negara terakhir di Andalusia"
+    fact:
+      ar: "صمدت حتى ٢ يناير ١٤٩٢، وفيها بنوا قصر الحمراء."
+      ur: "یہ 2 جنوری 1492ء تک قائم رہی، اور انہوں نے یہیں قصر الحمرا بنایا۔"
+      fa: "تا ۲ ژانویهٔ ۱۴۹۲ پابرجا ماند. کاخ الحمرا را در آن ساختند."
+      en: "It held out until 2 January 1492. They built the Alhambra there."
+      es: "Resistió hasta el 2 de enero de 1492. Allí construyeron la Alhambra."
+      tr: "2 Ocak 1492'ye kadar dayandı. Elhamra Sarayı'nı orada yaptılar."
+      fr: "Elle tint jusqu'au 2 janvier 1492. Ils y bâtirent l'Alhambra."
+      id: "Kota ini bertahan hingga 2 Januari 1492. Di sana mereka membangun Alhambra."
+  - id: safavid-capital
+    ask: capital
+    answer: isfahan
+    level: 2
+    era: empires
+    not: [tabriz]
+    source: Q18234383
+    about:
+      ar: "الدولة الصفوية في عهد الشاه عباس"
+      ur: "شاہ عباس کے دور کی صفوی سلطنت"
+      fa: "دولت صفوی در روزگار شاه عباس"
+      en: "Safavid Iran under Shah Abbas"
+      es: "El Irán safávida del sah Abbas"
+      tr: "Şah Abbas dönemi Safevî Devleti"
+      fr: "L'Iran safavide de Chah Abbas"
+      id: "Iran Safawi di masa Syah Abbas"
+    fact:
+      ar: "نقل الشاه عباس عاصمته إليها نحو عام ١٥٩٨، وبنى فيها ميدان نقش جهان."
+      ur: "شاہ عباس تقریباً 1598ء میں دارالحکومت یہاں لائے اور میدان نقش جہاں بنوایا۔"
+      fa: "شاه عباس حدود ۱۵۹۸ پایتخت را به آنجا برد و میدان نقش جهان را ساخت."
+      en: "Shah Abbas moved his capital there around 1598 and built Naqsh-e Jahan Square."
+      es: "El sah Abbas trasladó allí su capital hacia 1598 y construyó la plaza de Naqsh-e Yahán."
+      tr: "Şah Abbas 1598 civarında başkenti oraya taşıdı ve Nakş-ı Cihan Meydanı'nı yaptırdı."
+      fr: "Chah Abbas y installa sa capitale vers 1598 et fit bâtir la place Naghch-e Djahan."
+      id: "Syah Abbas memindahkan ibu kotanya ke sana sekitar 1598 dan membangun Lapangan Naqsh-e Jahan."
+  - id: songhai-capital
+    ask: capital
+    answer: gao
+    level: 3
+    era: empires
+    not: [timbuktu]
+    source: Q202687
+    about:
+      ar: "إمبراطورية صنغاي"
+      ur: "سونگھائی سلطنت"
+      fa: "امپراتوری سونگای"
+      en: "The Songhai Empire"
+      es: "El Imperio songhai"
+      tr: "Songhay İmparatorluğu"
+      fr: "L'Empire songhaï"
+      id: "Kekaisaran Songhai"
+    fact:
+      ar: "كانت من أكبر دول إفريقيا في القرنين ١٥ و١٦، وعاصمتها على نهر النيجر."
+      ur: "یہ پندرہویں اور سولہویں صدی میں افریقہ کی بڑی ریاستوں میں تھی، اور دارالحکومت دریائے نائجر پر تھا۔"
+      fa: "در سده‌های ۱۵ و ۱۶ از بزرگ‌ترین دولت‌های آفریقا بود و پایتختش کنار رود نیجر بود."
+      en: "In the 15th and 16th centuries it was one of Africa's largest states, ruled from the banks of the Niger."
+      es: "En los siglos XV y XVI fue uno de los mayores Estados de África, gobernado desde la orilla del Níger."
+      tr: "15. ve 16. yüzyıllarda Nijer Nehri kıyısından yönetilen, Afrika'nın en büyük devletlerindendi."
+      fr: "Aux XVe et XVIe siècles, c'était l'un des plus grands États d'Afrique, dirigé depuis les rives du Niger."
+      id: "Pada abad ke-15 dan ke-16, negara ini termasuk yang terbesar di Afrika, diperintah dari tepi Sungai Niger."
+  - id: rum-capital
+    ask: capital
+    answer: konya
+    level: 2
+    era: golden
+    source: Q975405
+    about:
+      ar: "دولة سلاجقة الروم"
+      ur: "سلاجقہ روم"
+      fa: "سلجوقیان روم"
+      en: "The Seljuks of Rum"
+      es: "Los selyúcidas de Rum"
+      tr: "Anadolu Selçuklu Devleti"
+      fr: "Les Seldjoukides de Roum"
+      id: "Kesultanan Seljuk Rum"
+    fact:
+      ar: "حكموا الأناضول منها، وفيها عاش جلال الدين الرومي."
+      ur: "انہوں نے یہاں سے اناطولیہ پر حکومت کی، اور مولانا رومی یہیں رہے۔"
+      fa: "از آنجا بر آناتولی حکومت می‌کردند و مولوی هم همان‌جا می‌زیست."
+      en: "They ruled Anatolia from there. Rumi lived in the city in their time."
+      es: "Desde allí gobernaron Anatolia. En su época vivió en la ciudad Rumi."
+      tr: "Anadolu'yu oradan yönettiler. Mevlânâ da onların döneminde orada yaşadı."
+      fr: "Ils y gouvernaient l'Anatolie. Roumi vécut dans la ville à leur époque."
+      id: "Dari sana mereka memerintah Anatolia. Rumi tinggal di kota itu pada masa mereka."
+  - id: ottoman-capital
+    ask: capital
+    answer: bursa
+    level: 2
+    era: empires
+    not: [edirne, istanbul]
+    source: Q12560
+    about:
+      ar: "الدولة العثمانية في بداياتها"
+      ur: "ابتدائی عثمانی ریاست"
+      fa: "دولت عثمانی در آغاز"
+      en: "The early Ottoman state"
+      es: "El primer Estado otomano"
+      tr: "Kuruluş dönemi Osmanlı Devleti"
+      fr: "Les débuts de l'État ottoman"
+      id: "Negara Utsmaniyah di masa awal"
+    fact:
+      ar: "فتحها أورخان عام ١٣٢٦ وجعلها عاصمة، ثم جاءت أدرنة، ثم إسطنبول."
+      ur: "اورخان نے 1326ء میں فتح کر کے اسے دارالحکومت بنایا، پھر ادرنہ اور پھر استنبول۔"
+      fa: "اورخان در ۱۳۲۶ آن را گرفت و پایتخت کرد؛ پس از آن ادرنه و سپس استانبول."
+      en: "Orhan took it in 1326 and made it his capital. Edirne came next, then Istanbul."
+      es: "Orhan la tomó en 1326 y la hizo su capital. Después vino Edirne y luego Estambul."
+      tr: "Orhan Gazi 1326'da alıp başkent yaptı. Ardından Edirne, sonra İstanbul geldi."
+      fr: "Orhan la prit en 1326 et en fit sa capitale. Vinrent ensuite Edirne, puis Istanbul."
+      id: "Orhan merebutnya pada 1326 dan menjadikannya ibu kota. Setelah itu Edirne, lalu Istanbul."
+  - id: oman-capital
+    ask: capital
+    answer: zanzibar
+    level: 3
+    era: modern
+    not: [muscat]
+    source: Q157904
+    about:
+      ar: "سلطنة عُمان في عهد السيد سعيد بن سلطان، بعد ١٨٤٠"
+      ur: "سعید بن سلطان کی عمانی سلطنت، 1840ء کے بعد"
+      fa: "عمان در روزگار سعید بن سلطان، پس از ۱۸۴۰"
+      en: "Oman under Sultan Said bin Sultan, after 1840"
+      es: "Omán con el sultán Said bin Sultan, después de 1840"
+      tr: "1840'tan sonra Said bin Sultan dönemi Umman"
+      fr: "Oman sous le sultan Saïd ben Sultan, après 1840"
+      id: "Oman di masa Sultan Said bin Sultan, setelah 1840"
+    fact:
+      ar: "نقل السلطان إليها عاصمته من مسقط، وصارت مركز تجارة شرق إفريقيا."
+      ur: "سلطان دارالحکومت مسقط سے یہاں لے آئے، اور یہ مشرقی افریقہ کی تجارت کا مرکز بنا۔"
+      fa: "سلطان پایتختش را از مسقط به آنجا برد و شهر مرکز بازرگانی شرق آفریقا شد."
+      en: "The sultan moved his capital there from Muscat. It became the trading centre of East Africa."
+      es: "El sultán trasladó allí su capital desde Mascate. Se convirtió en el centro comercial de África oriental."
+      tr: "Sultan başkentini Maskat'tan oraya taşıdı. Şehir Doğu Afrika'nın ticaret merkezi oldu."
+      fr: "Le sultan y transféra sa capitale depuis Mascate. Elle devint le centre du commerce d'Afrique de l'Est."
+      id: "Sultan memindahkan ibu kotanya dari Muskat ke sana. Kota itu menjadi pusat dagang Afrika Timur."
+  - id: hamdanid-capital
+    ask: capital
+    answer: aleppo
+    level: 3
+    era: golden
+    not: [mosul]
+    source: Q837187
+    about:
+      ar: "إمارة سيف الدولة الحمداني"
+      ur: "سیف الدولہ حمدانی کی امارت"
+      fa: "امارت سیف‌الدولهٔ حمدانی"
+      en: "The emirate of Sayf al-Dawla"
+      es: "El emirato de Sayf al-Dawla"
+      tr: "Seyfüddevle'nin emirliği"
+      fr: "L'émirat de Sayf al-Dawla"
+      id: "Keamiran Saif ad-Daulah"
+    fact:
+      ar: "جمع بلاطه في القرن العاشر كبار الشعراء والعلماء، ومنهم المتنبي والفارابي."
+      ur: "دسویں صدی میں ان کے دربار میں متنبی اور فارابی جیسے شاعر اور عالم جمع تھے۔"
+      fa: "دربار او در سدهٔ دهم جای شاعران و دانشمندانی چون متنبی و فارابی بود."
+      en: "In the 10th century his court drew great poets and scholars, among them al-Mutanabbi and al-Farabi."
+      es: "En el siglo X su corte reunió a grandes poetas y sabios, como al-Mutanabbi y al-Farabi."
+      tr: "10. yüzyılda sarayı Mütenebbî ve Fârâbî gibi büyük şair ve âlimleri topladı."
+      fr: "Au Xe siècle, sa cour réunit de grands poètes et savants, dont al-Mutanabbi et al-Farabi."
+      id: "Pada abad ke-10 istananya mengumpulkan penyair dan ilmuwan besar, antara lain al-Mutanabbi dan al-Farabi."
+  - id: umayyadmosque
+    ask: landmark
+    answer: damascus
+    level: 1
+    era: early
+    not: [aleppo, cordoba]
+    source: Q183562
+    about:
+      ar: "الجامع الأموي"
+      ur: "جامع اموی"
+      fa: "مسجد اموی"
+      en: "The Umayyad Mosque"
+      es: "La mezquita Omeya"
+      tr: "Emevî Camii"
+      fr: "La grande mosquée des Omeyyades"
+      id: "Masjid Agung Umayyah"
+    fact:
+      ar: "بناه الخليفة الوليد بن عبد الملك بين ٧٠٦ و٧١٥، وهو من أقدم مساجد العالم الكبرى."
+      ur: "خلیفہ ولید بن عبدالملک نے اسے 706ء سے 715ء کے درمیان بنوایا؛ یہ دنیا کی قدیم ترین بڑی مساجد میں ہے۔"
+      fa: "ولید بن عبدالملک آن را میان ۷۰۶ و ۷۱۵ ساخت و از کهن‌ترین مسجدهای بزرگ جهان است."
+      en: "Caliph al-Walid built it between 706 and 715. It is one of the oldest great mosques in the world."
+      es: "La construyó el califa al-Walid entre 706 y 715. Es una de las grandes mezquitas más antiguas del mundo."
+      tr: "Halife Velîd 706-715 arasında yaptırdı. Dünyanın en eski ulu camilerindendir."
+      fr: "Le calife al-Walid la bâtit entre 706 et 715. C'est l'une des plus anciennes grandes mosquées du monde."
+      id: "Khalifah al-Walid membangunnya antara 706 dan 715. Ini salah satu masjid agung tertua di dunia."
+  - id: azhar
+    ask: landmark
+    answer: cairo
+    level: 1
+    era: golden
+    source: Q312342
+    about:
+      ar: "الجامع الأزهر"
+      ur: "جامع ازہر"
+      fa: "الازهر"
+      en: "Al-Azhar Mosque"
+      es: "La mezquita de al-Azhar"
+      tr: "Ezher Camii"
+      fr: "La mosquée al-Azhar"
+      id: "Masjid al-Azhar"
+    fact:
+      ar: "افتُتح عام ٩٧٢، وجامعته من أقدم الجامعات التي ما زالت تعمل."
+      ur: "یہ 972ء میں کھلا، اور اس کی جامعہ آج بھی چلنے والی قدیم ترین جامعات میں ہے۔"
+      fa: "در ۹۷۲ گشوده شد و دانشگاهش از کهن‌ترین دانشگاه‌های فعال جهان است."
+      en: "It opened in 972. Its university is one of the oldest still teaching."
+      es: "Se inauguró en 972. Su universidad es una de las más antiguas que siguen activas."
+      tr: "972'de açıldı. Üniversitesi hâlâ eğitim veren en eski üniversitelerdendir."
+      fr: "Elle ouvrit en 972. Son université est l'une des plus anciennes encore en activité."
+      id: "Masjid ini dibuka pada 972. Universitasnya termasuk yang tertua yang masih mengajar."
+  - id: qarawiyyin
+    ask: landmark
+    answer: fez
+    level: 1
+    era: golden
+    not: [kairouan]
+    source: Q378014
+    about:
+      ar: "جامع وجامعة القرويين"
+      ur: "جامعہ قرویین"
+      fa: "مسجد و دانشگاه قرویین"
+      en: "Al-Qarawiyyin mosque and university"
+      es: "La mezquita y universidad de al-Qarawiyyin"
+      tr: "Karaviyyîn Camii ve Üniversitesi"
+      fr: "La mosquée et université al-Quaraouiyine"
+      id: "Masjid dan Universitas al-Qarawiyyin"
+    fact:
+      ar: "بحسب الرواية المشهورة، أسسته فاطمة الفهرية عام ٨٥٩ من مالها."
+      ur: "مشہور روایت کے مطابق فاطمہ الفہریہ نے 859ء میں اپنے مال سے اس کی بنیاد رکھی۔"
+      fa: "بنا بر روایت مشهور، فاطمه فهری در ۸۵۹ با دارایی خود آن را بنیاد گذاشت."
+      en: "Tradition says a woman, Fatima al-Fihri, founded it in 859 with her own money."
+      es: "Según la tradición, la fundó una mujer, Fátima al-Fihri, en 859 con su propio dinero."
+      tr: "Rivayete göre 859'da Fâtıma el-Fihrî adlı bir kadın kendi parasıyla kurdu."
+      fr: "Selon la tradition, une femme, Fatima al-Fihri, la fonda en 859 avec sa fortune."
+      id: "Menurut riwayat, seorang perempuan, Fatimah al-Fihri, mendirikannya pada 859 dengan hartanya sendiri."
+  - id: alhambra
+    ask: landmark
+    answer: granada
+    level: 1
+    era: empires
+    source: Q47476
+    about:
+      ar: "قصر الحمراء"
+      ur: "قصر الحمرا"
+      fa: "کاخ الحمرا"
+      en: "The Alhambra"
+      es: "La Alhambra"
+      tr: "Elhamra Sarayı"
+      fr: "L'Alhambra"
+      id: "Istana Alhambra"
+    fact:
+      ar: "تتكرر على جدرانه عبارة «ولا غالب إلا الله»."
+      ur: "اس کی دیواروں پر بار بار لکھا ہے: ’’ولا غالب الا اللہ‘‘۔"
+      fa: "بر دیوارهایش بارها نوشته شده: «ولا غالب الا الله»."
+      en: "One line is repeated all over its walls: \"There is no victor but God\"."
+      es: "Una frase se repite por todas sus paredes: «No hay vencedor sino Dios»."
+      tr: "Duvarlarında tekrar tekrar \"Allah'tan başka galip yoktur\" yazar."
+      fr: "Une phrase se répète partout sur ses murs : « Il n'y a de vainqueur que Dieu »."
+      id: "Satu kalimat berulang di seluruh dindingnya: \"Tiada pemenang selain Allah\"."
+  - id: domeofrock
+    ask: landmark
+    answer: jerusalem
+    level: 1
+    era: early
+    source: Q172077
+    about:
+      ar: "قبة الصخرة"
+      ur: "قبۃ الصخرہ"
+      fa: "قبةالصخره"
+      en: "The Dome of the Rock"
+      es: "La Cúpula de la Roca"
+      tr: "Kubbetü's-Sahre"
+      fr: "Le dôme du Rocher"
+      id: "Kubah ash-Shakhrah"
+    fact:
+      ar: "أتمها عبد الملك بن مروان نحو عام ٦٩١ داخل المسجد الأقصى المبارك."
+      ur: "عبدالملک بن مروان نے اسے تقریباً 691ء میں مسجد اقصیٰ کے احاطے میں مکمل کیا۔"
+      fa: "عبدالملک بن مروان حدود ۶۹۱ آن را در محوطهٔ مسجدالاقصی به پایان رساند."
+      en: "Abd al-Malik ibn Marwan finished it around 691, inside the al-Aqsa compound."
+      es: "Abd al-Malik ibn Marwan la terminó hacia 691, dentro del recinto de al-Aqsa."
+      tr: "Abdülmelik bin Mervân 691 civarında Mescid-i Aksâ avlusunda tamamladı."
+      fr: "Abd al-Malik ibn Marwan l'acheva vers 691, dans l'enceinte d'al-Aqsa."
+      id: "Abdul Malik bin Marwan menyelesaikannya sekitar 691, di dalam kompleks al-Aqsa."
+  - id: ibrahimi
+    ask: landmark
+    answer: hebron
+    level: 1
+    era: early
+    source: Q204200
+    about:
+      ar: "المسجد الإبراهيمي"
+      ur: "مسجد ابراہیمی"
+      fa: "مسجد ابراهیمی"
+      en: "The Ibrahimi Mosque"
+      es: "La mezquita de Ibrahim"
+      tr: "Halîlürrahman Camii (İbrahim Camii)"
+      fr: "La mosquée d'Ibrahim"
+      id: "Masjid Ibrahimi"
+    fact:
+      ar: "فيه بحسب الموروث قبر النبي إبراهيم عليه السلام، ومنه أخذت المدينة اسمها."
+      ur: "روایت کے مطابق یہاں حضرت ابراہیم علیہ السلام کی قبر ہے، اور شہر کا نام بھی انہی سے ہے۔"
+      fa: "بنا بر روایت، آرامگاه ابراهیم خلیل (ع) در آن است و نام شهر هم از اوست."
+      en: "Tradition places the tomb of the Prophet Ibrahim (Abraham) here. The city is named after him: al-Khalil, the Friend."
+      es: "La tradición sitúa aquí la tumba del profeta Ibrahim (Abraham). La ciudad se llama por él al-Jalil, el Amigo."
+      tr: "Rivayete göre Hz. İbrahim'in kabri buradadır. Şehir adını onun \"Halîl\", yani dost, sıfatından alır."
+      fr: "La tradition y place le tombeau du prophète Ibrahim (Abraham). La ville porte son surnom : al-Khalil, l'Ami."
+      id: "Menurut riwayat, makam Nabi Ibrahim ada di sini. Kota ini dinamai menurut gelarnya: al-Khalil, Sang Kekasih."
+  - id: tajmahal
+    ask: landmark
+    answer: agra
+    level: 1
+    era: empires
+    source: Q9141
+    about:
+      ar: "تاج محل"
+      ur: "تاج محل"
+      fa: "تاج محل"
+      en: "The Taj Mahal"
+      es: "El Taj Mahal"
+      tr: "Tac Mahal"
+      fr: "Le Taj Mahal"
+      id: "Taj Mahal"
+    fact:
+      ar: "بناه السلطان شاه جهان في القرن السابع عشر ضريحًا لزوجته ممتاز محل."
+      ur: "شاہجہان نے اسے سترہویں صدی میں اپنی اہلیہ ممتاز محل کے مقبرے کے طور پر بنوایا۔"
+      fa: "شاه‌جهان آن را در سدهٔ هفدهم برای آرامگاه همسرش ممتاز محل ساخت."
+      en: "Emperor Shah Jahan built it in the 17th century as a tomb for his wife, Mumtaz Mahal."
+      es: "El emperador Shah Jahan lo construyó en el siglo XVII como tumba de su esposa, Mumtaz Mahal."
+      tr: "Şah Cihan 17. yüzyılda eşi Mümtaz Mahal'e türbe olarak yaptırdı."
+      fr: "L'empereur Shah Jahan le fit bâtir au XVIIe siècle comme tombeau de son épouse, Mumtaz Mahal."
+      id: "Kaisar Shah Jahan membangunnya pada abad ke-17 sebagai makam istrinya, Mumtaz Mahal."
+  - id: registan
+    ask: landmark
+    answer: samarkand
+    level: 2
+    era: empires
+    source: Q1373583
+    about:
+      ar: "ساحة ريجستان ومدارسها الثلاث"
+      ur: "ریگستان چوک اور اس کے تین مدرسے"
+      fa: "میدان ریگستان و سه مدرسه‌اش"
+      en: "The Registan and its three madrasas"
+      es: "El Registán y sus tres madrasas"
+      tr: "Registan Meydanı ve üç medresesi"
+      fr: "Le Registan et ses trois médersas"
+      id: "Registan dan tiga madrasahnya"
+    fact:
+      ar: "أقدم مدارسها بناها أولوغ بيك حفيد تيمور، وكان عالم فلك."
+      ur: "سب سے پرانا مدرسہ تیمور کے پوتے اور ماہر فلکیات الغ بیگ نے بنوایا۔"
+      fa: "کهن‌ترین مدرسه‌اش را الغ‌بیگ، نوهٔ تیمور و ستاره‌شناس، ساخت."
+      en: "Ulugh Beg built the oldest of the three. He was Timur's grandson, and an astronomer."
+      es: "La más antigua la construyó Ulugh Beg, nieto de Timur y astrónomo."
+      tr: "En eskisini Timur'un torunu, gökbilimci Uluğ Bey yaptırdı."
+      fr: "La plus ancienne fut bâtie par Oulough Beg, petit-fils de Tamerlan et astronome."
+      id: "Yang tertua dibangun Ulugh Beg, cucu Timur yang juga astronom."
+  - id: djinguereber
+    ask: landmark
+    answer: timbuktu
+    level: 2
+    era: empires
+    not: [gao, djenne]
+    source: Q2480949
+    about:
+      ar: "مسجد جينغربر"
+      ur: "مسجد جینگاریبر"
+      fa: "مسجد جینگربر"
+      en: "Djinguereber Mosque"
+      es: "La mezquita de Djinguereber"
+      tr: "Djinguereber Camii"
+      fr: "La mosquée Djingareyber"
+      id: "Masjid Djinguereber"
+    fact:
+      ar: "بُني نحو عام ١٣٢٧ بأمر السلطان منسا موسى بعد عودته من الحج."
+      ur: "یہ تقریباً 1327ء میں سلطان منسا موسیٰ کے حکم سے ان کی حج سے واپسی کے بعد بنی۔"
+      fa: "حدود ۱۳۲۷ به فرمان منسا موسی، پس از بازگشتش از حج، ساخته شد."
+      en: "Mansa Musa had it built around 1327, after returning from the hajj."
+      es: "Mansa Musa la mandó construir hacia 1327, al volver del hach."
+      tr: "Mansa Musa, hacdan döndükten sonra 1327 civarında yaptırdı."
+      fr: "Mansa Moussa la fit bâtir vers 1327, à son retour du hajj."
+      id: "Mansa Musa membangunnya sekitar 1327, sepulang dari haji."
+  - id: selimiye
+    ask: landmark
+    answer: edirne
+    level: 2
+    era: empires
+    not: [istanbul, bursa, konya]
+    source: Q184534
+    about:
+      ar: "جامع السليمية، تحفة المعماري سنان"
+      ur: "جامع سلیمیہ، معمار سنان کا شاہکار"
+      fa: "مسجد سلیمیه، شاهکار معمار سنان"
+      en: "Selimiye Mosque, Sinan's masterpiece"
+      es: "La mezquita Selimiye, obra maestra de Sinan"
+      tr: "Mimar Sinan'ın ustalık eseri Selimiye Camii"
+      fr: "La mosquée Selimiye, chef-d'œuvre de Sinan"
+      id: "Masjid Selimiye, mahakarya Sinan"
+    fact:
+      ar: "اكتمل عام ١٥٧٥ تقريبًا، وتحيط به أربع مآذن يتجاوز ارتفاعها ٧٠ مترًا."
+      ur: "یہ تقریباً 1575ء میں مکمل ہوئی۔ اس کے چار مینار 70 میٹر سے اونچے ہیں۔"
+      fa: "حدود ۱۵۷۵ به پایان رسید و چهار مناره‌اش از ۷۰ متر بلندترند."
+      en: "It was finished around 1575. Its four minarets are more than 70 metres tall."
+      es: "Se terminó hacia 1575. Sus cuatro alminares superan los 70 metros."
+      tr: "1575 civarında tamamlandı. Dört minaresi 70 metreden yüksektir."
+      fr: "Elle fut achevée vers 1575. Ses quatre minarets dépassent 70 mètres."
+      id: "Masjid ini selesai sekitar 1575. Keempat menaranya lebih tinggi dari 70 meter."
+  - id: malwiya
+    ask: landmark
+    answer: samarra
+    level: 2
+    era: golden
+    source: Q593115
+    about:
+      ar: "المئذنة الملوية"
+      ur: "ملویہ مینار"
+      fa: "منارهٔ مارپیچ ملویه"
+      en: "The spiral Malwiya Minaret"
+      es: "El alminar en espiral de la Malwiya"
+      tr: "Sarmal Melviye Minaresi"
+      fr: "Le minaret en spirale de la Malwiya"
+      id: "Menara spiral Malwiyah"
+    fact:
+      ar: "ارتفاعها نحو ٥٢ مترًا، ويصعد إليها درج حلزوني من الخارج. بُنيت في القرن التاسع."
+      ur: "یہ تقریباً 52 میٹر اونچا ہے اور اس پر باہر سے چکر دار راستہ چڑھتا ہے۔ نویں صدی میں بنا۔"
+      fa: "حدود ۵۲ متر بلندی دارد و راهی مارپیچ از بیرون تا بالای آن می‌رود. در سدهٔ نهم ساخته شد."
+      en: "It is about 52 metres tall, with a ramp winding up the outside. It was built in the 9th century."
+      es: "Mide unos 52 metros y una rampa sube en espiral por fuera. Se construyó en el siglo IX."
+      tr: "Yaklaşık 52 metredir, dışından sarmal bir rampa çıkar. 9. yüzyılda yapıldı."
+      fr: "Il mesure environ 52 mètres, avec une rampe extérieure en spirale. Il date du IXe siècle."
+      id: "Tingginya sekitar 52 meter dengan jalur melingkar di luar. Dibangun pada abad ke-9."
+  - id: giralda
+    ask: landmark
+    answer: seville
+    level: 2
+    era: golden
+    not: [marrakesh]
+    source: Q834479
+    about:
+      ar: "مئذنة الخيرالدا"
+      ur: "خیرالدا مینار"
+      fa: "منارهٔ خیرالدا"
+      en: "The Giralda"
+      es: "La Giralda"
+      tr: "La Giralda Minaresi"
+      fr: "La Giralda"
+      id: "Menara Giralda"
+    fact:
+      ar: "كانت مئذنة الجامع الكبير الذي بناه الموحدون، وهي اليوم برج أجراس الكاتدرائية."
+      ur: "یہ موحدین کی جامع مسجد کا مینار تھا، آج کیتھیڈرل کا گھنٹہ گھر ہے۔"
+      fa: "منارهٔ مسجد بزرگ موحدون بود و امروز برج ناقوس کلیسای جامع است."
+      en: "It was the minaret of the Almohads' great mosque. Today it is the cathedral's bell tower."
+      es: "Fue el alminar de la gran mezquita almohade. Hoy es el campanario de la catedral."
+      tr: "Muvahhidlerin ulu camisinin minaresiydi. Bugün katedralin çan kulesi."
+      fr: "C'était le minaret de la grande mosquée des Almohades. C'est aujourd'hui le clocher de la cathédrale."
+      id: "Dulu menara masjid agung Muwahhidun. Kini menjadi menara lonceng katedral."
+  - id: hassan2
+    ask: landmark
+    answer: casablanca
+    level: 1
+    era: modern
+    not: [rabat]
+    source: Q41346
+    about:
+      ar: "مسجد الحسن الثاني"
+      ur: "مسجد حسن ثانی"
+      fa: "مسجد حسن دوم"
+      en: "Hassan II Mosque"
+      es: "La mezquita de Hassan II"
+      tr: "II. Hasan Camii"
+      fr: "La mosquée Hassan-II"
+      id: "Masjid Hassan II"
+    fact:
+      ar: "افتُتح عام ١٩٩٣ على شاطئ الأطلسي، ومئذنته نحو ٢٠٠ متر."
+      ur: "یہ 1993ء میں بحر اوقیانوس کے کنارے کھلی، اور اس کا مینار تقریباً 200 میٹر ہے۔"
+      fa: "در ۱۹۹۳ کنار اقیانوس اطلس گشوده شد و مناره‌اش حدود ۲۰۰ متر است."
+      en: "It opened in 1993 on the Atlantic shore. Its minaret is about 200 metres tall."
+      es: "Se inauguró en 1993 a orillas del Atlántico. Su alminar mide unos 200 metros."
+      tr: "1993'te Atlas Okyanusu kıyısında açıldı. Minaresi yaklaşık 200 metredir."
+      fr: "Elle ouvrit en 1993 au bord de l'Atlantique. Son minaret mesure environ 200 mètres."
+      id: "Masjid ini dibuka pada 1993 di tepi Atlantik. Menaranya sekitar 200 meter."
+  - id: faisalmosque
+    ask: landmark
+    answer: islamabad
+    level: 2
+    era: modern
+    not: [lahore]
+    source: Q500983
+    about:
+      ar: "مسجد الملك فيصل"
+      ur: "شاہ فیصل مسجد"
+      fa: "مسجد ملک فیصل"
+      en: "Faisal Mosque"
+      es: "La mezquita Faisal"
+      tr: "Faysal Camii"
+      fr: "La mosquée Faisal"
+      id: "Masjid Faisal"
+    fact:
+      ar: "شكله مستوحى من خيمة البدو، وسُمي باسم الملك فيصل الذي تبرعت بلاده ببنائه."
+      ur: "اس کی شکل بدوی خیمے جیسی ہے، اور نام سعودی عرب کے شاہ فیصل پر ہے جن کے ملک نے اس کا خرچ دیا۔"
+      fa: "شکلش از چادر بدوی الهام گرفته و به نام ملک فیصل است که کشورش هزینهٔ آن را داد."
+      en: "It is shaped like a Bedouin tent, and named after King Faisal, whose country paid for it."
+      es: "Tiene forma de tienda beduina y lleva el nombre del rey Faisal, cuyo país la financió."
+      tr: "Bir bedevi çadırını andırır. Adını, ülkesi masrafını karşılayan Kral Faysal'dan alır."
+      fr: "Elle a la forme d'une tente bédouine et porte le nom du roi Faisal, dont le pays la finança."
+      id: "Bentuknya seperti tenda Badui, dan dinamai menurut Raja Faisal yang negaranya membiayainya."
+  - id: istiqlal
+    ask: landmark
+    answer: jakarta
+    level: 2
+    era: modern
+    not: [bandung]
+    source: Q475379
+    about:
+      ar: "مسجد الاستقلال، أكبر مساجد جنوب شرق آسيا"
+      ur: "مسجد استقلال، جنوب مشرقی ایشیا کی سب سے بڑی مسجد"
+      fa: "مسجد استقلال، بزرگ‌ترین مسجد جنوب شرق آسیا"
+      en: "Istiqlal Mosque, the largest in Southeast Asia"
+      es: "La mezquita Istiqlal, la mayor del Sudeste Asiático"
+      tr: "Güneydoğu Asya'nın en büyük camisi İstiklal Camii"
+      fr: "La mosquée Istiqlal, la plus grande d'Asie du Sud-Est"
+      id: "Masjid Istiqlal, yang terbesar di Asia Tenggara"
+    fact:
+      ar: "افتُتح عام ١٩٧٨، واسمه كلمة عربية تخلّد استقلال إندونيسيا."
+      ur: "یہ 1978ء میں کھلی، اور اس کا عربی نام انڈونیشیا کی آزادی کی یاد ہے۔"
+      fa: "در ۱۹۷۸ گشوده شد و نام عربی‌اش یادگار استقلال اندونزی است."
+      en: "It opened in 1978. Its Arabic name means independence."
+      es: "Se inauguró en 1978. Su nombre árabe significa independencia."
+      tr: "1978'de açıldı. Arapça adı Endonezya'nın bağımsızlığını anar."
+      fr: "Elle ouvrit en 1978. Son nom arabe signifie indépendance."
+      id: "Masjid ini dibuka pada 1978. Nama Arabnya berarti kemerdekaan."
+  - id: badshahi
+    ask: landmark
+    answer: lahore
+    level: 2
+    era: empires
+    not: [agra]
+    source: Q330872
+    about:
+      ar: "مسجد بادشاهي"
+      ur: "بادشاہی مسجد"
+      fa: "مسجد بادشاهی"
+      en: "Badshahi Mosque"
+      es: "La mezquita Badshahi"
+      tr: "Badşahi Camii"
+      fr: "La mosquée Badshahi"
+      id: "Masjid Badshahi"
+    fact:
+      ar: "بناه السلطان المغولي أورنكزيب عام ١٦٧٣."
+      ur: "مغل بادشاہ اورنگزیب نے اسے 1673ء میں بنوایا۔"
+      fa: "اورنگ‌زیب، پادشاه گورکانی، آن را در ۱۶۷۳ ساخت."
+      en: "The Mughal emperor Aurangzeb built it in 1673."
+      es: "La construyó el emperador mogol Aurangzeb en 1673."
+      tr: "Babür hükümdarı Evrengzîb 1673'te yaptırdı."
+      fr: "L'empereur moghol Aurangzeb la fit bâtir en 1673."
+      id: "Kaisar Mughal Aurangzeb membangunnya pada 1673."
+  - id: zaytuna
+    ask: landmark
+    answer: tunis
+    level: 1
+    era: early
+    not: [kairouan]
+    source: Q1291779
+    about:
+      ar: "جامع الزيتونة"
+      ur: "جامع زیتونہ"
+      fa: "مسجد زیتونه"
+      en: "Al-Zaytuna Mosque"
+      es: "La mezquita Zitouna"
+      tr: "Zeytûne Camii"
+      fr: "La mosquée Zitouna"
+      id: "Masjid az-Zaytunah"
+    fact:
+      ar: "من أعرق مراكز العلم في الإسلام، وفي حلقاته نشأ كثير من علماء المغرب."
+      ur: "یہ اسلام کے قدیم ترین علمی مراکز میں ہے، جہاں مغرب کے بہت سے علما نے تعلیم پائی۔"
+      fa: "از کهن‌ترین کانون‌های علم در جهان اسلام است و بسیاری از عالمان مغرب در آن درس خواندند."
+      en: "It is one of the oldest centres of learning in Islam. Many scholars of the Maghreb studied there."
+      es: "Es uno de los centros de saber más antiguos del islam. Allí estudiaron muchos sabios del Magreb."
+      tr: "İslam'ın en eski ilim merkezlerindendir. Mağribli pek çok âlim orada okudu."
+      fr: "C'est l'un des plus anciens foyers de savoir de l'islam. Bien des savants du Maghreb y étudièrent."
+      id: "Ini salah satu pusat ilmu tertua dalam Islam. Banyak ulama Magrib belajar di sana."
+  - id: quba
+    ask: landmark
+    answer: medina
+    level: 1
+    era: early
+    not: [mecca]
+    source: Q276569
+    about:
+      ar: "مسجد قباء"
+      ur: "مسجد قباء"
+      fa: "مسجد قبا"
+      en: "Quba Mosque"
+      es: "La mezquita de Quba"
+      tr: "Kubâ Mescidi"
+      fr: "La mosquée de Quba"
+      id: "Masjid Quba"
+    fact:
+      ar: "أول مسجد بُني في الإسلام، أسسه النبي ﷺ عند وصوله مهاجرًا عام ٦٢٢."
+      ur: "اسلام کی پہلی مسجد، جس کی بنیاد نبی ﷺ نے 622ء میں ہجرت کے موقع پر رکھی۔"
+      fa: "نخستین مسجد اسلام که پیامبر ﷺ هنگام هجرت در ۶۲۲ بنیاد گذاشت."
+      en: "The first mosque in Islam. The Prophet ﷺ founded it when he arrived on the Hijra in 622."
+      es: "La primera mezquita del islam. El Profeta ﷺ la fundó al llegar en la Hégira, en 622."
+      tr: "İslam'ın ilk mescidi. Peygamberimiz ﷺ 622'de hicret ettiğinde kurdu."
+      fr: "La première mosquée de l'islam. Le Prophète ﷺ la fonda à son arrivée, lors de l'Hégire, en 622."
+      id: "Masjid pertama dalam Islam. Nabi ﷺ mendirikannya saat tiba dalam Hijrah pada 622."
+  - id: houseofwisdom
+    ask: landmark
+    answer: baghdad
+    level: 1
+    era: golden
+    source: Q33018
+    about:
+      ar: "بيت الحكمة"
+      ur: "بیت الحکمت"
+      fa: "بیت‌الحکمه"
+      en: "The House of Wisdom"
+      es: "La Casa de la Sabiduría"
+      tr: "Beytülhikme"
+      fr: "La Maison de la sagesse"
+      id: "Baitul Hikmah"
+    fact:
+      ar: "فيه ازدهرت الترجمة والعلوم في عهد المأمون، وعمل فيه الخوارزمي."
+      ur: "خلیفہ مامون کے دور میں یہاں ترجمے اور علوم نے ترقی کی، اور خوارزمی نے یہیں کام کیا۔"
+      fa: "در روزگار مأمون ترجمه و دانش در آن شکوفا شد و خوارزمی در آن کار می‌کرد."
+      en: "Translation and science flourished there under Caliph al-Ma'mun. Al-Khwarizmi worked there."
+      es: "Con el califa al-Mamún florecieron allí la traducción y la ciencia. Allí trabajó al-Juarismi."
+      tr: "Halife Me'mûn döneminde çeviri ve bilim orada gelişti. Hârizmî orada çalıştı."
+      fr: "Sous le calife al-Mamoun, la traduction et les sciences y prospérèrent. Al-Khwarizmi y travailla."
+      id: "Penerjemahan dan ilmu berkembang di sana di masa Khalifah al-Ma'mun. Al-Khawarizmi bekerja di sana."
+  - id: ketchaoua
+    ask: landmark
+    answer: algiers
+    level: 2
+    era: empires
+    source: Q2471799
+    about:
+      ar: "جامع كتشاوة"
+      ur: "مسجد کتشاوہ"
+      fa: "مسجد کتشاوه"
+      en: "Ketchaoua Mosque"
+      es: "La mezquita Ketchaoua"
+      tr: "Keçiova Camii"
+      fr: "La mosquée Ketchaoua"
+      id: "Masjid Ketchaoua"
+    fact:
+      ar: "حوّله الفرنسيون إلى كاتدرائية، ثم عاد مسجدًا مع الاستقلال عام ١٩٦٢."
+      ur: "فرانسیسیوں نے اسے کیتھیڈرل بنا دیا تھا؛ 1962ء میں آزادی کے ساتھ یہ پھر مسجد بنی۔"
+      fa: "فرانسوی‌ها آن را کلیسای جامع کردند و با استقلال در ۱۹۶۲ دوباره مسجد شد."
+      en: "The French turned it into a cathedral. It became a mosque again at independence in 1962."
+      es: "Los franceses la convirtieron en catedral. Volvió a ser mezquita con la independencia, en 1962."
+      tr: "Fransızlar katedrale çevirdi. 1962'de bağımsızlıkla yeniden cami oldu."
+      fr: "Les Français en firent une cathédrale. Elle redevint une mosquée à l'indépendance, en 1962."
+      id: "Prancis mengubahnya menjadi katedral. Setelah merdeka pada 1962, ia kembali menjadi masjid."
+  - id: xianmosque
+    ask: landmark
+    answer: xian
+    level: 3
+    era: golden
+    source: Q820842
+    about:
+      ar: "المسجد الكبير ذو الطراز الصيني"
+      ur: "چینی طرز کی جامع مسجد"
+      fa: "مسجد جامع به سبک چینی"
+      en: "The Great Mosque built in Chinese style"
+      es: "La Gran Mezquita de estilo chino"
+      tr: "Çin üslubundaki Ulu Cami"
+      fr: "La Grande Mosquée de style chinois"
+      id: "Masjid Raya bergaya Tionghoa"
+    fact:
+      ar: "وصل الإسلام إلى هذه المدينة مع تجار طريق الحرير، وكانت بدايته."
+      ur: "اسلام یہاں شاہراہ ریشم کے تاجروں کے ساتھ پہنچا؛ یہ شہر اسی راستے کا سرا تھا۔"
+      fa: "اسلام با بازرگانان راه ابریشم به این شهر رسید که سرآغاز آن راه بود."
+      en: "Islam reached this city with traders on the Silk Road, which began here."
+      es: "El islam llegó a esta ciudad con los mercaderes de la Ruta de la Seda, que empezaba aquí."
+      tr: "İslam bu şehre, buradan başlayan İpek Yolu'nun tüccarlarıyla geldi."
+      fr: "L'islam arriva dans cette ville avec les marchands de la route de la soie, qui commençait ici."
+      id: "Islam tiba di kota ini bersama pedagang Jalur Sutra, yang bermula di sini."
+  - id: djenne
+    ask: landmark
+    answer: djenne
+    level: 3
+    era: modern
+    not: [timbuktu, gao]
+    source: Q683632
+    about:
+      ar: "أكبر مبنى من الطين في العالم: الجامع الكبير"
+      ur: "مٹی کی دنیا کی سب سے بڑی عمارت: جامع مسجد"
+      fa: "بزرگ‌ترین بنای خشتی جهان: مسجد جامع"
+      en: "The Great Mosque that is the world's largest mud-brick building"
+      es: "La Gran Mezquita, el mayor edificio de adobe del mundo"
+      tr: "Dünyanın en büyük kerpiç yapısı olan Ulu Cami"
+      fr: "La Grande Mosquée, plus grand édifice en terre crue du monde"
+      id: "Masjid Raya, bangunan lumpur terbesar di dunia"
+    fact:
+      ar: "يجتمع أهل المدينة كل عام لترميم جدرانه بالطين."
+      ur: "ہر سال شہر کے لوگ مل کر اس کی دیواروں پر مٹی کا لیپ کرتے ہیں۔"
+      fa: "مردم شهر هر سال گرد می‌آیند و دیوارهایش را گل‌اندود می‌کنند."
+      en: "Every year the townspeople come together to plaster its walls with fresh mud."
+      es: "Cada año los vecinos se reúnen para revocar sus muros con barro."
+      tr: "Her yıl şehir halkı toplanıp duvarlarını yeniden çamurla sıvar."
+      fr: "Chaque année, les habitants se réunissent pour recrépir ses murs."
+      id: "Setiap tahun warga kota berkumpul untuk melapisi dindingnya dengan lumpur baru."
+  - id: arableague
+    ask: event
+    answer: cairo
+    level: 1
+    era: modern
+    source: Q7172
+    about:
+      ar: "تأسست جامعة الدول العربية عام ١٩٤٥"
+      ur: "1945ء میں عرب لیگ کا قیام"
+      fa: "بنیان‌گذاری اتحادیهٔ عرب در ۱۹۴۵"
+      en: "The Arab League was founded in 1945"
+      es: "Se fundó la Liga Árabe en 1945"
+      tr: "1945'te Arap Birliği kuruldu"
+      fr: "La Ligue arabe fut fondée en 1945"
+      id: "Liga Arab didirikan pada 1945"
+    fact:
+      ar: "بدأت بسبع دول، وهي اليوم ٢٢ دولة."
+      ur: "یہ سات ملکوں سے شروع ہوئی، آج اس میں 22 ملک ہیں۔"
+      fa: "با هفت کشور آغاز شد و امروز ۲۲ عضو دارد."
+      en: "It began with seven countries and now has 22."
+      es: "Empezó con siete países y hoy tiene 22."
+      tr: "Yedi ülkeyle başladı, bugün 22 üyesi var."
+      fr: "Elle commença avec sept pays et en compte aujourd'hui 22."
+      id: "Dimulai dengan tujuh negara, kini anggotanya 22."
+  - id: oic
+    ask: event
+    answer: rabat
+    level: 2
+    era: modern
+    not: [mecca, jeddah]
+    source: Q47543
+    about:
+      ar: "عُقدت أول قمة إسلامية عام ١٩٦٩"
+      ur: "1969ء میں پہلی اسلامی سربراہی کانفرنس"
+      fa: "نخستین نشست سران کشورهای اسلامی در ۱۹۶۹"
+      en: "The first Islamic summit met in 1969"
+      es: "Se celebró la primera cumbre islámica en 1969"
+      tr: "1969'da ilk İslam zirvesi toplandı"
+      fr: "Le premier sommet islamique se tint en 1969"
+      id: "KTT Islam pertama digelar pada 1969"
+    fact:
+      ar: "اجتمعت بعد إحراق المسجد الأقصى، ومنها نشأت منظمة التعاون الإسلامي."
+      ur: "یہ مسجد اقصیٰ کو آگ لگائے جانے کے بعد ہوئی، اور اسی سے اسلامی تعاون تنظیم وجود میں آئی۔"
+      fa: "پس از آتش زدن مسجدالاقصی برگزار شد و سازمان همکاری اسلامی از آن پدید آمد."
+      en: "It met after the arson attack on al-Aqsa Mosque, and led to the Organisation of Islamic Cooperation."
+      es: "Se reunió tras el incendio provocado en la mezquita de al-Aqsa y dio origen a la Organización para la Cooperación Islámica."
+      tr: "Mescid-i Aksâ'nın yakılmasının ardından toplandı ve İslam İşbirliği Teşkilatı'nı doğurdu."
+      fr: "Réuni après l'incendie criminel de la mosquée al-Aqsa, il donna naissance à l'Organisation de la coopération islamique."
+      id: "Digelar setelah pembakaran Masjid al-Aqsa, dan melahirkan Organisasi Kerja Sama Islam."
+  - id: opec
+    ask: event
+    answer: baghdad
+    level: 2
+    era: modern
+    source: Q7795
+    about:
+      ar: "تأسست منظمة أوبك عام ١٩٦٠"
+      ur: "1960ء میں اوپیک کا قیام"
+      fa: "بنیان‌گذاری اوپک در ۱۹۶۰"
+      en: "OPEC was founded in 1960"
+      es: "Se fundó la OPEP en 1960"
+      tr: "1960'ta OPEC kuruldu"
+      fr: "L'OPEP fut fondée en 1960"
+      id: "OPEC didirikan pada 1960"
+    fact:
+      ar: "أسسها العراق وإيران والكويت والسعودية وفنزويلا."
+      ur: "اس کے بانی عراق، ایران، کویت، سعودی عرب اور وینزویلا تھے۔"
+      fa: "بنیان‌گذارانش عراق، ایران، کویت، عربستان سعودی و ونزوئلا بودند."
+      en: "Its founders were Iraq, Iran, Kuwait, Saudi Arabia and Venezuela."
+      es: "La fundaron Irak, Irán, Kuwait, Arabia Saudí y Venezuela."
+      tr: "Kurucuları Irak, İran, Kuveyt, Suudi Arabistan ve Venezuela'ydı."
+      fr: "Ses fondateurs étaient l'Irak, l'Iran, le Koweït, l'Arabie saoudite et le Venezuela."
+      id: "Pendirinya Irak, Iran, Kuwait, Arab Saudi, dan Venezuela."
+  - id: palestine1988
+    ask: event
+    answer: algiers
+    level: 2
+    era: modern
+    source: Q1816561
+    about:
+      ar: "إعلان استقلال دولة فلسطين عام ١٩٨٨"
+      ur: "1988ء میں ریاست فلسطین کی آزادی کا اعلان"
+      fa: "اعلام استقلال دولت فلسطین در ۱۹۸۸"
+      en: "The independence of the State of Palestine was declared in 1988"
+      es: "Se proclamó la independencia del Estado de Palestina en 1988"
+      tr: "1988'de Filistin Devleti'nin bağımsızlığı ilan edildi"
+      fr: "L'indépendance de l'État de Palestine fut proclamée en 1988"
+      id: "Kemerdekaan Negara Palestina dideklarasikan pada 1988"
+    fact:
+      ar: "قرأ ياسر عرفات الإعلان في ١٥ نوفمبر، وكتب نصه الشاعر محمود درويش."
+      ur: "یاسر عرفات نے 15 نومبر کو اعلان پڑھا، جس کا متن شاعر محمود درویش نے لکھا تھا۔"
+      fa: "یاسر عرفات آن را در ۱۵ نوامبر خواند و متنش را محمود درویش شاعر نوشته بود."
+      en: "Yasser Arafat read it out on 15 November. The poet Mahmoud Darwish wrote the text."
+      es: "Yasir Arafat la leyó el 15 de noviembre. El texto lo escribió el poeta Mahmud Darwish."
+      tr: "Yaser Arafat 15 Kasım'da okudu. Metni şair Mahmud Derviş yazmıştı."
+      fr: "Yasser Arafat la lut le 15 novembre. Le poète Mahmoud Darwich en écrivit le texte."
+      id: "Yasser Arafat membacakannya pada 15 November. Naskahnya ditulis penyair Mahmoud Darwish."
+  - id: arabspring
+    ask: event
+    answer: sidibouzid
+    level: 1
+    era: modern
+    source: Q46959
+    about:
+      ar: "بدأت الثورة التونسية في ديسمبر ٢٠١٠"
+      ur: "دسمبر 2010ء میں تیونسی انقلاب کا آغاز"
+      fa: "آغاز انقلاب تونس در دسامبر ۲۰۱۰"
+      en: "The Tunisian revolution began in December 2010"
+      es: "Empezó la revolución tunecina en diciembre de 2010"
+      tr: "Aralık 2010'da Tunus devrimi başladı"
+      fr: "La révolution tunisienne commença en décembre 2010"
+      id: "Revolusi Tunisia dimulai pada Desember 2010"
+    fact:
+      ar: "أشعلها ما جرى للبائع المتجول محمد البوعزيزي، ثم امتدت الاحتجاجات إلى بلاد عربية كثيرة."
+      ur: "ٹھیلے والے محمد بوعزیزی کے واقعے سے یہ بھڑکی، پھر احتجاج کئی عرب ملکوں میں پھیل گیا۔"
+      fa: "با ماجرای محمد بوعزیزی، دست‌فروش جوان، شعله‌ور شد و اعتراض‌ها به بسیاری از کشورهای عربی رسید."
+      en: "The fate of a street vendor, Mohamed Bouazizi, set it off. Protests then spread to many Arab countries."
+      es: "La desencadenó lo ocurrido a un vendedor ambulante, Mohamed Bouazizi. Las protestas se extendieron a muchos países árabes."
+      tr: "Seyyar satıcı Muhammed Buazizi'nin başına gelenler ateşledi. Protestolar birçok Arap ülkesine yayıldı."
+      fr: "Le sort d'un vendeur ambulant, Mohamed Bouazizi, la déclencha. Les protestations gagnèrent de nombreux pays arabes."
+      id: "Nasib seorang pedagang kaki lima, Mohamed Bouazizi, memicunya. Protes lalu menyebar ke banyak negara Arab."
+  - id: indonesia1945
+    ask: event
+    answer: jakarta
+    level: 2
+    era: modern
+    not: [bandung]
+    source: Q1661772
+    about:
+      ar: "إعلان استقلال إندونيسيا عام ١٩٤٥"
+      ur: "1945ء میں انڈونیشیا کی آزادی کا اعلان"
+      fa: "اعلام استقلال اندونزی در ۱۹۴۵"
+      en: "Indonesia declared independence in 1945"
+      es: "Indonesia proclamó su independencia en 1945"
+      tr: "1945'te Endonezya bağımsızlığını ilan etti"
+      fr: "L'Indonésie proclama son indépendance en 1945"
+      id: "Indonesia memproklamasikan kemerdekaan pada 1945"
+    fact:
+      ar: "قرأ سوكارنو الإعلان في ١٧ أغسطس، وكانت مصر من أوائل الدول التي اعترفت به."
+      ur: "سوکارنو نے 17 اگست کو اعلان پڑھا؛ مصر اسے تسلیم کرنے والے پہلے ملکوں میں تھا۔"
+      fa: "سوکارنو در ۱۷ اوت آن را خواند و مصر از نخستین کشورهایی بود که آن را به رسمیت شناخت."
+      en: "Sukarno read the proclamation on 17 August. Egypt was among the first countries to recognise it."
+      es: "Sukarno leyó la proclamación el 17 de agosto. Egipto fue de los primeros países en reconocerla."
+      tr: "Sukarno bildiriyi 17 Ağustos'ta okudu. Mısır onu ilk tanıyan ülkelerdendi."
+      fr: "Sukarno lut la proclamation le 17 août. L'Égypte fut l'un des premiers pays à la reconnaître."
+      id: "Sukarno membacakan proklamasi pada 17 Agustus. Mesir termasuk negara pertama yang mengakuinya."
+  - id: worldcup
+    ask: event
+    answer: lusail
+    level: 2
+    era: modern
+    source: Q55620455
+    about:
+      ar: "نهائي أول كأس عالم في بلد عربي، ٢٠٢٢"
+      ur: "کسی عرب ملک کے پہلے عالمی کپ کا فائنل، 2022ء"
+      fa: "فینال نخستین جام جهانی در کشوری عربی، ۲۰۲۲"
+      en: "The final of the first World Cup in an Arab country, 2022"
+      es: "La final del primer Mundial en un país árabe, 2022"
+      tr: "Bir Arap ülkesindeki ilk Dünya Kupası'nın finali, 2022"
+      fr: "La finale de la première Coupe du monde dans un pays arabe, 2022"
+      id: "Final Piala Dunia pertama di negara Arab, 2022"
+    fact:
+      ar: "وفيها صار المغرب أول منتخب عربي وإفريقي يبلغ نصف النهائي."
+      ur: "اسی کپ میں مراکش سیمی فائنل تک پہنچنے والی پہلی عرب اور افریقی ٹیم بنا۔"
+      fa: "در همین جام، مراکش نخستین تیم عربی و آفریقایی شد که به نیمه‌نهایی رسید."
+      en: "In the same tournament Morocco became the first Arab and African team to reach a semi-final."
+      es: "En ese torneo Marruecos fue la primera selección árabe y africana en llegar a semifinales."
+      tr: "Aynı turnuvada Fas, yarı finale çıkan ilk Arap ve Afrika takımı oldu."
+      fr: "Dans ce tournoi, le Maroc devint la première équipe arabe et africaine à atteindre les demi-finales."
+      id: "Di turnamen itu Maroko menjadi tim Arab dan Afrika pertama yang mencapai semifinal."
+  - id: hejazrailway
+    ask: event
+    answer: medina
+    level: 2
+    era: modern
+    not: [mecca, damascus]
+    source: Q924225
+    about:
+      ar: "وصل خط حديد الحجاز، القادم من دمشق، إلى نهايته عام ١٩٠٨"
+      ur: "دمشق سے آنے والی حجاز ریلوے 1908ء میں اپنے آخری اسٹیشن پہنچی"
+      fa: "راه‌آهن حجاز از دمشق در ۱۹۰۸ به ایستگاه پایانی رسید"
+      en: "The Hejaz Railway from Damascus reached its last station in 1908"
+      es: "El ferrocarril del Hiyaz, desde Damasco, llegó a su última estación en 1908"
+      tr: "Şam'dan gelen Hicaz Demiryolu 1908'de son istasyonuna ulaştı"
+      fr: "Le chemin de fer du Hedjaz, parti de Damas, atteignit son terminus en 1908"
+      id: "Kereta Api Hijaz dari Damaskus mencapai stasiun terakhirnya pada 1908"
+    fact:
+      ar: "اختصر رحلة الحجاج من نحو أربعين يومًا إلى أيام قليلة."
+      ur: "اس نے حاجیوں کا تقریباً چالیس دن کا سفر چند دنوں کا کر دیا۔"
+      fa: "سفر حدود چهل‌روزهٔ حاجیان را به چند روز رساند."
+      en: "It cut the pilgrims' journey from about forty days to a few."
+      es: "Redujo el viaje de los peregrinos de unos cuarenta días a unos pocos."
+      tr: "Hacıların yaklaşık kırk günlük yolunu birkaç güne indirdi."
+      fr: "Il réduisit le voyage des pèlerins d'une quarantaine de jours à quelques-uns."
+      id: "Kereta ini memangkas perjalanan jemaah haji dari sekitar empat puluh hari menjadi beberapa hari."
+  - id: uae1971
+    ask: event
+    answer: dubai
+    level: 2
+    era: modern
+    not: [abudhabi]
+    source: Q878
+    about:
+      ar: "إعلان قيام اتحاد الإمارات في ٢ ديسمبر ١٩٧١"
+      ur: "2 دسمبر 1971ء کو متحدہ عرب امارات کے قیام کا اعلان"
+      fa: "اعلام تشکیل امارات متحدهٔ عربی در ۲ دسامبر ۱۹۷۱"
+      en: "The United Arab Emirates was declared on 2 December 1971"
+      es: "Se proclamaron los Emiratos Árabes Unidos el 2 de diciembre de 1971"
+      tr: "2 Aralık 1971'de Birleşik Arap Emirlikleri ilan edildi"
+      fr: "Les Émirats arabes unis furent proclamés le 2 décembre 1971"
+      id: "Uni Emirat Arab dideklarasikan pada 2 Desember 1971"
+    fact:
+      ar: "وُقّع في «دار الاتحاد»، وانضمت رأس الخيمة بعد أسابيع فصارت الإمارات سبعًا."
+      ur: "دستخط ’’یونین ہاؤس‘‘ میں ہوئے؛ چند ہفتے بعد راس الخیمہ کے شامل ہونے سے امارتیں سات ہو گئیں۔"
+      fa: "در «خانهٔ اتحاد» امضا شد و چند هفته بعد با پیوستن رأس‌الخیمه امارت‌ها هفت تا شدند."
+      en: "It was signed at Union House. Ras al-Khaimah joined weeks later, making seven emirates."
+      es: "Se firmó en la Casa de la Unión. Ras al-Jaima se sumó semanas después: siete emiratos."
+      tr: "Birlik Evi'nde imzalandı. Haftalar sonra Resülhayme de katılınca yedi emirlik oldular."
+      fr: "L'acte fut signé à la Maison de l'Union. Ras el Khaïmah les rejoignit des semaines plus tard : sept émirats."
+      id: "Ditandatangani di Union House. Ras al-Khaimah bergabung beberapa minggu kemudian, menjadi tujuh emirat."
+  - id: ummalqura
+    ask: name
+    answer: mecca
+    level: 1
+    era: early
+    not: [medina]
+    source: Q5806
+    about:
+      ar: "أم القرى"
+      ur: "ام القریٰ"
+      fa: "ام‌القری"
+      en: "Umm al-Qura, the Mother of Cities"
+      es: "Umm al-Qura, la madre de las ciudades"
+      tr: "Ümmülkurâ, şehirlerin anası"
+      fr: "Oumm al-Qoura, la mère des cités"
+      id: "Ummul Qura, induk segala kota"
+    fact:
+      ar: "ورد هذا الاسم في القرآن الكريم، وفيها الكعبة قبلة المسلمين."
+      ur: "یہ نام قرآن مجید میں آیا ہے۔ یہاں خانہ کعبہ ہے، مسلمانوں کا قبلہ۔"
+      fa: "این نام در قرآن کریم آمده است. کعبه، قبلهٔ مسلمانان، در آنجاست."
+      en: "The name appears in the Qur'an. The Kaaba, which Muslims face in prayer, stands there."
+      es: "El nombre aparece en el Corán. Allí está la Kaaba, hacia la que rezan los musulmanes."
+      tr: "Bu ad Kur'an'da geçer. Müslümanların kıblesi Kâbe oradadır."
+      fr: "Ce nom figure dans le Coran. Là se dresse la Kaaba, vers laquelle prient les musulmans."
+      id: "Nama ini disebut dalam Al-Qur'an. Di sana berdiri Ka'bah, kiblat umat Islam."
+  - id: yathrib
+    ask: name
+    answer: medina
+    level: 1
+    era: early
+    not: [mecca]
+    source: Q35484
+    about:
+      ar: "يثرب"
+      ur: "یثرب"
+      fa: "یثرب"
+      en: "Yathrib"
+      es: "Yathrib"
+      tr: "Yesrib"
+      fr: "Yathrib"
+      id: "Yatsrib"
+    fact:
+      ar: "كان هذا اسمها حتى هاجر إليها النبي ﷺ عام ٦٢٢، فصارت مدينته."
+      ur: "622ء میں نبی ﷺ کی ہجرت تک یہی نام تھا؛ پھر یہ آپ ﷺ کا شہر کہلایا۔"
+      fa: "تا هجرت پیامبر ﷺ در ۶۲۲ نامش این بود و سپس شهر پیامبر نام گرفت."
+      en: "That was its name until the Prophet ﷺ migrated there in 622. It then became his city."
+      es: "Así se llamaba hasta que el Profeta ﷺ emigró allí en 622. Entonces pasó a ser su ciudad."
+      tr: "Peygamberimiz ﷺ 622'de hicret edene kadar adı buydu. Sonra onun şehri oldu."
+      fr: "C'était son nom jusqu'à l'arrivée du Prophète ﷺ en 622. Elle devint alors sa ville."
+      id: "Itulah namanya hingga Nabi ﷺ hijrah ke sana pada 622. Sejak itu ia menjadi kota beliau."
+  - id: shahba
+    ask: name
+    answer: aleppo
+    level: 2
+    era: golden
+    source: Q41183
+    about:
+      ar: "الشهباء"
+      ur: "الشہباء"
+      fa: "الشهباء"
+      en: "Al-Shahba, the Grey One"
+      es: "Al-Shahba, la Gris"
+      tr: "eş-Şehbâ, Boz Şehir"
+      fr: "Al-Chahba, la Grise"
+      id: "Asy-Syahba, Si Kelabu"
+    fact:
+      ar: "يُقال إن الاسم من لون حجارتها، وقلعتها من أكبر قلاع العالم وأقدمها."
+      ur: "کہا جاتا ہے کہ نام اس کے پتھروں کے رنگ سے ہے۔ اس کا قلعہ دنیا کے قدیم اور بڑے قلعوں میں ہے۔"
+      fa: "گفته می‌شود نامش از رنگ سنگ‌هایش است. دژ آن از بزرگ‌ترین و کهن‌ترین دژهای جهان است."
+      en: "The name is said to come from the colour of its stone. Its citadel is among the oldest and largest in the world."
+      es: "Se dice que el nombre viene del color de su piedra. Su ciudadela es de las más antiguas y grandes del mundo."
+      tr: "Adının taşlarının renginden geldiği söylenir. Kalesi dünyanın en eski ve en büyük kalelerindendir."
+      fr: "Le nom viendrait de la couleur de sa pierre. Sa citadelle est l'une des plus anciennes et des plus vastes du monde."
+      id: "Konon namanya berasal dari warna batunya. Bentengnya termasuk yang tertua dan terbesar di dunia."
+  - id: halfworld
+    ask: name
+    answer: isfahan
+    level: 2
+    era: empires
+    source: Q42053
+    about:
+      ar: "نصف الدنيا"
+      ur: "نصف جہاں"
+      fa: "نصف جهان"
+      en: "\"Half the World\""
+      es: "«La mitad del mundo»"
+      tr: "\"Cihanın Yarısı\""
+      fr: "« La moitié du monde »"
+      id: "\"Separuh Dunia\""
+    fact:
+      ar: "لقب من العصر الصفوي، حين أبهرت ميادينها وجسورها ومساجدها الزائرين."
+      ur: "یہ لقب صفوی دور کا ہے، جب اس کے میدانوں، پلوں اور مسجدوں نے سیاحوں کو حیران کیا۔"
+      fa: "لقبی از روزگار صفوی است، وقتی میدان‌ها، پل‌ها و مسجدهایش مسافران را شگفت‌زده می‌کرد."
+      en: "The nickname comes from Safavid times, when its square, bridges and mosques amazed visitors."
+      es: "El apodo es de época safávida, cuando su plaza, sus puentes y sus mezquitas asombraban a los viajeros."
+      tr: "Bu lakap, meydanı, köprüleri ve camileriyle gezginleri büyülediği Safevî döneminden kalmadır."
+      fr: "Ce surnom date des Safavides, quand sa place, ses ponts et ses mosquées éblouissaient les visiteurs."
+      id: "Julukan ini dari masa Safawi, ketika alun-alun, jembatan, dan masjidnya memukau para pengunjung."
+  - id: bridemed
+    ask: name
+    answer: alexandria
+    level: 2
+    era: modern
+    source: Q87
+    about:
+      ar: "عروس البحر المتوسط"
+      ur: "بحیرہ روم کی دلہن"
+      fa: "عروس دریای مدیترانه"
+      en: "The Bride of the Mediterranean"
+      es: "La novia del Mediterráneo"
+      tr: "Akdeniz'in Gelini"
+      fr: "La mariée de la Méditerranée"
+      id: "Pengantin Laut Tengah"
+    fact:
+      ar: "أسسها الإسكندر الأكبر، وفتحها عمرو بن العاص في القرن السابع."
+      ur: "اسے سکندر اعظم نے بسایا، اور ساتویں صدی میں عمرو بن العاص نے فتح کیا۔"
+      fa: "اسکندر آن را بنیاد گذاشت و عمرو بن عاص در سدهٔ هفتم فتحش کرد."
+      en: "Alexander the Great founded it. Amr ibn al-As opened it to Islam in the 7th century."
+      es: "La fundó Alejandro Magno. Amr ibn al-As la abrió al islam en el siglo VII."
+      tr: "Büyük İskender kurdu, 7. yüzyılda Amr bin Âs fethetti."
+      fr: "Alexandre le Grand la fonda. Amr ibn al-As l'ouvrit à l'islam au VIIe siècle."
+      id: "Didirikan Aleksander Agung, lalu dibebaskan Amr bin Ash pada abad ke-7."
+  - id: saints333
+    ask: name
+    answer: timbuktu
+    level: 2
+    era: empires
+    not: [gao, djenne]
+    source: Q9427
+    about:
+      ar: "مدينة الأولياء الـ٣٣٣"
+      ur: "333 اولیا کا شہر"
+      fa: "شهر ۳۳۳ ولی"
+      en: "The City of 333 Saints"
+      es: "La ciudad de los 333 santos"
+      tr: "333 Velî Şehri"
+      fr: "La ville aux 333 saints"
+      id: "Kota 333 Wali"
+    fact:
+      ar: "كانت مركزًا للعلم في الصحراء، وفيها ما زالت محفوظة مئات آلاف المخطوطات."
+      ur: "یہ صحرا میں علم کا مرکز تھا، اور اس کے لاکھوں مخطوطات آج بھی محفوظ ہیں۔"
+      fa: "کانون دانش در صحرا بود و صدها هزار دست‌نوشتهٔ آن هنوز برجاست."
+      en: "It was a centre of learning in the desert. Hundreds of thousands of its manuscripts survive."
+      es: "Fue un centro del saber en el desierto. Se conservan cientos de miles de sus manuscritos."
+      tr: "Çölün ilim merkeziydi. Yüz binlerce el yazması bugüne ulaştı."
+      fr: "C'était un foyer de savoir dans le désert. Des centaines de milliers de ses manuscrits subsistent."
+      id: "Dulu pusat ilmu di gurun. Ratusan ribu manuskripnya masih terselamatkan."
+
+# Not asked yet: the answer is a country, and the game's buttons are cities.
+later:
+  - id: badr
+    ask: battle
+    answer: SAU
+    level: 1
+    era: early
+    not: [YEM]
+    source: Q486124
+    about:
+      ar: "غزوة بدر"
+      ur: "غزوۂ بدر"
+      fa: "غزوهٔ بدر"
+      en: "The Battle of Badr"
+      es: "La batalla de Badr"
+      tr: "Bedir Gazvesi"
+      fr: "La bataille de Badr"
+      id: "Perang Badar"
+    fact:
+      ar: "وقعت في رمضان من السنة الثانية للهجرة (٦٢٤م)، وكانت أول نصر كبير للمسلمين."
+      ur: "یہ رمضان 2ھ (624ء) میں ہوئی اور مسلمانوں کی پہلی بڑی فتح تھی۔"
+      fa: "در رمضان سال دوم هجری (۶۲۴ میلادی) رخ داد و نخستین پیروزی بزرگ مسلمانان بود."
+      en: "Fought in Ramadan of 2 AH (624 CE), it was the Muslims' first great victory."
+      es: "Tuvo lugar en ramadán del año 2 de la Hégira (624) y fue la primera gran victoria de los musulmanes."
+      tr: "Hicretin 2. yılı Ramazan'ında (624) yapıldı ve Müslümanların ilk büyük zaferi oldu."
+      fr: "Livrée en ramadan de l'an 2 de l'Hégire (624), elle fut la première grande victoire des musulmans."
+      id: "Terjadi pada Ramadan 2 H (624 M), inilah kemenangan besar pertama kaum Muslim."
+  - id: qadisiyya
+    ask: battle
+    answer: IRQ
+    level: 1
+    era: early
+    not: [IRN]
+    source: Q836844
+    about:
+      ar: "معركة القادسية"
+      ur: "جنگ قادسیہ"
+      fa: "نبرد قادسیه"
+      en: "The Battle of al-Qadisiyya"
+      es: "La batalla de al-Qadisiyya"
+      tr: "Kâdisiye Savaşı"
+      fr: "La bataille d'al-Qadisiyya"
+      id: "Pertempuran al-Qadisiyyah"
+    fact:
+      ar: "قاد سعد بن أبي وقاص المسلمين فيها نحو عام ٦٣٦ ضد جيش الفرس بقيادة رستم."
+      ur: "تقریباً 636ء میں سعد بن ابی وقاص نے رستم کی ایرانی فوج کے مقابلے میں مسلمانوں کی قیادت کی۔"
+      fa: "حدود ۶۳۶ سعد بن ابی‌وقاص در برابر سپاه ساسانی به فرماندهی رستم جنگید."
+      en: "Around 636, Sa'd ibn Abi Waqqas led the Muslims against the Persian army of Rustam."
+      es: "Hacia 636, Saad ibn Abi Waqqas dirigió a los musulmanes contra el ejército persa de Rustam."
+      tr: "636 civarında Sa'd bin Ebî Vakkâs, Rüstem'in Sâsânî ordusuna karşı Müslümanlara komuta etti."
+      fr: "Vers 636, Saad ibn Abi Waqqas y mena les musulmans contre l'armée perse de Rostam."
+      id: "Sekitar 636, Sa'ad bin Abi Waqqash memimpin kaum Muslim melawan pasukan Persia pimpinan Rustam."
+  - id: hattin
+    ask: battle
+    answer: PSE
+    level: 1
+    era: golden
+    source: Q233568
+    about:
+      ar: "معركة حطين"
+      ur: "جنگ حطین"
+      fa: "نبرد حطین"
+      en: "The Battle of Hattin"
+      es: "La batalla de Hattin"
+      tr: "Hıttîn Savaşı"
+      fr: "La bataille de Hattin"
+      id: "Pertempuran Hittin"
+    fact:
+      ar: "هزم صلاح الدين الصليبيين قرب طبريا في ٤ يوليو ١١٨٧، ثم حرر القدس في العام نفسه."
+      ur: "صلاح الدین نے 4 جولائی 1187ء کو طبریہ کے قریب صلیبیوں کو شکست دی اور اسی سال القدس آزاد کرایا۔"
+      fa: "صلاح‌الدین در ۴ ژوئیهٔ ۱۱۸۷ نزدیک طبریه صلیبیان را شکست داد و همان سال قدس را آزاد کرد."
+      en: "Salah al-Din beat the Crusaders near Tiberias on 4 July 1187, and took back Al-Quds the same year."
+      es: "Saladino venció a los cruzados cerca de Tiberíades el 4 de julio de 1187 y recuperó Al-Quds ese mismo año."
+      tr: "Selahaddin 4 Temmuz 1187'de Taberiye yakınında Haçlıları yendi, aynı yıl Kudüs'ü geri aldı."
+      fr: "Saladin y vainquit les croisés près de Tibériade le 4 juillet 1187 et reprit Al-Qods la même année."
+      id: "Salahuddin mengalahkan tentara Salib di dekat Tiberias pada 4 Juli 1187, lalu merebut kembali Al-Quds pada tahun yang sama."
+  - id: ainjalut
+    ask: battle
+    answer: PSE
+    level: 1
+    era: empires
+    source: Q244356
+    about:
+      ar: "معركة عين جالوت"
+      ur: "جنگ عین جالوت"
+      fa: "نبرد عین جالوت"
+      en: "The Battle of Ain Jalut"
+      es: "La batalla de Ain Yalut"
+      tr: "Ayn Câlût Savaşı"
+      fr: "La bataille d'Aïn Djalout"
+      id: "Pertempuran Ain Jalut"
+    fact:
+      ar: "أوقف قطز وبيبرس زحف المغول قرب بيسان في سبتمبر ١٢٦٠."
+      ur: "قطز اور بیبرس نے ستمبر 1260ء میں بیسان کے قریب منگولوں کو روک دیا۔"
+      fa: "قُطُز و بیبرس در سپتامبر ۱۲۶۰ نزدیک بیسان پیشروی مغول را متوقف کردند."
+      en: "Qutuz and Baybars stopped the Mongol advance near Baysan in September 1260."
+      es: "Qutuz y Baibars frenaron el avance mongol cerca de Baysán en septiembre de 1260."
+      tr: "Kutuz ve Baybars, Eylül 1260'ta Beysan yakınında Moğol ilerleyişini durdurdu."
+      fr: "Qutuz et Baybars y arrêtèrent les Mongols près de Beisan en septembre 1260."
+      id: "Qutuz dan Baibars menghentikan laju Mongol di dekat Baisan pada September 1260."
+  - id: zallaqa
+    ask: battle
+    answer: ESP
+    level: 2
+    era: golden
+    not: [MAR, PRT]
+    source: Q392538
+    about:
+      ar: "معركة الزلاقة"
+      ur: "جنگ زلاقہ"
+      fa: "نبرد زلاقه"
+      en: "The Battle of al-Zallaqa (Sagrajas)"
+      es: "La batalla de Zalaca (Sagrajas)"
+      tr: "Zellâka Savaşı"
+      fr: "La bataille de Zallaqa (Sagrajas)"
+      id: "Pertempuran Zallaqah"
+    fact:
+      ar: "عبر يوسف بن تاشفين البحر من المغرب وهزم ملك قشتالة عام ١٠٨٦."
+      ur: "یوسف بن تاشفین مراکش سے سمندر پار کر کے آئے اور 1086ء میں قشتالہ کے بادشاہ کو شکست دی۔"
+      fa: "یوسف بن تاشفین از مغرب از دریا گذشت و در ۱۰۸۶ پادشاه کاستیل را شکست داد."
+      en: "Yusuf ibn Tashfin crossed the sea from Morocco and beat the king of Castile in 1086."
+      es: "Yusuf ibn Tashfin cruzó el mar desde Marruecos y venció al rey de Castilla en 1086."
+      tr: "Yûsuf bin Tâşfîn Fas'tan denizi aştı ve 1086'da Kastilya kralını yendi."
+      fr: "Youssef ibn Tachfine traversa la mer depuis le Maroc et vainquit le roi de Castille en 1086."
+      id: "Yusuf bin Tasyfin menyeberangi laut dari Maroko dan mengalahkan raja Kastilia pada 1086."
+  - id: manzikert
+    ask: battle
+    answer: TUR
+    level: 2
+    era: golden
+    not: [ARM]
+    source: Q200032
+    about:
+      ar: "معركة ملاذكرد"
+      ur: "جنگ ملازکرد"
+      fa: "نبرد ملازگرد"
+      en: "The Battle of Manzikert"
+      es: "La batalla de Manzikert"
+      tr: "Malazgirt Meydan Muharebesi"
+      fr: "La bataille de Manzikert"
+      id: "Pertempuran Manzikert"
+    fact:
+      ar: "هزم السلطان ألب أرسلان البيزنطيين عام ١٠٧١ وأسر إمبراطورهم، فانفتحت الأناضول للأتراك."
+      ur: "سلطان الپ ارسلان نے 1071ء میں بازنطینیوں کو ہرا کر ان کے شہنشاہ کو قید کیا، اور اناطولیہ ترکوں کے لیے کھل گیا۔"
+      fa: "آلپ ارسلان در ۱۰۷۱ بیزانس را شکست داد و امپراتورش را اسیر کرد؛ راه آناتولی به روی ترک‌ها باز شد."
+      en: "In 1071 Alp Arslan beat the Byzantines and captured their emperor. Anatolia lay open to the Turks."
+      es: "En 1071 Alp Arslan venció a los bizantinos y capturó a su emperador. Anatolia quedó abierta a los turcos."
+      tr: "Sultan Alparslan 1071'de Bizans'ı yenip imparatoru esir aldı. Anadolu'nun kapıları Türklere açıldı."
+      fr: "En 1071, Alp Arslan vainquit les Byzantins et captura leur empereur. L'Anatolie s'ouvrit aux Turcs."
+      id: "Pada 1071 Alp Arslan mengalahkan Bizantium dan menawan kaisarnya. Anatolia pun terbuka bagi bangsa Turk."
+  - id: mansurah
+    ask: battle
+    answer: EGY
+    level: 2
+    era: empires
+    source: Q2528398
+    about:
+      ar: "معركة المنصورة"
+      ur: "جنگ منصورہ"
+      fa: "نبرد منصوره"
+      en: "The Battle of al-Mansurah"
+      es: "La batalla de al-Mansura"
+      tr: "Mansûre Savaşı"
+      fr: "La bataille de Mansourah"
+      id: "Pertempuran al-Mansurah"
+    fact:
+      ar: "انتهت الحملة الصليبية السابعة عام ١٢٥٠ بأسر ملك فرنسا لويس التاسع."
+      ur: "ساتویں صلیبی مہم 1250ء میں فرانس کے بادشاہ لوئی نہم کی گرفتاری پر ختم ہوئی۔"
+      fa: "جنگ صلیبی هفتم در ۱۲۵۰ با اسارت لویی نهم، پادشاه فرانسه، پایان یافت."
+      en: "The Seventh Crusade ended here in 1250, with King Louis IX of France a prisoner."
+      es: "La Séptima Cruzada terminó aquí en 1250, con el rey Luis IX de Francia prisionero."
+      tr: "Yedinci Haçlı Seferi 1250'de burada, Fransa Kralı IX. Louis'nin esir düşmesiyle bitti."
+      fr: "La septième croisade s'y acheva en 1250, avec le roi Louis IX fait prisonnier."
+      id: "Perang Salib Ketujuh berakhir di sini pada 1250, dengan Raja Louis IX dari Prancis tertawan."
+  - id: makhazin
+    ask: battle
+    answer: MAR
+    level: 2
+    era: empires
+    not: [PRT, ESP]
+    source: Q1121532
+    about:
+      ar: "معركة وادي المخازن (الملوك الثلاثة)"
+      ur: "جنگ وادی المخازن (تین بادشاہوں کی جنگ)"
+      fa: "نبرد وادی المخازن (سه پادشاه)"
+      en: "The Battle of Wadi al-Makhazin (the Three Kings)"
+      es: "La batalla de los Tres Reyes (Alcazarquivir)"
+      tr: "Vâdilmehâzin (Üç Kral) Savaşı"
+      fr: "La bataille de l'Oued al-Makhazin (des Trois Rois)"
+      id: "Pertempuran Wadi al-Makhazin (Tiga Raja)"
+    fact:
+      ar: "مات فيها ثلاثة ملوك في يوم واحد عام ١٥٧٨، منهم ملك البرتغال."
+      ur: "1578ء میں ایک ہی دن تین بادشاہ مارے گئے، جن میں پرتگال کا بادشاہ بھی تھا۔"
+      fa: "در یک روز از سال ۱۵۷۸ سه پادشاه در آن جان باختند، از جمله پادشاه پرتغال."
+      en: "Three kings died in one day in 1578, the king of Portugal among them."
+      es: "En un solo día de 1578 murieron tres reyes, entre ellos el de Portugal."
+      tr: "1578'de tek bir günde, aralarında Portekiz kralının da bulunduğu üç hükümdar öldü."
+      fr: "Trois rois y moururent le même jour de 1578, dont celui du Portugal."
+      id: "Tiga raja tewas dalam satu hari pada 1578, termasuk raja Portugal."
+  - id: tours
+    ask: battle
+    answer: FRA
+    level: 1
+    era: early
+    not: [ESP]
+    source: Q173077
+    about:
+      ar: "معركة بلاط الشهداء"
+      ur: "معرکہ بلاط الشہداء"
+      fa: "نبرد بلاط‌الشهدا (تور)"
+      en: "The Battle of Tours (Balat al-Shuhada)"
+      es: "La batalla de Poitiers"
+      tr: "Puvatya (Belâtü'ş-Şühedâ) Savaşı"
+      fr: "La bataille de Poitiers (Balat al-Chouhada)"
+      id: "Pertempuran Tours (Balath asy-Syuhada)"
+    fact:
+      ar: "استُشهد فيها القائد عبد الرحمن الغافقي عام ٧٣٢، وكانت أبعد ما بلغه المسلمون شمالًا في أوروبا الغربية تقريبًا."
+      ur: "732ء میں سپہ سالار عبدالرحمٰن الغافقی یہاں شہید ہوئے؛ مغربی یورپ میں مسلمان تقریباً یہیں تک پہنچے۔"
+      fa: "عبدالرحمن غافقی در ۷۳۲ در آن کشته شد؛ تقریباً دورترین جایی بود که مسلمانان در اروپای غربی رسیدند."
+      en: "The commander Abd al-Rahman al-Ghafiqi fell here in 732, close to the furthest point Muslims reached in western Europe."
+      es: "Aquí cayó en 732 el comandante Abderramán al-Gafiqi, cerca del punto más lejano que alcanzaron los musulmanes en Europa occidental."
+      tr: "Komutan Abdurrahman el-Gâfikî 732'de burada düştü. Müslümanların Batı Avrupa'da vardığı en uzak noktalardan biriydi."
+      fr: "Le commandant Abd al-Rahman al-Ghafiqi y tomba en 732, près du point le plus avancé des musulmans en Europe occidentale."
+      id: "Panglima Abdurrahman al-Ghafiqi gugur di sini pada 732, dekat titik terjauh yang dicapai Muslim di Eropa Barat."
+  - id: marjdabiq
+    ask: battle
+    answer: SYR
+    level: 2
+    era: empires
+    not: [TUR]
+    source: Q971248
+    about:
+      ar: "معركة مرج دابق"
+      ur: "جنگ مرج دابق"
+      fa: "نبرد مرج دابق"
+      en: "The Battle of Marj Dabiq"
+      es: "La batalla de Marj Dabiq"
+      tr: "Mercidâbık Savaşı"
+      fr: "La bataille de Marj Dabiq"
+      id: "Pertempuran Marj Dabiq"
+    fact:
+      ar: "هزم السلطان سليم الأول المماليك شمال حلب عام ١٥١٦، فدخل الشام في حكم العثمانيين."
+      ur: "سلطان سلیم اول نے 1516ء میں حلب کے شمال میں مملوکوں کو ہرایا اور شام عثمانیوں کے زیر حکومت آ گیا۔"
+      fa: "سلیم یکم در ۱۵۱۶ در شمال حلب ممالیک را شکست داد و شام به دست عثمانی افتاد."
+      en: "In 1516 the Ottoman sultan Selim I beat the Mamluks north of Aleppo, and won the Levant."
+      es: "En 1516 el sultán otomano Selim I venció a los mamelucos al norte de Alepo y ganó el Levante."
+      tr: "Yavuz Sultan Selim 1516'da Halep'in kuzeyinde Memlükleri yendi ve Şam diyarını aldı."
+      fr: "En 1516, le sultan ottoman Selim Ier vainquit les Mamelouks au nord d'Alep et gagna le Levant."
+      id: "Pada 1516 Sultan Selim I mengalahkan Mamluk di utara Aleppo dan menguasai Syam."
+  - id: mohacs
+    ask: battle
+    answer: HUN
+    level: 3
+    era: empires
+    source: Q178510
+    about:
+      ar: "معركة موهاج"
+      ur: "جنگ موہاچ"
+      fa: "نبرد موهاچ"
+      en: "The Battle of Mohács"
+      es: "La batalla de Mohács"
+      tr: "Mohaç Meydan Muharebesi"
+      fr: "La bataille de Mohács"
+      id: "Pertempuran Mohács"
+    fact:
+      ar: "انتصر فيها سليمان القانوني في أغسطس ١٥٢٦ خلال ساعات قليلة."
+      ur: "اگست 1526ء میں سلیمان قانونی نے یہ جنگ چند گھنٹوں میں جیت لی۔"
+      fa: "سلطان سلیمان در اوت ۱۵۲۶ در چند ساعت پیروز شد."
+      en: "Suleiman the Magnificent won it in a few hours in August 1526."
+      es: "Solimán el Magnífico la ganó en pocas horas en agosto de 1526."
+      tr: "Kanuni Sultan Süleyman Ağustos 1526'da birkaç saatte kazandı."
+      fr: "Soliman le Magnifique la gagna en quelques heures en août 1526."
+      id: "Sultan Sulaiman memenangkannya dalam beberapa jam pada Agustus 1526."
+  - id: karameh
+    ask: battle
+    answer: JOR
+    level: 2
+    era: modern
+    source: Q1930278
+    about:
+      ar: "معركة الكرامة، ١٩٦٨"
+      ur: "جنگ کرامہ، 1968ء"
+      fa: "نبرد کرامه، ۱۹۶۸"
+      en: "The Battle of Karameh, 1968"
+      es: "La batalla de Karameh, 1968"
+      tr: "Kerâme Savaşı, 1968"
+      fr: "La bataille de Karameh, 1968"
+      id: "Pertempuran Karamah, 1968"
+    fact:
+      ar: "صدّ الجيش العربي والفدائيون الفلسطينيون قوات الاحتلال في ٢١ مارس."
+      ur: "21 مارچ کو اردنی فوج اور فلسطینی فدائیوں نے قابض فوج کو پیچھے ہٹا دیا۔"
+      fa: "ارتش اردن و فدائیان فلسطینی در ۲۱ مارس نیروهای اشغالگر را عقب راندند."
+      en: "On 21 March, the Jordanian army and Palestinian fighters pushed back the occupation forces."
+      es: "El 21 de marzo, el ejército jordano y combatientes palestinos hicieron retroceder a las fuerzas de ocupación."
+      tr: "21 Mart'ta Ürdün ordusu ve Filistinli savaşçılar işgal güçlerini geri püskürttü."
+      fr: "Le 21 mars, l'armée jordanienne et des combattants palestiniens repoussèrent les forces d'occupation."
+      id: "Pada 21 Maret, tentara Yordania dan pejuang Palestina memukul mundur pasukan pendudukan."

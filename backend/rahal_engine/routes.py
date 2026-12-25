@@ -82,8 +82,13 @@ def _small_week(pack: MapPack, rng: random.Random, pool: list[str]) -> list[Rout
     return week
 
 
-def daily_route(pack: MapPack, day: date) -> Route:
-    """The route everyone gets on `day`. The same day always gives the same route."""
+def daily_route(pack: MapPack, day: date, number: int = 0) -> Route:
+    """The route everyone gets on `day`. The same day always gives the same route.
+
+    `number` counts from the first day the game was open. The first ones are picked by hand.
+    """
+    if 1 <= number <= len(pack.opening):
+        return Route(pack, *pack.opening[number - 1])
     monday = day - timedelta(days=day.weekday())
     return week_of_routes(pack, monday)[day.weekday()]
 
