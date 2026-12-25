@@ -33,6 +33,24 @@ for (const lang of LANGS) {
   }
 }
 
+test("the menu fits on one line in every language @desktop", async ({ page }) => {
+  await page.setViewportSize({ width: 1024, height: 700 });
+  for (const lang of LANGS) {
+    await page.goto(`/${lang}/privacy`);
+    const tops = await page
+      .locator("header nav")
+      .first()
+      .locator("a")
+      .evaluateAll((links) => links.map((l) => [l.getBoundingClientRect().top, l.getClientRects().length]));
+    expect(tops, lang).toHaveLength(6);
+    expect(new Set(tops.map(String)).size, lang).toBe(1);
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth),
+      lang,
+    ).toBeLessThanOrEqual(0);
+  }
+});
+
 test("playable within 2 seconds on a mid-range phone on 4G", async ({ page }) => {
   // R-38. The usual stand-in for such a phone: 4x slower processor, 1.6 Mbps up to 9 Mbps line.
   const session = await page.context().newCDPSession(page);

@@ -10,7 +10,7 @@ export default async function Page({ params }: PageProps) {
   return (
     <article className="prose-page">
       <h1>{t("title")}</h1>
-      {["games", "account", "counting", "never", "data"].map((key) => (
+      {["games", "account", "others", "counting", "never", "data"].map((key) => (
         <section key={key}>
           <h2>{t(`${key}Title`)}</h2>
           <p>{t(key)}</p>

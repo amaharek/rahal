@@ -170,13 +170,15 @@
     "gamesTitle": "Your games",
     "games": "We save your guesses and results to score them and show your stats. We use two necessary cookies: one recognises your games and does not hold your name, the other remembers your language.",
     "accountTitle": "Your account",
-    "account": "An account is optional. If you make one, we keep your email for signing in, and nothing else.",
+    "account": "An account is optional. If you make one, we keep your email, and we use it only for signing in.",
     "countingTitle": "Usage counts",
     "counting": "If you agree, we count visits, shares and opening certain pages. If you say no, or don't choose, we count none of that.",
     "neverTitle": "What we don't do",
     "never": "We don't sell your data, show ads, or use other companies' tracking tools.",
     "dataTitle": "Map sources",
-    "data": "Borders and names come from Natural Earth (public domain), geoBoundaries (Iraq Central Statistics Office and OCHA, CC BY 3.0 IGO) and OpenStreetMap contributors (ODbL), with changes of our own."
+    "data": "Borders and names come from Natural Earth (public domain), geoBoundaries (Iraq Central Statistics Office and OCHA, CC BY 3.0 IGO) and OpenStreetMap contributors (ODbL), with changes of our own.",
+    "othersTitle": "What other players see",
+    "others": "Rankings, challenges and races show your nickname, your flag and your results to other players. You choose the nickname and flag, and none of this happens until you join one of them. Your email is never shown."
   },
   "help": {
     "title": "How to play",

@@ -124,12 +124,16 @@ async def begin(everyone: list[Racer], race: int = 1) -> list[dict[str, Any]]:
     return [await r.game() for r in everyone]
 
 
-async def test_a_race_from_lobby_to_rematch(racer: NewRacer) -> None:
+async def test_a_race_from_lobby_to_rematch(
+    racer: NewRacer, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    # Long enough to try to peek, even on a busy machine.
+    monkeypatch.setattr(races, "COUNTDOWN", timedelta(seconds=2))
     a, b, c = everyone = await open_room(racer, 3)
     await a.post(f"/api/rooms/{a.code}/race")
     state = await b.until(lambda s: s["phase"] == "countdown")
     # Nobody can peek at the route during the countdown.
-    assert 0 < state["starts_in"] <= 400
+    assert 0 < state["starts_in"] <= 2000
     assert state["answer"] is None
     early = await b.http.post(f"/api/rooms/{a.code}/game")
     assert early.json()["detail"]["code"] == "not_started"

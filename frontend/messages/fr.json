@@ -170,13 +170,15 @@
     "gamesTitle": "Vos parties",
     "games": "Nous gardons vos essais et résultats pour les noter et afficher vos statistiques. Nous utilisons deux cookies nécessaires : l’un reconnaît vos parties sans contenir votre nom, l’autre retient votre langue.",
     "accountTitle": "Votre compte",
-    "account": "Le compte est facultatif. Si vous en créez un, nous gardons votre e-mail pour la connexion, rien d’autre.",
+    "account": "Le compte est facultatif. Si vous en créez un, nous gardons votre e-mail et ne l’utilisons que pour la connexion.",
     "countingTitle": "Mesure d’usage",
     "counting": "Si vous acceptez, nous comptons les visites, les partages et l’ouverture de certaines pages. Si vous refusez, ou ne choisissez pas, nous ne comptons rien de tout cela.",
     "neverTitle": "Ce que nous ne faisons pas",
     "never": "Nous ne vendons pas vos données, n’affichons pas de publicité et n’utilisons pas les outils de suivi d’autres sociétés.",
     "dataTitle": "Sources des cartes",
-    "data": "Frontières et noms viennent de Natural Earth (domaine public), de geoBoundaries (Office central de statistique d’Irak et OCHA, CC BY 3.0 IGO) et des contributeurs d’OpenStreetMap (ODbL), avec nos modifications."
+    "data": "Frontières et noms viennent de Natural Earth (domaine public), de geoBoundaries (Office central de statistique d’Irak et OCHA, CC BY 3.0 IGO) et des contributeurs d’OpenStreetMap (ODbL), avec nos modifications.",
+    "othersTitle": "Ce que voient les autres joueurs",
+    "others": "Le classement, les défis et les courses montrent aux autres joueurs votre pseudo, votre drapeau et vos résultats. Vous choisissez le pseudo et le drapeau, et rien n’apparaît avant que vous participiez. Votre e-mail n’est jamais affiché."
   },
   "help": {
     "title": "Comment jouer",

@@ -170,13 +170,15 @@
     "gamesTitle": "Permainan Anda",
     "games": "Kami menyimpan tebakan dan hasil Anda untuk menilainya dan menampilkan statistik. Kami memakai dua kuki yang diperlukan: satu mengenali permainan Anda tanpa memuat nama, satu lagi mengingat bahasa Anda.",
     "accountTitle": "Akun Anda",
-    "account": "Akun bersifat opsional. Jika Anda membuatnya, kami hanya menyimpan email untuk masuk.",
+    "account": "Akun bersifat opsional. Jika Anda membuatnya, kami menyimpan email Anda dan hanya memakainya untuk masuk.",
     "countingTitle": "Hitungan pemakaian",
     "counting": "Jika Anda setuju, kami menghitung kunjungan, pembagian, dan pembukaan halaman tertentu. Jika menolak atau tidak memilih, kami tidak menghitungnya.",
     "neverTitle": "Yang tidak kami lakukan",
     "never": "Kami tidak menjual data Anda, tidak menampilkan iklan, dan tidak memakai alat pelacak perusahaan lain.",
     "dataTitle": "Sumber peta",
-    "data": "Batas dan nama berasal dari Natural Earth (domain publik), geoBoundaries (Kantor Statistik Pusat Irak dan OCHA, CC BY 3.0 IGO), dan kontributor OpenStreetMap (ODbL), dengan perubahan dari kami."
+    "data": "Batas dan nama berasal dari Natural Earth (domain publik), geoBoundaries (Kantor Statistik Pusat Irak dan OCHA, CC BY 3.0 IGO), dan kontributor OpenStreetMap (ODbL), dengan perubahan dari kami.",
+    "othersTitle": "Yang dilihat pemain lain",
+    "others": "Peringkat, tantangan, dan balapan menampilkan nama panggilan, bendera, dan hasil Anda kepada pemain lain. Anda sendiri yang memilih nama dan bendera, dan tidak ada yang tampil sebelum Anda ikut. Email Anda tidak pernah ditampilkan."
   },
   "help": {
     "title": "Cara bermain",

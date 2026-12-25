@@ -170,13 +170,15 @@
     "gamesTitle": "Tus partidas",
     "games": "Guardamos tus intentos y resultados para puntuarlos y mostrar tus datos. Usamos dos cookies necesarias: una reconoce tus partidas y no contiene tu nombre; la otra recuerda tu idioma.",
     "accountTitle": "Tu cuenta",
-    "account": "La cuenta es opcional. Si creas una, guardamos tu correo para entrar y nada más.",
+    "account": "La cuenta es opcional. Si creas una, guardamos tu correo y lo usamos solo para iniciar sesión.",
     "countingTitle": "Recuento de uso",
     "counting": "Si aceptas, contamos visitas, envíos y la apertura de algunas páginas. Si dices que no, o no eliges, no contamos nada de eso.",
     "neverTitle": "Lo que no hacemos",
     "never": "No vendemos tus datos, no mostramos anuncios ni usamos herramientas de seguimiento de otras empresas.",
     "dataTitle": "Fuentes de los mapas",
-    "data": "Las fronteras y los nombres vienen de Natural Earth (dominio público), geoBoundaries (Oficina Central de Estadística de Irak y OCHA, CC BY 3.0 IGO) y colaboradores de OpenStreetMap (ODbL), con cambios nuestros."
+    "data": "Las fronteras y los nombres vienen de Natural Earth (dominio público), geoBoundaries (Oficina Central de Estadística de Irak y OCHA, CC BY 3.0 IGO) y colaboradores de OpenStreetMap (ODbL), con cambios nuestros.",
+    "othersTitle": "Lo que ven otros jugadores",
+    "others": "La clasificación, los retos y las carreras muestran a otros jugadores tu apodo, tu bandera y tus resultados. Tú eliges el apodo y la bandera, y nada de esto ocurre hasta que participas. Tu correo no se muestra nunca."
   },
   "help": {
     "title": "Cómo se juega",

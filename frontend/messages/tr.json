@@ -170,13 +170,15 @@
     "gamesTitle": "Oyunların",
     "games": "Tahminlerini ve sonuçlarını puanlamak ve istatistiklerini göstermek için saklarız. İki zorunlu çerez kullanırız: biri oyunlarını tanır ve adını içermez, diğeri dilini hatırlar.",
     "accountTitle": "Hesabın",
-    "account": "Hesap isteğe bağlıdır. Açarsan yalnızca giriş için e-postanı saklarız.",
+    "account": "Hesap isteğe bağlıdır. Açarsan e-postanı saklarız ve yalnızca giriş için kullanırız.",
     "countingTitle": "Kullanım sayımı",
     "counting": "Kabul edersen ziyaretleri, paylaşımları ve bazı sayfaların açılmasını sayarız. Hayır dersen ya da seçmezsen bunların hiçbirini saymayız.",
     "neverTitle": "Yapmadıklarımız",
     "never": "Verilerini satmayız, reklam göstermeyiz, başka şirketlerin izleme araçlarını kullanmayız.",
     "dataTitle": "Harita kaynakları",
-    "data": "Sınırlar ve adlar Natural Earth (kamu malı), geoBoundaries (Irak Merkezi İstatistik Ofisi ve OCHA, CC BY 3.0 IGO) ve OpenStreetMap katılımcılarından (ODbL) gelir; bizim düzeltmelerimizle."
+    "data": "Sınırlar ve adlar Natural Earth (kamu malı), geoBoundaries (Irak Merkezi İstatistik Ofisi ve OCHA, CC BY 3.0 IGO) ve OpenStreetMap katılımcılarından (ODbL) gelir; bizim düzeltmelerimizle.",
+    "othersTitle": "Diğer oyuncuların gördükleri",
+    "others": "Sıralama, meydan okuma ve yarışlar takma adını, bayrağını ve sonuçlarını diğer oyunculara gösterir. Takma adı ve bayrağı sen seçersin; bunlardan birine katılmadıkça hiçbiri görünmez. E-postan hiçbir zaman gösterilmez."
   },
   "help": {
     "title": "Nasıl oynanır",

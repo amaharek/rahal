@@ -178,8 +178,9 @@ function Lobby({
           label={t("race.copy")}
         />
       </section>
-      <People room={room} />
+      {/* Above the list, so it doesn't move away from a finger when someone joins. */}
       {start}
+      <People room={room} />
       <section className="card space-y-3" aria-labelledby="room-settings">
         <h2 id="room-settings" className="font-semibold">
           {t("race.settings")}

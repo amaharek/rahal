@@ -19,6 +19,8 @@ const PAGES = [
   { href: "/help", key: "help" },
   { href: "/account", key: "account" },
 ] as const;
+/** The pages people come back for. They fit on one line in every language; the menu has them all. */
+const FIRST: readonly string[] = ["daily", "practice", "archive", "weekly", "race", "rankings"];
 const SMALL_PAGES = ["settings", "feedback", "privacy"] as const;
 
 export function Shell({ children }: { children: ReactNode }) {
@@ -31,16 +33,16 @@ export function Shell({ children }: { children: ReactNode }) {
     if (menu.current) menu.current.open = false;
   }, [path]);
 
-  const links = PAGES.map(({ href, key }) => (
+  const link = ({ href, key }: (typeof PAGES)[number]) => (
     <Link
       key={href}
       href={href}
       aria-current={path === href ? "page" : undefined}
-      className="rounded-lg px-3 py-2 font-semibold text-soft hover:text-ink aria-[current]:bg-tint aria-[current]:text-ink"
+      className="rounded-lg px-2 py-2 font-semibold text-soft xl:px-3 hover:text-ink aria-[current]:bg-tint aria-[current]:text-ink"
     >
       {t(`nav.${key}`)}
     </Link>
-  ));
+  );
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -55,21 +57,21 @@ export function Shell({ children }: { children: ReactNode }) {
           <Link href="/" className="me-2 font-bold text-brand text-xl">
             {t("app.name")}
           </Link>
-          <nav aria-label={t("nav.main")} className="hidden flex-1 flex-wrap items-center lg:flex">
-            {links}
+          <nav aria-label={t("nav.main")} className="hidden whitespace-nowrap lg:flex">
+            {PAGES.filter((p) => FIRST.includes(p.key)).map(link)}
           </nav>
           <div className="ms-auto">
             <Suspense>
               <LanguagePicker />
             </Suspense>
           </div>
-          <details ref={menu} className="relative lg:hidden">
+          <details ref={menu} className="relative">
             <summary className="btn list-none">{t("nav.menu")}</summary>
             <nav
-              aria-label={t("nav.main")}
+              aria-label={t("nav.menu")}
               className="absolute end-0 z-40 mt-2 flex w-60 flex-col rounded-xl border border-line bg-card p-2 shadow-lg"
             >
-              {links}
+              {PAGES.map(link)}
             </nav>
           </details>
         </div>
