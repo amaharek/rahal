@@ -5,7 +5,10 @@ import { useLocale, useTranslations } from "next-intl";
 import { type ReactNode, Suspense, useEffect, useRef } from "react";
 import { LANGUAGES, type Locale } from "@/i18n/languages";
 import { Link, usePathname, useRouter } from "@/i18n/routing";
+import { IS_APP } from "@/lib/site";
 import { CountingChoice } from "./CountingChoice";
+import { PhoneLife } from "./PhoneLife";
+import { TabBar } from "./TabBar";
 
 const PAGES = [
   { href: "/", key: "daily" },
@@ -45,7 +48,7 @@ export function Shell({ children }: { children: ReactNode }) {
   );
 
   return (
-    <div className="flex min-h-dvh flex-col">
+    <div className="flex min-h-[calc(100dvh-var(--edge-top))] flex-col">
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-card focus:p-3"
@@ -91,7 +94,15 @@ export function Shell({ children }: { children: ReactNode }) {
           ))}
         </nav>
       </footer>
-      <CountingChoice />
+      {IS_APP ? (
+        <div className="sticky bottom-0 z-20">
+          <CountingChoice />
+          <TabBar />
+          <PhoneLife />
+        </div>
+      ) : (
+        <CountingChoice />
+      )}
     </div>
   );
 }

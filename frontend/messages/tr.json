@@ -110,7 +110,13 @@
     "title": "Her gün hatırlat",
     "note": "Cihazının takvimine günlük bir kayıt ekler.",
     "time": "Saat",
-    "add": "Takvime ekle"
+    "add": "Takvime ekle",
+    "appNote": "Her gün bu saatte bir bildirim alırsın.",
+    "on": "Aç",
+    "off": "Kapat",
+    "isOn": "Günlük hatırlatıcın açık.",
+    "refused": "Rahal bildirimleri kapalı. Telefonunun ayarlarından açabilirsin.",
+    "ready": "Bugünün rotası hazır"
   },
   "counting": {
     "title": "Kullanım sayımı",
@@ -155,6 +161,12 @@
       "note": "İlki gerçek boyutlara daha yakındır, ikincisi daha hızlı çizilir.",
       "even": "Gerçek boyutlar",
       "mercator": "Mercator"
+    },
+    "buzz": {
+      "title": "Titreşim",
+      "note": "Her tahminden sonra kısa bir titreşim.",
+      "on": "Evet",
+      "off": "Hayır"
     }
   },
   "feedback": {
@@ -178,7 +190,8 @@
     "dataTitle": "Harita kaynakları",
     "data": "Sınırlar ve adlar Natural Earth (kamu malı), geoBoundaries (Irak Merkezi İstatistik Ofisi ve OCHA, CC BY 3.0 IGO) ve OpenStreetMap katılımcılarından (ODbL) gelir; bizim düzeltmelerimizle.",
     "othersTitle": "Diğer oyuncuların gördükleri",
-    "others": "Sıralama, meydan okuma ve yarışlar takma adını, bayrağını ve sonuçlarını diğer oyunculara gösterir. Takma adı ve bayrağı sen seçersin; bunlardan birine katılmadıkça hiçbiri görünmez. E-postan hiçbir zaman gösterilmez."
+    "others": "Sıralama, meydan okuma ve yarışlar takma adını, bayrağını ve sonuçlarını diğer oyunculara gösterir. Takma adı ve bayrağı sen seçersin; bunlardan birine katılmadıkça hiçbiri görünmez. E-postan hiçbir zaman gösterilmez.",
+    "gamesApp": "Puanlamak ve istatistiklerini göstermek için tahminlerini ve sonuçlarını saklarız. Uygulama bu telefonda, oyunlarını tanıyan ve adını içermeyen bir anahtar tutar."
   },
   "help": {
     "title": "Nasıl oynanır",
@@ -292,7 +305,9 @@
     "apple": "Apple ile devam et",
     "signedIn": "Giriş yaptın",
     "signedInNote": "İstatistiklerin hesabında ve giriş yaptığın her cihazda görünür.",
-    "signOut": "Çıkış yap"
+    "signOut": "Çıkış yap",
+    "sendCode": "Bana kod gönder",
+    "sentApp": "{email} adresine bir kod gönderdik. Buraya yaz."
   },
   "move": {
     "title": "İstatistikleri kodla taşı",
@@ -493,5 +508,12 @@
     "first": "İlk bağlayan: {name}!",
     "out": "Bağlayamadı",
     "guesses": "Tahminler: {count}"
+  },
+  "tabs": {
+    "daily": "Bugün",
+    "practice": "Alıştırma",
+    "race": "Yarış",
+    "rankings": "Sıralama",
+    "stats": "İstatistik"
   }
 }

@@ -17,7 +17,7 @@ export function CountingChoice() {
   return (
     <section
       aria-label={t("title")}
-      className="sticky bottom-0 z-20 border-line border-t bg-card px-4 py-3"
+      className="sticky bottom-0 z-20 border-line border-t bg-card py-3 pr-[calc(1rem+var(--edge-right))] pl-[calc(1rem+var(--edge-left))]"
     >
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3">
         <p className="min-w-60 flex-1 text-sm">

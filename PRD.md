@@ -1,13 +1,13 @@
 # Rahal (رحّال) — MVP
 
-**Owner:** Abdelrahman Maharek · **Status:** Draft · **Updated:** 2026-12-24
+**Owner:** Abdelrahman Maharek · **Status:** Draft · **Updated:** 2026-12-25
 
 **Contents:** [Problem](#problem) · [Solution](#solution--the-mvp) · [Travle feature table](#travle-feature-table) · [Requirements](#requirements) · [Non-goals](#non-goals) · [Metrics](#success-metrics) · [Phases](#phases) · [Decisions](#decisions) · [Open questions](#open-questions) · [References](#references)
 
 ## TL;DR
 
 Travle is a daily puzzle where you connect two countries by naming the ones between them. It comes in 28 languages, and none of them is Arabic.
-Rahal is the same game built for Arabic first, in 8 languages, with two things we did not find in Travle: live races between friends, and rankings by country.
+Rahal is the same game built for Arabic first, in 8 languages, on the web and as iPhone and Android apps, with two things we did not find in Travle: live races between friends, and rankings by country.
 We'll know it works if 40% of new players are still playing a week later ([M-1](#m-1)) and at least half of them play in Arabic ([M-2](#m-2)).
 
 ## Problem
@@ -99,7 +99,7 @@ Every feature we found in Travle, and what we do with it. Phases are defined [be
 | **Friends** | | | |
 | Challenge Friends: link, nickname and flag, leaderboard | Yes | 4 | [R-35](#r-35) |
 | **Other** | | | |
-| Install to home screen | Yes | 1 | [R-40](#r-40) |
+| Install to home screen | Yes, and as real apps | 1, 5b | [R-40](#r-40), [R-41](#r-41) |
 | Send feedback | Yes | 1 | [R-40](#r-40) |
 | Classroom: teacher access, QR and Google Classroom sharing | Later | 6 | [Phase 6](#phase-6) |
 | Ads, paid ad-free membership, gifts, donations | Later | 6 | [Q-3](#q-3) |
@@ -199,7 +199,7 @@ One tap copies or shares the game number, the marks, the result, hints used, har
 
 <a id="r-13"></a>
 **R-13 · Players are reminded to come back** · *Phase 1*
-After a game, a countdown shows when the next route opens. Players can set a reminder.
+After a game, a countdown shows when the next route opens. Players can set a reminder: a notification in the apps, a calendar entry on the website.
 
 <a id="r-14"></a>
 **R-14 · Any route can be sent to a friend** · *Phase 1*
@@ -346,10 +346,14 @@ Works with keyboard only and with a screen reader in Arabic and English. Marks d
 **R-40 · The basics people expect** · *Phase 1*
 Install to the home screen. A feedback form in every language. A privacy page and a real choice about tracking before any starts.
 
+<a id="r-41"></a>
+**R-41 · Rahal is on the phone, not only in the browser** · *Phase 5b*
+An iPhone app and an Android app with every MVP feature, in all 8 languages. They add what a website can't do well: a daily notification, the phone's share menu, vibration on a guess, and links that open the app. Players in the app, on the website and in both play the same routes, race each other and share one set of stats when signed in. Without a connection the app still opens and says what is wrong.
+
 ## Non-goals
 
 - **Payments, ads and memberships.** See [D-11](#d-11) and [Q-3](#q-3).
-- **App Store and Google Play apps.** The website installs to the home screen.
+- **Playing without a connection.** The server checks every guess ([D-07](#d-07)).
 - **Racing strangers.** Private rooms come first ([D-06](#d-06)).
 - **A standalone quiz, achievements or an admin tool for quiz questions.** See [D-05](#d-05).
 - **Chat.** Rooms show marks only, so there is nothing to moderate but nicknames.
@@ -388,6 +392,7 @@ Each phase ends with a check that either passes or doesn't. There are no dates, 
 | [3 · Modes and maps](#phase-3) | Practice, archive, weekly, bonus rounds, Arab maps | Every Travle row marked Phase 0–3 passes |
 | [4 · Rankings and links](#phase-4) | Global and country rankings, challenge links | Faked results are rejected |
 | [5 · Live races](#phase-5) | Private rooms | **MVP launch** |
+| [5b · iPhone and Android apps](#phase-5b) | Both apps, from the same screens | Both apps pass the checks below on real phones |
 | [6 · After the MVP](#phase-6) | The rest of Travle, matchmaking, income | Planned after launch |
 
 <a id="phase-0"></a>
@@ -453,6 +458,20 @@ Each phase ends with a check that either passes or doesn't. There are no dates, 
 - An 8-player race works across three countries on mobile data, including one player who drops and returns.
 - 200 rooms can run at once.
 - Every MVP row in the [feature table](#travle-feature-table) passes.
+
+<a id="phase-5b"></a>
+### Phase 5b · iPhone and Android apps
+
+Part of the MVP. It has its own number so the phases after it keep theirs.
+
+**Build:** [R-41](#r-41).
+
+**Done when**
+- A player can finish a daily game, share it, close the app and find the game still there, on an iPhone and on an Android phone.
+- The daily reminder arrives as a notification at the chosen time, in the player's language.
+- Someone in the app and someone in a browser finish the same race.
+- A link sent by a friend opens the right screen in the app.
+- Both apps are ready to send to the stores. Sending them waits for [Q-4](#q-4) and [Q-5](#q-5).
 
 <a id="phase-6"></a>
 ### Phase 6 · After the MVP
@@ -534,6 +553,12 @@ Likely order, to be decided with real numbers: racing strangers; more Arab maps;
 **D-16 · Algeria's regional map comes after the MVP.**
 *Why:* the open map sources we checked still have the old 48 provinces, and [D-10](#d-10) needs today's 69.
 
+<a id="d-17"></a>
+**D-17 · One set of screens for the website and both apps.** The apps are the website's screens packed with [Capacitor](https://capacitorjs.com), not a second app written from zero.
+*Why:* the owner's decision, 2026-12-25: Rahal is mobile and web, not just web. One codebase means a rule, a word or a map is fixed once, in 8 languages.
+*What it costs:* an app keeps a signed key on the phone instead of a cookie, and it can't use anything that needs a server to build the page.
+*Revisit if:* the apps miss [R-38](#r-38) on a mid-range phone, or a store rejects them for being a website in a box.
+
 ## Open questions
 
 <a id="q-1"></a>
@@ -550,7 +575,11 @@ We need one native speaker each for Arabic, Urdu, Persian, Turkish, Spanish, Fre
 Travle uses ads plus a paid ad-free membership. A classroom version for schools is another option.
 
 <a id="q-4"></a>
-**Q-4 · Is the name "Rahal" free to use, and which web address do we launch on?** — Owner: Abdelrahman Maharek · Needed by: before the Phase 1 beta, because shared links ([R-12](#r-12)) can't change easily later.
+**Q-4 · Is the name "Rahal" free to use, and which web address do we launch on?** — Owner: Abdelrahman Maharek · Needed by: before the Phase 1 beta, because shared links ([R-12](#r-12)) can't change easily later. The apps depend on it too: the name `app.rahal.game` is permanent once an app is in a store.
+
+<a id="q-5"></a>
+**Q-5 · Who publishes the apps?** — Owner: Abdelrahman Maharek · Needed by: before the apps go to the stores. Blocks the last step of [Phase 5b](#phase-5b).
+Apple and Google each need a paid developer account in someone's name or a company's, and whoever holds the Android signing key controls every update.
 
 ## References
 

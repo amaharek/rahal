@@ -110,7 +110,13 @@
     "title": "Ingatkan saya setiap hari",
     "note": "Menambahkan jadwal harian ke kalender perangkat Anda.",
     "time": "Jam",
-    "add": "Tambahkan ke kalender"
+    "add": "Tambahkan ke kalender",
+    "appNote": "Anda mendapat notifikasi pada jam ini setiap hari.",
+    "on": "Aktifkan",
+    "off": "Matikan",
+    "isOn": "Pengingat harian Anda aktif.",
+    "refused": "Notifikasi Rahal dimatikan. Aktifkan di pengaturan ponsel Anda.",
+    "ready": "Rute hari ini sudah siap"
   },
   "counting": {
     "title": "Hitungan pemakaian",
@@ -155,6 +161,12 @@
       "note": "Yang pertama lebih dekat ke ukuran asli. Yang kedua lebih cepat digambar.",
       "even": "Ukuran asli",
       "mercator": "Mercator"
+    },
+    "buzz": {
+      "title": "Getaran",
+      "note": "Getaran singkat setelah setiap tebakan.",
+      "on": "Ya",
+      "off": "Tidak"
     }
   },
   "feedback": {
@@ -178,7 +190,8 @@
     "dataTitle": "Sumber peta",
     "data": "Batas dan nama berasal dari Natural Earth (domain publik), geoBoundaries (Kantor Statistik Pusat Irak dan OCHA, CC BY 3.0 IGO), dan kontributor OpenStreetMap (ODbL), dengan perubahan dari kami.",
     "othersTitle": "Yang dilihat pemain lain",
-    "others": "Peringkat, tantangan, dan balapan menampilkan nama panggilan, bendera, dan hasil Anda kepada pemain lain. Anda sendiri yang memilih nama dan bendera, dan tidak ada yang tampil sebelum Anda ikut. Email Anda tidak pernah ditampilkan."
+    "others": "Peringkat, tantangan, dan balapan menampilkan nama panggilan, bendera, dan hasil Anda kepada pemain lain. Anda sendiri yang memilih nama dan bendera, dan tidak ada yang tampil sebelum Anda ikut. Email Anda tidak pernah ditampilkan.",
+    "gamesApp": "Kami menyimpan tebakan dan hasil Anda untuk menghitung skor dan menampilkan statistik. Aplikasi menyimpan satu kunci di ponsel ini yang mengenali permainan Anda dan tidak memuat nama Anda."
   },
   "help": {
     "title": "Cara bermain",
@@ -292,7 +305,9 @@
     "apple": "Lanjutkan dengan Apple",
     "signedIn": "Anda sudah masuk",
     "signedInNote": "Statistik tersimpan di akun Anda dan tampil di perangkat mana pun tempat Anda masuk.",
-    "signOut": "Keluar"
+    "signOut": "Keluar",
+    "sendCode": "Kirimi saya kode",
+    "sentApp": "Kami mengirim kode ke {email}. Ketik kodenya di sini."
   },
   "move": {
     "title": "Pindahkan statistik dengan kode",
@@ -493,5 +508,12 @@
     "first": "{name} menghubungkan lebih dulu!",
     "out": "Tidak terhubung",
     "guesses": "Tebakan: {count}"
+  },
+  "tabs": {
+    "daily": "Hari ini",
+    "practice": "Latihan",
+    "race": "Balapan",
+    "rankings": "Peringkat",
+    "stats": "Statistik"
   }
 }

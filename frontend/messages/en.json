@@ -110,7 +110,13 @@
     "title": "Remind me every day",
     "note": "This adds a daily entry to your device's calendar.",
     "time": "Time",
-    "add": "Add to calendar"
+    "add": "Add to calendar",
+    "appNote": "You get a notification at this time every day.",
+    "on": "Turn on",
+    "off": "Turn off",
+    "isOn": "Your daily reminder is on.",
+    "refused": "Notifications are off for Rahal. Turn them on in your phone's settings.",
+    "ready": "Today's route is ready"
   },
   "counting": {
     "title": "Usage counts",
@@ -155,6 +161,12 @@
       "note": "The first keeps sizes closer to real life. The second draws faster.",
       "even": "True sizes",
       "mercator": "Mercator"
+    },
+    "buzz": {
+      "title": "Vibration",
+      "note": "A short buzz after each guess.",
+      "on": "Yes",
+      "off": "No"
     }
   },
   "feedback": {
@@ -178,7 +190,8 @@
     "dataTitle": "Map sources",
     "data": "Borders and names come from Natural Earth (public domain), geoBoundaries (Iraq Central Statistics Office and OCHA, CC BY 3.0 IGO) and OpenStreetMap contributors (ODbL), with changes of our own.",
     "othersTitle": "What other players see",
-    "others": "Rankings, challenges and races show your nickname, your flag and your results to other players. You choose the nickname and flag, and none of this happens until you join one of them. Your email is never shown."
+    "others": "Rankings, challenges and races show your nickname, your flag and your results to other players. You choose the nickname and flag, and none of this happens until you join one of them. Your email is never shown.",
+    "gamesApp": "We save your guesses and results to score them and show your stats. The app keeps a key on this phone that recognises your games and does not hold your name."
   },
   "help": {
     "title": "How to play",
@@ -292,7 +305,9 @@
     "apple": "Continue with Apple",
     "signedIn": "You are signed in",
     "signedInNote": "Your stats are saved in your account and appear on any device you sign in on.",
-    "signOut": "Sign out"
+    "signOut": "Sign out",
+    "sendCode": "Send me a code",
+    "sentApp": "We sent a code to {email}. Type it here."
   },
   "move": {
     "title": "Move stats with a code",
@@ -493,5 +508,12 @@
     "first": "{name} connected them first!",
     "out": "Didn't connect",
     "guesses": "Guesses: {count}"
+  },
+  "tabs": {
+    "daily": "Today",
+    "practice": "Practice",
+    "race": "Race",
+    "rankings": "Rankings",
+    "stats": "Stats"
   }
 }

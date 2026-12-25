@@ -110,7 +110,13 @@
     "title": "Recuérdamelo cada día",
     "note": "Añade una cita diaria al calendario de tu dispositivo.",
     "time": "Hora",
-    "add": "Añadir al calendario"
+    "add": "Añadir al calendario",
+    "appNote": "Recibes una notificación a esta hora cada día.",
+    "on": "Activar",
+    "off": "Desactivar",
+    "isOn": "Tu recordatorio diario está activado.",
+    "refused": "Las notificaciones de Rahal están desactivadas. Actívalas en los ajustes del teléfono.",
+    "ready": "La ruta de hoy está lista"
   },
   "counting": {
     "title": "Recuento de uso",
@@ -155,6 +161,12 @@
       "note": "La primera respeta mejor los tamaños reales. La segunda se dibuja más rápido.",
       "even": "Tamaños reales",
       "mercator": "Mercator"
+    },
+    "buzz": {
+      "title": "Vibración",
+      "note": "Una vibración corta después de cada intento.",
+      "on": "Sí",
+      "off": "No"
     }
   },
   "feedback": {
@@ -178,7 +190,8 @@
     "dataTitle": "Fuentes de los mapas",
     "data": "Las fronteras y los nombres vienen de Natural Earth (dominio público), geoBoundaries (Oficina Central de Estadística de Irak y OCHA, CC BY 3.0 IGO) y colaboradores de OpenStreetMap (ODbL), con cambios nuestros.",
     "othersTitle": "Lo que ven otros jugadores",
-    "others": "La clasificación, los retos y las carreras muestran a otros jugadores tu apodo, tu bandera y tus resultados. Tú eliges el apodo y la bandera, y nada de esto ocurre hasta que participas. Tu correo no se muestra nunca."
+    "others": "La clasificación, los retos y las carreras muestran a otros jugadores tu apodo, tu bandera y tus resultados. Tú eliges el apodo y la bandera, y nada de esto ocurre hasta que participas. Tu correo no se muestra nunca.",
+    "gamesApp": "Guardamos tus intentos y resultados para puntuarlos y mostrar tus estadísticas. La aplicación guarda en este teléfono una clave que reconoce tus partidas y no contiene tu nombre."
   },
   "help": {
     "title": "Cómo se juega",
@@ -292,7 +305,9 @@
     "apple": "Continuar con Apple",
     "signedIn": "Has entrado",
     "signedInNote": "Tus datos están en tu cuenta y aparecen en cualquier dispositivo donde entres.",
-    "signOut": "Salir"
+    "signOut": "Salir",
+    "sendCode": "Enviarme un código",
+    "sentApp": "Enviamos un código a {email}. Escríbelo aquí."
   },
   "move": {
     "title": "Mover los datos con un código",
@@ -493,5 +508,12 @@
     "first": "¡{name} los conectó primero!",
     "out": "No llegó",
     "guesses": "Intentos: {count}"
+  },
+  "tabs": {
+    "daily": "Hoy",
+    "practice": "Práctica",
+    "race": "Carrera",
+    "rankings": "Ranking",
+    "stats": "Datos"
   }
 }

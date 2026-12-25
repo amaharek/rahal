@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 import { count } from "@/lib/counting";
+import { phone } from "@/lib/phone";
 
 /** Copies text, and offers the phone's own share sheet where there is one. */
 export function ShareButtons({
@@ -17,7 +18,7 @@ export function ShareButtons({
   const t = useTranslations("share");
   const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
   const [canShare, setCanShare] = useState(false);
-  useEffect(() => setCanShare("share" in navigator), []);
+  useEffect(() => setCanShare(phone !== null || "share" in navigator), []);
   useEffect(() => {
     if (state === "idle") return;
     const timer = setTimeout(() => setState("idle"), 2500);
@@ -45,7 +46,8 @@ export function ShareButtons({
           onClick={() => {
             count("share");
             // Closing the share sheet counts as an error, and needs no message.
-            navigator.share({ text }).catch(() => {});
+            if (phone) phone.use((n) => n.share(text));
+            else navigator.share({ text }).catch(() => {});
           }}
         >
           {t("send")}

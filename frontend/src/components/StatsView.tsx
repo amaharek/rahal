@@ -4,10 +4,11 @@ import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 import { LANGUAGES, type Locale } from "@/i18n/languages";
 import { Link } from "@/i18n/routing";
-import { type ApiError, api } from "@/lib/api";
+import { api, load } from "@/lib/api";
 import { useMaps } from "@/lib/maps";
 import { useNumber } from "@/lib/numbers";
 import { isolate } from "@/lib/share";
+import { siteUrl } from "@/lib/site";
 import type { Me, Stats } from "@/lib/types";
 import { MapSelect } from "./MapSelect";
 import { ResultBars } from "./ResultBars";
@@ -26,9 +27,7 @@ export function StatsView() {
 
   useEffect(() => {
     setError("");
-    api<Stats>(weekly ? "/stats?mode=weekly" : `/stats?map=${map}`).then(setStats, (e: ApiError) =>
-      setError(e.code),
-    );
+    return load(weekly ? "/stats?mode=weekly" : `/stats?map=${map}`, setStats, setError);
   }, [map, weekly]);
   useEffect(() => {
     api<Me>("/me").then(setMe, () => {});
@@ -51,7 +50,7 @@ export function StatsView() {
     [
       `${t("app.name")} · ${t("stats.title")} · ${weekly ? t("nav.weekly") : mapName}`,
       ...cards.map(([key, value]) => `${rtl ? "\u200f" : ""}${t(`stats.${key}`)}: ${value}`),
-      typeof window === "undefined" ? "" : window.location.origin,
+      siteUrl(),
     ].join("\n");
 
   return (

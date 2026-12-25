@@ -5,13 +5,14 @@ import { useLocale, useTranslations } from "next-intl";
 import { type FormEvent, useCallback, useEffect, useState } from "react";
 import { ApiError, api } from "@/lib/api";
 import { useNumber } from "@/lib/numbers";
+import { IS_APP, siteUrl } from "@/lib/site";
 import type { Me } from "@/lib/types";
 import { ProfileForm } from "./ProfileForm";
 
 /** The sign-in service keeps no session here: our own cookie takes over once it has answered. */
 const makeAuth = () =>
   new AuthClient({
-    url: `${window.location.origin}/auth/v1`,
+    url: `${siteUrl()}/auth/v1`,
     persistSession: false,
     autoRefreshToken: false,
     detectSessionInUrl: false,
@@ -110,7 +111,9 @@ function SignIn({ onToken }: { onToken: (token: string) => Promise<boolean> }) {
   const [providers, setProviders] = useState<Provider[]>([]);
 
   useEffect(() => {
-    fetch("/auth/v1/settings")
+    // These come back to the website, so the apps offer email only for now.
+    if (IS_APP) return;
+    fetch(`${siteUrl()}/auth/v1/settings`)
       .then((r) => r.json())
       .then(({ external }) =>
         setProviders((["google", "apple"] as const).filter((p) => external?.[p])),
@@ -126,7 +129,7 @@ function SignIn({ onToken }: { onToken: (token: string) => Promise<boolean> }) {
     if (error) setError(error.status === 429 ? "slow_down" : error.status ? "bad_code" : "offline");
     return !error;
   };
-  const redirectTo = () => `${window.location.origin}/${locale}/account`;
+  const redirectTo = () => `${siteUrl()}/${locale}/account`;
 
   const send = async (e: FormEvent) => {
     e.preventDefault();
@@ -157,7 +160,7 @@ function SignIn({ onToken }: { onToken: (token: string) => Promise<boolean> }) {
       </div>
       {sent ? (
         <form className="space-y-3" onSubmit={check}>
-          <p role="status">{t("account.sent", { email })}</p>
+          <p role="status">{t(IS_APP ? "account.sentApp" : "account.sent", { email })}</p>
           <label className="grid gap-1 font-semibold">
             {t("account.code")}
             <input
@@ -193,7 +196,7 @@ function SignIn({ onToken }: { onToken: (token: string) => Promise<boolean> }) {
             />
           </label>
           <button type="submit" className="btn-main" disabled={busy}>
-            {t("account.sendLink")}
+            {t(IS_APP ? "account.sendCode" : "account.sendLink")}
           </button>
         </form>
       )}

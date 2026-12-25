@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
-import { api } from "@/lib/api";
+import { load } from "@/lib/api";
 import { useNumber } from "@/lib/numbers";
 import { isolate } from "@/lib/share";
 import type { Game, Standing } from "@/lib/types";
@@ -15,7 +15,7 @@ export function WorldChart({ game }: { game: Game }) {
   const [standing, setStanding] = useState<Standing | null>(null);
   useEffect(() => {
     // The result stands on its own, so a failure here just leaves the chart out.
-    api<Standing>(`/games/${game.id}/standing`).then(setStanding, () => {});
+    return load(`/games/${game.id}/standing`, setStanding);
   }, [game.id]);
   if (!standing) return null;
   return (

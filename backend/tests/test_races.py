@@ -93,7 +93,8 @@ async def racer(database: None, monkeypatch: pytest.MonkeyPatch) -> AsyncIterato
     async def make() -> Racer:
         r = Racer(f"http://127.0.0.1:{port}", NAMES[len(everyone)])
         everyone.append(r)
-        await ok(r.http.put("/api/profile", json={"nickname": r.name, "country": "EGY"}))
+        # An island, so a flag in the room never looks like a leaked answer.
+        await ok(r.http.put("/api/profile", json={"nickname": r.name, "country": "JPN"}))
         return r
 
     yield make
@@ -294,3 +295,14 @@ async def test_live_updates_are_only_for_our_own_pages(racer: NewRacer) -> None:
         with pytest.raises(ConnectionClosed) as closed:
             await socket.recv()
         assert closed.value.rcvd and closed.value.rcvd.code == 4404
+
+
+async def test_an_app_shows_its_key_when_it_connects(racer: NewRacer) -> None:
+    a = (await open_room(racer, 1))[0]
+    url = str(a.http.base_url).replace("http", "ws") + f"/api/rooms/{a.code}/live"
+    key = a.http.cookies["rahal_player"]
+    for protocols, known in [(["rahal", key], True), (["rahal"], False), (["other", key], False)]:
+        app_page: Any = {"origin": "https://localhost", "subprotocols": protocols}
+        async with connect(url, **app_page) as socket:
+            assert (json.loads(await socket.recv())["you"] is not None) == known
+            assert socket.subprotocol == ("rahal" if protocols[0] == "rahal" else None)

@@ -6,14 +6,16 @@ from urllib.parse import urlsplit
 from fastapi import APIRouter, Cookie, HTTPException, WebSocket
 
 from .. import races
+from ..config import settings
 from ..db import Db, Session
 from ..limits import at_most
 from ..live import hub
 from ..models import Player, Room
-from ..players import KnownPlayer, MaybePlayer, read_cookie
+from ..players import KnownPlayer, MaybePlayer, read_key
 from ..schemas import GameOut, RoomOut, RoomSettings
 
 router = APIRouter(prefix="/api/rooms")
+PROTOCOL = "rahal"
 
 
 async def _view(db: Db, room: Room, player: Player | None) -> RoomOut:
@@ -60,16 +62,24 @@ async def my_game(code: str, db: Db, player: KnownPlayer) -> GameOut:
 async def live(
     socket: WebSocket, code: str, rahal_player: Annotated[str | None, Cookie()] = None
 ) -> None:
-    # Another website must not be able to listen in through a player's browser.
+    key = rahal_player
+    protocol = None
     origin = socket.headers.get("origin")
-    if origin and urlsplit(origin).netloc != socket.headers.get("host"):
+    if origin in settings().origins:
+        # Pages can't add headers to a live connection. The app puts its key in the one list it
+        # can send, after the name of the protocol, which keeps it out of addresses and logs.
+        protocol, key = (*socket.scope["subprotocols"], None, None)[:2]
+        if protocol != PROTOCOL:
+            protocol = key = None
+    # Another website must not be able to listen in through a player's browser.
+    elif origin and urlsplit(origin).netloc != socket.headers.get("host"):
         await socket.close(4403)
         return
-    await socket.accept()
+    await socket.accept(protocol)
     try:
         async with Session() as db:
             room = await races.find(db, code)
     except HTTPException:
         await socket.close(4404)
         return
-    await hub.serve(socket, room.code, read_cookie(rahal_player))
+    await hub.serve(socket, room.code, read_key(key))

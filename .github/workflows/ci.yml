@@ -61,3 +61,77 @@ jobs:
       - if: failure()
         uses: actions/upload-artifact@v4
         with: {name: browser-report, path: e2e/playwright-report}
+
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      IMAGE: system-images;android-37.0;google_apis;x86_64
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: "{e2e,frontend}/package-lock.json"
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 21, cache: gradle}
+      - name: Start the server and prepare a phone
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' |
+            sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          (cd e2e && npm ci && npx playwright install --with-deps chromium) &
+          browser=$!
+          (cd frontend && npm ci) &
+          pages=$!
+          RAHAL_ALLOW_TEST_CLOCK=true make up &
+          server=$!
+          tools=$ANDROID_HOME/cmdline-tools/latest/bin
+          $tools/sdkmanager emulator platform-tools "platforms;android-37.0" "$IMAGE" >/dev/null
+          echo no | $tools/avdmanager create avd -n rahal -d pixel_7 -k "$IMAGE"
+          wait $browser && wait $pages && wait $server
+      - name: Build the app and open it
+        env:
+          EMULATOR_OPTIONS: -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096
+        run: make android
+      - run: make e2e-android
+      - if: failure()
+        run: docker compose logs --tail=100 api; $ANDROID_HOME/platform-tools/adb logcat -d | tail -200
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with: {name: android-report, path: e2e/playwright-report}
+
+  iphone:
+    runs-on: xcode-27
+    timeout-minutes: 35
+    env:
+      RAHAL_DATABASE_URL: postgresql+asyncpg://postgres@127.0.0.1:5434/rahal
+      DATABASE: postgresql://postgres@127.0.0.1:5434/rahal
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with: {enable-cache: true, cache-dependency-glob: backend/uv.lock}
+      - uses: actions/setup-node@v4
+        with: {node-version: 24, cache: npm, cache-dependency-path: frontend/package-lock.json}
+      - name: Start the API (GitHub's Macs can't run Docker)
+        run: |
+          (cd frontend && npm ci) &
+          pages=$!
+          HOMEBREW_NO_AUTO_UPDATE=1 brew install --quiet postgresql@16
+          bin=$(brew --prefix postgresql@16)/bin
+          echo "$bin" >>"$GITHUB_PATH"
+          "$bin/initdb" -D "$RUNNER_TEMP/db" -U postgres --auth trust >/dev/null
+          "$bin/pg_ctl" -D "$RUNNER_TEMP/db" -o "-p 5434" -l "$RUNNER_TEMP/db.log" -w start
+          "$bin/createdb" -h 127.0.0.1 -p 5434 -U postgres rahal
+          cd backend
+          uv sync --frozen
+          uv run alembic upgrade head
+          nohup uv run uvicorn app.main:app --port 8088 >>"$RUNNER_TEMP/api.log" 2>&1 &
+          curl --retry 30 --retry-connrefused --retry-delay 1 -fsS http://localhost:8088/api/health
+          wait $pages
+      - run: make ios
+      - run: ./infra/iphone-check.sh "$RUNNER_TEMP/api.log" "$DATABASE" "$RUNNER_TEMP/pictures"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: iphone-pictures, path: "${{ runner.temp }}/pictures", if-no-files-found: ignore}

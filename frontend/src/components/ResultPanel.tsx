@@ -6,6 +6,7 @@ import { LANGUAGES, type Locale } from "@/i18n/languages";
 import { Link } from "@/i18n/routing";
 import { useNumber } from "@/lib/numbers";
 import { isolate, shareText } from "@/lib/share";
+import { siteUrl } from "@/lib/site";
 import type { Game } from "@/lib/types";
 import { useGameTitle, useResultName } from "@/lib/words";
 import { Countdown } from "./Countdown";
@@ -30,7 +31,7 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
   if (!result) return null;
 
   const used = game.guesses.length;
-  const site = typeof window === "undefined" ? "" : window.location.origin;
+  const site = siteUrl();
   const avoid = game.blocked.length ? `?avoid=${game.blocked.join(",")}` : "";
   const routeLink = `${site}/r/${game.map}/${game.start}-${game.end}${avoid}`;
   // Everyone gets the same route in these modes, so the link opens the mode itself.

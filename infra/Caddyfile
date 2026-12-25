@@ -17,6 +17,10 @@
 	handle /api/* {
 		reverse_proxy api:8000
 	}
+	# Lets shared links open the phone apps.
+	handle /.well-known/* {
+		reverse_proxy api:8000
+	}
 	handle {
 		reverse_proxy web:3000
 	}

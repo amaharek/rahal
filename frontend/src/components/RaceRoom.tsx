@@ -9,9 +9,11 @@ import { useMaps } from "@/lib/maps";
 import { useMe } from "@/lib/me";
 import { useClock, useNumber } from "@/lib/numbers";
 import { usePlaces } from "@/lib/places";
-import type { Racer, Room, RoomSettings } from "@/lib/types";
+import { siteUrl } from "@/lib/site";
+import type { Racer, RoomSettings, Room as RoomState } from "@/lib/types";
 import { useGame } from "@/lib/useGame";
 import { type LiveRoom, useRoom } from "@/lib/useRoom";
+import { withAddress } from "@/lib/withAddress";
 import { Flag } from "./CountryTag";
 import { Board, MarkBadge } from "./GameScreen";
 import { ProfileForm } from "./ProfileForm";
@@ -19,7 +21,11 @@ import { RoomFields } from "./RaceStart";
 import { ShareButtons } from "./ShareButtons";
 
 /** A room for live races, from the lobby to the rematch (R-36, R-37). */
-export function RaceRoom({ code }: { code: string }) {
+export const RaceRoom = withAddress(({ code }: { code: string }) => (
+  <Room code={code.toUpperCase()} />
+));
+
+function Room({ code }: { code: string }) {
   const t = useTranslations();
   const router = useRouter();
   const { room, lost, missing, update, reconnect } = useRoom(code);
@@ -29,7 +35,7 @@ export function RaceRoom({ code }: { code: string }) {
   const act = async (path: string, body?: unknown, method = "POST") => {
     setError("");
     try {
-      update(await api<Room>(`/rooms/${code}${path}`, body, method));
+      update(await api<RoomState>(`/rooms/${code}${path}`, body, method));
       return true;
     } catch (e) {
       setError((e as ApiError).code);
@@ -161,7 +167,7 @@ function Lobby({
 }) {
   const t = useTranslations();
   const [draft, setDraft] = useState<RoomSettings | null>(null);
-  const link = `${window.location.origin}/race/${room.code}`;
+  const link = `${siteUrl()}/race/${room.code}`;
   return (
     <div className="page space-y-4">
       {room.phase === "lobby" && <h1 className="font-bold text-2xl">{t("nav.race")}</h1>}

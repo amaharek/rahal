@@ -7,10 +7,13 @@ TESTDB  := docker compose -f compose.test.yaml
 API     := cd backend &&
 WEB     := cd frontend &&
 WORKERS ?= 6
+# The server the phone apps play on.
+SITE    ?= http://localhost:8088
+APPS    := NEXT_TELEMETRY_DISABLED=1 NEXT_PUBLIC_RAHAL_SITE=$(SITE)
 
 .DEFAULT_GOAL := help
 .PHONY: help up down dev logs ps migrate migration data install lint format typecheck \
-        reported hide show test test-engine test-api test-web test-db e2e check load reset
+        android ios app-pages e2e-android reported hide show test test-engine test-api test-web test-db e2e check load reset
 
 help: ## Show this list
 	@awk -F':.*## ' '/^[a-z0-9-]+:.*## / {printf "  \033[36m%-12s\033[0m %s\n", $$1, $$2}' $(MAKEFILE_LIST)
@@ -40,6 +43,20 @@ ps: ## Show what is running
 reset: ## Stop everything and delete the local database (asks first)
 	@printf "This deletes the local Rahal database. Type yes to go on: "; \
 	read answer; [ "$$answer" = yes ] && $(DEV) down --volumes --remove-orphans || echo "Nothing deleted."
+
+# --- Phone apps --------------------------------------------------------------
+
+android: app-pages ## Build the Android app and open it on a phone or emulator (make up first)
+	$(APPS) ./infra/android.sh
+
+ios: app-pages ## Build the iPhone app and open it in the Simulator (make up first)
+	$(APPS) ./infra/iphone.sh
+
+app-pages:
+	$(WEB) $(APPS) npm run build:apps
+
+e2e-android: ## Test the Android app on the phone or emulator it is open on (make android first)
+	cd e2e && npx playwright test --config android.config.ts
 
 # --- Moderation ---------------------------------------------------------------
 

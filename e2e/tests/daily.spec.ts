@@ -54,6 +54,22 @@ test("a refused guess explains itself and costs nothing", async ({ page }) => {
   await expect(page.getByTestId("guesses")).toHaveCount(0);
 });
 
+test("a guess whose answer got lost still counts once", async ({ page }) => {
+  const game = await openGame(page, "/en");
+  const [next] = solve(game.start, game.end).map((id) => nameOf(id, "en"));
+  // The server hears the guess, but the signal drops before the answer arrives.
+  await page.route("**/guesses", async (route) => void (await route.fetch(), await route.abort()), {
+    times: 1,
+  });
+  const box = page.getByRole("combobox").last();
+  await box.fill(next as string);
+  await box.press("Enter");
+  await expect(page.getByTestId("problem")).toContainText("No connection");
+  await guess(page, next as string);
+  await expect(page.getByTestId("guesses").locator("li")).toHaveCount(1);
+  await expect(page.getByTestId("problem")).toHaveText("");
+});
+
 test("three hints open one after another", async ({ page }) => {
   const game = await openGame(page, "/ar");
   const length = solve(game.start, game.end).length;

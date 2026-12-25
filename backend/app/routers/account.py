@@ -1,7 +1,7 @@
 import uuid
 from typing import Literal
 
-from fastapi import APIRouter, Response
+from fastapi import APIRouter
 
 from .. import accounts, ranking, stats
 from ..clock import Today, week_of
@@ -9,7 +9,7 @@ from ..db import Db
 from ..games import get_pack, own_game
 from ..limits import at_most
 from ..models import Player
-from ..players import COOKIE, AnyPlayer, KnownPlayer, MaybePlayer, set_cookie
+from ..players import AnyPlayer, KnownPlayer, MaybePlayer, ThisDevice
 from ..profiles import country_free_at
 from ..schemas import Me, NewSession, Standing, StatsOut, TransferOut, TransferPreview
 
@@ -40,17 +40,17 @@ async def me(db: Db, player: MaybePlayer) -> Me:
 
 @router.post("/session")
 async def sign_in(
-    asked: NewSession, db: Db, player: MaybePlayer, today: Today, response: Response
+    asked: NewSession, db: Db, player: MaybePlayer, today: Today, device: ThisDevice
 ) -> Me:
     account = await accounts.sign_in(db, player, accounts.user_from_token(asked.access_token))
     await ranking.record_today(db, account, today)
-    set_cookie(response, account)
+    device.remember(account)
     return await _me(db, account)
 
 
 @router.delete("/session", status_code=204)
-async def sign_out(response: Response) -> None:
-    response.delete_cookie(COOKIE)
+async def sign_out(device: ThisDevice) -> None:
+    device.forget()
 
 
 @router.post("/transfer")
@@ -69,9 +69,9 @@ async def preview_code(code: str, db: Db, player: MaybePlayer) -> TransferPrevie
 
 
 @router.post("/transfer/{code}", dependencies=[at_most(20, 600)])
-async def use_code(code: str, db: Db, player: MaybePlayer, response: Response) -> Me:
+async def use_code(code: str, db: Db, player: MaybePlayer, device: ThisDevice) -> Me:
     source = await accounts.use_code(db, code, player)
-    set_cookie(response, source)
+    device.remember(source)
     return await _me(db, source)
 
 

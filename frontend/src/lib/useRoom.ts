@@ -1,6 +1,8 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { playerKey } from "./phone";
+import { IS_APP, siteUrl } from "./site";
 import type { Room } from "./types";
 
 /** A room, with the moment it was true. Times in it count from there. */
@@ -22,7 +24,7 @@ export function useRoom(code: string) {
     let tries = 0;
     let over = false;
 
-    const open = () => {
+    const open = async () => {
       clearTimeout(timer);
       // The old connection has nothing more to say, whether or not it knows it is dead.
       if (socket) {
@@ -30,8 +32,12 @@ export function useRoom(code: string) {
         socket.onmessage = null;
         socket.close();
       }
-      const base = window.location.origin.replace(/^http/, "ws");
-      socket = new WebSocket(`${base}/api/rooms/${encodeURIComponent(code)}/live`);
+      const base = siteUrl().replace(/^http/, "ws");
+      const url = `${base}/api/rooms/${encodeURIComponent(code)}/live`;
+      // Pages can't add headers here, so the apps send their key next to the protocol's name.
+      const key = IS_APP ? await playerKey() : "";
+      if (over) return;
+      socket = key ? new WebSocket(url, ["rahal", key]) : new WebSocket(url);
       socket.onmessage = (e) => {
         tries = 0;
         setLost(false);

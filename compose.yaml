@@ -17,6 +17,11 @@ x-api: &api
     RAHAL_FIRST_DAY: ${RAHAL_FIRST_DAY:-2026-12-01}
     RAHAL_ALLOW_TEST_CLOCK: ${RAHAL_ALLOW_TEST_CLOCK:-false}
     RAHAL_SECURE_COOKIES: ${RAHAL_SECURE_COOKIES:-false}
+    # The phone apps. See "The phone apps" in README.md.
+    RAHAL_APP_ORIGINS: ${RAHAL_APP_ORIGINS:-https://localhost,capacitor://localhost,http://localhost}
+    RAHAL_APP_ID: ${RAHAL_APP_ID:-app.rahal.game}
+    RAHAL_ANDROID_CERTS: ${RAHAL_ANDROID_CERTS:-}
+    RAHAL_APPLE_TEAM: ${RAHAL_APPLE_TEAM:-}
 
 services:
   gateway:

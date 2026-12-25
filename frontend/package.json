@@ -8,6 +8,7 @@
     "dev": "next dev",
     "prebuild": "node scripts/flags.mjs",
     "build": "next build",
+    "build:apps": "npm run prebuild && next build && node scripts/app-start.mjs",
     "start": "next start",
     "lint": "biome check .",
     "format": "biome check --write .",
@@ -15,6 +16,13 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/local-notifications": "^9.0.1",
+    "@capacitor/preferences": "^9.0.3",
+    "@capacitor/share": "^9.0.3",
+    "@capacitor/splash-screen": "^9.0.3",
     "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
     "@fontsource/noto-nastaliq-urdu": "^5.3.1",
     "@supabase/auth-js": "^2.121.0",
@@ -27,6 +35,9 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.12",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/ios": "^9.2.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/d3-geo": "^3.1.1",
     "@types/geojson": "^7946.0.16",

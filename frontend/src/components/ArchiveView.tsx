@@ -1,10 +1,10 @@
 "use client";
 
-import { useRouter as useNextRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { Suspense, useEffect, useState } from "react";
 import { Link, usePathname, useRouter } from "@/i18n/routing";
-import { type ApiError, api } from "@/lib/api";
+import { type ApiError, api, load } from "@/lib/api";
 import { useDate, useNumber } from "@/lib/numbers";
 import type { ArchiveDay } from "@/lib/types";
 import { MapSelect } from "./MapSelect";
@@ -34,7 +34,6 @@ function Calendar() {
   const date = useDate();
   const n = useNumber();
   const router = useRouter();
-  const plain = useNextRouter();
   const path = usePathname();
   const query = useSearchParams();
   const map = query.get("map") ?? "world";
@@ -45,9 +44,7 @@ function Calendar() {
 
   useEffect(() => {
     setError("");
-    api<ArchiveDay[]>(`/archive?map=${map}&month=${month}-01`).then(setDays, (e: ApiError) =>
-      setError(e.code),
-    );
+    return load(`/archive?map=${map}&month=${month}-01`, setDays, setError);
   }, [map, month]);
 
   const show = (next: { map?: string; month?: string }) =>
@@ -55,7 +52,7 @@ function Calendar() {
   const random = async () => {
     try {
       const { day } = await api<{ day: string }>(`/archive/random?map=${map}`);
-      plain.push(`/${locale}/archive/${map}/${day}`);
+      router.push(`/archive/${map}/${day}`);
     } catch (e) {
       setError((e as ApiError).code);
     }

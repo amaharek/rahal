@@ -7,14 +7,16 @@ import { count } from "@/lib/counting";
 import { useMaps } from "@/lib/maps";
 import { useMe } from "@/lib/me";
 import { useClock, useNumber } from "@/lib/numbers";
+import { siteUrl } from "@/lib/site";
 import type { Challenge, Game } from "@/lib/types";
+import { withAddress } from "@/lib/withAddress";
 import { useResultName } from "@/lib/words";
 import { Flag } from "./CountryTag";
 import { GameScreen } from "./GameScreen";
 import { ProfileForm } from "./ProfileForm";
 import { ShareButtons } from "./ShareButtons";
 
-const linkTo = (code: string) => `${window.location.origin}/c/${code}`;
+const linkTo = (code: string) => `${siteUrl()}/c/${code}`;
 
 /** Turns the route on screen, with its settings, into a link for friends (R-35). */
 export function ChallengeMaker({ game }: { game: Game }) {
@@ -143,7 +145,9 @@ function Entries({ challenge }: { challenge: Challenge }) {
 }
 
 /** What a friend sees when they open the link. */
-export function ChallengePage({ code }: { code: string }) {
+export const ChallengePage = withAddress(OneChallenge);
+
+function OneChallenge({ code }: { code: string }) {
   const t = useTranslations();
   const n = useNumber();
   const maps = useMaps();

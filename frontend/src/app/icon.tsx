@@ -1,5 +1,8 @@
 import { drawIcon } from "@/lib/icon";
 
+// A plain file, so the phone apps can hold it too.
+export const dynamic = "force-static";
+
 const SIZES = [32, 192, 512];
 
 export const generateImageMetadata = () =>

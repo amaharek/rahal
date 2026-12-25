@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { phone } from "./phone";
 
 /** Choices kept on this device. */
 export type Prefs = {
@@ -13,6 +14,12 @@ export type Prefs = {
   /** Pinned maps, by id, with commas between. */
   pins: string;
   introduced: boolean;
+  /** Vibration after each guess, in the apps. */
+  buzz: "on" | "off";
+  /** When the apps' daily notification comes, such as "09:00". Empty for none. */
+  reminder: string;
+  /** The language the app opens in. The website remembers it in a cookie. */
+  lang: string;
 };
 
 const DEFAULTS: Prefs = {
@@ -23,6 +30,9 @@ const DEFAULTS: Prefs = {
   projection: "even",
   pins: "",
   introduced: false,
+  buzz: "on",
+  reminder: "",
+  lang: "",
 };
 const listeners = new Set<() => void>();
 
@@ -48,6 +58,14 @@ export function setPref<K extends keyof Prefs>(key: K, value: Prefs[K]) {
       value === "auto" ? (dark ? "dark" : "light") : String(value);
   }
   for (const tell of listeners) tell();
+  keepCopy();
+}
+
+/** Phones save a page's own storage late, and may clear it, so the apps keep a copy elsewhere. */
+function keepCopy() {
+  if (!phone) return;
+  const ours = Object.entries(localStorage).filter(([key]) => key.startsWith("rahal."));
+  phone.use((n) => n.savePrefs(JSON.stringify(Object.fromEntries(ours))));
 }
 
 const subscribe = (tell: () => void) => {

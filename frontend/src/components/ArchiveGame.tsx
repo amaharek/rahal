@@ -1,9 +1,10 @@
 "use client";
 
 import { useDate } from "@/lib/numbers";
+import { withAddress } from "@/lib/withAddress";
 import { GameScreen } from "./GameScreen";
 
-export function ArchiveGame({ map, day }: { map: string; day: string }) {
+export const ArchiveGame = withAddress(({ map, day }: { map: string; day: string }) => {
   const date = useDate();
   const real = /^\d{4}-\d{2}-\d{2}$/.test(day) && !Number.isNaN(Date.parse(day));
   return (
@@ -13,4 +14,4 @@ export function ArchiveGame({ map, day }: { map: string; day: string }) {
       heading={real && <p className="text-soft">{date(day, { dateStyle: "long" })}</p>}
     />
   );
-}
+});

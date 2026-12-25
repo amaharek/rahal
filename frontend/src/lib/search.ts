@@ -35,9 +35,9 @@ const KIND = new Set(
     .filter(Boolean),
 );
 
-/** Reduces a name to the part that identifies it, whatever keyboard it was typed on. */
-export function simplify(text: string): string {
-  const letters = text
+/** The same letters, whatever keyboard they were typed on. */
+const plain = (text: string) =>
+  text
     .normalize("NFKD")
     .replace(/\p{M}/gu, "")
     .toLowerCase()
@@ -45,17 +45,22 @@ export function simplify(text: string): string {
     .replace(/[\u200b-\u200f\u2066-\u2069]/g, "")
     .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
-  const words = letters.split(" ");
+
+/** Reduces a name to the part that identifies it. */
+export function simplify(text: string): string {
+  const words = plain(text).split(" ");
   const named = words.filter((w) => !KIND.has(w));
   return (named.length ? named : words).map((w) => w.replace(/^ال(?=..)/, "")).join(" ");
 }
 
-export type Entry = { place: Place; keys: string[] };
+/** The first key is the name people see. */
+export type Entry = { place: Place; keys: string[]; article: boolean };
 
 export const buildIndex = (places: Place[]): Entry[] =>
   places.map((place) => ({
     place,
     keys: [...new Set([place.name, place.en, ...place.also].map(simplify))],
+    article: plain(place.name).startsWith("ال"),
   }));
 
 /** Lower is better. */
@@ -82,10 +87,20 @@ function oneSlip(a: string, b: string): boolean {
 export function search(index: Entry[], text: string, most = 6): Place[] {
   const typed = simplify(text);
   if (!typed) return [];
+  const article = plain(text).startsWith("ال");
   return index
-    .map(({ place, keys }) => ({ place, best: Math.min(...keys.map((k) => score(k, typed))) }))
+    .map((entry) => {
+      const [shown = Number.POSITIVE_INFINITY, ...others] = entry.keys.map((k) => score(k, typed));
+      const best = Math.min(shown, ...others);
+      // "الجز" means Algeria (الجزائر) before the Bahamas, whose other name is "جزر البهاما".
+      const surprise = Number(shown > best) * 2 + Number(article && !entry.article);
+      return { place: entry.place, best, surprise };
+    })
     .filter((r) => r.best < Number.POSITIVE_INFINITY)
-    .sort((a, b) => a.best - b.best || a.place.name.length - b.place.name.length)
+    .sort(
+      (a, b) =>
+        a.best - b.best || a.surprise - b.surprise || a.place.name.length - b.place.name.length,
+    )
     .slice(0, most)
     .map((r) => r.place);
 }

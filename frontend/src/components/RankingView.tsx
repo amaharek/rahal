@@ -3,11 +3,12 @@
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useState } from "react";
 import { Link } from "@/i18n/routing";
-import { type ApiError, api } from "@/lib/api";
+import { type ApiError, api, load } from "@/lib/api";
 import { count } from "@/lib/counting";
 import { useMe } from "@/lib/me";
 import { useClock, useNumber } from "@/lib/numbers";
 import { usePlaces } from "@/lib/places";
+import { siteUrl } from "@/lib/site";
 import type { CountryRanking, Me, RankedPlayer, Ranking } from "@/lib/types";
 import { CountryTag, Flag } from "./CountryTag";
 import { ProfileForm } from "./ProfileForm";
@@ -132,20 +133,18 @@ function Players({
   const [ranking, setRanking] = useState<Ranking | null>(null);
   const [error, setError] = useState("");
   const [note, setNote] = useState("");
-  const load = useCallback(() => {
+  const refresh = useCallback(() => {
     setError("");
     const only = country ? `&country=${country}` : "";
-    api<Ranking>(`/rankings?period=${period}${only}`).then(setRanking, (e: ApiError) =>
-      setError(e.code),
-    );
+    return load(`/rankings?period=${period}${only}`, setRanking, setError);
   }, [period, country]);
-  useEffect(load, [load]);
+  useEffect(refresh, [refresh]);
 
   const report = async (row: RankedPlayer) => {
     try {
       await api(`/players/${row.player}/report`, {});
       setNote(t("ranking.reported", { name: row.nickname }));
-      load();
+      refresh();
     } catch (e) {
       setNote(t(`errors.${(e as ApiError).code}`));
     }
@@ -165,7 +164,7 @@ function Players({
     ? [
         `${t("app.name")} · ${t("nav.rankings")} · ${t(`ranking.${period}`)}`,
         t("ranking.place", { place: n(me.place), players: n(players) }),
-        `${window.location.origin}/rankings`,
+        `${siteUrl()}/rankings`,
       ].join("\n")
     : "";
   return (
@@ -275,7 +274,7 @@ function Countries({ period }: { period: Period }) {
   const places = usePlaces("world");
   const [ranking, setRanking] = useState<CountryRanking | null>(null);
   useEffect(() => {
-    api<CountryRanking>(`/rankings/countries?period=${period}`).then(setRanking, () => {});
+    return load(`/rankings/countries?period=${period}`, setRanking);
   }, [period]);
   if (!ranking) return <p className="text-soft">{t("game.loading")}</p>;
   const { countries, fewest } = ranking;
@@ -284,7 +283,7 @@ function Countries({ period }: { period: Period }) {
     ...countries
       .slice(0, 5)
       .map((c) => `${n(c.place)}. ${places?.get(c.country)?.name ?? ""} · ${n(c.average)}`),
-    typeof window === "undefined" ? "" : `${window.location.origin}/rankings`,
+    `${siteUrl()}/rankings`,
   ].join("\n");
   return (
     <div className="space-y-3">

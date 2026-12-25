@@ -91,7 +91,7 @@ export async function openGame(page: Page, path: string) {
 
 export const MAIL = process.env.RAHAL_MAIL_URL ?? "http://localhost:8026";
 
-/** Signs in with a fresh address, by the link in the email. */
+/** Signs in with a fresh address, by the link in the email, and says which address it was. */
 export async function signIn(page: Page) {
   const email = `player-${Date.now()}-${Math.round(Math.random() * 1e6)}@example.test`;
   await page.goto("/en/account");
@@ -108,4 +108,5 @@ export async function signIn(page: Page) {
   const { HTML } = (await (await fetch(`${MAIL}/api/v1/message/${id}`)).json()) as { HTML: string };
   await page.goto(HTML.match(/href="([^"]+)"/)?.[1]?.replaceAll("&amp;", "&") as string);
   await expect(page.getByTestId("signed-in")).toBeVisible();
+  return email;
 }

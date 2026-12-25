@@ -1,6 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
+import { phone } from "@/lib/phone";
 import { type Prefs, setPref, usePref } from "@/lib/prefs";
 
 /** One question with a few answers. The choice is saved at once. */
@@ -42,7 +43,7 @@ export function Choice<T extends string>({
   );
 }
 
-function PrefChoice<K extends "theme" | "digits" | "counting" | "level" | "projection">({
+function PrefChoice<K extends "theme" | "digits" | "counting" | "level" | "projection" | "buzz">({
   name,
   values,
 }: {
@@ -73,6 +74,7 @@ export function SettingsForm() {
       <PrefChoice name="level" values={["normal", "hard", "hidden"]} />
       <PrefChoice name="projection" values={["even", "mercator"]} />
       <PrefChoice name="theme" values={["auto", "light", "dark", "contrast"]} />
+      {phone && <PrefChoice name="buzz" values={["on", "off"]} />}
       {locale === "ar" && <PrefChoice name="digits" values={["auto", "arab", "latn"]} />}
       <CountingSetting />
     </div>

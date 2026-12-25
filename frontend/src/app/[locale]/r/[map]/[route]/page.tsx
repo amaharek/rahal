@@ -1,6 +1,8 @@
 import { setRequestLocale } from "next-intl/server";
 import { SharedRoute } from "@/components/SharedRoute";
-import type { PageProps } from "@/lib/page";
+import { onePage, type PageProps } from "@/lib/page";
+
+export const generateStaticParams = onePage({ map: "_", route: "_" });
 
 /** A route someone sent: /r/world/ESP-AUT?avoid=DEU */
 export default async function Page({ params }: PageProps<{ map: string; route: string }>) {

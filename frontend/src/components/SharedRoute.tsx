@@ -2,6 +2,7 @@
 
 import { useSearchParams } from "next/navigation";
 import { Suspense, useMemo } from "react";
+import { withAddress } from "@/lib/withAddress";
 import { GameScreen } from "./GameScreen";
 
 /** Regional ids contain a dash of their own (EG-C-EG-ASN), so the middle dash is the divider. */
@@ -22,8 +23,8 @@ function Inner({ map, route }: Props) {
   return <GameScreen request={request} />;
 }
 
-export const SharedRoute = (props: Props) => (
+export const SharedRoute = withAddress((props: Props) => (
   <Suspense>
     <Inner {...props} />
   </Suspense>
-);
+));

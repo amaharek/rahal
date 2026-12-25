@@ -110,7 +110,13 @@
     "title": "Me le rappeler chaque jour",
     "note": "Ajoute un rendez-vous quotidien à l’agenda de votre appareil.",
     "time": "Heure",
-    "add": "Ajouter à l’agenda"
+    "add": "Ajouter à l’agenda",
+    "appNote": "Vous recevez une notification à cette heure chaque jour.",
+    "on": "Activer",
+    "off": "Désactiver",
+    "isOn": "Votre rappel quotidien est activé.",
+    "refused": "Les notifications de Rahal sont désactivées. Activez-les dans les réglages du téléphone.",
+    "ready": "La route du jour est prête"
   },
   "counting": {
     "title": "Mesure d’usage",
@@ -155,6 +161,12 @@
       "note": "La première respecte mieux les tailles réelles. La seconde s’affiche plus vite.",
       "even": "Tailles réelles",
       "mercator": "Mercator"
+    },
+    "buzz": {
+      "title": "Vibration",
+      "note": "Une courte vibration après chaque essai.",
+      "on": "Oui",
+      "off": "Non"
     }
   },
   "feedback": {
@@ -178,7 +190,8 @@
     "dataTitle": "Sources des cartes",
     "data": "Frontières et noms viennent de Natural Earth (domaine public), de geoBoundaries (Office central de statistique d’Irak et OCHA, CC BY 3.0 IGO) et des contributeurs d’OpenStreetMap (ODbL), avec nos modifications.",
     "othersTitle": "Ce que voient les autres joueurs",
-    "others": "Le classement, les défis et les courses montrent aux autres joueurs votre pseudo, votre drapeau et vos résultats. Vous choisissez le pseudo et le drapeau, et rien n’apparaît avant que vous participiez. Votre e-mail n’est jamais affiché."
+    "others": "Le classement, les défis et les courses montrent aux autres joueurs votre pseudo, votre drapeau et vos résultats. Vous choisissez le pseudo et le drapeau, et rien n’apparaît avant que vous participiez. Votre e-mail n’est jamais affiché.",
+    "gamesApp": "Nous gardons vos essais et vos résultats pour calculer les scores et afficher vos statistiques. L’application garde sur ce téléphone une clé qui reconnaît vos parties et ne contient pas votre nom."
   },
   "help": {
     "title": "Comment jouer",
@@ -292,7 +305,9 @@
     "apple": "Continuer avec Apple",
     "signedIn": "Vous êtes connecté(e)",
     "signedInNote": "Vos statistiques sont dans votre compte et s’affichent sur tout appareil où vous vous connectez.",
-    "signOut": "Se déconnecter"
+    "signOut": "Se déconnecter",
+    "sendCode": "M’envoyer un code",
+    "sentApp": "Nous avons envoyé un code à {email}. Tapez-le ici."
   },
   "move": {
     "title": "Déplacer les statistiques avec un code",
@@ -493,5 +508,12 @@
     "first": "{name} les a reliés en premier !",
     "out": "N’a pas relié",
     "guesses": "Essais : {count}"
+  },
+  "tabs": {
+    "daily": "Aujourd’hui",
+    "practice": "S’entraîner",
+    "race": "Course",
+    "rankings": "Classement",
+    "stats": "Stats"
   }
 }

@@ -1,5 +1,8 @@
 import type { MetadataRoute } from "next";
 
+// A plain file, so the phone apps can hold it too.
+export const dynamic = "force-static";
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "رحّال · Rahal",

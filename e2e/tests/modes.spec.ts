@@ -61,6 +61,23 @@ test("the weekly challenge shows its rule and has its own stats", async ({ page 
   await expect(page.getByTestId("played")).toHaveText("1");
 });
 
+test("a late answer never replaces a newer one", async ({ page }) => {
+  await win(page, await openGame(page, "/en/weekly"), "en");
+  await expect(page.getByText("The world this week")).toBeVisible();
+  // The daily stats, asked for first, arrive last.
+  await page.route("**/api/stats?map=world", async (route) => {
+    const answer = await route.fetch();
+    await page.waitForTimeout(1200);
+    await route.fulfill({ response: answer });
+  });
+  const late = page.waitForResponse("**/api/stats?map=world");
+  await page.goto("/en/stats");
+  await page.getByRole("button", { name: "Weekly Challenge" }).click();
+  await late;
+  await page.waitForTimeout(200);
+  await expect(page.getByTestId("played")).toHaveText("1");
+});
+
 for (const map of ["egypt", "saudi", "iraq", "tunisia"]) {
   test(`the ${map} map has a daily of its own`, async ({ page }) => {
     const game = await openGame(page, `/ar/play/${map}`);
