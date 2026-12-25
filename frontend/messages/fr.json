@@ -16,18 +16,25 @@
     "feedback": "Nous écrire",
     "privacy": "Confidentialité",
     "stats": "Mes statistiques",
-    "account": "Compte"
+    "account": "Compte",
+    "practice": "Entraînement",
+    "archive": "Archives",
+    "weekly": "Défi de la semaine",
+    "maps": "Cartes"
   },
   "list": {
     "comma": ", "
   },
   "maps": {
-    "world": "Monde",
-    "egypt": "Égypte",
-    "saudi": "Arabie saoudite",
-    "iraq": "Irak",
-    "tunisia": "Tunisie",
-    "label": "Carte"
+    "label": "Carte",
+    "pinned": "Épinglées",
+    "everywhere": "Le monde entier",
+    "note": "Chaque carte a sa route du jour, ses archives et ses statistiques.",
+    "search": "Chercher une carte",
+    "none": "Aucune carte ne porte ce nom.",
+    "size": "Lieux : {count}",
+    "play": "Jouer",
+    "pin": "Épingler"
   },
   "game": {
     "loading": "Préparation de la route…",
@@ -244,12 +251,15 @@
     "hinted": "Avec indices",
     "note": "Seule la route du jour compte. L’entraînement et les archives ne changent pas ces chiffres.",
     "share": "Copier mes statistiques",
-    "guest": "Vos statistiques sont sur cet appareil seulement. Pour les garder :"
+    "guest": "Vos statistiques sont sur cet appareil seulement. Pour les garder :",
+    "daily": "Route du jour",
+    "weeklyNote": "Seul le défi de la semaine compte ici, et les séries sont en semaines."
   },
   "world": {
     "title": "Le monde aujourd’hui",
     "top": "Vous êtes dans les meilleurs {percent}",
-    "players": "Joueurs ayant terminé : {count}"
+    "players": "Joueurs ayant terminé : {count}",
+    "week": "Le monde cette semaine"
   },
   "account": {
     "signIn": "Se connecter",
@@ -278,5 +288,95 @@
     "lose": "Elles remplacent les parties de cet appareil ({count}). C’est définitif.",
     "confirm": "Déplacer les statistiques",
     "cancel": "Annuler"
+  },
+  "rules": {
+    "avoid": "Sans passer par : {name}",
+    "coast": "Uniquement par des pays qui ont une côte",
+    "border": "Uniquement par les voisins de : {name}"
+  },
+  "continents": {
+    "africa": "Afrique",
+    "asia": "Asie",
+    "europe": "Europe",
+    "north_america": "Amérique du Nord",
+    "south_america": "Amérique du Sud",
+    "oceania": "Océanie"
+  },
+  "practice": {
+    "note": "Jouez autant que vous voulez. L’entraînement ne change pas vos statistiques.",
+    "start": "Départ",
+    "end": "Arrivée",
+    "random": "Au hasard",
+    "continent": "Un seul continent",
+    "anywhere": "Partout",
+    "avoid": "Ne pas passer par",
+    "avoidToo": "Ni par",
+    "nothing": "Rien",
+    "extra": "Essais en plus",
+    "extraNote": "Combien d’essais au-delà de la réponse la plus courte.",
+    "default": "Normal",
+    "none": "Aucun",
+    "unlimited": "Illimités",
+    "begin": "Commencer",
+    "change": "Changer les réglages"
+  },
+  "archive": {
+    "note": "Toutes les routes passées sont gratuites. Elles ne changent ni vos statistiques ni votre série.",
+    "random": "Route passée au hasard",
+    "earlier": "Mois précédent",
+    "later": "Mois suivant",
+    "unplayed": "Pas jouée",
+    "perfect": "Parfait",
+    "failed": "Non terminée",
+    "playing": "En cours",
+    "legend": "★ Parfait · le nombre, ce sont les essais en trop · ✕ non terminée · … en cours",
+    "another": "Une autre route des archives"
+  },
+  "bonus": {
+    "title": "Manches bonus",
+    "match": "Associez les faits",
+    "matchNote": "Choisissez ce qui va avec chaque pays. Nous dirons combien sont justes, pas lesquels.",
+    "flag": "Drapeaux",
+    "language": "Langues officielles",
+    "anthem": "Hymnes nationaux",
+    "population": "Population",
+    "flagNumber": "Drapeau {number}",
+    "choose": "Choisir",
+    "check": "Vérifier",
+    "failed": "Vérification impossible. Réessayez.",
+    "allRight": "Tout est juste !",
+    "right": "Justes : {right} sur {total}",
+    "common": "Terrain d’entente",
+    "commonNote": "Deux points communs entre {start} et {end}. Nommez d’autres pays qui les partagent tous les deux.",
+    "another": "Un autre pays",
+    "yes": "Oui : {name}",
+    "no": "Non : {name}",
+    "found": "Trouvés : {found} sur {total}",
+    "giveUp": "Voir les réponses"
+  },
+  "facts": {
+    "language": "Langue officielle : {name}",
+    "border": "Voisin de : {name}",
+    "continent": "Continent : {name}",
+    "EU": "Membre de l’Union européenne",
+    "NATO": "Membre de l’OTAN",
+    "LAS": "Membre de la Ligue arabe",
+    "ASEAN": "Membre de l’ASEAN",
+    "CW": "Membre du Commonwealth",
+    "OIC": "Membre de l’Organisation de la coopération islamique",
+    "G20": "Membre du G20",
+    "mediterranean": "Au bord de la Méditerranée",
+    "red": "Au bord de la mer Rouge",
+    "black": "Au bord de la mer Noire",
+    "caspian": "Au bord de la mer Caspienne",
+    "baltic": "Au bord de la mer Baltique",
+    "EUR": "Utilise l’euro",
+    "CFA": "Utilise le franc CFA",
+    "landlocked": "N’a pas de côte",
+    "left": "Roule à gauche",
+    "soviet": "A fait partie de l’Union soviétique",
+    "neighbours": "A 6 voisins ou plus",
+    "big": "A 50 millions d’habitants ou plus",
+    "small": "A 5 millions d’habitants ou moins"
   }
 }

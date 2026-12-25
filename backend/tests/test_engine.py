@@ -19,7 +19,9 @@ from rahal_engine import (
     load_packs,
     random_route,
     route_for,
+    trivia,
     week_of_routes,
+    weekly_route,
 )
 
 PACKS = load_packs(Path(__file__).parents[2] / "data" / "packs")
@@ -309,3 +311,30 @@ def test_packs_name_everything_in_every_language() -> None:
         for lang in langs:
             names = [u["names"][lang].casefold() for u in units.values()]
             assert len(names) == len(set(names)), f"{path.parent.name}: two places share a name"
+
+
+def test_weekly_rules_always_matter() -> None:
+    """Two years of Weekly Challenges: there is always a route, and the rule always changes it."""
+    monday = date(2026, 11, 30)
+    for week in range(104):
+        route, rule = weekly_route(WORLD, monday + timedelta(weeks=week))
+        plain = route_for(WORLD, route.start, route.end)
+        assert plain
+        assert 4 <= route.length <= 10
+        assert route.length > plain.length
+        used = route.best_path()
+        if rule.kind == "avoid":
+            assert rule.unit not in used
+        elif rule.kind == "coast":
+            assert all(WORLD.units[u].coast for u in used)
+        else:
+            assert all(WORLD.touches(u, rule.unit or "") for u in used)
+
+
+def test_trivia_can_always_be_told_apart() -> None:
+    for r in trivia(WORLD, ["EGY", "SAU", "JOR", "SYR", "IRQ", "TUR", "GRC", "BGR"], "seed"):
+        assert len({str(o) for o in r.options}) == len(r.units) >= 3
+        assert r.right(r.answers) == len(r.units)
+    kinds = {r.kind for r in trivia(WORLD, ["LBY", "EGY", "PSE", "JOR", "IRQ"], "seed")}
+    # Five Arabic-speaking countries: there is nothing to match by language.
+    assert kinds == {"flag", "anthem", "population"}

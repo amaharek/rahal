@@ -139,7 +139,7 @@ async def test_names_carry_both_languages(client: Client) -> None:
 
 
 async def test_maps_waiting_for_a_decision_stay_hidden(client: Client) -> None:
-    shown = {m["id"] for m in await ok(client.get("/api/maps"))}
+    shown = {m["id"] for m in await ok(client.get("/api/maps?lang=en"))}
     assert shown == {"world", "egypt", "saudi", "iraq", "tunisia"}
     assert (await client.get("/api/maps/morocco/names?lang=ar")).status_code == 404
 

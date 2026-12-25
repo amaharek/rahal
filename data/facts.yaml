@@ -1,0 +1,302 @@
+# Facts for the bonus rounds (PRD R-21, R-22). Written by hand and checked against Wikidata.
+# Only stable, well-known facts belong here. Change something, then run `make data`.
+
+# National official languages by ISO code. Where a country has more than four, the main ones.
+languages:
+  AFG: [ps, fa-AF]
+  AGO: [pt]
+  ALB: [sq]
+  AND: [ca]
+  ARE: [ar]
+  ARG: [es]
+  ARM: [hy]
+  ATG: [en]
+  AUS: [en]
+  AUT: [de]
+  AZE: [az]
+  BDI: [rn, fr, en]
+  BEL: [nl, fr, de]
+  BEN: [fr]
+  BGD: [bn]
+  BGR: [bg]
+  BHR: [ar]
+  BHS: [en]
+  BIH: [bs, hr, sr]
+  BLR: [be, ru]
+  BLZ: [en]
+  BOL: [es, qu, ay, gn]
+  BRA: [pt]
+  BRB: [en]
+  BRN: [ms]
+  BTN: [dz]
+  BWA: [en, tn]
+  CAF: [fr, sg]
+  CAN: [en, fr]
+  CHE: [de, fr, it, rm]
+  CHL: [es]
+  CHN: [zh]
+  CIV: [fr]
+  CMR: [fr, en]
+  COD: [fr]
+  COG: [fr]
+  COL: [es]
+  COM: [ar, fr, swb]
+  CPV: [pt]
+  CRI: [es]
+  CUB: [es]
+  CYP: [el, tr]
+  CZE: [cs]
+  DEU: [de]
+  DJI: [ar, fr]
+  DMA: [en]
+  DNK: [da]
+  DOM: [es]
+  ECU: [es]
+  EGY: [ar]
+  ERI: [ti, ar, en]
+  ESP: [es]
+  EST: [et]
+  ETH: [am]
+  FIN: [fi, sv]
+  FJI: [en, fj, hi]
+  FRA: [fr]
+  GAB: [fr]
+  GBR: [en]
+  GEO: [ka]
+  GHA: [en]
+  GIN: [fr]
+  GMB: [en]
+  GNB: [pt]
+  GNQ: [es, fr, pt]
+  GRC: [el]
+  GRD: [en]
+  GTM: [es]
+  GUY: [en]
+  HND: [es]
+  HRV: [hr]
+  HTI: [ht, fr]
+  HUN: [hu]
+  IDN: [id]
+  IND: [hi, en]
+  IRL: [ga, en]
+  IRN: [fa]
+  IRQ: [ar, ku]
+  ISL: [is]
+  ISR: [he]
+  ITA: [it]
+  JAM: [en]
+  JOR: [ar]
+  JPN: [ja]
+  KAZ: [kk, ru]
+  KEN: [sw, en]
+  KGZ: [ky, ru]
+  KHM: [km]
+  KNA: [en]
+  KOR: [ko]
+  KWT: [ar]
+  LAO: [lo]
+  LBN: [ar]
+  LBR: [en]
+  LBY: [ar]
+  LCA: [en]
+  LIE: [de]
+  LKA: [si, ta]
+  LSO: [st, en]
+  LTU: [lt]
+  LUX: [lb, fr, de]
+  LVA: [lv]
+  MAR: [ar, zgh]
+  MCO: [fr]
+  MDA: [ro]
+  MDG: [mg, fr]
+  MDV: [dv]
+  MEX: [es]
+  MKD: [mk, sq]
+  MLT: [mt, en]
+  MMR: [my]
+  MNE: [cnr]
+  MNG: [mn]
+  MOZ: [pt]
+  MRT: [ar]
+  MUS: [en]
+  MWI: [en, ny]
+  MYS: [ms]
+  NAM: [en]
+  NER: [ha]
+  NGA: [en]
+  NIC: [es]
+  NLD: [nl]
+  NOR: ["no"]
+  NPL: [ne]
+  NZL: [en, mi]
+  OMN: [ar]
+  PAK: [ur, en]
+  PAN: [es]
+  PER: [es, qu, ay]
+  PHL: [fil, en]
+  PNG: [en, tpi, ho]
+  POL: [pl]
+  PRK: [ko]
+  PRT: [pt]
+  PRY: [es, gn]
+  PSE: [ar]
+  QAT: [ar]
+  ROU: [ro]
+  RUS: [ru]
+  RWA: [rw, en, fr, sw]
+  SAU: [ar]
+  SDN: [ar, en]
+  SEN: [fr]
+  SGP: [en, ms, zh, ta]
+  SLB: [en]
+  SLE: [en]
+  SLV: [es]
+  SMR: [it]
+  SOM: [so, ar]
+  SRB: [sr]
+  SSD: [en]
+  STP: [pt]
+  SUR: [nl]
+  SVK: [sk]
+  SVN: [sl]
+  SWE: [sv]
+  SWZ: [ss, en]
+  SYC: [crs, en, fr]
+  SYR: [ar]
+  TCD: [ar, fr]
+  TGO: [fr]
+  THA: [th]
+  TJK: [tg]
+  TKM: [tk]
+  TLS: [pt, tet]
+  TTO: [en]
+  TUN: [ar]
+  TUR: [tr]
+  TWN: [zh]
+  TZA: [sw, en]
+  UGA: [en, sw]
+  UKR: [uk]
+  URY: [es]
+  USA: [en]
+  UZB: [uz]
+  VAT: [it, la]
+  VCT: [en]
+  VEN: [es]
+  VNM: [vi]
+  VUT: [bi, en, fr]
+  XKX: [sq, sr]
+  YEM: [ar]
+  ZAF: [en, zu, xh, af]
+  ZMB: [en]
+  ZWE: [en, sn, nd]
+
+# Countries whose language entry above is a shortened list or has no language code that every
+# browser can name. They stay out of the language round. DZA, MLI and BFA are not listed at all.
+partial: [ZWE, ZAF, MEX, PNG, COM]
+# Countries with no entry above that still count as countries in Common Ground.
+also_countries: [DZA, MLI, BFA, FSM, KIR, MHL, NRU, PLW, TON, TUV, WSM]
+
+# Anthem titles in their own language. Titles that name the country are left out: too easy.
+anthems:
+  ALB: Himni i Flamurit
+  ARE: {title: Ishy Bilady, ar: عيشي بلادي}
+  ARG: Oíd, mortales
+  ARM: Mer Hayrenik
+  AUT: Land der Berge, Land am Strome
+  BEL: La Brabançonne
+  BEN: L'Aube nouvelle
+  BFA: Une seule nuit
+  BGR: Mila Rodino
+  BLZ: Land of the Free
+  BRA: Ouviram do Ipiranga
+  BWA: Fatshe leno la rona
+  CAF: La Renaissance
+  CHN: {title: March of the Volunteers, ar: مسيرة المتطوعين}
+  CIV: L'Abidjanaise
+  COL: ¡Oh gloria inmarcesible!
+  CRI: Noble patria, tu hermosa bandera
+  CUB: La Bayamesa
+  CZE: Kde domov můj
+  DEU: Einigkeit und Recht und Freiheit
+  DNK: Der er et yndigt land
+  DZA: {title: Kassaman, ar: قسمًا}
+  ECU: Salve, oh Patria
+  EGY: {title: "Bilady, Bilady, Bilady", ar: بلادي بلادي بلادي}
+  ESP: La Marcha Real
+  EST: Mu isamaa, mu õnn ja rõõm
+  FIN: Maamme
+  FRA: {title: La Marseillaise, ar: لا مارسييز}
+  GAB: La Concorde
+  GBR: {title: God Save the King, ar: ليحفظ الله الملك}
+  GEO: Tavisupleba
+  GIN: Liberté
+  GNB: Esta é a Nossa Pátria Bem Amada
+  GRC: {title: Hymn to Liberty, ar: نشيد الحرية}
+  HRV: Lijepa naša domovino
+  HTI: La Dessalinienne
+  HUN: Himnusz
+  IND: Jana Gana Mana
+  IRL: Amhrán na bhFiann
+  IRQ: {title: Mawtini, ar: موطني}
+  ISR: Hatikvah
+  JPN: Kimigayo
+  KEN: Ee Mungu Nguvu Yetu
+  KHM: Nokor Reach
+  KOR: Aegukga
+  LBN: {title: Kulluna lil-Watan, ar: كلنا للوطن}
+  LTU: Tautiška giesmė
+  LUX: Ons Heemecht
+  MAR: {title: Hymne chérifien, ar: النشيد الشريف}
+  MDA: Limba noastră
+  MNE: Oj, svijetla majska zoro
+  MOZ: Pátria Amada
+  MRT: {title: Bilad al-Ubat al-Hudat al-Kiram, ar: بلاد الأباة الهداة الكرام}
+  MYS: Negaraku
+  NER: L'Honneur de la patrie
+  NIC: Salve a ti
+  NLD: Wilhelmus
+  NOR: Ja, vi elsker dette landet
+  NPL: Sayaun Thunga Phulka
+  OMN: {title: As-Salam as-Sultani, ar: السلام السلطاني}
+  PAK: Qaumi Taranah
+  PHL: Lupang Hinirang
+  POL: Mazurek Dąbrowskiego
+  PSE: {title: Fida'i, ar: فدائي}
+  QAT: {title: As-Salam al-Amiri, ar: السلام الأميري}
+  SAU: {title: Sar'i lil-Majd wal-'Alya, ar: سارعي للمجد والعلياء}
+  SDN: {title: Nahnu Jund Allah, ar: نحن جند الله جند الوطن}
+  SEN: Pincez tous vos koras, frappez les balafons
+  SLE: High We Exalt Thee, Realm of the Free
+  SOM: Qolobaa Calankeed
+  SRB: Bože pravde
+  SVK: Nad Tatrou sa blýska
+  SVN: Zdravljica
+  SWE: Du gamla, du fria
+  TGO: Terre de nos aïeux
+  TUN: {title: Humat al-Hima, ar: حماة الحمى}
+  TUR: {title: İstiklâl Marşı, ar: نشيد الاستقلال}
+  TZA: Mungu ibariki Afrika
+  USA: The Star-Spangled Banner
+  VEN: Gloria al Bravo Pueblo
+  VNM: Tiến Quân Ca
+  YEM: {title: "Raddidi Ayyatuha ad-Dunya Nashidi", ar: رددي أيتها الدنيا نشيدي}
+
+# Things several countries share, for Common Ground. Continents, borders and landlocked
+# countries come from the map itself, and languages from the list above.
+shared:
+  org:EU: [AUT, BEL, BGR, CYP, CZE, DEU, DNK, ESP, EST, FIN, FRA, GRC, HRV, HUN, IRL, ITA, LTU, LUX, LVA, MLT, NLD, POL, PRT, ROU, SVK, SVN, SWE]
+  org:NATO: [ALB, BEL, BGR, CAN, CZE, DEU, DNK, ESP, EST, FIN, FRA, GBR, GRC, HRV, HUN, ISL, ITA, LTU, LUX, LVA, MKD, MNE, NLD, NOR, POL, PRT, ROU, SVK, SVN, SWE, TUR, USA]
+  org:LAS: [ARE, BHR, COM, DJI, DZA, EGY, IRQ, JOR, KWT, LBN, LBY, MAR, MRT, OMN, PSE, QAT, SAU, SDN, SOM, SYR, TUN, YEM]
+  org:ASEAN: [BRN, IDN, KHM, LAO, MMR, MYS, PHL, SGP, THA, TLS, VNM]
+  org:CW: [ATG, AUS, BGD, BHS, BLZ, BRB, BRN, BWA, CAN, CMR, CYP, DMA, FJI, GAB, GBR, GHA, GMB, GRD, GUY, IND, JAM, KEN, KIR, KNA, LCA, LKA, LSO, MDV, MLT, MOZ, MUS, MWI, MYS, NAM, NGA, NRU, NZL, PAK, PNG, RWA, SGP, SLB, SLE, SWZ, SYC, TGO, TON, TTO, TUV, TZA, UGA, VCT, VUT, WSM, ZAF, ZMB]
+  org:OIC: [AFG, ALB, ARE, AZE, BEN, BFA, BGD, BHR, BRN, CIV, CMR, COM, DJI, DZA, EGY, GAB, GIN, GMB, GNB, GUY, IDN, IRN, IRQ, JOR, KAZ, KGZ, KWT, LBN, LBY, MAR, MDV, MLI, MOZ, MRT, MYS, NER, NGA, OMN, PAK, PSE, QAT, SAU, SDN, SEN, SLE, SOM, SUR, SYR, TCD, TGO, TJK, TKM, TUN, TUR, UGA, UZB, YEM]
+  org:G20: [ARG, AUS, BRA, CAN, CHN, DEU, FRA, GBR, IDN, IND, ITA, JPN, KOR, MEX, RUS, SAU, TUR, USA, ZAF]
+  soviet: [ARM, AZE, BLR, EST, GEO, KAZ, KGZ, LTU, LVA, MDA, RUS, TJK, TKM, UKR, UZB]
+  sea:mediterranean: [ALB, BIH, CYP, DZA, EGY, ESP, FRA, GRC, HRV, ISR, ITA, LBN, LBY, MAR, MCO, MLT, MNE, PSE, SVN, SYR, TUN, TUR]
+  sea:red: [DJI, EGY, ERI, ISR, JOR, SAU, SDN, YEM]
+  sea:black: [BGR, GEO, ROU, RUS, TUR, UKR]
+  sea:caspian: [AZE, IRN, KAZ, RUS, TKM]
+  sea:baltic: [DEU, DNK, EST, FIN, LTU, LVA, POL, RUS, SWE]
+  money:EUR: [AND, AUT, BEL, BGR, CYP, DEU, ESP, EST, FIN, FRA, GRC, HRV, IRL, ITA, LTU, LUX, LVA, MCO, MLT, MNE, NLD, PRT, SMR, SVK, SVN, VAT, XKX]
+  money:CFA: [BEN, BFA, CAF, CIV, CMR, COG, GAB, GNB, GNQ, MLI, NER, SEN, TCD, TGO]
+  left: [ATG, AUS, BGD, BHS, BRB, BRN, BTN, BWA, CYP, DMA, FJI, GBR, GRD, GUY, IDN, IND, IRL, JAM, JPN, KEN, KIR, KNA, LCA, LKA, LSO, MDV, MLT, MOZ, MUS, MWI, MYS, NAM, NPL, NRU, NZL, PAK, PNG, SGP, SLB, SUR, SWZ, SYC, THA, TLS, TON, TTO, TUV, TZA, UGA, VCT, WSM, ZAF, ZMB, ZWE]

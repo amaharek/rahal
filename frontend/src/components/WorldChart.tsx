@@ -21,7 +21,7 @@ export function WorldChart({ game }: { game: Game }) {
   return (
     <section aria-labelledby="world" data-testid="world" className="border-line border-t pt-4">
       <h3 id="world" className="font-semibold">
-        {t("title")}
+        {t(game.mode === "weekly" ? "week" : "title")}
       </h3>
       <p className="mb-2">
         {standing.top_percent < 100 && (

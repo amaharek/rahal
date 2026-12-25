@@ -3,6 +3,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 import { LANGUAGES, type Locale } from "@/i18n/languages";
+import { Link } from "@/i18n/routing";
 import { useNumber } from "@/lib/numbers";
 import { isolate, shareText } from "@/lib/share";
 import type { Game } from "@/lib/types";
@@ -32,6 +33,13 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
   const site = typeof window === "undefined" ? "" : window.location.origin;
   const avoid = game.blocked.length ? `?avoid=${game.blocked.join(",")}` : "";
   const routeLink = `${site}/r/${game.map}/${game.start}-${game.end}${avoid}`;
+  // Everyone gets the same route in these modes, so the link opens the mode itself.
+  const shared: Record<string, string> = {
+    daily: game.map === "world" ? "" : `/play/${game.map}`,
+    archive: `/archive/${game.map}/${game.day}`,
+    weekly: "/weekly",
+  };
+  const link = game.mode in shared ? `${site}${shared[game.mode]}` : routeLink;
   const score = isolate(`${n(used)}/${game.limit === null ? "∞" : n(game.limit)}`);
   const text = shareText({
     heading: `${titleOf(game)} · ${nameResult(result)} · ${score}`,
@@ -40,7 +48,7 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
       game.hints.used ? `💡 ${t("share.hints", { count: n(game.hints.used) })}` : "",
       game.hard ? `💪 ${t("share.hard")}` : "",
     ],
-    url: game.mode === "daily" && game.map === "world" ? site : routeLink,
+    url: link,
     rtl: LANGUAGES[locale].dir === "rtl",
   });
 
@@ -95,7 +103,7 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
         <summary className="font-semibold">{t("share.route")}</summary>
         <p className="my-2 text-soft">{t("share.routeNote")}</p>
         <ShareButtons
-          text={`${t("share.dare", { start: nameOf(game.start), end: nameOf(game.end) })}\n${routeLink}`}
+          text={`${t("share.dare", { start: nameOf(game.start), end: nameOf(game.end) })}\n${game.mode === "weekly" ? link : routeLink}`}
         />
       </details>
 
@@ -104,8 +112,12 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
       {game.next_at ? (
         <div className="space-y-3 border-line border-t pt-4">
           <Countdown until={game.next_at} onDone={onAgain} />
-          <Reminder />
+          {game.mode === "daily" && <Reminder />}
         </div>
+      ) : game.mode === "archive" ? (
+        <Link href={`/archive?map=${game.map}`} className="btn">
+          {t("archive.another")}
+        </Link>
       ) : (
         <button type="button" className="btn" onClick={onAgain}>
           {t("result.again")}

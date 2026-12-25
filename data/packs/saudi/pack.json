@@ -106,8 +106,31 @@
    "SA-14#1"
   ]
  ],
+ "group": {
+  "id": "arab",
+  "names": {
+   "ar": "البلاد العربية",
+   "en": "Arab countries",
+   "es": "Países árabes",
+   "fa": "کشورهای عربی",
+   "fr": "Pays arabes",
+   "id": "Negara Arab",
+   "tr": "Arap ülkeleri",
+   "ur": "عرب ممالک"
+  }
+ },
  "id": "saudi",
  "kind": "region",
+ "names": {
+  "ar": "السعودية",
+  "en": "Saudi Arabia",
+  "es": "Arabia Saudita",
+  "fa": "عربستان سعودی",
+  "fr": "Arabie saoudite",
+  "id": "Arab Saudi",
+  "tr": "Suudi Arabistan",
+  "ur": "سعودی عرب"
+ },
  "released": true,
  "units": {
   "SA-01": {

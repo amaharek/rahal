@@ -4,7 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "predev": "node scripts/flags.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/flags.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "biome check .",
@@ -17,6 +19,7 @@
     "@fontsource/noto-nastaliq-urdu": "^5.3.1",
     "@supabase/auth-js": "^2.121.0",
     "d3-geo": "^3.1.2",
+    "flag-icons": "7.9.0",
     "next": "^16.5.3",
     "next-intl": "^4.17.5",
     "react": "^19.3.1",

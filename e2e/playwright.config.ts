@@ -10,6 +10,7 @@ export default defineConfig({
   expect: { timeout: 7_000 },
   reporter: process.env.CI ? [["github"], ["html", { open: "never" }]] : "line",
   use: {
+    actionTimeout: 7_000,
     baseURL: process.env.RAHAL_URL ?? "http://localhost:8088",
     trace: "retain-on-failure",
     screenshot: "only-on-failure",

@@ -1327,6 +1327,16 @@
  ],
  "id": "world",
  "kind": "world",
+ "names": {
+  "ar": "العالم",
+  "en": "World",
+  "es": "Mundo",
+  "fa": "جهان",
+  "fr": "Monde",
+  "id": "Dunia",
+  "tr": "Dünya",
+  "ur": "دنیا"
+ },
  "released": true,
  "units": {
   "ABW": {

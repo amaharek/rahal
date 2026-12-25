@@ -16,18 +16,25 @@
     "feedback": "Contact us",
     "privacy": "Privacy",
     "stats": "My stats",
-    "account": "Account"
+    "account": "Account",
+    "practice": "Practice",
+    "archive": "Archive",
+    "weekly": "Weekly Challenge",
+    "maps": "Maps"
   },
   "list": {
     "comma": ", "
   },
   "maps": {
-    "world": "World",
-    "egypt": "Egypt",
-    "saudi": "Saudi Arabia",
-    "iraq": "Iraq",
-    "tunisia": "Tunisia",
-    "label": "Map"
+    "label": "Map",
+    "pinned": "Pinned",
+    "everywhere": "The whole world",
+    "note": "Each map has its own daily route, archive and stats.",
+    "search": "Search for a map",
+    "none": "No map has that name.",
+    "size": "Places: {count}",
+    "play": "Play",
+    "pin": "Pin"
   },
   "game": {
     "loading": "Getting the route ready…",
@@ -244,12 +251,15 @@
     "hinted": "With hints",
     "note": "Only the daily route counts. Practice and archive games never change these numbers.",
     "share": "Copy my stats",
-    "guest": "Your stats are saved on this device only. To keep them for good:"
+    "guest": "Your stats are saved on this device only. To keep them for good:",
+    "daily": "Daily route",
+    "weeklyNote": "Only the Weekly Challenge counts here, and streaks are in weeks."
   },
   "world": {
     "title": "The world today",
     "top": "You are in the top {percent}",
-    "players": "Players finished: {count}"
+    "players": "Players finished: {count}",
+    "week": "The world this week"
   },
   "account": {
     "signIn": "Sign in",
@@ -278,5 +288,95 @@
     "lose": "They replace the games on this device ({count}). This can't be undone.",
     "confirm": "Move the stats",
     "cancel": "Cancel"
+  },
+  "rules": {
+    "avoid": "Without going through {name}",
+    "coast": "Only through countries with a coast",
+    "border": "Only through countries that border {name}"
+  },
+  "continents": {
+    "africa": "Africa",
+    "asia": "Asia",
+    "europe": "Europe",
+    "north_america": "North America",
+    "south_america": "South America",
+    "oceania": "Oceania"
+  },
+  "practice": {
+    "note": "Play as much as you like. Practice never changes your stats.",
+    "start": "Start",
+    "end": "End",
+    "random": "Random",
+    "continent": "One continent only",
+    "anywhere": "Anywhere",
+    "avoid": "Don't go through",
+    "avoidToo": "And don't go through",
+    "nothing": "Nothing",
+    "extra": "Extra guesses",
+    "extraNote": "How many guesses you get beyond the shortest answer.",
+    "default": "Default",
+    "none": "None",
+    "unlimited": "Unlimited",
+    "begin": "Start playing",
+    "change": "Change the settings"
+  },
+  "archive": {
+    "note": "Every past route is free. They don't change your stats or your streak.",
+    "random": "Random past route",
+    "earlier": "Earlier month",
+    "later": "Later month",
+    "unplayed": "Not played",
+    "perfect": "Perfect",
+    "failed": "Not finished",
+    "playing": "Still open",
+    "legend": "★ Perfect · a number is extra guesses · ✕ not finished · … still open",
+    "another": "Another past route"
+  },
+  "bonus": {
+    "title": "Bonus rounds",
+    "match": "Match the facts",
+    "matchNote": "Pick what fits each country. We'll say how many are right, not which ones.",
+    "flag": "Flags",
+    "language": "Official languages",
+    "anthem": "National anthems",
+    "population": "Population",
+    "flagNumber": "Flag {number}",
+    "choose": "Choose",
+    "check": "Check",
+    "failed": "We couldn't check that. Try again.",
+    "allRight": "All correct!",
+    "right": "Correct: {right} of {total}",
+    "common": "Common Ground",
+    "commonNote": "{start} and {end} share two things. Name other countries that share both.",
+    "another": "Another country",
+    "yes": "Yes: {name}",
+    "no": "Not {name}",
+    "found": "Found {found} of {total}",
+    "giveUp": "Show the answers"
+  },
+  "facts": {
+    "language": "Has {name} as an official language",
+    "border": "Borders {name}",
+    "continent": "Is in {name}",
+    "EU": "Is in the European Union",
+    "NATO": "Is in NATO",
+    "LAS": "Is in the Arab League",
+    "ASEAN": "Is in ASEAN",
+    "CW": "Is in the Commonwealth",
+    "OIC": "Is in the Organisation of Islamic Cooperation",
+    "G20": "Is in the G20",
+    "mediterranean": "Is on the Mediterranean Sea",
+    "red": "Is on the Red Sea",
+    "black": "Is on the Black Sea",
+    "caspian": "Is on the Caspian Sea",
+    "baltic": "Is on the Baltic Sea",
+    "EUR": "Uses the euro",
+    "CFA": "Uses the CFA franc",
+    "landlocked": "Has no coast",
+    "left": "Drives on the left",
+    "soviet": "Was part of the Soviet Union",
+    "neighbours": "Has 6 or more neighbours",
+    "big": "Has 50 million people or more",
+    "small": "Has 5 million people or fewer"
   }
 }

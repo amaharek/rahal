@@ -1,9 +1,10 @@
 import uuid
+from typing import Literal
 
 from fastapi import APIRouter, Response
 
 from .. import accounts, stats
-from ..clock import Today
+from ..clock import Today, week_of
 from ..db import Db
 from ..games import get_pack, own_game
 from ..limits import at_most
@@ -59,8 +60,15 @@ async def use_code(code: str, db: Db, player: MaybePlayer, response: Response) -
 
 
 @router.get("/stats")
-async def my_stats(db: Db, player: MaybePlayer, today: Today, map: str = "world") -> StatsOut:
-    return await stats.of_player(db, player, get_pack(map).id, today)
+async def my_stats(
+    db: Db,
+    player: MaybePlayer,
+    today: Today,
+    map: str = "world",
+    mode: Literal["daily", "weekly"] = "daily",
+) -> StatsOut:
+    day = week_of(today) if mode == "weekly" else today
+    return await stats.of_player(db, player, get_pack(map).id, day, mode)
 
 
 @router.get("/games/{game_id}/standing")

@@ -36,6 +36,8 @@ class PlannedRoute(Base):
     start: Mapped[str] = mapped_column(String(8))
     end: Mapped[str] = mapped_column(String(8))
     blocked: Mapped[list[str]] = mapped_column(JSONB, default=list)
+    # The Weekly Challenge's special rule.
+    rule: Mapped[dict[str, Any] | None] = mapped_column(JSONB(none_as_null=True))
 
 
 class Game(Base):
@@ -62,6 +64,7 @@ class Game(Base):
     start: Mapped[str] = mapped_column(String(8))
     end: Mapped[str] = mapped_column(String(8))
     blocked: Mapped[list[str]] = mapped_column(JSONB, default=list)
+    rule: Mapped[dict[str, Any] | None] = mapped_column(JSONB(none_as_null=True))
     limit: Mapped[int | None]
     lang: Mapped[str] = mapped_column(String(2))
     guesses: Mapped[list[dict[str, str]]] = mapped_column(JSONB, default=list)

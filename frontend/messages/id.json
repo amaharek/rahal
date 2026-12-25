@@ -16,18 +16,25 @@
     "feedback": "Hubungi kami",
     "privacy": "Privasi",
     "stats": "Statistik saya",
-    "account": "Akun"
+    "account": "Akun",
+    "practice": "Latihan",
+    "archive": "Arsip",
+    "weekly": "Tantangan Mingguan",
+    "maps": "Peta"
   },
   "list": {
     "comma": ", "
   },
   "maps": {
-    "world": "Dunia",
-    "egypt": "Mesir",
-    "saudi": "Arab Saudi",
-    "iraq": "Irak",
-    "tunisia": "Tunisia",
-    "label": "Peta"
+    "label": "Peta",
+    "pinned": "Disematkan",
+    "everywhere": "Seluruh dunia",
+    "note": "Setiap peta punya rute harian, arsip, dan statistik sendiri.",
+    "search": "Cari peta",
+    "none": "Tidak ada peta dengan nama itu.",
+    "size": "Jumlah tempat: {count}",
+    "play": "Main",
+    "pin": "Sematkan"
   },
   "game": {
     "loading": "Menyiapkan rute…",
@@ -244,12 +251,15 @@
     "hinted": "Dengan petunjuk",
     "note": "Hanya rute harian yang dihitung. Latihan dan arsip tidak mengubah angka ini.",
     "share": "Salin statistik saya",
-    "guest": "Statistik Anda hanya ada di perangkat ini. Agar tersimpan selamanya:"
+    "guest": "Statistik Anda hanya ada di perangkat ini. Agar tersimpan selamanya:",
+    "daily": "Rute harian",
+    "weeklyNote": "Di sini hanya Tantangan Mingguan yang dihitung, dan rentetan dihitung per minggu."
   },
   "world": {
     "title": "Dunia hari ini",
     "top": "Anda termasuk {percent} teratas",
-    "players": "Pemain yang selesai: {count}"
+    "players": "Pemain yang selesai: {count}",
+    "week": "Dunia minggu ini"
   },
   "account": {
     "signIn": "Masuk",
@@ -278,5 +288,95 @@
     "lose": "Menggantikan permainan di perangkat ini ({count}). Tidak bisa dibatalkan.",
     "confirm": "Pindahkan statistik",
     "cancel": "Batal"
+  },
+  "rules": {
+    "avoid": "Tanpa melewati {name}",
+    "coast": "Hanya lewat negara yang punya pantai",
+    "border": "Hanya lewat negara yang berbatasan dengan {name}"
+  },
+  "continents": {
+    "africa": "Afrika",
+    "asia": "Asia",
+    "europe": "Eropa",
+    "north_america": "Amerika Utara",
+    "south_america": "Amerika Selatan",
+    "oceania": "Oseania"
+  },
+  "practice": {
+    "note": "Main sesuka Anda. Latihan tidak mengubah statistik.",
+    "start": "Awal",
+    "end": "Akhir",
+    "random": "Acak",
+    "continent": "Satu benua saja",
+    "anywhere": "Di mana saja",
+    "avoid": "Jangan lewat",
+    "avoidToo": "Jangan lewat juga",
+    "nothing": "Tidak ada",
+    "extra": "Tebakan tambahan",
+    "extraNote": "Berapa tebakan di luar jawaban terpendek.",
+    "default": "Biasa",
+    "none": "Tidak ada",
+    "unlimited": "Tanpa batas",
+    "begin": "Mulai",
+    "change": "Ubah pengaturan"
+  },
+  "archive": {
+    "note": "Semua rute lama gratis. Tidak mengubah statistik atau rentetan Anda.",
+    "random": "Rute lama acak",
+    "earlier": "Bulan sebelumnya",
+    "later": "Bulan berikutnya",
+    "unplayed": "Belum dimainkan",
+    "perfect": "Sempurna",
+    "failed": "Tidak selesai",
+    "playing": "Masih berjalan",
+    "legend": "★ Sempurna · angka adalah tebakan berlebih · ✕ tidak selesai · … masih berjalan",
+    "another": "Rute lain dari arsip"
+  },
+  "bonus": {
+    "title": "Babak bonus",
+    "match": "Cocokkan fakta",
+    "matchNote": "Pilih yang sesuai untuk tiap negara. Kami memberi tahu berapa yang benar, bukan yang mana.",
+    "flag": "Bendera",
+    "language": "Bahasa resmi",
+    "anthem": "Lagu kebangsaan",
+    "population": "Jumlah penduduk",
+    "flagNumber": "Bendera {number}",
+    "choose": "Pilih",
+    "check": "Periksa",
+    "failed": "Gagal memeriksa. Coba lagi.",
+    "allRight": "Semua benar!",
+    "right": "Benar: {right} dari {total}",
+    "common": "Titik temu",
+    "commonNote": "{start} dan {end} punya dua kesamaan. Sebutkan negara lain yang punya keduanya.",
+    "another": "Negara lain",
+    "yes": "Ya: {name}",
+    "no": "Bukan {name}",
+    "found": "Ditemukan {found} dari {total}",
+    "giveUp": "Lihat jawabannya"
+  },
+  "facts": {
+    "language": "Bahasa resminya antara lain {name}",
+    "border": "Berbatasan dengan {name}",
+    "continent": "Terletak di {name}",
+    "EU": "Anggota Uni Eropa",
+    "NATO": "Anggota NATO",
+    "LAS": "Anggota Liga Arab",
+    "ASEAN": "Anggota ASEAN",
+    "CW": "Anggota Persemakmuran",
+    "OIC": "Anggota Organisasi Kerja Sama Islam",
+    "G20": "Anggota G20",
+    "mediterranean": "Di tepi Laut Tengah",
+    "red": "Di tepi Laut Merah",
+    "black": "Di tepi Laut Hitam",
+    "caspian": "Di tepi Laut Kaspia",
+    "baltic": "Di tepi Laut Baltik",
+    "EUR": "Memakai euro",
+    "CFA": "Memakai franc CFA",
+    "landlocked": "Tidak punya pantai",
+    "left": "Berkendara di sebelah kiri",
+    "soviet": "Pernah menjadi bagian Uni Soviet",
+    "neighbours": "Punya 6 tetangga atau lebih",
+    "big": "Berpenduduk 50 juta atau lebih",
+    "small": "Berpenduduk 5 juta atau kurang"
   }
 }

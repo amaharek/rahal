@@ -9,6 +9,10 @@ import { CountingChoice } from "./CountingChoice";
 
 const PAGES = [
   { href: "/", key: "daily" },
+  { href: "/practice", key: "practice" },
+  { href: "/archive", key: "archive" },
+  { href: "/weekly", key: "weekly" },
+  { href: "/maps", key: "maps" },
   { href: "/stats", key: "stats" },
   { href: "/help", key: "help" },
   { href: "/account", key: "account" },

@@ -8,3 +8,8 @@
 
 `packs/tunisia` and `packs/morocco` are derived from OpenStreetMap data, so those two packs are
 offered under the ODbL as well. The outlines are simplified, and names were corrected by hand.
+
+## Other material
+
+- `data/facts.yaml` is our own list of public facts, checked against Wikidata (CC0).
+- Flag images come from [flag-icons](https://github.com/lipis/flag-icons) 7.9.0, MIT licence. The build copies the licence next to them.

@@ -10,6 +10,8 @@ export type Prefs = {
   /** Harder ways to play. Only one can be on at a time (R-25). */
   level: "normal" | "hard" | "hidden";
   projection: "even" | "mercator";
+  /** Pinned maps, by id, with commas between. */
+  pins: string;
   introduced: boolean;
 };
 
@@ -19,6 +21,7 @@ const DEFAULTS: Prefs = {
   counting: "ask",
   level: "normal",
   projection: "even",
+  pins: "",
   introduced: false,
 };
 const listeners = new Set<() => void>();

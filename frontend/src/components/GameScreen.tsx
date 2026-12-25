@@ -9,6 +9,7 @@ import { usePref } from "@/lib/prefs";
 import type { Game, GameRequest, Guess } from "@/lib/types";
 import { type GameHandle, useGame } from "@/lib/useGame";
 import { useGameTitle } from "@/lib/words";
+import { BonusRounds } from "./BonusRounds";
 import { GameMap, type Land } from "./GameMap";
 import { GuessBox } from "./GuessBox";
 import { Intro } from "./Intro";
@@ -75,7 +76,12 @@ export function Board({
             {t("game.route", { start: nameOf(game.start), end: nameOf(game.end) })}
           </h1>
           {heading}
-          {game.blocked.length > 0 && game.blocked.length <= 4 && (
+          {game.rule && (
+            <p className="mt-1 rounded-lg bg-tint px-3 py-2 font-semibold" data-testid="rule">
+              {t(`rules.${game.rule.kind}`, { name: game.rule.unit ? nameOf(game.rule.unit) : "" })}
+            </p>
+          )}
+          {!game.rule && game.blocked.length > 0 && game.blocked.length <= 4 && (
             <p className="mt-1 text-soft">
               {t("game.avoid", { names: game.blocked.map(nameOf).join(t("list.comma")) })}
             </p>
@@ -93,7 +99,10 @@ export function Board({
         {!over && <Intro />}
         {over ? (
           <ResultPanel game={game} nameOf={nameOf} onAgain={onAgain ?? reopen}>
-            {game.day && <WorldChart game={game} />}
+            {(game.mode === "daily" || game.mode === "weekly") && <WorldChart game={game} />}
+            {game.map === "world" && (game.mode === "daily" || game.mode === "archive") && (
+              <BonusRounds game={game} places={places} />
+            )}
             {after?.(game)}
           </ResultPanel>
         ) : (

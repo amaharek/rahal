@@ -38,6 +38,12 @@ world:
   # Never a start or an end: territories and microstates few players know.
   not_endpoints: [GUF, ESH, HKG, MAC, GIB, MAF, SXM, GRL, VAT, SMR, AND, LIE, MCO, LUX, BRN, BHR, SGP, TLS, PNG, HTI, DOM, GBR, IRL, XKX]
 
+# How the map picker names and groups maps. A regional map takes its country's name.
+map_names:
+  world: {ar: العالم, ur: دنیا, fa: جهان, en: World, es: Mundo, tr: Dünya, fr: Monde, id: Dunia}
+groups:
+  arab: {ar: البلاد العربية, ur: عرب ممالک, fa: کشورهای عربی, en: Arab countries, es: Países árabes, tr: Arap ülkeleri, fr: Pays arabes, id: Negara Arab}
+
 names:
   CHN: {ar: الصين, en: China, ur: چین, fa: چین, es: China, tr: Çin, fr: Chine, id: Tiongkok}
   TWN: {es: Taiwán, tr: Tayvan}
@@ -93,16 +99,17 @@ aliases:
   BHS: {en: [The Bahamas], ar: [جزر البهاما, البهاما]}
 
 regional:
-  egypt: {country: EGY, source: natural_earth, count: 27}
-  saudi: {country: SAU, source: natural_earth, count: 13}
+  egypt: {group: arab, country: EGY, source: natural_earth, count: 27}
+  saudi: {group: arab, country: SAU, source: natural_earth, count: 13}
   iraq:
+    group: arab
     country: IRQ
     source: natural_earth
     count: 19
     # Halabja became the 19th governorate in 2025. Cut from Sulaymaniyah.
     carve: {from: IQ-SU, id: IQ-HA, source: gb_irq_adm2, shape: Halabcha}
-  tunisia: {country: TUN, source: gb_tun_adm1, count: 24}
-  morocco: {country: MAR, source: gb_mar_adm1, count: 12}
+  tunisia: {group: arab, country: TUN, source: gb_tun_adm1, count: 24}
+  morocco: {group: arab, country: MAR, source: gb_mar_adm1, count: 12}
 
 regional_names:
   # Partial entries only fix the languages they list.

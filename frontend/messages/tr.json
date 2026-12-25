@@ -16,18 +16,25 @@
     "feedback": "Bize yaz",
     "privacy": "Gizlilik",
     "stats": "İstatistiklerim",
-    "account": "Hesap"
+    "account": "Hesap",
+    "practice": "Alıştırma",
+    "archive": "Arşiv",
+    "weekly": "Haftanın meydan okuması",
+    "maps": "Haritalar"
   },
   "list": {
     "comma": ", "
   },
   "maps": {
-    "world": "Dünya",
-    "egypt": "Mısır",
-    "saudi": "Suudi Arabistan",
-    "iraq": "Irak",
-    "tunisia": "Tunus",
-    "label": "Harita"
+    "label": "Harita",
+    "pinned": "Sabitlenenler",
+    "everywhere": "Bütün dünya",
+    "note": "Her haritanın kendi günlük rotası, arşivi ve istatistikleri var.",
+    "search": "Harita ara",
+    "none": "Bu adda bir harita yok.",
+    "size": "Yer sayısı: {count}",
+    "play": "Oyna",
+    "pin": "Sabitle"
   },
   "game": {
     "loading": "Rota hazırlanıyor…",
@@ -244,12 +251,15 @@
     "hinted": "İpuçlu",
     "note": "Yalnızca günlük rota sayılır. Alıştırma ve arşiv bu sayıları değiştirmez.",
     "share": "İstatistiklerimi kopyala",
-    "guest": "İstatistiklerin yalnızca bu cihazda. Kalıcı olması için:"
+    "guest": "İstatistiklerin yalnızca bu cihazda. Kalıcı olması için:",
+    "daily": "Günlük rota",
+    "weeklyNote": "Burada yalnızca haftalık meydan okuma sayılır, seriler hafta hesabıyladır."
   },
   "world": {
     "title": "Bugün dünya",
     "top": "En iyi {percent} içindesin",
-    "players": "Bitiren oyuncu: {count}"
+    "players": "Bitiren oyuncu: {count}",
+    "week": "Bu hafta dünya"
   },
   "account": {
     "signIn": "Giriş yap",
@@ -278,5 +288,95 @@
     "lose": "Bu cihazdaki oyunların yerini alır ({count}). Geri alınamaz.",
     "confirm": "İstatistikleri taşı",
     "cancel": "Vazgeç"
+  },
+  "rules": {
+    "avoid": "Şuradan geçmeden: {name}",
+    "coast": "Yalnızca kıyısı olan ülkelerden",
+    "border": "Yalnızca şu ülkeye komşu olanlardan: {name}"
+  },
+  "continents": {
+    "africa": "Afrika",
+    "asia": "Asya",
+    "europe": "Avrupa",
+    "north_america": "Kuzey Amerika",
+    "south_america": "Güney Amerika",
+    "oceania": "Okyanusya"
+  },
+  "practice": {
+    "note": "İstediğin kadar oyna. Alıştırma istatistiklerini değiştirmez.",
+    "start": "Başlangıç",
+    "end": "Bitiş",
+    "random": "Rastgele",
+    "continent": "Tek kıta",
+    "anywhere": "Her yer",
+    "avoid": "Şuradan geçme",
+    "avoidToo": "Şuradan da geçme",
+    "nothing": "Yok",
+    "extra": "Fazladan tahmin",
+    "extraNote": "En kısa cevabın üstüne kaç tahmin hakkın olsun.",
+    "default": "Normal",
+    "none": "Yok",
+    "unlimited": "Sınırsız",
+    "begin": "Başla",
+    "change": "Ayarları değiştir"
+  },
+  "archive": {
+    "note": "Bütün eski rotalar ücretsiz. İstatistiklerini ve serini değiştirmezler.",
+    "random": "Rastgele eski rota",
+    "earlier": "Önceki ay",
+    "later": "Sonraki ay",
+    "unplayed": "Oynanmadı",
+    "perfect": "Mükemmel",
+    "failed": "Tamamlanmadı",
+    "playing": "Sürüyor",
+    "legend": "★ Mükemmel · sayı fazladan tahmindir · ✕ tamamlanmadı · … sürüyor",
+    "another": "Arşivden başka bir rota"
+  },
+  "bonus": {
+    "title": "Ek turlar",
+    "match": "Bilgileri eşleştir",
+    "matchNote": "Her ülkeye uyanı seç. Kaç doğru olduğunu söyleriz, hangileri olduğunu değil.",
+    "flag": "Bayraklar",
+    "language": "Resmî diller",
+    "anthem": "Millî marşlar",
+    "population": "Nüfus",
+    "flagNumber": "Bayrak {number}",
+    "choose": "Seç",
+    "check": "Denetle",
+    "failed": "Denetleyemedik. Yeniden dene.",
+    "allRight": "Hepsi doğru!",
+    "right": "Doğru: {right} / {total}",
+    "common": "Ortak nokta",
+    "commonNote": "İki ülkenin iki ortak yanı var: {start} ve {end}. İkisini de paylaşan başka ülkeler söyle.",
+    "another": "Başka bir ülke",
+    "yes": "Evet: {name}",
+    "no": "Olmadı: {name}",
+    "found": "Bulunan: {found} / {total}",
+    "giveUp": "Cevapları göster"
+  },
+  "facts": {
+    "language": "Resmî dillerinden biri: {name}",
+    "border": "Şuna komşu: {name}",
+    "continent": "Kıtası: {name}",
+    "EU": "Avrupa Birliği üyesi",
+    "NATO": "NATO üyesi",
+    "LAS": "Arap Birliği üyesi",
+    "ASEAN": "ASEAN üyesi",
+    "CW": "İngiliz Milletler Topluluğu üyesi",
+    "OIC": "İslam İşbirliği Teşkilatı üyesi",
+    "G20": "G20 üyesi",
+    "mediterranean": "Akdeniz'e kıyısı var",
+    "red": "Kızıldeniz'e kıyısı var",
+    "black": "Karadeniz'e kıyısı var",
+    "caspian": "Hazar Denizi'ne kıyısı var",
+    "baltic": "Baltık Denizi'ne kıyısı var",
+    "EUR": "Avro kullanıyor",
+    "CFA": "CFA frangı kullanıyor",
+    "landlocked": "Denize kıyısı yok",
+    "left": "Trafik soldan akıyor",
+    "soviet": "Sovyetler Birliği'nin parçasıydı",
+    "neighbours": "6 ya da daha çok komşusu var",
+    "big": "Nüfusu 50 milyon ya da daha çok",
+    "small": "Nüfusu 5 milyon ya da daha az"
   }
 }

@@ -170,8 +170,31 @@
    "IQ-TS#1"
   ]
  ],
+ "group": {
+  "id": "arab",
+  "names": {
+   "ar": "البلاد العربية",
+   "en": "Arab countries",
+   "es": "Países árabes",
+   "fa": "کشورهای عربی",
+   "fr": "Pays arabes",
+   "id": "Negara Arab",
+   "tr": "Arap ülkeleri",
+   "ur": "عرب ممالک"
+  }
+ },
  "id": "iraq",
  "kind": "region",
+ "names": {
+  "ar": "العراق",
+  "en": "Iraq",
+  "es": "Irak",
+  "fa": "عراق",
+  "fr": "Irak",
+  "id": "Irak",
+  "tr": "Irak",
+  "ur": "عراق"
+ },
  "released": true,
  "units": {
   "IQ-AN": {

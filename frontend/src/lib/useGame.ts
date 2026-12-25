@@ -28,7 +28,7 @@ export function useGame(request: GameRequest, endpoint = "/games"): GameHandle {
   const hard = level === "hard";
   // Read once the page has loaded, so a game never opens with the wrong difficulty.
   const ready = level !== undefined;
-  const asked = JSON.stringify({ ...request, lang, hard });
+  const asked = JSON.stringify({ hard, ...request, lang });
   const opened = useRef("");
 
   useEffect(() => {

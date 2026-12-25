@@ -34,26 +34,31 @@ def _buckets(counts: Counter[tuple[str, bool]]) -> list[Bucket]:
     ]
 
 
-def streaks(won_days: Iterable[date], today: date) -> tuple[int, int]:
-    """Days in a row with a win: now, and the longest ever. Today still counts as open."""
+def streaks(won_days: Iterable[date], today: date, step: int = 1) -> tuple[int, int]:
+    """Days in a row with a win: now, and the longest ever. Today still counts as open.
+
+    The Weekly Challenge counts weeks instead, with `step` 7 and Mondays for days.
+    """
     best = run = 0
     last: date | None = None
     for day in sorted(won_days):
-        run = run + 1 if last and day - last == timedelta(days=1) else 1
+        run = run + 1 if last and day - last == timedelta(days=step) else 1
         best, last = max(best, run), day
-    alive = last is not None and today - last <= timedelta(days=1)
+    alive = last is not None and today - last <= timedelta(days=step)
     return (run if alive else 0), best
 
 
-async def of_player(db: Db, player: Player | None, map_id: str, today: date) -> StatsOut:
-    """Only the daily counts. Practice and archive games never change these numbers."""
+async def of_player(
+    db: Db, player: Player | None, map_id: str, today: date, mode: str = "daily"
+) -> StatsOut:
+    """For the daily or the weekly. Practice and archive games never change these numbers."""
     games = (
         (
             await db.scalars(
                 select(Game)
                 .where(
                     Game.player_id == player.id,
-                    Game.mode == "daily",
+                    Game.mode == mode,
                     Game.map_id == map_id,
                     Game.status != "playing",
                 )
@@ -64,7 +69,7 @@ async def of_player(db: Db, player: Player | None, map_id: str, today: date) -> 
         else []
     )
     won = [g for g in games if g.status == "won"]
-    streak, best = streaks([g.day for g in won if g.day], today)
+    streak, best = streaks([g.day for g in won if g.day], today, 7 if mode == "weekly" else 1)
     counts = Counter((outcome(g.status, g.perfect, g.extra), g.hints > 0) for g in games)
     return StatsOut(
         played=len(games),

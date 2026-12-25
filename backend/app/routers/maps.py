@@ -12,10 +12,17 @@ DAY = "public, max-age=86400"
 
 
 @router.get("")
-async def all_maps(response: Response) -> list[dict[str, Any]]:
+async def all_maps(lang: Lang, response: Response) -> list[dict[str, Any]]:
+    """Everything here comes from the packs, so a new map needs data and no code (R-23)."""
     response.headers["Cache-Control"] = "public, max-age=300"
     return [
-        {"id": p.id, "kind": p.kind, "country": p.country, "size": len(p.units)}
+        {
+            "id": p.id,
+            "name": p.names[lang],
+            "en": p.names["en"],
+            "group": p.group["names"][lang] if p.group else None,
+            "size": len(p.units),
+        }
         for p in packs().values()
     ]
 

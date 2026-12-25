@@ -30,6 +30,26 @@ class Unit:
 
 
 @dataclass(frozen=True)
+class Facts:
+    """What the bonus rounds ask about (PRD R-21, R-22). Only the world map has these."""
+
+    countries: frozenset[str]
+    languages: dict[str, tuple[str, ...]]
+    anthems: dict[str, dict[str, str]]
+    # Such as "org:EU" or "language:ar", with the countries it is true for.
+    shared: dict[str, frozenset[str]]
+
+    @classmethod
+    def from_json(cls, facts: dict[str, Any]) -> "Facts":
+        return cls(
+            countries=frozenset(facts["countries"]),
+            languages={c: tuple(v) for c, v in facts["languages"].items()},
+            anthems=facts["anthems"],
+            shared={k: frozenset(v) for k, v in facts["shared"].items()},
+        )
+
+
+@dataclass(frozen=True)
 class MapPack:
     id: str
     kind: str
@@ -38,9 +58,17 @@ class MapPack:
     neighbours: dict[str, frozenset[str]]
     shapes: dict[str, dict[str, Any]] = field(repr=False, default_factory=dict)
     country: str | None = None
+    names: dict[str, str] = field(default_factory=dict)
+    group: dict[str, Any] | None = None
+    facts: Facts | None = None
 
     @classmethod
-    def from_json(cls, pack: dict[str, Any], shapes: dict[str, Any] | None = None) -> "MapPack":
+    def from_json(
+        cls,
+        pack: dict[str, Any],
+        shapes: dict[str, Any] | None = None,
+        facts: dict[str, Any] | None = None,
+    ) -> "MapPack":
         units = {
             uid: Unit(id=uid, **{**u, "pieces": tuple(u["pieces"])})
             for uid, u in pack["units"].items()
@@ -54,6 +82,9 @@ class MapPack:
             kind=pack["kind"],
             released=pack["released"],
             country=pack.get("country"),
+            names=pack.get("names", {}),
+            group=pack.get("group"),
+            facts=Facts.from_json(facts) if facts else None,
             units=units,
             neighbours={p: frozenset(n) for p, n in touching.items()},
             shapes={f["id"]: f["geometry"] for f in (shapes or {"features": []})["features"]},
@@ -88,6 +119,8 @@ def load_packs(folder: Path) -> dict[str, MapPack]:
     packs = {}
     for path in sorted(folder.glob("*/pack.json")):
         shapes = json.loads((path.parent / "shapes.json").read_text("utf-8"))
-        pack = MapPack.from_json(json.loads(path.read_text("utf-8")), shapes)
+        extra = path.parent / "facts.json"
+        facts = json.loads(extra.read_text("utf-8")) if extra.exists() else None
+        pack = MapPack.from_json(json.loads(path.read_text("utf-8")), shapes, facts)
         packs[pack.id] = pack
     return packs

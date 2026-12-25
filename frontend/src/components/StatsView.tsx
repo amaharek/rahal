@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { LANGUAGES, type Locale } from "@/i18n/languages";
 import { Link } from "@/i18n/routing";
 import { type ApiError, api } from "@/lib/api";
+import { useMaps } from "@/lib/maps";
 import { useNumber } from "@/lib/numbers";
 import { isolate } from "@/lib/share";
 import type { Me, Stats } from "@/lib/types";
@@ -17,14 +18,18 @@ export function StatsView() {
   const n = useNumber();
   const rtl = LANGUAGES[useLocale() as Locale].dir === "rtl";
   const [map, setMap] = useState("world");
+  const [weekly, setWeekly] = useState(false);
+  const mapName = useMaps().find((m) => m.id === map)?.name ?? "";
   const [stats, setStats] = useState<Stats | null>(null);
   const [me, setMe] = useState<Me | null>(null);
   const [error, setError] = useState("");
 
   useEffect(() => {
     setError("");
-    api<Stats>(`/stats?map=${map}`).then(setStats, (e: ApiError) => setError(e.code));
-  }, [map]);
+    api<Stats>(weekly ? "/stats?mode=weekly" : `/stats?map=${map}`).then(setStats, (e: ApiError) =>
+      setError(e.code),
+    );
+  }, [map, weekly]);
   useEffect(() => {
     api<Me>("/me").then(setMe, () => {});
   }, []);
@@ -44,7 +49,7 @@ export function StatsView() {
   const text =
     cards &&
     [
-      `${t("app.name")} · ${t("stats.title")} · ${t(`maps.${map}`)}`,
+      `${t("app.name")} · ${t("stats.title")} · ${weekly ? t("nav.weekly") : mapName}`,
       ...cards.map(([key, value]) => `${rtl ? "\u200f" : ""}${t(`stats.${key}`)}: ${value}`),
       typeof window === "undefined" ? "" : window.location.origin,
     ].join("\n");
@@ -53,7 +58,20 @@ export function StatsView() {
     <div className="page space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="font-bold text-2xl">{t("stats.title")}</h1>
-        <MapSelect value={map} onChange={setMap} />
+        {!weekly && <MapSelect value={map} onChange={setMap} />}
+      </div>
+      <div className="flex gap-2">
+        {[false, true].map((choice) => (
+          <button
+            key={String(choice)}
+            type="button"
+            className="btn aria-pressed:border-brand aria-pressed:bg-brand aria-pressed:text-on-brand"
+            aria-pressed={weekly === choice}
+            onClick={() => setWeekly(choice)}
+          >
+            {t(choice ? "nav.weekly" : "stats.daily")}
+          </button>
+        ))}
       </div>
       {error && (
         <p role="alert" className="font-semibold text-bad">
@@ -86,7 +104,7 @@ export function StatsView() {
             </h2>
             <ResultBars results={stats.results} />
           </section>
-          <p className="text-soft">{t("stats.note")}</p>
+          <p className="text-soft">{t(weekly ? "stats.weeklyNote" : "stats.note")}</p>
           <ShareButtons text={text ?? ""} label={t("stats.share")} />
         </>
       )}

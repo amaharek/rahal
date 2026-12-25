@@ -10,13 +10,23 @@ Lang = Literal["ar", "ur", "fa", "en", "es", "tr", "fr", "id"]
 
 
 class NewGame(BaseModel):
-    mode: Literal["daily", "shared"]
+    """Which game to open. Only practice uses everything; a daily needs just the map."""
+
+    mode: Literal["daily", "shared", "practice", "archive", "weekly"]
     map: str = "world"
     lang: Lang = "ar"
     start: str | None = None
     end: str | None = None
     blocked: list[str] = Field(default=[], max_length=300)
     hard: bool = False
+    day: date | None = None
+    continent: str | None = None
+    extra: Literal["default", "none", "unlimited"] = "default"
+
+
+class Rule(BaseModel):
+    kind: str
+    unit: str | None
 
 
 class NewGuess(BaseModel):
@@ -56,6 +66,7 @@ class GameOut(BaseModel):
     start: str
     end: str
     blocked: list[str]
+    rule: Rule | None
     limit: int | None
     hard: bool
     status: str
@@ -124,3 +135,49 @@ class Standing(BaseModel):
     results: list[Bucket]
     mine: str
     top_percent: int
+
+
+class ArchiveDay(BaseModel):
+    """`result` is a bucket key, or `playing`, or nothing when the day wasn't played."""
+
+    day: date
+    number: int
+    result: str | None
+
+
+class RandomDay(BaseModel):
+    day: date
+
+
+class MatchRound(BaseModel):
+    kind: str
+    units: list[str]
+    options: list[Any]
+
+
+class CommonRound(BaseModel):
+    facts: list[str]
+    total: int
+
+
+class BonusOut(BaseModel):
+    match: list[MatchRound]
+    common: CommonRound | None
+
+
+class Picks(BaseModel):
+    kind: str
+    picks: dict[str, int] = Field(max_length=10)
+
+
+class Score(BaseModel):
+    right: int
+    total: int
+
+
+class Verdict(BaseModel):
+    right: bool
+
+
+class Answers(BaseModel):
+    answers: list[str]

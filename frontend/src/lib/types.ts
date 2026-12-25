@@ -24,6 +24,7 @@ export type Game = {
   start: string;
   end: string;
   blocked: string[];
+  rule: { kind: "avoid" | "coast" | "border"; unit: string | null } | null;
   limit: number | null;
   hard: boolean;
   status: Status;
@@ -40,6 +41,11 @@ export type GameRequest = {
   start?: string;
   end?: string;
   blocked?: string[];
+  day?: string;
+  continent?: string;
+  extra?: "default" | "none" | "unlimited";
+  /** Only practice sets this. Everywhere else the choice in Settings counts. */
+  hard?: boolean;
 };
 
 export type Place = {
@@ -66,6 +72,16 @@ export type Stats = {
   last_ten: boolean[];
   results: Bucket[];
 };
+
+export type ArchiveDay = { day: string; number: number; result: string | null };
+
+export type MatchRound =
+  | { kind: "flag"; units: string[]; options: string[] }
+  | { kind: "language"; units: string[]; options: string[][] }
+  | { kind: "anthem"; units: string[]; options: { title: string; ar?: string }[] }
+  | { kind: "population"; units: string[]; options: number[] };
+
+export type Bonus = { match: MatchRound[]; common: { facts: string[]; total: number } | null };
 
 export type Standing = { players: number; results: Bucket[]; mine: string; top_percent: number };
 export type Me = { signed_in: boolean; games: number };

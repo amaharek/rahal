@@ -5,7 +5,7 @@ RUN --mount=type=cache,target=/root/.npm npm ci --no-audit --no-fund
 
 FROM deps AS dev
 ENV NEXT_TELEMETRY_DISABLED=1
-CMD ["npx", "next", "dev", "--hostname", "0.0.0.0"]
+CMD ["npm", "run", "dev", "--", "--hostname", "0.0.0.0"]
 
 FROM deps AS build
 ENV NEXT_TELEMETRY_DISABLED=1

@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { expect, type Page } from "@playwright/test";
 
-type Unit = { names: Record<string, string>; pieces: string[]; endpoint: boolean; coast?: boolean };
+type Unit = { flag: string | null; names: Record<string, string>; pieces: string[]; endpoint: boolean; coast?: boolean };
 type Pack = { units: Record<string, Unit>; edges: [string, string][] };
 
 const packs = new Map<string, Pack>();
@@ -50,7 +50,7 @@ export function watchGame(page: Page) {
     const body = await r.json().catch(() => null);
     if (body?.start) seen.push(body);
   });
-  return seen as { start: string; end: string; blocked: string[]; map: string; limit: number }[];
+  return seen as { id: string; start: string; end: string; blocked: string[]; map: string; limit: number }[];
 }
 
 export async function guess(page: Page, text: string) {

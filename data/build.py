@@ -130,7 +130,7 @@ def write(map_id: str, pack: dict, shapes: dict) -> None:
     print(f"{map_id}: {len(pack['units'])} units, {len(pack['edges'])} borders, {size} KB")
 
 
-def build_world(src: dict, cfg: dict) -> None:
+def build_world(src: dict, cfg: dict) -> dict:
     rules = cfg["world"]
     merge = dict(rules["merge"])
     if cfg["switches"]["western_sahara"] == "morocco":
@@ -205,11 +205,42 @@ def build_world(src: dict, cfg: dict) -> None:
     pack = {
         "id": "world",
         "kind": "world",
+        "names": cfg["map_names"]["world"],
         "released": "world" in cfg["released_maps"],
         "units": units,
         "edges": sorted(map(list, edges)),
     }
     write("world", pack, simplified({rename(c): g for c, g in shapes.items()}, 0.08, 2))
+    write_facts(units)
+    return {uid: u["names"] for uid, u in units.items()}
+
+
+def write_facts(units: dict) -> None:
+    """Checks the hand-made facts against the map, and adds what the map already knows."""
+    facts = yaml.safe_load((HERE / "facts.yaml").read_text())
+    countries = set(facts["languages"]) | set(facts["also_countries"])
+    shared = {key: set(members) for key, members in facts["shared"].items()}
+    shared["landlocked"] = {c for c in countries if not units[c]["coast"]}
+    for country, languages in facts["languages"].items():
+        for language in languages:
+            shared.setdefault(f"language:{language}", set()).add(country)
+    named = [*countries, *facts["anthems"], *(c for m in shared.values() for c in m)]
+    if unknown := {c for c in named if c not in units}:
+        sys.exit(f"facts.yaml names countries that aren't on the map: {sorted(unknown)}")
+    if strays := {c for m in shared.values() for c in m} - countries:
+        sys.exit(f"facts.yaml needs a language entry for {sorted(strays)}")
+    out = {
+        "countries": sorted(countries),
+        "languages": {
+            c: v for c, v in facts["languages"].items() if c not in facts["partial"]
+        },
+        "anthems": {
+            c: v if isinstance(v, dict) else {"title": v} for c, v in facts["anthems"].items()
+        },
+        "shared": {k: sorted(v) for k, v in sorted(shared.items()) if len(v) > 1},
+    }
+    text = json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True)
+    (PACKS / "world" / "facts.json").write_text(text + "\n")
 
 
 def clean(name: str, lang: str) -> str:
@@ -217,7 +248,7 @@ def clean(name: str, lang: str) -> str:
     return out[:1].upper() + out[1:] if out else name
 
 
-def build_region(map_id: str, src: dict, cfg: dict, admin1: list[dict]) -> None:
+def build_region(map_id: str, src: dict, cfg: dict, admin1: list[dict], world: dict) -> None:
     rules = cfg["regional"][map_id]
     natural = {
         f["properties"]["iso_3166_2"]: f
@@ -259,6 +290,8 @@ def build_region(map_id: str, src: dict, cfg: dict, admin1: list[dict]) -> None:
     pack = {
         "id": map_id,
         "kind": "region",
+        "names": world[rules["country"]],
+        "group": {"id": rules["group"], "names": cfg["groups"][rules["group"]]},
         "country": rules["country"],
         "released": map_id in cfg["released_maps"],
         "units": units,
@@ -272,10 +305,10 @@ def main() -> None:
     sources = yaml.safe_load((HERE / "sources.yaml").read_text())
     with ThreadPoolExecutor() as pool:
         paths = dict(zip(sources, pool.map(fetch, sources, sources.values()), strict=True))
-    build_world(paths, cfg)
+    world = build_world(paths, cfg)
     admin1 = load(paths["ne_10m_admin1"])
     for map_id in cfg["regional"]:
-        build_region(map_id, paths, cfg, admin1)
+        build_region(map_id, paths, cfg, admin1, world)
 
 
 if __name__ == "__main__":

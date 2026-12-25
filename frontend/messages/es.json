@@ -16,18 +16,25 @@
     "feedback": "Escríbenos",
     "privacy": "Privacidad",
     "stats": "Mis datos",
-    "account": "Cuenta"
+    "account": "Cuenta",
+    "practice": "Práctica",
+    "archive": "Archivo",
+    "weekly": "Reto semanal",
+    "maps": "Mapas"
   },
   "list": {
     "comma": ", "
   },
   "maps": {
-    "world": "Mundo",
-    "egypt": "Egipto",
-    "saudi": "Arabia Saudí",
-    "iraq": "Irak",
-    "tunisia": "Túnez",
-    "label": "Mapa"
+    "label": "Mapa",
+    "pinned": "Fijados",
+    "everywhere": "Todo el mundo",
+    "note": "Cada mapa tiene su ruta diaria, su archivo y sus datos.",
+    "search": "Buscar un mapa",
+    "none": "Ningún mapa se llama así.",
+    "size": "Lugares: {count}",
+    "play": "Jugar",
+    "pin": "Fijar"
   },
   "game": {
     "loading": "Preparando la ruta…",
@@ -244,12 +251,15 @@
     "hinted": "Con pistas",
     "note": "Solo cuenta la ruta diaria. La práctica y el archivo no cambian estos números.",
     "share": "Copiar mis datos",
-    "guest": "Tus datos solo están en este dispositivo. Para conservarlos:"
+    "guest": "Tus datos solo están en este dispositivo. Para conservarlos:",
+    "daily": "Ruta diaria",
+    "weeklyNote": "Aquí solo cuenta el reto semanal, y las rachas son de semanas."
   },
   "world": {
     "title": "El mundo hoy",
     "top": "Estás en el mejor {percent}",
-    "players": "Jugadores que terminaron: {count}"
+    "players": "Jugadores que terminaron: {count}",
+    "week": "El mundo esta semana"
   },
   "account": {
     "signIn": "Entrar",
@@ -278,5 +288,95 @@
     "lose": "Sustituyen a las partidas de este dispositivo ({count}). No se puede deshacer.",
     "confirm": "Mover los datos",
     "cancel": "Cancelar"
+  },
+  "rules": {
+    "avoid": "Sin pasar por {name}",
+    "coast": "Solo por países con costa",
+    "border": "Solo por países que limitan con {name}"
+  },
+  "continents": {
+    "africa": "África",
+    "asia": "Asia",
+    "europe": "Europa",
+    "north_america": "América del Norte",
+    "south_america": "América del Sur",
+    "oceania": "Oceanía"
+  },
+  "practice": {
+    "note": "Juega todo lo que quieras. La práctica no cambia tus datos.",
+    "start": "Inicio",
+    "end": "Final",
+    "random": "Al azar",
+    "continent": "Un solo continente",
+    "anywhere": "Cualquier lugar",
+    "avoid": "No pasar por",
+    "avoidToo": "Ni tampoco por",
+    "nothing": "Nada",
+    "extra": "Intentos extra",
+    "extraNote": "Cuántos intentos tienes además de la respuesta más corta.",
+    "default": "Normal",
+    "none": "Ninguno",
+    "unlimited": "Sin límite",
+    "begin": "Empezar",
+    "change": "Cambiar los ajustes"
+  },
+  "archive": {
+    "note": "Todas las rutas anteriores son gratis. No cambian tus datos ni tu racha.",
+    "random": "Ruta anterior al azar",
+    "earlier": "Mes anterior",
+    "later": "Mes siguiente",
+    "unplayed": "Sin jugar",
+    "perfect": "Perfecto",
+    "failed": "Sin completar",
+    "playing": "Sin terminar",
+    "legend": "★ Perfecto · el número son intentos extra · ✕ sin completar · … sin terminar",
+    "another": "Otra ruta del archivo"
+  },
+  "bonus": {
+    "title": "Rondas extra",
+    "match": "Une los datos",
+    "matchNote": "Elige lo que corresponde a cada país. Te diremos cuántos aciertas, no cuáles.",
+    "flag": "Banderas",
+    "language": "Idiomas oficiales",
+    "anthem": "Himnos nacionales",
+    "population": "Población",
+    "flagNumber": "Bandera {number}",
+    "choose": "Elige",
+    "check": "Comprobar",
+    "failed": "No pudimos comprobarlo. Prueba otra vez.",
+    "allRight": "¡Todo correcto!",
+    "right": "Correctos: {right} de {total}",
+    "common": "Terreno común",
+    "commonNote": "{start} y {end} comparten dos cosas. Nombra otros países que compartan ambas.",
+    "another": "Otro país",
+    "yes": "Sí: {name}",
+    "no": "{name} no",
+    "found": "Encontrados: {found} de {total}",
+    "giveUp": "Ver las respuestas"
+  },
+  "facts": {
+    "language": "Tiene como idioma oficial: {name}",
+    "border": "Limita con {name}",
+    "continent": "Está en {name}",
+    "EU": "Está en la Unión Europea",
+    "NATO": "Está en la OTAN",
+    "LAS": "Está en la Liga Árabe",
+    "ASEAN": "Está en la ASEAN",
+    "CW": "Está en la Mancomunidad de Naciones",
+    "OIC": "Está en la Organización para la Cooperación Islámica",
+    "G20": "Está en el G20",
+    "mediterranean": "Da al mar Mediterráneo",
+    "red": "Da al mar Rojo",
+    "black": "Da al mar Negro",
+    "caspian": "Da al mar Caspio",
+    "baltic": "Da al mar Báltico",
+    "EUR": "Usa el euro",
+    "CFA": "Usa el franco CFA",
+    "landlocked": "No tiene costa",
+    "left": "Conduce por la izquierda",
+    "soviet": "Fue parte de la Unión Soviética",
+    "neighbours": "Tiene 6 vecinos o más",
+    "big": "Tiene 50 millones de habitantes o más",
+    "small": "Tiene 5 millones de habitantes o menos"
   }
 }

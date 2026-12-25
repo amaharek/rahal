@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { useMaps } from "./maps";
 import { useNumber } from "./numbers";
 import { isolate } from "./share";
 import type { Game, Result } from "./types";
@@ -15,14 +16,19 @@ export function useResultName(): (result: Pick<Result, "won" | "perfect" | "extr
   };
 }
 
+const NAMED = new Set(["weekly", "practice"]);
+
 /** A game's title, such as "رحّال #24". */
 export function useGameTitle(): (game: Game) => string {
   const t = useTranslations();
   const n = useNumber();
+  const maps = useMaps();
   return (game) => {
     const name = t("app.name");
-    const map = game.map === "world" ? "" : ` · ${t(`maps.${game.map}`)}`;
+    const place = game.map === "world" ? "" : maps.find((m) => m.id === game.map)?.name;
+    const map = place ? ` · ${place}` : "";
+    const mode = NAMED.has(game.mode) ? ` · ${t(`nav.${game.mode}`)}` : "";
     const number = game.number ? ` ${isolate(`#${n(game.number)}`)}` : "";
-    return `${name}${number}${map}`;
+    return `${name}${mode}${number}${map}`;
   };
 }

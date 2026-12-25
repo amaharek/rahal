@@ -1,0 +1,1780 @@
+{
+ "anthems": {
+  "ALB": {
+   "title": "Himni i Flamurit"
+  },
+  "ARE": {
+   "ar": "عيشي بلادي",
+   "title": "Ishy Bilady"
+  },
+  "ARG": {
+   "title": "Oíd, mortales"
+  },
+  "ARM": {
+   "title": "Mer Hayrenik"
+  },
+  "AUT": {
+   "title": "Land der Berge, Land am Strome"
+  },
+  "BEL": {
+   "title": "La Brabançonne"
+  },
+  "BEN": {
+   "title": "L'Aube nouvelle"
+  },
+  "BFA": {
+   "title": "Une seule nuit"
+  },
+  "BGR": {
+   "title": "Mila Rodino"
+  },
+  "BLZ": {
+   "title": "Land of the Free"
+  },
+  "BRA": {
+   "title": "Ouviram do Ipiranga"
+  },
+  "BWA": {
+   "title": "Fatshe leno la rona"
+  },
+  "CAF": {
+   "title": "La Renaissance"
+  },
+  "CHN": {
+   "ar": "مسيرة المتطوعين",
+   "title": "March of the Volunteers"
+  },
+  "CIV": {
+   "title": "L'Abidjanaise"
+  },
+  "COL": {
+   "title": "¡Oh gloria inmarcesible!"
+  },
+  "CRI": {
+   "title": "Noble patria, tu hermosa bandera"
+  },
+  "CUB": {
+   "title": "La Bayamesa"
+  },
+  "CZE": {
+   "title": "Kde domov můj"
+  },
+  "DEU": {
+   "title": "Einigkeit und Recht und Freiheit"
+  },
+  "DNK": {
+   "title": "Der er et yndigt land"
+  },
+  "DZA": {
+   "ar": "قسمًا",
+   "title": "Kassaman"
+  },
+  "ECU": {
+   "title": "Salve, oh Patria"
+  },
+  "EGY": {
+   "ar": "بلادي بلادي بلادي",
+   "title": "Bilady, Bilady, Bilady"
+  },
+  "ESP": {
+   "title": "La Marcha Real"
+  },
+  "EST": {
+   "title": "Mu isamaa, mu õnn ja rõõm"
+  },
+  "FIN": {
+   "title": "Maamme"
+  },
+  "FRA": {
+   "ar": "لا مارسييز",
+   "title": "La Marseillaise"
+  },
+  "GAB": {
+   "title": "La Concorde"
+  },
+  "GBR": {
+   "ar": "ليحفظ الله الملك",
+   "title": "God Save the King"
+  },
+  "GEO": {
+   "title": "Tavisupleba"
+  },
+  "GIN": {
+   "title": "Liberté"
+  },
+  "GNB": {
+   "title": "Esta é a Nossa Pátria Bem Amada"
+  },
+  "GRC": {
+   "ar": "نشيد الحرية",
+   "title": "Hymn to Liberty"
+  },
+  "HRV": {
+   "title": "Lijepa naša domovino"
+  },
+  "HTI": {
+   "title": "La Dessalinienne"
+  },
+  "HUN": {
+   "title": "Himnusz"
+  },
+  "IND": {
+   "title": "Jana Gana Mana"
+  },
+  "IRL": {
+   "title": "Amhrán na bhFiann"
+  },
+  "IRQ": {
+   "ar": "موطني",
+   "title": "Mawtini"
+  },
+  "ISR": {
+   "title": "Hatikvah"
+  },
+  "JPN": {
+   "title": "Kimigayo"
+  },
+  "KEN": {
+   "title": "Ee Mungu Nguvu Yetu"
+  },
+  "KHM": {
+   "title": "Nokor Reach"
+  },
+  "KOR": {
+   "title": "Aegukga"
+  },
+  "LBN": {
+   "ar": "كلنا للوطن",
+   "title": "Kulluna lil-Watan"
+  },
+  "LTU": {
+   "title": "Tautiška giesmė"
+  },
+  "LUX": {
+   "title": "Ons Heemecht"
+  },
+  "MAR": {
+   "ar": "النشيد الشريف",
+   "title": "Hymne chérifien"
+  },
+  "MDA": {
+   "title": "Limba noastră"
+  },
+  "MNE": {
+   "title": "Oj, svijetla majska zoro"
+  },
+  "MOZ": {
+   "title": "Pátria Amada"
+  },
+  "MRT": {
+   "ar": "بلاد الأباة الهداة الكرام",
+   "title": "Bilad al-Ubat al-Hudat al-Kiram"
+  },
+  "MYS": {
+   "title": "Negaraku"
+  },
+  "NER": {
+   "title": "L'Honneur de la patrie"
+  },
+  "NIC": {
+   "title": "Salve a ti"
+  },
+  "NLD": {
+   "title": "Wilhelmus"
+  },
+  "NOR": {
+   "title": "Ja, vi elsker dette landet"
+  },
+  "NPL": {
+   "title": "Sayaun Thunga Phulka"
+  },
+  "OMN": {
+   "ar": "السلام السلطاني",
+   "title": "As-Salam as-Sultani"
+  },
+  "PAK": {
+   "title": "Qaumi Taranah"
+  },
+  "PHL": {
+   "title": "Lupang Hinirang"
+  },
+  "POL": {
+   "title": "Mazurek Dąbrowskiego"
+  },
+  "PSE": {
+   "ar": "فدائي",
+   "title": "Fida'i"
+  },
+  "QAT": {
+   "ar": "السلام الأميري",
+   "title": "As-Salam al-Amiri"
+  },
+  "SAU": {
+   "ar": "سارعي للمجد والعلياء",
+   "title": "Sar'i lil-Majd wal-'Alya"
+  },
+  "SDN": {
+   "ar": "نحن جند الله جند الوطن",
+   "title": "Nahnu Jund Allah"
+  },
+  "SEN": {
+   "title": "Pincez tous vos koras, frappez les balafons"
+  },
+  "SLE": {
+   "title": "High We Exalt Thee, Realm of the Free"
+  },
+  "SOM": {
+   "title": "Qolobaa Calankeed"
+  },
+  "SRB": {
+   "title": "Bože pravde"
+  },
+  "SVK": {
+   "title": "Nad Tatrou sa blýska"
+  },
+  "SVN": {
+   "title": "Zdravljica"
+  },
+  "SWE": {
+   "title": "Du gamla, du fria"
+  },
+  "TGO": {
+   "title": "Terre de nos aïeux"
+  },
+  "TUN": {
+   "ar": "حماة الحمى",
+   "title": "Humat al-Hima"
+  },
+  "TUR": {
+   "ar": "نشيد الاستقلال",
+   "title": "İstiklâl Marşı"
+  },
+  "TZA": {
+   "title": "Mungu ibariki Afrika"
+  },
+  "USA": {
+   "title": "The Star-Spangled Banner"
+  },
+  "VEN": {
+   "title": "Gloria al Bravo Pueblo"
+  },
+  "VNM": {
+   "title": "Tiến Quân Ca"
+  },
+  "YEM": {
+   "ar": "رددي أيتها الدنيا نشيدي",
+   "title": "Raddidi Ayyatuha ad-Dunya Nashidi"
+  }
+ },
+ "countries": [
+  "AFG",
+  "AGO",
+  "ALB",
+  "AND",
+  "ARE",
+  "ARG",
+  "ARM",
+  "ATG",
+  "AUS",
+  "AUT",
+  "AZE",
+  "BDI",
+  "BEL",
+  "BEN",
+  "BFA",
+  "BGD",
+  "BGR",
+  "BHR",
+  "BHS",
+  "BIH",
+  "BLR",
+  "BLZ",
+  "BOL",
+  "BRA",
+  "BRB",
+  "BRN",
+  "BTN",
+  "BWA",
+  "CAF",
+  "CAN",
+  "CHE",
+  "CHL",
+  "CHN",
+  "CIV",
+  "CMR",
+  "COD",
+  "COG",
+  "COL",
+  "COM",
+  "CPV",
+  "CRI",
+  "CUB",
+  "CYP",
+  "CZE",
+  "DEU",
+  "DJI",
+  "DMA",
+  "DNK",
+  "DOM",
+  "DZA",
+  "ECU",
+  "EGY",
+  "ERI",
+  "ESP",
+  "EST",
+  "ETH",
+  "FIN",
+  "FJI",
+  "FRA",
+  "FSM",
+  "GAB",
+  "GBR",
+  "GEO",
+  "GHA",
+  "GIN",
+  "GMB",
+  "GNB",
+  "GNQ",
+  "GRC",
+  "GRD",
+  "GTM",
+  "GUY",
+  "HND",
+  "HRV",
+  "HTI",
+  "HUN",
+  "IDN",
+  "IND",
+  "IRL",
+  "IRN",
+  "IRQ",
+  "ISL",
+  "ISR",
+  "ITA",
+  "JAM",
+  "JOR",
+  "JPN",
+  "KAZ",
+  "KEN",
+  "KGZ",
+  "KHM",
+  "KIR",
+  "KNA",
+  "KOR",
+  "KWT",
+  "LAO",
+  "LBN",
+  "LBR",
+  "LBY",
+  "LCA",
+  "LIE",
+  "LKA",
+  "LSO",
+  "LTU",
+  "LUX",
+  "LVA",
+  "MAR",
+  "MCO",
+  "MDA",
+  "MDG",
+  "MDV",
+  "MEX",
+  "MHL",
+  "MKD",
+  "MLI",
+  "MLT",
+  "MMR",
+  "MNE",
+  "MNG",
+  "MOZ",
+  "MRT",
+  "MUS",
+  "MWI",
+  "MYS",
+  "NAM",
+  "NER",
+  "NGA",
+  "NIC",
+  "NLD",
+  "NOR",
+  "NPL",
+  "NRU",
+  "NZL",
+  "OMN",
+  "PAK",
+  "PAN",
+  "PER",
+  "PHL",
+  "PLW",
+  "PNG",
+  "POL",
+  "PRK",
+  "PRT",
+  "PRY",
+  "PSE",
+  "QAT",
+  "ROU",
+  "RUS",
+  "RWA",
+  "SAU",
+  "SDN",
+  "SEN",
+  "SGP",
+  "SLB",
+  "SLE",
+  "SLV",
+  "SMR",
+  "SOM",
+  "SRB",
+  "SSD",
+  "STP",
+  "SUR",
+  "SVK",
+  "SVN",
+  "SWE",
+  "SWZ",
+  "SYC",
+  "SYR",
+  "TCD",
+  "TGO",
+  "THA",
+  "TJK",
+  "TKM",
+  "TLS",
+  "TON",
+  "TTO",
+  "TUN",
+  "TUR",
+  "TUV",
+  "TWN",
+  "TZA",
+  "UGA",
+  "UKR",
+  "URY",
+  "USA",
+  "UZB",
+  "VAT",
+  "VCT",
+  "VEN",
+  "VNM",
+  "VUT",
+  "WSM",
+  "XKX",
+  "YEM",
+  "ZAF",
+  "ZMB",
+  "ZWE"
+ ],
+ "languages": {
+  "AFG": [
+   "ps",
+   "fa-AF"
+  ],
+  "AGO": [
+   "pt"
+  ],
+  "ALB": [
+   "sq"
+  ],
+  "AND": [
+   "ca"
+  ],
+  "ARE": [
+   "ar"
+  ],
+  "ARG": [
+   "es"
+  ],
+  "ARM": [
+   "hy"
+  ],
+  "ATG": [
+   "en"
+  ],
+  "AUS": [
+   "en"
+  ],
+  "AUT": [
+   "de"
+  ],
+  "AZE": [
+   "az"
+  ],
+  "BDI": [
+   "rn",
+   "fr",
+   "en"
+  ],
+  "BEL": [
+   "nl",
+   "fr",
+   "de"
+  ],
+  "BEN": [
+   "fr"
+  ],
+  "BGD": [
+   "bn"
+  ],
+  "BGR": [
+   "bg"
+  ],
+  "BHR": [
+   "ar"
+  ],
+  "BHS": [
+   "en"
+  ],
+  "BIH": [
+   "bs",
+   "hr",
+   "sr"
+  ],
+  "BLR": [
+   "be",
+   "ru"
+  ],
+  "BLZ": [
+   "en"
+  ],
+  "BOL": [
+   "es",
+   "qu",
+   "ay",
+   "gn"
+  ],
+  "BRA": [
+   "pt"
+  ],
+  "BRB": [
+   "en"
+  ],
+  "BRN": [
+   "ms"
+  ],
+  "BTN": [
+   "dz"
+  ],
+  "BWA": [
+   "en",
+   "tn"
+  ],
+  "CAF": [
+   "fr",
+   "sg"
+  ],
+  "CAN": [
+   "en",
+   "fr"
+  ],
+  "CHE": [
+   "de",
+   "fr",
+   "it",
+   "rm"
+  ],
+  "CHL": [
+   "es"
+  ],
+  "CHN": [
+   "zh"
+  ],
+  "CIV": [
+   "fr"
+  ],
+  "CMR": [
+   "fr",
+   "en"
+  ],
+  "COD": [
+   "fr"
+  ],
+  "COG": [
+   "fr"
+  ],
+  "COL": [
+   "es"
+  ],
+  "CPV": [
+   "pt"
+  ],
+  "CRI": [
+   "es"
+  ],
+  "CUB": [
+   "es"
+  ],
+  "CYP": [
+   "el",
+   "tr"
+  ],
+  "CZE": [
+   "cs"
+  ],
+  "DEU": [
+   "de"
+  ],
+  "DJI": [
+   "ar",
+   "fr"
+  ],
+  "DMA": [
+   "en"
+  ],
+  "DNK": [
+   "da"
+  ],
+  "DOM": [
+   "es"
+  ],
+  "ECU": [
+   "es"
+  ],
+  "EGY": [
+   "ar"
+  ],
+  "ERI": [
+   "ti",
+   "ar",
+   "en"
+  ],
+  "ESP": [
+   "es"
+  ],
+  "EST": [
+   "et"
+  ],
+  "ETH": [
+   "am"
+  ],
+  "FIN": [
+   "fi",
+   "sv"
+  ],
+  "FJI": [
+   "en",
+   "fj",
+   "hi"
+  ],
+  "FRA": [
+   "fr"
+  ],
+  "GAB": [
+   "fr"
+  ],
+  "GBR": [
+   "en"
+  ],
+  "GEO": [
+   "ka"
+  ],
+  "GHA": [
+   "en"
+  ],
+  "GIN": [
+   "fr"
+  ],
+  "GMB": [
+   "en"
+  ],
+  "GNB": [
+   "pt"
+  ],
+  "GNQ": [
+   "es",
+   "fr",
+   "pt"
+  ],
+  "GRC": [
+   "el"
+  ],
+  "GRD": [
+   "en"
+  ],
+  "GTM": [
+   "es"
+  ],
+  "GUY": [
+   "en"
+  ],
+  "HND": [
+   "es"
+  ],
+  "HRV": [
+   "hr"
+  ],
+  "HTI": [
+   "ht",
+   "fr"
+  ],
+  "HUN": [
+   "hu"
+  ],
+  "IDN": [
+   "id"
+  ],
+  "IND": [
+   "hi",
+   "en"
+  ],
+  "IRL": [
+   "ga",
+   "en"
+  ],
+  "IRN": [
+   "fa"
+  ],
+  "IRQ": [
+   "ar",
+   "ku"
+  ],
+  "ISL": [
+   "is"
+  ],
+  "ISR": [
+   "he"
+  ],
+  "ITA": [
+   "it"
+  ],
+  "JAM": [
+   "en"
+  ],
+  "JOR": [
+   "ar"
+  ],
+  "JPN": [
+   "ja"
+  ],
+  "KAZ": [
+   "kk",
+   "ru"
+  ],
+  "KEN": [
+   "sw",
+   "en"
+  ],
+  "KGZ": [
+   "ky",
+   "ru"
+  ],
+  "KHM": [
+   "km"
+  ],
+  "KNA": [
+   "en"
+  ],
+  "KOR": [
+   "ko"
+  ],
+  "KWT": [
+   "ar"
+  ],
+  "LAO": [
+   "lo"
+  ],
+  "LBN": [
+   "ar"
+  ],
+  "LBR": [
+   "en"
+  ],
+  "LBY": [
+   "ar"
+  ],
+  "LCA": [
+   "en"
+  ],
+  "LIE": [
+   "de"
+  ],
+  "LKA": [
+   "si",
+   "ta"
+  ],
+  "LSO": [
+   "st",
+   "en"
+  ],
+  "LTU": [
+   "lt"
+  ],
+  "LUX": [
+   "lb",
+   "fr",
+   "de"
+  ],
+  "LVA": [
+   "lv"
+  ],
+  "MAR": [
+   "ar",
+   "zgh"
+  ],
+  "MCO": [
+   "fr"
+  ],
+  "MDA": [
+   "ro"
+  ],
+  "MDG": [
+   "mg",
+   "fr"
+  ],
+  "MDV": [
+   "dv"
+  ],
+  "MKD": [
+   "mk",
+   "sq"
+  ],
+  "MLT": [
+   "mt",
+   "en"
+  ],
+  "MMR": [
+   "my"
+  ],
+  "MNE": [
+   "cnr"
+  ],
+  "MNG": [
+   "mn"
+  ],
+  "MOZ": [
+   "pt"
+  ],
+  "MRT": [
+   "ar"
+  ],
+  "MUS": [
+   "en"
+  ],
+  "MWI": [
+   "en",
+   "ny"
+  ],
+  "MYS": [
+   "ms"
+  ],
+  "NAM": [
+   "en"
+  ],
+  "NER": [
+   "ha"
+  ],
+  "NGA": [
+   "en"
+  ],
+  "NIC": [
+   "es"
+  ],
+  "NLD": [
+   "nl"
+  ],
+  "NOR": [
+   "no"
+  ],
+  "NPL": [
+   "ne"
+  ],
+  "NZL": [
+   "en",
+   "mi"
+  ],
+  "OMN": [
+   "ar"
+  ],
+  "PAK": [
+   "ur",
+   "en"
+  ],
+  "PAN": [
+   "es"
+  ],
+  "PER": [
+   "es",
+   "qu",
+   "ay"
+  ],
+  "PHL": [
+   "fil",
+   "en"
+  ],
+  "POL": [
+   "pl"
+  ],
+  "PRK": [
+   "ko"
+  ],
+  "PRT": [
+   "pt"
+  ],
+  "PRY": [
+   "es",
+   "gn"
+  ],
+  "PSE": [
+   "ar"
+  ],
+  "QAT": [
+   "ar"
+  ],
+  "ROU": [
+   "ro"
+  ],
+  "RUS": [
+   "ru"
+  ],
+  "RWA": [
+   "rw",
+   "en",
+   "fr",
+   "sw"
+  ],
+  "SAU": [
+   "ar"
+  ],
+  "SDN": [
+   "ar",
+   "en"
+  ],
+  "SEN": [
+   "fr"
+  ],
+  "SGP": [
+   "en",
+   "ms",
+   "zh",
+   "ta"
+  ],
+  "SLB": [
+   "en"
+  ],
+  "SLE": [
+   "en"
+  ],
+  "SLV": [
+   "es"
+  ],
+  "SMR": [
+   "it"
+  ],
+  "SOM": [
+   "so",
+   "ar"
+  ],
+  "SRB": [
+   "sr"
+  ],
+  "SSD": [
+   "en"
+  ],
+  "STP": [
+   "pt"
+  ],
+  "SUR": [
+   "nl"
+  ],
+  "SVK": [
+   "sk"
+  ],
+  "SVN": [
+   "sl"
+  ],
+  "SWE": [
+   "sv"
+  ],
+  "SWZ": [
+   "ss",
+   "en"
+  ],
+  "SYC": [
+   "crs",
+   "en",
+   "fr"
+  ],
+  "SYR": [
+   "ar"
+  ],
+  "TCD": [
+   "ar",
+   "fr"
+  ],
+  "TGO": [
+   "fr"
+  ],
+  "THA": [
+   "th"
+  ],
+  "TJK": [
+   "tg"
+  ],
+  "TKM": [
+   "tk"
+  ],
+  "TLS": [
+   "pt",
+   "tet"
+  ],
+  "TTO": [
+   "en"
+  ],
+  "TUN": [
+   "ar"
+  ],
+  "TUR": [
+   "tr"
+  ],
+  "TWN": [
+   "zh"
+  ],
+  "TZA": [
+   "sw",
+   "en"
+  ],
+  "UGA": [
+   "en",
+   "sw"
+  ],
+  "UKR": [
+   "uk"
+  ],
+  "URY": [
+   "es"
+  ],
+  "USA": [
+   "en"
+  ],
+  "UZB": [
+   "uz"
+  ],
+  "VAT": [
+   "it",
+   "la"
+  ],
+  "VCT": [
+   "en"
+  ],
+  "VEN": [
+   "es"
+  ],
+  "VNM": [
+   "vi"
+  ],
+  "VUT": [
+   "bi",
+   "en",
+   "fr"
+  ],
+  "XKX": [
+   "sq",
+   "sr"
+  ],
+  "YEM": [
+   "ar"
+  ],
+  "ZMB": [
+   "en"
+  ]
+ },
+ "shared": {
+  "landlocked": [
+   "AFG",
+   "AND",
+   "ARM",
+   "AUT",
+   "AZE",
+   "BDI",
+   "BFA",
+   "BLR",
+   "BOL",
+   "BTN",
+   "BWA",
+   "CAF",
+   "CHE",
+   "CZE",
+   "ETH",
+   "HUN",
+   "KAZ",
+   "KGZ",
+   "LAO",
+   "LIE",
+   "LSO",
+   "LUX",
+   "MDA",
+   "MKD",
+   "MLI",
+   "MNG",
+   "MWI",
+   "NER",
+   "NPL",
+   "PRY",
+   "RWA",
+   "SMR",
+   "SRB",
+   "SSD",
+   "SVK",
+   "SWZ",
+   "TCD",
+   "TJK",
+   "TKM",
+   "UGA",
+   "UZB",
+   "VAT",
+   "XKX",
+   "ZMB",
+   "ZWE"
+  ],
+  "language:ar": [
+   "ARE",
+   "BHR",
+   "COM",
+   "DJI",
+   "EGY",
+   "ERI",
+   "IRQ",
+   "JOR",
+   "KWT",
+   "LBN",
+   "LBY",
+   "MAR",
+   "MRT",
+   "OMN",
+   "PSE",
+   "QAT",
+   "SAU",
+   "SDN",
+   "SOM",
+   "SYR",
+   "TCD",
+   "TUN",
+   "YEM"
+  ],
+  "language:ay": [
+   "BOL",
+   "PER"
+  ],
+  "language:de": [
+   "AUT",
+   "BEL",
+   "CHE",
+   "DEU",
+   "LIE",
+   "LUX"
+  ],
+  "language:el": [
+   "CYP",
+   "GRC"
+  ],
+  "language:en": [
+   "ATG",
+   "AUS",
+   "BDI",
+   "BHS",
+   "BLZ",
+   "BRB",
+   "BWA",
+   "CAN",
+   "CMR",
+   "DMA",
+   "ERI",
+   "FJI",
+   "GBR",
+   "GHA",
+   "GMB",
+   "GRD",
+   "GUY",
+   "IND",
+   "IRL",
+   "JAM",
+   "KEN",
+   "KNA",
+   "LBR",
+   "LCA",
+   "LSO",
+   "MLT",
+   "MUS",
+   "MWI",
+   "NAM",
+   "NGA",
+   "NZL",
+   "PAK",
+   "PHL",
+   "PNG",
+   "RWA",
+   "SDN",
+   "SGP",
+   "SLB",
+   "SLE",
+   "SSD",
+   "SWZ",
+   "SYC",
+   "TTO",
+   "TZA",
+   "UGA",
+   "USA",
+   "VCT",
+   "VUT",
+   "ZAF",
+   "ZMB",
+   "ZWE"
+  ],
+  "language:es": [
+   "ARG",
+   "BOL",
+   "CHL",
+   "COL",
+   "CRI",
+   "CUB",
+   "DOM",
+   "ECU",
+   "ESP",
+   "GNQ",
+   "GTM",
+   "HND",
+   "MEX",
+   "NIC",
+   "PAN",
+   "PER",
+   "PRY",
+   "SLV",
+   "URY",
+   "VEN"
+  ],
+  "language:fr": [
+   "BDI",
+   "BEL",
+   "BEN",
+   "CAF",
+   "CAN",
+   "CHE",
+   "CIV",
+   "CMR",
+   "COD",
+   "COG",
+   "COM",
+   "DJI",
+   "FRA",
+   "GAB",
+   "GIN",
+   "GNQ",
+   "HTI",
+   "LUX",
+   "MCO",
+   "MDG",
+   "RWA",
+   "SEN",
+   "SYC",
+   "TCD",
+   "TGO",
+   "VUT"
+  ],
+  "language:gn": [
+   "BOL",
+   "PRY"
+  ],
+  "language:hi": [
+   "FJI",
+   "IND"
+  ],
+  "language:hr": [
+   "BIH",
+   "HRV"
+  ],
+  "language:it": [
+   "CHE",
+   "ITA",
+   "SMR",
+   "VAT"
+  ],
+  "language:ko": [
+   "KOR",
+   "PRK"
+  ],
+  "language:ms": [
+   "BRN",
+   "MYS",
+   "SGP"
+  ],
+  "language:nl": [
+   "BEL",
+   "NLD",
+   "SUR"
+  ],
+  "language:pt": [
+   "AGO",
+   "BRA",
+   "CPV",
+   "GNB",
+   "GNQ",
+   "MOZ",
+   "PRT",
+   "STP",
+   "TLS"
+  ],
+  "language:qu": [
+   "BOL",
+   "PER"
+  ],
+  "language:ro": [
+   "MDA",
+   "ROU"
+  ],
+  "language:ru": [
+   "BLR",
+   "KAZ",
+   "KGZ",
+   "RUS"
+  ],
+  "language:sq": [
+   "ALB",
+   "MKD",
+   "XKX"
+  ],
+  "language:sr": [
+   "BIH",
+   "SRB",
+   "XKX"
+  ],
+  "language:sv": [
+   "FIN",
+   "SWE"
+  ],
+  "language:sw": [
+   "KEN",
+   "RWA",
+   "TZA",
+   "UGA"
+  ],
+  "language:ta": [
+   "LKA",
+   "SGP"
+  ],
+  "language:tr": [
+   "CYP",
+   "TUR"
+  ],
+  "language:zh": [
+   "CHN",
+   "SGP",
+   "TWN"
+  ],
+  "left": [
+   "ATG",
+   "AUS",
+   "BGD",
+   "BHS",
+   "BRB",
+   "BRN",
+   "BTN",
+   "BWA",
+   "CYP",
+   "DMA",
+   "FJI",
+   "GBR",
+   "GRD",
+   "GUY",
+   "IDN",
+   "IND",
+   "IRL",
+   "JAM",
+   "JPN",
+   "KEN",
+   "KIR",
+   "KNA",
+   "LCA",
+   "LKA",
+   "LSO",
+   "MDV",
+   "MLT",
+   "MOZ",
+   "MUS",
+   "MWI",
+   "MYS",
+   "NAM",
+   "NPL",
+   "NRU",
+   "NZL",
+   "PAK",
+   "PNG",
+   "SGP",
+   "SLB",
+   "SUR",
+   "SWZ",
+   "SYC",
+   "THA",
+   "TLS",
+   "TON",
+   "TTO",
+   "TUV",
+   "TZA",
+   "UGA",
+   "VCT",
+   "WSM",
+   "ZAF",
+   "ZMB",
+   "ZWE"
+  ],
+  "money:CFA": [
+   "BEN",
+   "BFA",
+   "CAF",
+   "CIV",
+   "CMR",
+   "COG",
+   "GAB",
+   "GNB",
+   "GNQ",
+   "MLI",
+   "NER",
+   "SEN",
+   "TCD",
+   "TGO"
+  ],
+  "money:EUR": [
+   "AND",
+   "AUT",
+   "BEL",
+   "BGR",
+   "CYP",
+   "DEU",
+   "ESP",
+   "EST",
+   "FIN",
+   "FRA",
+   "GRC",
+   "HRV",
+   "IRL",
+   "ITA",
+   "LTU",
+   "LUX",
+   "LVA",
+   "MCO",
+   "MLT",
+   "MNE",
+   "NLD",
+   "PRT",
+   "SMR",
+   "SVK",
+   "SVN",
+   "VAT",
+   "XKX"
+  ],
+  "org:ASEAN": [
+   "BRN",
+   "IDN",
+   "KHM",
+   "LAO",
+   "MMR",
+   "MYS",
+   "PHL",
+   "SGP",
+   "THA",
+   "TLS",
+   "VNM"
+  ],
+  "org:CW": [
+   "ATG",
+   "AUS",
+   "BGD",
+   "BHS",
+   "BLZ",
+   "BRB",
+   "BRN",
+   "BWA",
+   "CAN",
+   "CMR",
+   "CYP",
+   "DMA",
+   "FJI",
+   "GAB",
+   "GBR",
+   "GHA",
+   "GMB",
+   "GRD",
+   "GUY",
+   "IND",
+   "JAM",
+   "KEN",
+   "KIR",
+   "KNA",
+   "LCA",
+   "LKA",
+   "LSO",
+   "MDV",
+   "MLT",
+   "MOZ",
+   "MUS",
+   "MWI",
+   "MYS",
+   "NAM",
+   "NGA",
+   "NRU",
+   "NZL",
+   "PAK",
+   "PNG",
+   "RWA",
+   "SGP",
+   "SLB",
+   "SLE",
+   "SWZ",
+   "SYC",
+   "TGO",
+   "TON",
+   "TTO",
+   "TUV",
+   "TZA",
+   "UGA",
+   "VCT",
+   "VUT",
+   "WSM",
+   "ZAF",
+   "ZMB"
+  ],
+  "org:EU": [
+   "AUT",
+   "BEL",
+   "BGR",
+   "CYP",
+   "CZE",
+   "DEU",
+   "DNK",
+   "ESP",
+   "EST",
+   "FIN",
+   "FRA",
+   "GRC",
+   "HRV",
+   "HUN",
+   "IRL",
+   "ITA",
+   "LTU",
+   "LUX",
+   "LVA",
+   "MLT",
+   "NLD",
+   "POL",
+   "PRT",
+   "ROU",
+   "SVK",
+   "SVN",
+   "SWE"
+  ],
+  "org:G20": [
+   "ARG",
+   "AUS",
+   "BRA",
+   "CAN",
+   "CHN",
+   "DEU",
+   "FRA",
+   "GBR",
+   "IDN",
+   "IND",
+   "ITA",
+   "JPN",
+   "KOR",
+   "MEX",
+   "RUS",
+   "SAU",
+   "TUR",
+   "USA",
+   "ZAF"
+  ],
+  "org:LAS": [
+   "ARE",
+   "BHR",
+   "COM",
+   "DJI",
+   "DZA",
+   "EGY",
+   "IRQ",
+   "JOR",
+   "KWT",
+   "LBN",
+   "LBY",
+   "MAR",
+   "MRT",
+   "OMN",
+   "PSE",
+   "QAT",
+   "SAU",
+   "SDN",
+   "SOM",
+   "SYR",
+   "TUN",
+   "YEM"
+  ],
+  "org:NATO": [
+   "ALB",
+   "BEL",
+   "BGR",
+   "CAN",
+   "CZE",
+   "DEU",
+   "DNK",
+   "ESP",
+   "EST",
+   "FIN",
+   "FRA",
+   "GBR",
+   "GRC",
+   "HRV",
+   "HUN",
+   "ISL",
+   "ITA",
+   "LTU",
+   "LUX",
+   "LVA",
+   "MKD",
+   "MNE",
+   "NLD",
+   "NOR",
+   "POL",
+   "PRT",
+   "ROU",
+   "SVK",
+   "SVN",
+   "SWE",
+   "TUR",
+   "USA"
+  ],
+  "org:OIC": [
+   "AFG",
+   "ALB",
+   "ARE",
+   "AZE",
+   "BEN",
+   "BFA",
+   "BGD",
+   "BHR",
+   "BRN",
+   "CIV",
+   "CMR",
+   "COM",
+   "DJI",
+   "DZA",
+   "EGY",
+   "GAB",
+   "GIN",
+   "GMB",
+   "GNB",
+   "GUY",
+   "IDN",
+   "IRN",
+   "IRQ",
+   "JOR",
+   "KAZ",
+   "KGZ",
+   "KWT",
+   "LBN",
+   "LBY",
+   "MAR",
+   "MDV",
+   "MLI",
+   "MOZ",
+   "MRT",
+   "MYS",
+   "NER",
+   "NGA",
+   "OMN",
+   "PAK",
+   "PSE",
+   "QAT",
+   "SAU",
+   "SDN",
+   "SEN",
+   "SLE",
+   "SOM",
+   "SUR",
+   "SYR",
+   "TCD",
+   "TGO",
+   "TJK",
+   "TKM",
+   "TUN",
+   "TUR",
+   "UGA",
+   "UZB",
+   "YEM"
+  ],
+  "sea:baltic": [
+   "DEU",
+   "DNK",
+   "EST",
+   "FIN",
+   "LTU",
+   "LVA",
+   "POL",
+   "RUS",
+   "SWE"
+  ],
+  "sea:black": [
+   "BGR",
+   "GEO",
+   "ROU",
+   "RUS",
+   "TUR",
+   "UKR"
+  ],
+  "sea:caspian": [
+   "AZE",
+   "IRN",
+   "KAZ",
+   "RUS",
+   "TKM"
+  ],
+  "sea:mediterranean": [
+   "ALB",
+   "BIH",
+   "CYP",
+   "DZA",
+   "EGY",
+   "ESP",
+   "FRA",
+   "GRC",
+   "HRV",
+   "ISR",
+   "ITA",
+   "LBN",
+   "LBY",
+   "MAR",
+   "MCO",
+   "MLT",
+   "MNE",
+   "PSE",
+   "SVN",
+   "SYR",
+   "TUN",
+   "TUR"
+  ],
+  "sea:red": [
+   "DJI",
+   "EGY",
+   "ERI",
+   "ISR",
+   "JOR",
+   "SAU",
+   "SDN",
+   "YEM"
+  ],
+  "soviet": [
+   "ARM",
+   "AZE",
+   "BLR",
+   "EST",
+   "GEO",
+   "KAZ",
+   "KGZ",
+   "LTU",
+   "LVA",
+   "MDA",
+   "RUS",
+   "TJK",
+   "TKM",
+   "UKR",
+   "UZB"
+  ]
+ }
+}
