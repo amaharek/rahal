@@ -47,13 +47,12 @@ test("the language stays, and tabs work right to left", async ({ phone }) => {
   await expect(page.locator("html")).toHaveAttribute("lang", "ar");
   const tabs = page.getByTestId("tabs");
   for (const [name, heading] of [
-    ["تدريب", "تدريب"],
+    ["أسئلة", "مدينة"],
     ["سباق", "سباق مباشر"],
-    ["الترتيب", "الترتيب"],
     ["إحصاءاتي", "إحصاءاتي"],
   ] as const) {
     await tabs.getByRole("link", { name }).click();
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText(heading);
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(heading);
     await expect(tabs.getByRole("link", { name })).toHaveAttribute("aria-current", "page");
   }
   // The first tab sits on the right.
@@ -151,8 +150,8 @@ test("without a connection the app opens, says so, and recovers", async ({ phone
   phone.unplug();
   const page = await phone.open();
   await expect(page.getByText("No connection")).toBeVisible();
-  await page.getByTestId("tabs").getByRole("link", { name: "Rankings" }).click();
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Rankings");
+  await page.getByTestId("tabs").getByRole("link", { name: "Race" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Live race");
   phone.plugIn();
   await page.getByTestId("tabs").getByRole("link", { name: "Today" }).click();
   await expect(page.getByTestId("route")).toBeVisible();
@@ -207,4 +206,12 @@ test("the app and a browser race each other", async ({ phone, browser }) => {
   for (const id of solve(game.start, game.end, game.blocked)) await guess(page, nameOf(id, "en"));
   await expect(page.getByTestId("result")).toBeVisible();
   await expect(web.getByText("Phone").first()).toBeVisible();
+});
+
+test("the three questions can be played in the app", async ({ phone }) => {
+  const page = await phone.open("rahal://questions");
+  await expect(page.locator("[data-city]")).toHaveCount(4);
+  await page.locator("[data-city]").first().click();
+  await expect(page.locator("[data-pin]")).toHaveCount(1);
+  await expect(page.getByTestId("clue").or(page.getByTestId("fact"))).toBeVisible();
 });

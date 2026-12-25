@@ -1,3 +1,4 @@
+import { existsSync, readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { fromLink, insideApp } from "./address";
 
@@ -26,9 +27,18 @@ describe("links that open the app", () => {
     expect(page("http://localhost:8088/en/race/K7QM2P")).toBe("/race/K7QM2P");
     expect(page("rahal://race/K7QM2P")).toBe("/race/K7QM2P");
     expect(page("rahal://rankings")).toBe("/rankings");
+    expect(page("rahal://questions")).toBe("/questions");
     expect(page("https://rahal.example/r/world/ESP-AUT?avoid=DEU#x")).toBe(
       "/r/world/ESP-AUT?avoid=DEU",
     );
+  });
+  it("knows every page we have", () => {
+    const folders = readdirSync("src/app/[locale]", { withFileTypes: true });
+    for (const { name } of folders.filter((f) => f.isDirectory() && !f.name.startsWith("["))) {
+      if (existsSync(`src/app/[locale]/${name}/page.tsx`)) {
+        expect(page(`rahal://${name}`)).toBe(`/${name}`);
+      }
+    }
   });
   it("goes home for anything else", () => {
     const odd = ["https://rahal.example", "rahal://", "rahal:////evil.example/x", "nonsense", ""];

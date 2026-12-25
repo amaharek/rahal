@@ -11,7 +11,7 @@ const PARTS: Record<string, string[]> = {
   r: ["map", "route"],
 };
 const PAGES = new Set(
-  "practice archive weekly maps race rankings stats help account settings feedback privacy".split(
+  "questions practice archive weekly maps race rankings stats help account settings feedback privacy".split(
     " ",
   ),
 );
