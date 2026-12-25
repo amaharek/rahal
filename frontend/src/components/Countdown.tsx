@@ -4,7 +4,15 @@ import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 import { useDays, useNumber } from "@/lib/numbers";
 
-export function Countdown({ until, onDone }: { until: string; onDone: () => void }) {
+type Props = {
+  until: string;
+  onDone: () => void;
+  /** What is coming. Without these, it is the next route. */
+  label?: string;
+  ready?: string;
+};
+
+export function Countdown({ until, onDone, label, ready }: Props) {
   const t = useTranslations("result");
   const n = useNumber();
   const writeDays = useDays();
@@ -20,7 +28,7 @@ export function Countdown({ until, onDone }: { until: string; onDone: () => void
   if (left === 0) {
     return (
       <button type="button" className="btn-main" onClick={onDone}>
-        {t("nextReady")}
+        {ready ?? t("nextReady")}
       </button>
     );
   }
@@ -28,7 +36,7 @@ export function Countdown({ until, onDone }: { until: string; onDone: () => void
   const two = (value: number) => (value < 10 ? n(0) : "") + n(value);
   return (
     <p className="text-soft">
-      {t("next")} {days > 0 && <strong className="text-ink">{writeDays(days)} · </strong>}
+      {label ?? t("next")} {days > 0 && <strong className="text-ink">{writeDays(days)} · </strong>}
       <bdi dir="ltr" className="font-bold text-ink tabular-nums">
         {two(Math.floor(left / 3600) % 24)}:{two(Math.floor(left / 60) % 60)}:{two(left % 60)}
       </bdi>

@@ -46,7 +46,8 @@ test("a past daily shows up on the calendar", async ({ page }) => {
   await page.getByRole("button", { name: "رحلة سابقة عشوائية" }).click();
   await expect(page).toHaveURL(/\/ar\/archive\/world\/2026-12-\d\d$/);
   await page.goto("/ar/stats");
-  await expect(page.getByTestId("played")).toHaveText(/^[0٠]$/);
+  // Archive games don't count in the daily stats.
+  await expect(page.getByTestId("no-stats")).toBeVisible();
 });
 
 test("the weekly challenge shows its rule and has its own stats", async ({ page }) => {

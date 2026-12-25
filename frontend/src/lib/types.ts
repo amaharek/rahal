@@ -53,6 +53,8 @@ export type GameRequest = {
 export type Place = {
   id: string;
   name: string;
+  /** What the map calls it, where the full name would cover its neighbours. */
+  short: string;
   en: string;
   also: string[];
   flag: string | null;
@@ -60,6 +62,8 @@ export type Place = {
   endpoint: boolean;
   /** Whether players can represent it. */
   country: boolean;
+  /** Its neighbours. */
+  near: string[];
 };
 
 /** How many games ended one way. `key` is perfect, 0, 1, 2 … or failed. */
@@ -169,3 +173,16 @@ export type Challenge = {
   hard: boolean;
   entries: Entry[];
 };
+
+export type City = { city: string; name: string; country: string; at: [number, number] };
+export type Question = {
+  id: string;
+  ask: "born" | "died" | "founded" | "capital" | "landmark" | "event" | "name";
+  about: string;
+  choices: { id: string; name: string }[];
+  /** Wrong cities, with how far the right one is and which way: 0 is north, 90 is east. */
+  tries: (City & { km: number; way: number })[];
+  /** Only once it was found, or both tries are used. */
+  answer: (City & { right: boolean; fact: string }) | null;
+};
+export type Questions = { day: string; questions: Question[]; done: boolean; next_at: string };

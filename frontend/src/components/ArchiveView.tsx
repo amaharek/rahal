@@ -125,7 +125,7 @@ function Calendar() {
             const number = date(day, { day: "numeric" });
             if (!found) {
               return (
-                <li key={day} className="grid min-h-14 place-items-center text-loose" aria-hidden>
+                <li key={day} className="grid min-h-14 place-items-center text-soft" aria-hidden>
                   {number}
                 </li>
               );

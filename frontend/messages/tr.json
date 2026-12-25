@@ -22,7 +22,9 @@
     "weekly": "Haftanın meydan okuması",
     "maps": "Haritalar",
     "rankings": "Sıralama",
-    "race": "Canlı yarış"
+    "race": "Canlı yarış",
+    "questions": "Üç soru",
+    "modes": "Diğer oyun biçimleri"
   },
   "list": {
     "comma": ", "
@@ -49,11 +51,13 @@
     "count": "Tahmin {used} / {total}",
     "countOnly": "Tahmin: {used}",
     "hard": "Zor mod: haritada adlar gizli.",
-    "hidden": "Harita gizli. Ayarlardan yeniden açabilirsin."
+    "hidden": "Harita gizli. Ayarlardan yeniden açabilirsin.",
+    "country": "Bir ülke adı yaz",
+    "available": "Tahmin hakkın: {total}"
   },
   "marks": {
     "on_track": "Yolunda",
-    "right": "Doğru ama sıradaki değil",
+    "right": "Doğru, henüz bağlanmadı",
     "close": "Yakın",
     "detour": "Dolambaçlı",
     "off_land": "Karadan yol yok"
@@ -67,32 +71,29 @@
   "hints": {
     "title": "İpuçları",
     "note": "İpuçları tahmin hakkı harcamaz ama sonucunda görünür.",
-    "nextShown": "Sıradaki yer haritada kesik çizgiyle gösteriliyor.",
+    "nextShown": "Yoldaki bir yer haritada kesik çizgiyle gösteriliyor.",
     "allShown": "Kalan bütün yerler haritada kesik çizgiyle gösteriliyor.",
     "initials": "Baş harfler, sırayla:",
-    "take1": "Sıradaki yeri çiz",
+    "take1": "Yoldaki bir yeri çiz",
     "take2": "Kalan bütün yerleri çiz",
     "take3": "Baş harfleri göster"
   },
   "intro": {
-    "title": "İlk kez mi buradasın?",
-    "one": "Başlangıcı bitişe karadan bağlayan ülkeleri istediğin sırayla yaz.",
-    "two": "Her tahminden sonra bir işaret ne kadar iyi olduğunu söyler.",
-    "three": "Yanlış yazılan ya da tekrarlanan ad hakkından düşmez.",
-    "ok": "Oynayalım",
-    "more": "Örneği gör"
+    "line": "İkisini karadan bağlayan yerleri istediğin sırayla yaz."
   },
   "result": {
     "perfect": "Mükemmel",
     "failed": "Hakkın bitti",
     "perfectNote": "En kısa rota, baştan sona sırayla. Tahmin: {count}. En kısa cevap: {shortest}.",
-    "wonNote": "Başardın! Tahmin: {count}. En kısa cevap: {shortest}.",
+    "wonNote": "Tahmin: {count}. En kısa çözüm: {shortest}.",
     "failedNote": "Rotayı tamamlamak için eksik kalan yer: {count}.",
     "shortest": "En kısa rota",
     "missed": "Kaçırdıkların: {names}",
     "again": "Yeniden oyna",
     "next": "Sonraki rotaya kalan",
-    "nextReady": "Yeni rota hazır"
+    "nextReady": "Yeni rota hazır",
+    "arrived": "Vardın!",
+    "streak": "Üst üste: {days}"
   },
   "share": {
     "copy": "Kopyala",
@@ -180,7 +181,7 @@
   "privacy": {
     "title": "Gizlilik",
     "gamesTitle": "Oyunların",
-    "games": "Tahminlerini ve sonuçlarını puanlamak ve istatistiklerini göstermek için saklarız. İki zorunlu çerez kullanırız: biri oyunlarını tanır ve adını içermez, diğeri dilini hatırlar.",
+    "games": "Tahminlerini, cevaplarını ve sonuçlarını puanlamak ve istatistiklerini göstermek için saklarız. İki zorunlu çerez kullanırız: biri oyunlarını tanır ve adını içermez, diğeri dilini hatırlar.",
     "accountTitle": "Hesabın",
     "account": "Hesap isteğe bağlıdır. Açarsan e-postanı saklarız ve yalnızca giriş için kullanırız.",
     "countingTitle": "Kullanım sayımı",
@@ -191,7 +192,7 @@
     "data": "Sınırlar ve adlar Natural Earth (kamu malı), geoBoundaries (Irak Merkezi İstatistik Ofisi ve OCHA, CC BY 3.0 IGO) ve OpenStreetMap katılımcılarından (ODbL) gelir; bizim düzeltmelerimizle.",
     "othersTitle": "Diğer oyuncuların gördükleri",
     "others": "Sıralama, meydan okuma ve yarışlar takma adını, bayrağını ve sonuçlarını diğer oyunculara gösterir. Takma adı ve bayrağı sen seçersin; bunlardan birine katılmadıkça hiçbiri görünmez. E-postan hiçbir zaman gösterilmez.",
-    "gamesApp": "Puanlamak ve istatistiklerini göstermek için tahminlerini ve sonuçlarını saklarız. Uygulama bu telefonda, oyunlarını tanıyan ve adını içermeyen bir anahtar tutar."
+    "gamesApp": "Puanlamak ve istatistiklerini göstermek için tahminlerini, cevaplarını ve sonuçlarını saklarız. Uygulama bu telefonda, oyunlarını tanıyan ve adını içermeyen bir anahtar tutar."
   },
   "help": {
     "title": "Nasıl oynanır",
@@ -201,14 +202,14 @@
     "example": {
       "jordan": "Ürdün: doğru, ama henüz Libya'ya bağlı değil.",
       "egypt": "Mısır: yolunda. Libya'dan hemen sonra gelir.",
-      "syria": "Suriye: yakın. Oradan geçmek rotayı bir ülke uzatır.",
-      "iran": "İran: dolambaçlı. Oradan geçmek birden fazla ülke ekler.",
+      "syria": "Suriye: yakın. Yolun yanında ama yolu kısaltmıyor.",
       "japan": "Japonya: buradan karadan ulaşılamaz.",
-      "palestine": "Filistin: yolunda, ve bitti! Mısır, Filistin, Ürdün."
+      "palestine": "Filistin: yolunda, ve bitti! Mısır, Filistin, Ürdün.",
+      "afghanistan": "Afganistan: dolambaçlı yol. Oradan geçmek seni çok uzaklaştırır."
     },
     "anyOrder": "Kazanmak için sıra önemli değil. Ama en kısa rotayı baştan sona sırayla yazarsan sonuç «Mükemmel» olur. +1 bir fazla tahmin demektir, böyle devam eder.",
     "hintsTitle": "İpuçları",
-    "hints": "Üç ipucu sırayla açılır: sıradaki yerin sınırı, kalan bütün yerlerin sınırları, sonra baş harfleri. Hak harcamazlar ama sonucunda görünürler.",
+    "hints": "Üç ipucu sırayla açılır: yoldaki bir yerin sınırı, kalan bütün yerlerin sınırları, sonra baş harfleri. Hak harcamazlar ama sonucunda görünürler.",
     "limitTitle": "Kaç tahmin hakkın var?",
     "limit": "En kısa cevabın uzunluğu kadar ve biraz fazlası: 3 ülkelik cevap için 4, en uzun rotalarda 8'e kadar. Bilinmeyen ya da tekrarlanan adlar sayılmaz.",
     "bordersTitle": "Ne sınır sayılır?",
@@ -216,11 +217,11 @@
       "bridges": "Var olan köprü ve tüneller sayılır: Suudi Arabistan ile Bahreyn, Birleşik Krallık ile Fransa, Danimarka ile İsveç, Malezya ile Singapur.",
       "points": "Tek noktada değmek sayılır.",
       "pieces": "Bir ülkenin ayrı parçaları birbirine bağlı değildir: Ceuta üzerinden İspanya'dan Fas'a, Kaliningrad üzerinden Rusya'dan Polonya'ya geçilmez.",
-      "palestine": "Filistin tek ve bağlı bir ülkedir: Mısır ve Ürdün'e komşudur.",
+      "palestine": "Filistin denizden nehre tek ve bağlı bir ülkedir: Mısır, Ürdün, Lübnan ve Suriye'ye komşudur.",
       "islands": "Üç ada bağlantısına izin var: İrlanda ile Birleşik Krallık, Endonezya ile Malezya, Grönland ile Kanada.",
       "far": "Uzak toprakların kendi adı vardır: Fransız Guyanası Fransa değildir.",
       "planned": "Henüz yapılmamış köprüler sayılmaz, örneğin Mısır ile Suudi Arabistan arası.",
-      "disputed": "Tartışmalı bölgelerde bugün toprağı kim denetliyorsa onu çizeriz. Bu haritayı anlatır, bir tutum değildir."
+      "disputed": "Haritalarımız dünyayı Arap ve Müslüman bakış açısıyla gösterir: Filistin bütündür, Golan Suriye'nin parçasıdır."
     },
     "dayTitle": "Rota ne zaman değişir?",
     "day": "UTC gece yarısında, dünyadaki herkes için aynı anda."
@@ -229,7 +230,7 @@
     "unknown": "Bu adı tanımıyoruz. Listeden seç.",
     "repeated": "Bunu zaten denedin.",
     "is_start": "Burası başlangıç.",
-    "is_end": "Burası bitiş. Öncesindekini yaz.",
+    "is_end": "Burası bitiş. Yol üzerindeki bir yeri yaz.",
     "not_allowed": "Bu rotada oraya izin yok.",
     "finished": "Bu oyun bitti.",
     "no_more_hints": "Bütün ipuçlarını kullandın.",
@@ -285,7 +286,8 @@
     "share": "İstatistiklerimi kopyala",
     "guest": "İstatistiklerin yalnızca bu cihazda. Kalıcı olması için:",
     "daily": "Günlük rota",
-    "weeklyNote": "Burada yalnızca haftalık meydan okuma sayılır, seriler hafta hesabıyladır."
+    "weeklyNote": "Burada yalnızca haftalık meydan okuma sayılır, seriler hafta hesabıyladır.",
+    "none": "Burada henüz sayı yok. İlk oyununu bitirince görünecek."
   },
   "world": {
     "title": "Bugün dünya",
@@ -514,6 +516,43 @@
     "practice": "Alıştırma",
     "race": "Yarış",
     "rankings": "Sıralama",
-    "stats": "İstatistik"
+    "stats": "İstatistik",
+    "questions": "Sorular"
+  },
+  "questions": {
+    "note": "Şehirlerimiz ve tarihimiz, İslam'ın doğuşundan bugüne.",
+    "play": "Bugünün üç sorusu",
+    "number": "Soru {number} / {total}",
+    "ask": {
+      "born": "Hangi şehirde doğdu?",
+      "died": "Hangi şehirde vefat etti?",
+      "founded": "Hangi şehri kurdu?",
+      "capital": "Başkent hangi şehirdi?",
+      "landmark": "Hangi şehirde?",
+      "event": "Bu hangi şehirde oldu?",
+      "name": "Hangi şehir bu adla anılır?"
+    },
+    "away": "{city} değil. Doğru şehir {km} km uzakta, {way} yönünde.",
+    "again": "Bir hakkın daha var.",
+    "first": "İlk seferde doğru!",
+    "second": "Doğru!",
+    "missed": "Şehir burası",
+    "next": "Sonraki soru",
+    "finish": "Sonucum",
+    "done": "Bugünlük bu kadar",
+    "countdown": "Yeni sorulara kalan",
+    "ready": "Yeni sorular hazır",
+    "report": "Hata bildir",
+    "map": "Şehrin haritası",
+    "way": {
+      "n": "kuzey",
+      "ne": "kuzeydoğu",
+      "e": "doğu",
+      "se": "güneydoğu",
+      "s": "güney",
+      "sw": "güneybatı",
+      "w": "batı",
+      "nw": "kuzeybatı"
+    }
   }
 }

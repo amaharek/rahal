@@ -12,15 +12,16 @@
   --brand: #0d5c5a;
   --on-brand: #ffffff;
   --tint: #dfeeec;
-  --ends: #e39b2d;
-  --on-ends: #2b1a00;
-  --loose: #a9b6b8;
+  --ends: #3f63b5;
+  --land: #eadfc4;
+  --around: #e3e6dc;
   --on-track: #1c8a55;
   --right: #63b98a;
   --close: #dd7f1f;
   --detour: #c43d3d;
   --off: #263538;
   --bad: #ab2b2b;
+  --stamp: #8c2f39;
 }
 
 :root[data-theme="dark"] {
@@ -34,15 +35,16 @@
   --brand: #5cc4b5;
   --on-brand: #04201d;
   --tint: #18343a;
-  --ends: #f0b04c;
-  --on-ends: #2b1a00;
-  --loose: #5e7175;
+  --ends: #7ea6f5;
+  --land: #5b5238;
+  --around: #22363a;
   --on-track: #3fb27a;
   --right: #8ad4ad;
   --close: #ee9a45;
   --detour: #e66d6d;
   --off: #90a3a6;
   --bad: #ff9a9a;
+  --stamp: #ffb3b3;
 }
 
 :root[data-theme="contrast"] {
@@ -56,15 +58,16 @@
   --brand: #003b6f;
   --on-brand: #ffffff;
   --tint: #ffffff;
-  --ends: #ffc400;
-  --on-ends: #000000;
-  --loose: #8a8a8a;
+  --ends: #2456c9;
+  --land: #e6e6e6;
+  --around: #ffffff;
   --on-track: #006b34;
   --right: #4aa870;
   --close: #b85a00;
   --detour: #a80000;
   --off: #000000;
   --bad: #a80000;
+  --stamp: #a80000;
 }
 
 @theme inline {
@@ -78,7 +81,6 @@
   --color-on-brand: var(--on-brand);
   --color-tint: var(--tint);
   --color-ends: var(--ends);
-  --color-on-ends: var(--on-ends);
   --color-bad: var(--bad);
   --font-sans: "IBM Plex Sans Arabic", system-ui, sans-serif;
   --font-nastaliq: "Noto Nastaliq Urdu", "IBM Plex Sans Arabic", serif;
@@ -189,8 +191,41 @@
   }
 }
 
+/* The mark a passport officer leaves when you arrive. */
+@utility stamp {
+  @apply pointer-events-none grid size-20 -rotate-12 place-content-center rounded-full border-4 border-double bg-card/85 text-center font-bold leading-tight;
+  border-color: var(--stamp);
+  color: var(--stamp);
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .land {
     transition: fill 250ms;
+  }
+  .land-new {
+    animation: arrive 500ms ease-out;
+  }
+  .travel {
+    stroke-dasharray: 1;
+    animation: travel 1.4s 300ms ease-in-out both;
+  }
+  .stamp {
+    animation: stamp 350ms 1.6s cubic-bezier(0.2, 1.4, 0.5, 1) both;
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes travel {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+@keyframes stamp {
+  from {
+    opacity: 0;
+    scale: 2.2;
   }
 }

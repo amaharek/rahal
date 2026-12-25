@@ -22,7 +22,9 @@
     "weekly": "Reto semanal",
     "maps": "Mapas",
     "rankings": "Clasificación",
-    "race": "Carrera en vivo"
+    "race": "Carrera en vivo",
+    "questions": "Tres preguntas",
+    "modes": "Más formas de jugar"
   },
   "list": {
     "comma": ", "
@@ -49,11 +51,13 @@
     "count": "Intento {used} de {total}",
     "countOnly": "Intentos: {used}",
     "hard": "Modo difícil: el mapa no muestra nombres.",
-    "hidden": "El mapa está oculto. Puedes mostrarlo en Ajustes."
+    "hidden": "El mapa está oculto. Puedes mostrarlo en Ajustes.",
+    "country": "Escribe un país",
+    "available": "Intentos disponibles: {total}"
   },
   "marks": {
     "on_track": "En camino",
-    "right": "Correcto, pero no el siguiente",
+    "right": "Correcto, aún sin unir",
     "close": "Cerca",
     "detour": "Rodeo",
     "off_land": "Sin camino por tierra"
@@ -67,32 +71,29 @@
   "hints": {
     "title": "Pistas",
     "note": "Las pistas no gastan intentos, pero aparecen en tu resultado.",
-    "nextShown": "El siguiente lugar está dibujado en el mapa con línea discontinua.",
+    "nextShown": "Un lugar del camino está dibujado en el mapa con línea discontinua.",
     "allShown": "Todos los lugares que faltan están dibujados en el mapa con línea discontinua.",
     "initials": "Iniciales, en orden:",
-    "take1": "Dibujar el siguiente lugar",
+    "take1": "Dibujar un lugar del camino",
     "take2": "Dibujar todos los que faltan",
     "take3": "Mostrar las iniciales"
   },
   "intro": {
-    "title": "¿Es tu primera vez?",
-    "one": "Nombra los países que unen por tierra el inicio con el final, en cualquier orden.",
-    "two": "Tras cada intento, una marca te dice lo bueno que fue.",
-    "three": "Un nombre mal escrito o repetido no gasta intentos.",
-    "ok": "¡A jugar!",
-    "more": "Ver un ejemplo"
+    "line": "Nombra lo que los une por tierra, en cualquier orden."
   },
   "result": {
     "perfect": "Perfecto",
     "failed": "Sin intentos",
     "perfectNote": "La ruta más corta, en orden de principio a fin. Intentos: {count}. Respuesta más corta: {shortest}.",
-    "wonNote": "¡Llegaste! Intentos: {count}. Respuesta más corta: {shortest}.",
+    "wonNote": "Intentos: {count}. Solución más corta: {shortest}.",
     "failedNote": "Lugares que faltaban para completar la ruta: {count}.",
     "shortest": "Ruta más corta",
     "missed": "Te faltó: {names}",
     "again": "Jugar otra vez",
     "next": "Próxima ruta en",
-    "nextReady": "Hay una ruta nueva"
+    "nextReady": "Hay una ruta nueva",
+    "arrived": "¡Llegaste!",
+    "streak": "Seguidos: {days}"
   },
   "share": {
     "copy": "Copiar",
@@ -180,7 +181,7 @@
   "privacy": {
     "title": "Privacidad",
     "gamesTitle": "Tus partidas",
-    "games": "Guardamos tus intentos y resultados para puntuarlos y mostrar tus datos. Usamos dos cookies necesarias: una reconoce tus partidas y no contiene tu nombre; la otra recuerda tu idioma.",
+    "games": "Guardamos tus intentos, respuestas y resultados para puntuarlos y mostrar tus datos. Usamos dos cookies necesarias: una reconoce tus partidas y no contiene tu nombre; la otra recuerda tu idioma.",
     "accountTitle": "Tu cuenta",
     "account": "La cuenta es opcional. Si creas una, guardamos tu correo y lo usamos solo para iniciar sesión.",
     "countingTitle": "Recuento de uso",
@@ -191,7 +192,7 @@
     "data": "Las fronteras y los nombres vienen de Natural Earth (dominio público), geoBoundaries (Oficina Central de Estadística de Irak y OCHA, CC BY 3.0 IGO) y colaboradores de OpenStreetMap (ODbL), con cambios nuestros.",
     "othersTitle": "Lo que ven otros jugadores",
     "others": "La clasificación, los retos y las carreras muestran a otros jugadores tu apodo, tu bandera y tus resultados. Tú eliges el apodo y la bandera, y nada de esto ocurre hasta que participas. Tu correo no se muestra nunca.",
-    "gamesApp": "Guardamos tus intentos y resultados para puntuarlos y mostrar tus estadísticas. La aplicación guarda en este teléfono una clave que reconoce tus partidas y no contiene tu nombre."
+    "gamesApp": "Guardamos tus intentos, respuestas y resultados para puntuarlos y mostrar tus estadísticas. La aplicación guarda en este teléfono una clave que reconoce tus partidas y no contiene tu nombre."
   },
   "help": {
     "title": "Cómo se juega",
@@ -201,14 +202,14 @@
     "example": {
       "jordan": "Jordania: correcto, pero todavía no conecta con Libia.",
       "egypt": "Egipto: en camino. Va justo después de Libia.",
-      "syria": "Siria: cerca. Pasar por ella alarga la ruta un país.",
-      "iran": "Irán: rodeo. Pasar por él añade más de un país.",
+      "syria": "Siria: cerca. Está junto al camino, pero no lo acorta.",
       "japan": "Japón: ningún camino por tierra llega desde aquí.",
-      "palestine": "Palestina: en camino, ¡y completa! Egipto, Palestina y Jordania."
+      "palestine": "Palestina: en camino, ¡y completa! Egipto, Palestina y Jordania.",
+      "afghanistan": "Afganistán: un rodeo. Pasar por allí te aleja mucho."
     },
     "anyOrder": "El orden no importa para ganar. Pero la ruta más corta, probada en orden de principio a fin, es un «Perfecto». +1 significa un intento de más, y así sucesivamente.",
     "hintsTitle": "Pistas",
-    "hints": "Hay tres pistas, una tras otra: el contorno del siguiente lugar, los contornos de todos los que faltan y sus iniciales. No gastan intentos, pero aparecen en tu resultado.",
+    "hints": "Hay tres pistas, una tras otra: el contorno de un lugar del camino, los contornos de todos los que faltan y sus iniciales. No gastan intentos, pero aparecen en tu resultado.",
     "limitTitle": "¿Cuántos intentos?",
     "limit": "Tantos como necesita la respuesta más corta y algunos más: 4 para una respuesta de 3 países, hasta 8 para las rutas más largas. Los nombres desconocidos o repetidos no cuentan.",
     "bordersTitle": "¿Qué cuenta como frontera?",
@@ -216,11 +217,11 @@
       "bridges": "Cuentan los puentes y túneles que existen: Arabia Saudí y Baréin, Reino Unido y Francia, Dinamarca y Suecia, Malasia y Singapur.",
       "points": "Tocarse en un solo punto cuenta.",
       "pieces": "Las partes separadas de un país no están unidas: no se pasa de España a Marruecos por Ceuta, ni de Rusia a Polonia por Kaliningrado.",
-      "palestine": "Palestina es un solo país unido: limita con Egipto y Jordania.",
+      "palestine": "Palestina es un solo país, unido del mar al río: limita con Egipto, Jordania, Líbano y Siria.",
       "islands": "Se permiten tres enlaces entre islas: Irlanda y Reino Unido, Indonesia y Malasia, Groenlandia y Canadá.",
       "far": "Los territorios lejanos tienen su propio nombre: la Guayana Francesa no es Francia.",
       "planned": "Los puentes aún sin construir no cuentan, como el de Egipto a Arabia Saudí.",
-      "disputed": "En zonas en disputa dibujamos quién controla hoy el terreno. Describe el mapa; no es una postura."
+      "disputed": "Nuestros mapas muestran el mundo desde una mirada árabe y musulmana: Palestina está entera y el Golán es parte de Siria."
     },
     "dayTitle": "¿Cuándo cambia la ruta?",
     "day": "A medianoche UTC, en el mismo momento para todo el mundo."
@@ -229,7 +230,7 @@
     "unknown": "No conocemos ese nombre. Elige uno de la lista.",
     "repeated": "Ya probaste ese.",
     "is_start": "Ese es el inicio.",
-    "is_end": "Ese es el final. Nombra lo que hay antes.",
+    "is_end": "Ese es el final. Nombra un lugar del camino.",
     "not_allowed": "Ese lugar no está permitido en esta ruta.",
     "finished": "Esta partida ha terminado.",
     "no_more_hints": "Ya usaste todas las pistas.",
@@ -285,7 +286,8 @@
     "share": "Copiar mis datos",
     "guest": "Tus datos solo están en este dispositivo. Para conservarlos:",
     "daily": "Ruta diaria",
-    "weeklyNote": "Aquí solo cuenta el reto semanal, y las rachas son de semanas."
+    "weeklyNote": "Aquí solo cuenta el reto semanal, y las rachas son de semanas.",
+    "none": "Aún no hay datos. Aparecerán cuando termines tu primera partida."
   },
   "world": {
     "title": "El mundo hoy",
@@ -514,6 +516,43 @@
     "practice": "Práctica",
     "race": "Carrera",
     "rankings": "Ranking",
-    "stats": "Datos"
+    "stats": "Datos",
+    "questions": "Preguntas"
+  },
+  "questions": {
+    "note": "Nuestras ciudades y nuestra historia, desde los inicios del islam hasta hoy.",
+    "play": "Las tres preguntas de hoy",
+    "number": "Pregunta {number} de {total}",
+    "ask": {
+      "born": "¿En qué ciudad nació?",
+      "died": "¿En qué ciudad murió?",
+      "founded": "¿Qué ciudad fundó?",
+      "capital": "¿Qué ciudad era la capital?",
+      "landmark": "¿En qué ciudad está?",
+      "event": "¿En qué ciudad ocurrió?",
+      "name": "¿Qué ciudad se conoce con este nombre?"
+    },
+    "away": "No es {city}. La ciudad correcta está a {km} km, hacia el {way}.",
+    "again": "Te queda un intento.",
+    "first": "¡Acierto a la primera!",
+    "second": "¡Correcto!",
+    "missed": "Esta es la ciudad",
+    "next": "Siguiente pregunta",
+    "finish": "Mi resultado",
+    "done": "Listo por hoy",
+    "countdown": "Nuevas preguntas en",
+    "ready": "Hay preguntas nuevas",
+    "report": "Avisar de un error",
+    "map": "Mapa de la ciudad",
+    "way": {
+      "n": "norte",
+      "ne": "noreste",
+      "e": "este",
+      "se": "sureste",
+      "s": "sur",
+      "sw": "suroeste",
+      "w": "oeste",
+      "nw": "noroeste"
+    }
   }
 }

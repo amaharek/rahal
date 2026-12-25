@@ -13,11 +13,13 @@ type Props = {
   onPick: (place: Place) => Promise<boolean> | boolean | undefined;
   onUnknown: () => void;
   onType?: () => void;
+  onFocus?: () => void;
   label?: string;
 };
 
 /** The search box. Works by typing, by keyboard and by touch, in either language (R-08). */
-export function GuessBox({ places, busy, used, onPick, onUnknown, onType, label }: Props) {
+export function GuessBox(props: Props) {
+  const { places, busy, used, onPick, onUnknown, onType, onFocus, label } = props;
   const t = useTranslations("game");
   const locale = useLocale();
   const listId = useId();
@@ -71,7 +73,8 @@ export function GuessBox({ places, busy, used, onPick, onUnknown, onType, label 
         autoCorrect="off"
         spellCheck={false}
         enterKeyHint="go"
-        dir="auto"
+        // An empty box follows the page, so its hint starts on the right side.
+        dir={text ? "auto" : undefined}
         value={text}
         onChange={(e) => {
           setText(e.target.value);
@@ -80,6 +83,7 @@ export function GuessBox({ places, busy, used, onPick, onUnknown, onType, label 
           onType?.();
         }}
         onKeyDown={onKeyDown}
+        onFocus={onFocus}
         onBlur={() => setOpen(false)}
       />
       <button type="submit" className="btn-main" disabled={busy || !places}>
@@ -90,7 +94,8 @@ export function GuessBox({ places, busy, used, onPick, onUnknown, onType, label 
         role="listbox"
         aria-label={t("suggestions")}
         hidden={!found.length}
-        className="absolute inset-x-0 top-full z-30 mt-1 overflow-hidden rounded-lg border border-line bg-card shadow-lg"
+        // Above the box on a phone, because the keyboard is right below it. The best match is nearest.
+        className="absolute inset-x-0 z-30 flex max-h-60 overflow-y-auto rounded-lg border border-line bg-card shadow-lg max-lg:bottom-full max-lg:mb-1 max-lg:flex-col-reverse lg:top-full lg:mt-1 lg:flex-col"
       >
         {found.map((place, i) => (
           // biome-ignore lint/a11y/useFocusableInteractive: the input keeps focus and points here

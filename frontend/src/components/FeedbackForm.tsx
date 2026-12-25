@@ -1,5 +1,6 @@
 "use client";
 
+import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { type FormEvent, useState } from "react";
 import { ApiError, api } from "@/lib/api";
@@ -7,6 +8,8 @@ import { ApiError, api } from "@/lib/api";
 export function FeedbackForm() {
   const t = useTranslations();
   const lang = useLocale();
+  /** The question that has a mistake in it, when someone comes from one. */
+  const about = useSearchParams().get("about");
   const [state, setState] = useState<"idle" | "busy" | "sent">("idle");
   const [error, setError] = useState("");
 
@@ -46,6 +49,7 @@ export function FeedbackForm() {
               minLength={3}
               maxLength={4000}
               rows={6}
+              defaultValue={about ? `${about}: ` : undefined}
               dir="auto"
               className="field font-normal"
             />

@@ -2,7 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import { guess, nameOf, openGame, solve } from "./helpers";
 
-const PAGES = ["", "/help", "/settings", "/feedback", "/privacy", "/stats", "/account", "/practice", "/archive", "/maps", "/weekly", "/rankings", "/race"];
+const PAGES = ["", "/help", "/settings", "/feedback", "/privacy", "/stats", "/account", "/practice", "/archive", "/maps", "/weekly", "/rankings", "/race", "/questions"];
 const LANGS = ["ar", "ur", "fa", "en", "es", "tr", "fr", "id"];
 
 for (const lang of LANGS) {
@@ -42,7 +42,7 @@ test("the menu fits on one line in every language @desktop", async ({ page }) =>
       .first()
       .locator("a")
       .evaluateAll((links) => links.map((l) => [l.getBoundingClientRect().top, l.getClientRects().length]));
-    expect(tops, lang).toHaveLength(6);
+    expect(tops, lang).toHaveLength(5);
     expect(new Set(tops.map(String)).size, lang).toBe(1);
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth),

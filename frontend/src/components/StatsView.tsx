@@ -85,7 +85,18 @@ export function StatsView() {
           </Link>
         </p>
       )}
-      {stats && cards && (
+      {stats?.played === 0 && (
+        <div className="card space-y-3" data-testid="no-stats">
+          <p>{t("stats.none")}</p>
+          <Link
+            href={weekly ? "/weekly" : map === "world" ? "/" : `/play/${map}`}
+            className="btn-main"
+          >
+            {t(weekly ? "nav.weekly" : "nav.daily")}
+          </Link>
+        </div>
+      )}
+      {stats && stats.played > 0 && cards && (
         <>
           <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4" data-testid="stats">
             {cards.map(([key, value]) => (

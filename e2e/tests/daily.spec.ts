@@ -73,7 +73,7 @@ test("a guess whose answer got lost still counts once", async ({ page }) => {
 test("three hints open one after another", async ({ page }) => {
   const game = await openGame(page, "/ar");
   const length = solve(game.start, game.end).length;
-  await page.getByRole("button", { name: "أظهر حدود المكان التالي" }).click();
+  await page.getByRole("button", { name: "أظهر حدود مكان على الطريق" }).click();
   await expect(page.locator('path[data-look="outline"]')).toHaveCount(1);
   await page.getByRole("button", { name: "أظهر حدود كل الأماكن المتبقية" }).click();
   await expect(page.locator('path[data-look="outline"]')).toHaveCount(length);
@@ -113,8 +113,12 @@ test("a whole game with the keyboard only @desktop", async ({ page }) => {
 test("nothing is counted before a yes", async ({ page }) => {
   const counted: string[] = [];
   page.on("request", (r) => r.url().includes("/api/events") && counted.push(r.url()));
-  await openGame(page, "/en");
-  await page.waitForTimeout(400);
+  await openGame(page, "/en/r/world/ESP-AUT");
+  // Nothing covers the guess box of someone who just arrived. We ask after their first game.
+  await expect(page.getByRole("button", { name: "Yes" })).toHaveCount(0);
+  await guess(page, "France");
+  await guess(page, "Italy");
+  await expect(page.getByRole("button", { name: "Yes" })).toBeVisible();
   expect(counted).toHaveLength(0);
   await page.getByRole("button", { name: "Yes" }).click();
   await expect.poll(() => counted.length).toBe(1);
@@ -136,3 +140,49 @@ for (const route of ["MAR-MKD", "PRT-BIH", "ZAF-CAF"]) {
     }
   });
 }
+
+test("every guess lands in its own place at once, in any order", async ({ page }) => {
+  await openGame(page, "/en/r/world/LBY-IRQ");
+  const look = (mark: string) => page.locator(`path[data-look="${mark}"]`);
+  // Jordan is on the way, but nothing joins it to Libya yet.
+  await guess(page, "Jordan");
+  await expect(look("right")).toHaveCount(1);
+  await expect(look("right")).not.toHaveAttribute("data-joined", "true");
+  await expect(page.locator("svg text", { hasText: "Jordan" })).toBeVisible();
+  await expect(page.getByTestId("latest")).toContainText("not joined yet");
+  // Far away, and still on the map.
+  await guess(page, "Japan");
+  await expect(look("off_land")).toHaveCount(1);
+  await expect(page.locator("svg text", { hasText: "Japan" })).toBeVisible();
+  await guess(page, "Egypt");
+  await guess(page, "Palestine");
+  await expect(page.getByTestId("result")).toBeVisible();
+  // The route is drawn from start to end.
+  await expect(page.getByTestId("travelled")).toHaveCount(1);
+  await expect(look("right")).toHaveAttribute("data-joined", "true");
+});
+
+test("Palestine is whole, and there is no Israel", async ({ page, request }) => {
+  const places = await (await request.get("/api/maps/world/names?lang=en")).json();
+  const names = places.flatMap((p: { name: string; en: string }) => [p.name, p.en]);
+  expect(names).toContain("Palestine");
+  expect(names.join()).not.toMatch(/israel/i);
+  await openGame(page, "/en/r/world/EGY-LBN");
+  await guess(page, "Israel");
+  await expect(page.getByTestId("problem")).toContainText("don't know that name");
+  await guess(page, "Palestine");
+  await expect(page.getByTestId("result")).toHaveText("Perfect");
+});
+
+test("the map and the guess box fit above a phone's keyboard", async ({ page }) => {
+  await openGame(page, "/ar/r/world/MAR-IRQ");
+  await guess(page, "الجزائر");
+  // About what is left of a small phone once the keyboard is open.
+  await page.setViewportSize({ width: 390, height: 460 });
+  await page.getByRole("combobox").last().blur();
+  await page.getByRole("combobox").last().focus();
+  const map = page.locator('svg[role="img"]');
+  await expect.poll(async () => (await map.boundingBox())?.y).toBeGreaterThanOrEqual(0);
+  const box = await page.getByRole("combobox").last().boundingBox();
+  expect((box?.y ?? 999) + (box?.height ?? 0)).toBeLessThanOrEqual(460);
+});

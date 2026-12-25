@@ -22,7 +22,9 @@
     "weekly": "Weekly Challenge",
     "maps": "Maps",
     "rankings": "Rankings",
-    "race": "Live race"
+    "race": "Live race",
+    "questions": "Three questions",
+    "modes": "More ways to play"
   },
   "list": {
     "comma": ", "
@@ -49,11 +51,13 @@
     "count": "Guess {used} of {total}",
     "countOnly": "Guesses: {used}",
     "hard": "Hard mode: names are hidden on the map.",
-    "hidden": "The map is hidden. You can show it again in Settings."
+    "hidden": "The map is hidden. You can show it again in Settings.",
+    "country": "Type a country name",
+    "available": "Guesses you have: {total}"
   },
   "marks": {
     "on_track": "On track",
-    "right": "Right, but not next",
+    "right": "Right, not joined yet",
     "close": "Close",
     "detour": "Detour",
     "off_land": "No land path there"
@@ -67,32 +71,29 @@
   "hints": {
     "title": "Hints",
     "note": "Hints don't use up guesses, but they show in your result.",
-    "nextShown": "The next place is outlined on the map with a dashed line.",
+    "nextShown": "A place on the way is outlined on the map with a dashed line.",
     "allShown": "Every remaining place is outlined on the map with a dashed line.",
     "initials": "First letters, in order:",
-    "take1": "Outline the next place",
+    "take1": "Outline a place on the way",
     "take2": "Outline every remaining place",
     "take3": "Show the first letters"
   },
   "intro": {
-    "title": "First time here?",
-    "one": "Name the countries that join the start to the end by land, in any order.",
-    "two": "After each guess, a mark tells you how good it was.",
-    "three": "A mistyped or repeated name never costs a guess.",
-    "ok": "Let's play",
-    "more": "See an example"
+    "line": "Name what connects them by land, in any order."
   },
   "result": {
     "perfect": "Perfect",
     "failed": "Out of guesses",
     "perfectNote": "The shortest route, in order from start to end. Guesses: {count}. Shortest answer: {shortest}.",
-    "wonNote": "You made it! Guesses: {count}. Shortest answer: {shortest}.",
+    "wonNote": "Guesses: {count}. Shortest answer: {shortest}.",
     "failedNote": "Places still missing to complete the route: {count}.",
     "shortest": "Shortest route",
     "missed": "You missed: {names}",
     "again": "Play again",
     "next": "Next route in",
-    "nextReady": "A new route is ready"
+    "nextReady": "A new route is ready",
+    "arrived": "You made it!",
+    "streak": "In a row: {days}"
   },
   "share": {
     "copy": "Copy",
@@ -180,7 +181,7 @@
   "privacy": {
     "title": "Privacy",
     "gamesTitle": "Your games",
-    "games": "We save your guesses and results to score them and show your stats. We use two necessary cookies: one recognises your games and does not hold your name, the other remembers your language.",
+    "games": "We save your guesses, answers and results to score them and show your stats. We use two necessary cookies: one recognises your games and does not hold your name, the other remembers your language.",
     "accountTitle": "Your account",
     "account": "An account is optional. If you make one, we keep your email, and we use it only for signing in.",
     "countingTitle": "Usage counts",
@@ -191,7 +192,7 @@
     "data": "Borders and names come from Natural Earth (public domain), geoBoundaries (Iraq Central Statistics Office and OCHA, CC BY 3.0 IGO) and OpenStreetMap contributors (ODbL), with changes of our own.",
     "othersTitle": "What other players see",
     "others": "Rankings, challenges and races show your nickname, your flag and your results to other players. You choose the nickname and flag, and none of this happens until you join one of them. Your email is never shown.",
-    "gamesApp": "We save your guesses and results to score them and show your stats. The app keeps a key on this phone that recognises your games and does not hold your name."
+    "gamesApp": "We save your guesses, answers and results to score them and show your stats. The app keeps a key on this phone that recognises your games and does not hold your name."
   },
   "help": {
     "title": "How to play",
@@ -201,14 +202,14 @@
     "example": {
       "jordan": "Jordan: right, but it doesn't connect to Libya yet.",
       "egypt": "Egypt: on track. It comes straight after Libya.",
-      "syria": "Syria: close. Going through it makes the route one country longer.",
-      "iran": "Iran: a detour. Going through it adds more than one country.",
+      "syria": "Syria: close. It lies beside the way, but doesn't make it shorter.",
       "japan": "Japan: no land path from here reaches it.",
-      "palestine": "Palestine: on track, and done! Egypt, then Palestine, then Jordan."
+      "palestine": "Palestine: on track, and done! Egypt, then Palestine, then Jordan.",
+      "afghanistan": "Afghanistan: a detour. Going through it takes you far off the way."
     },
     "anyOrder": "Order doesn't matter for winning. But the shortest route, guessed in order from start to end, is a “Perfect”. +1 means one extra guess, and so on.",
     "hintsTitle": "Hints",
-    "hints": "Three hints open one after another: the outline of the next place, the outlines of all remaining places, then their first letters. They don't use up guesses, but they show in your result.",
+    "hints": "Three hints open one after another: the outline of a place on the way, the outlines of all remaining places, then their first letters. They don't use up guesses, but they show in your result.",
     "limitTitle": "How many guesses?",
     "limit": "You get as many as the shortest answer needs, plus some extra: 4 for an answer of 3 countries, growing to 8 for the longest routes. Unknown or repeated names don't count.",
     "bordersTitle": "What counts as a border?",
@@ -216,11 +217,11 @@
       "bridges": "Bridges and tunnels that exist count: Saudi Arabia and Bahrain, the UK and France, Denmark and Sweden, Malaysia and Singapore.",
       "points": "Touching at a single point counts.",
       "pieces": "Separate pieces of a country are not joined: no Spain to Morocco through Ceuta, and no Russia to Poland through Kaliningrad.",
-      "palestine": "Palestine is one joined country: it borders Egypt and Jordan.",
+      "palestine": "Palestine is one country, joined from the sea to the river. It borders Egypt, Jordan, Lebanon and Syria.",
       "islands": "Three island links are allowed: Ireland and the UK, Indonesia and Malaysia, Greenland and Canada.",
       "far": "Far-away territories have their own name: French Guiana is not France.",
       "planned": "Bridges that aren't built yet don't count, such as Egypt to Saudi Arabia.",
-      "disputed": "In disputed areas we draw who controls the land today. That describes the map; it isn't a position."
+      "disputed": "Our maps show the world from an Arab and Muslim point of view: Palestine is whole, and the Golan is part of Syria."
     },
     "dayTitle": "When does the route change?",
     "day": "At midnight UTC, at the same moment for everyone in the world."
@@ -229,7 +230,7 @@
     "unknown": "We don't know that name. Pick one from the list.",
     "repeated": "You already guessed that.",
     "is_start": "That's the start.",
-    "is_end": "That's the end. Name what comes before it.",
+    "is_end": "That's the end. Name a place on the way.",
     "not_allowed": "That place isn't allowed on this route.",
     "finished": "This game is over.",
     "no_more_hints": "You have used every hint.",
@@ -285,7 +286,8 @@
     "share": "Copy my stats",
     "guest": "Your stats are saved on this device only. To keep them for good:",
     "daily": "Daily route",
-    "weeklyNote": "Only the Weekly Challenge counts here, and streaks are in weeks."
+    "weeklyNote": "Only the Weekly Challenge counts here, and streaks are in weeks.",
+    "none": "No numbers here yet. They appear after your first finished game."
   },
   "world": {
     "title": "The world today",
@@ -514,6 +516,43 @@
     "practice": "Practice",
     "race": "Race",
     "rankings": "Rankings",
-    "stats": "Stats"
+    "stats": "Stats",
+    "questions": "Questions"
+  },
+  "questions": {
+    "note": "Our cities and our history, from the dawn of Islam to today.",
+    "play": "Today's three questions",
+    "number": "Question {number} of {total}",
+    "ask": {
+      "born": "Born in which city?",
+      "died": "Died in which city?",
+      "founded": "Which city did he found?",
+      "capital": "Which city was the capital?",
+      "landmark": "Which city is it in?",
+      "event": "Which city did it happen in?",
+      "name": "Which city is known by this name?"
+    },
+    "away": "Not {city}. The right city is {km} km away, to the {way}.",
+    "again": "You have one more try.",
+    "first": "Right first time!",
+    "second": "Right!",
+    "missed": "This is the city",
+    "next": "Next question",
+    "finish": "My result",
+    "done": "Done for today",
+    "countdown": "New questions in",
+    "ready": "New questions are ready",
+    "report": "Report a mistake",
+    "map": "Map of the city",
+    "way": {
+      "n": "north",
+      "ne": "north-east",
+      "e": "east",
+      "se": "south-east",
+      "s": "south",
+      "sw": "south-west",
+      "w": "west",
+      "nw": "north-west"
+    }
   }
 }

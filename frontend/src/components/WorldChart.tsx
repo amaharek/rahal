@@ -24,7 +24,7 @@ export function WorldChart({ game }: { game: Game }) {
         {t(game.mode === "weekly" ? "week" : "title")}
       </h3>
       <p className="mb-2">
-        {standing.top_percent < 100 && (
+        {standing.top_percent <= 50 && (
           <strong>{t("top", { percent: isolate(`${n(standing.top_percent)}%`) })} </strong>
         )}
         <span className="text-soft">{t("players", { count: n(standing.players) })}</span>

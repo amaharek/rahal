@@ -6,14 +6,18 @@ import { Link } from "@/i18n/routing";
 import { count } from "@/lib/counting";
 import { setPref, usePref } from "@/lib/prefs";
 
-/** Asks once whether we may count usage. Nothing is counted before a yes. */
+/**
+ * Asks once whether we may count usage. Nothing is counted before a yes. It waits until the first
+ * game is over, so that nothing covers the guess box of someone who just arrived.
+ */
 export function CountingChoice() {
   const t = useTranslations("counting");
   const choice = usePref("counting");
+  const played = usePref("played");
   useEffect(() => {
     if (choice === "yes") count("visit");
   }, [choice]);
-  if (choice !== "ask") return null;
+  if (choice !== "ask" || !played) return null;
   return (
     <section
       aria-label={t("title")}

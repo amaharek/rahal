@@ -11,12 +11,11 @@ const TABS = [
     icon: "M6 18 11 8l7 4M4 18a2 2 0 1 0 4 0 2 2 0 1 0-4 0M16 12a2 2 0 1 0 4 0 2 2 0 1 0-4 0",
   },
   {
-    href: "/practice",
-    key: "practice",
-    icon: "M4 9a8 8 0 0 1 14-3l2 2M20 4v4h-4M20 15a8 8 0 0 1-14 3l-2-2M4 20v-4h4",
+    href: "/questions",
+    key: "questions",
+    icon: "M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 17.5v.01M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0",
   },
   { href: "/race", key: "race", icon: "M6 21V4M6 5h12l-3 4 3 4H6" },
-  { href: "/rankings", key: "rankings", icon: "M4 20v-7h5v7M9 20V6h6v14M15 20v-9h5v9M3 20h18" },
   { href: "/stats", key: "stats", icon: "M4 4v16h16M8 15l4-5 3 3 5-7" },
 ] as const;
 

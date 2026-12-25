@@ -10,7 +10,7 @@ const EXAMPLE: { key: string; mark: Mark }[] = [
   { key: "jordan", mark: "right" },
   { key: "egypt", mark: "on_track" },
   { key: "syria", mark: "close" },
-  { key: "iran", mark: "detour" },
+  { key: "afghanistan", mark: "detour" },
   { key: "japan", mark: "off_land" },
   { key: "palestine", mark: "on_track" },
 ];

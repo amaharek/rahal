@@ -10,20 +10,24 @@ import { CountingChoice } from "./CountingChoice";
 import { PhoneLife } from "./PhoneLife";
 import { TabBar } from "./TabBar";
 
+/** The pages people come back for. They fit on one line in every language. */
 const PAGES = [
   { href: "/", key: "daily" },
+  { href: "/questions", key: "questions" },
+  { href: "/race", key: "race" },
+  { href: "/stats", key: "stats" },
+  { href: "/help", key: "help" },
+] as const;
+/** Everything else to play, in the menu only. */
+const MODES = [
   { href: "/practice", key: "practice" },
   { href: "/archive", key: "archive" },
   { href: "/weekly", key: "weekly" },
   { href: "/maps", key: "maps" },
-  { href: "/race", key: "race" },
   { href: "/rankings", key: "rankings" },
-  { href: "/stats", key: "stats" },
-  { href: "/help", key: "help" },
-  { href: "/account", key: "account" },
 ] as const;
-/** The pages people come back for. They fit on one line in every language; the menu has them all. */
-const FIRST: readonly string[] = ["daily", "practice", "archive", "weekly", "race", "rankings"];
+const ACCOUNT = { href: "/account", key: "account" } as const;
+type PageLink = (typeof PAGES)[number] | (typeof MODES)[number] | typeof ACCOUNT;
 const SMALL_PAGES = ["settings", "feedback", "privacy"] as const;
 
 export function Shell({ children }: { children: ReactNode }) {
@@ -36,7 +40,7 @@ export function Shell({ children }: { children: ReactNode }) {
     if (menu.current) menu.current.open = false;
   }, [path]);
 
-  const link = ({ href, key }: (typeof PAGES)[number]) => (
+  const link = ({ href, key }: PageLink) => (
     <Link
       key={href}
       href={href}
@@ -61,7 +65,7 @@ export function Shell({ children }: { children: ReactNode }) {
             {t("app.name")}
           </Link>
           <nav aria-label={t("nav.main")} className="hidden whitespace-nowrap lg:flex">
-            {PAGES.filter((p) => FIRST.includes(p.key)).map(link)}
+            {PAGES.map(link)}
           </nav>
           <div className="ms-auto">
             <Suspense>
@@ -75,6 +79,11 @@ export function Shell({ children }: { children: ReactNode }) {
               className="absolute end-0 z-40 mt-2 flex w-60 flex-col rounded-xl border border-line bg-card p-2 shadow-lg"
             >
               {PAGES.map(link)}
+              {link(ACCOUNT)}
+              <p className="mt-2 border-line border-t px-2 pt-3 text-sm text-soft xl:px-3">
+                {t("nav.modes")}
+              </p>
+              {MODES.map(link)}
             </nav>
           </details>
         </div>

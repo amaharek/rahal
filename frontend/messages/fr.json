@@ -22,7 +22,9 @@
     "weekly": "Défi de la semaine",
     "maps": "Cartes",
     "rankings": "Classement",
-    "race": "Course en direct"
+    "race": "Course en direct",
+    "questions": "Trois questions",
+    "modes": "Autres façons de jouer"
   },
   "list": {
     "comma": ", "
@@ -49,11 +51,13 @@
     "count": "Essai {used} sur {total}",
     "countOnly": "Essais : {used}",
     "hard": "Mode difficile : les noms sont masqués sur la carte.",
-    "hidden": "La carte est masquée. Vous pouvez la réafficher dans les réglages."
+    "hidden": "La carte est masquée. Vous pouvez la réafficher dans les réglages.",
+    "country": "Tapez un nom de pays",
+    "available": "Essais disponibles : {total}"
   },
   "marks": {
     "on_track": "Sur la route",
-    "right": "Juste, mais pas le suivant",
+    "right": "Juste, pas encore relié",
     "close": "Proche",
     "detour": "Détour",
     "off_land": "Aucun chemin terrestre"
@@ -67,32 +71,29 @@
   "hints": {
     "title": "Indices",
     "note": "Les indices ne coûtent pas d’essai, mais apparaissent dans votre résultat.",
-    "nextShown": "Le prochain lieu est tracé en pointillés sur la carte.",
+    "nextShown": "Un lieu en chemin est tracé en pointillés sur la carte.",
     "allShown": "Tous les lieux restants sont tracés en pointillés sur la carte.",
     "initials": "Initiales, dans l’ordre :",
-    "take1": "Tracer le prochain lieu",
+    "take1": "Tracer un lieu en chemin",
     "take2": "Tracer tous les lieux restants",
     "take3": "Montrer les initiales"
   },
   "intro": {
-    "title": "Première visite ?",
-    "one": "Nommez les pays qui relient le départ à l’arrivée par la terre, dans l’ordre de votre choix.",
-    "two": "Après chaque essai, une marque vous dit s’il était bon.",
-    "three": "Un nom mal écrit ou répété ne coûte rien.",
-    "ok": "C’est parti",
-    "more": "Voir un exemple"
+    "line": "Nommez ce qui les relie par la terre, dans n’importe quel ordre."
   },
   "result": {
     "perfect": "Parfait",
     "failed": "Plus d’essais",
     "perfectNote": "La route la plus courte, dans l’ordre du départ à l’arrivée. Essais : {count}. Réponse la plus courte : {shortest}.",
-    "wonNote": "Vous y êtes ! Essais : {count}. Réponse la plus courte : {shortest}.",
+    "wonNote": "Essais : {count}. Solution la plus courte : {shortest}.",
     "failedNote": "Lieux qui manquaient pour finir la route : {count}.",
     "shortest": "Route la plus courte",
     "missed": "Il manquait : {names}",
     "again": "Rejouer",
     "next": "Prochaine route dans",
-    "nextReady": "Une nouvelle route est prête"
+    "nextReady": "Une nouvelle route est prête",
+    "arrived": "Arrivé !",
+    "streak": "D’affilée : {days}"
   },
   "share": {
     "copy": "Copier",
@@ -180,7 +181,7 @@
   "privacy": {
     "title": "Confidentialité",
     "gamesTitle": "Vos parties",
-    "games": "Nous gardons vos essais et résultats pour les noter et afficher vos statistiques. Nous utilisons deux cookies nécessaires : l’un reconnaît vos parties sans contenir votre nom, l’autre retient votre langue.",
+    "games": "Nous gardons vos essais, réponses et résultats pour les noter et afficher vos statistiques. Nous utilisons deux cookies nécessaires : l’un reconnaît vos parties sans contenir votre nom, l’autre retient votre langue.",
     "accountTitle": "Votre compte",
     "account": "Le compte est facultatif. Si vous en créez un, nous gardons votre e-mail et ne l’utilisons que pour la connexion.",
     "countingTitle": "Mesure d’usage",
@@ -191,7 +192,7 @@
     "data": "Frontières et noms viennent de Natural Earth (domaine public), de geoBoundaries (Office central de statistique d’Irak et OCHA, CC BY 3.0 IGO) et des contributeurs d’OpenStreetMap (ODbL), avec nos modifications.",
     "othersTitle": "Ce que voient les autres joueurs",
     "others": "Le classement, les défis et les courses montrent aux autres joueurs votre pseudo, votre drapeau et vos résultats. Vous choisissez le pseudo et le drapeau, et rien n’apparaît avant que vous participiez. Votre e-mail n’est jamais affiché.",
-    "gamesApp": "Nous gardons vos essais et vos résultats pour calculer les scores et afficher vos statistiques. L’application garde sur ce téléphone une clé qui reconnaît vos parties et ne contient pas votre nom."
+    "gamesApp": "Nous gardons vos essais, vos réponses et vos résultats pour calculer les scores et afficher vos statistiques. L’application garde sur ce téléphone une clé qui reconnaît vos parties et ne contient pas votre nom."
   },
   "help": {
     "title": "Comment jouer",
@@ -201,14 +202,14 @@
     "example": {
       "jordan": "Jordanie : juste, mais pas encore reliée à la Libye.",
       "egypt": "Égypte : sur la route. Elle vient juste après la Libye.",
-      "syria": "Syrie : proche. Y passer allonge la route d’un pays.",
-      "iran": "Iran : détour. Y passer ajoute plus d’un pays.",
+      "syria": "Syrie : proche. Elle est à côté du chemin, mais ne le raccourcit pas.",
       "japan": "Japon : aucun chemin terrestre n’y mène d’ici.",
-      "palestine": "Palestine : sur la route, et c’est gagné ! Égypte, Palestine, Jordanie."
+      "palestine": "Palestine : sur la route, et c’est gagné ! Égypte, Palestine, Jordanie.",
+      "afghanistan": "Afghanistan : un détour. Y passer vous éloigne beaucoup."
     },
     "anyOrder": "L’ordre ne compte pas pour gagner. Mais la route la plus courte, donnée dans l’ordre du départ à l’arrivée, est un « Parfait ». +1 signifie un essai de trop, et ainsi de suite.",
     "hintsTitle": "Indices",
-    "hints": "Trois indices s’ouvrent l’un après l’autre : le contour du prochain lieu, les contours de tous les lieux restants, puis leurs initiales. Ils ne coûtent pas d’essai, mais apparaissent dans votre résultat.",
+    "hints": "Trois indices s’ouvrent l’un après l’autre : le contour d’un lieu en chemin, les contours de tous les lieux restants, puis leurs initiales. Ils ne coûtent pas d’essai, mais apparaissent dans votre résultat.",
     "limitTitle": "Combien d’essais ?",
     "limit": "Autant que la réponse la plus courte en demande, plus quelques-uns : 4 pour une réponse de 3 pays, jusqu’à 8 pour les routes les plus longues. Les noms inconnus ou répétés ne comptent pas.",
     "bordersTitle": "Qu’est-ce qu’une frontière ?",
@@ -216,11 +217,11 @@
       "bridges": "Les ponts et tunnels qui existent comptent : Arabie saoudite et Bahreïn, Royaume-Uni et France, Danemark et Suède, Malaisie et Singapour.",
       "points": "Se toucher en un seul point compte.",
       "pieces": "Les morceaux séparés d’un pays ne sont pas reliés : pas d’Espagne au Maroc par Ceuta, ni de Russie en Pologne par Kaliningrad.",
-      "palestine": "La Palestine est un seul pays relié : elle touche l’Égypte et la Jordanie.",
+      "palestine": "La Palestine est un seul pays, relié de la mer au fleuve : elle touche l’Égypte, la Jordanie, le Liban et la Syrie.",
       "islands": "Trois liens entre îles sont admis : Irlande et Royaume-Uni, Indonésie et Malaisie, Groenland et Canada.",
       "far": "Les territoires lointains ont leur propre nom : la Guyane n’est pas la France.",
       "planned": "Les ponts pas encore construits ne comptent pas, comme celui entre l’Égypte et l’Arabie saoudite.",
-      "disputed": "Dans les zones disputées, nous dessinons qui contrôle le terrain aujourd’hui. Cela décrit la carte, ce n’est pas une prise de position."
+      "disputed": "Nos cartes montrent le monde d’un point de vue arabe et musulman : la Palestine est entière et le Golan fait partie de la Syrie."
     },
     "dayTitle": "Quand la route change-t-elle ?",
     "day": "À minuit UTC, au même instant pour tout le monde."
@@ -229,7 +230,7 @@
     "unknown": "Nous ne connaissons pas ce nom. Choisissez dans la liste.",
     "repeated": "Vous l’avez déjà essayé.",
     "is_start": "C’est le départ.",
-    "is_end": "C’est l’arrivée. Nommez ce qui vient avant.",
+    "is_end": "C’est l’arrivée. Nommez un lieu en chemin.",
     "not_allowed": "Ce lieu n’est pas permis sur cette route.",
     "finished": "Cette partie est finie.",
     "no_more_hints": "Vous avez utilisé tous les indices.",
@@ -285,7 +286,8 @@
     "share": "Copier mes statistiques",
     "guest": "Vos statistiques sont sur cet appareil seulement. Pour les garder :",
     "daily": "Route du jour",
-    "weeklyNote": "Seul le défi de la semaine compte ici, et les séries sont en semaines."
+    "weeklyNote": "Seul le défi de la semaine compte ici, et les séries sont en semaines.",
+    "none": "Pas encore de chiffres ici. Ils apparaîtront après votre première partie terminée."
   },
   "world": {
     "title": "Le monde aujourd’hui",
@@ -514,6 +516,43 @@
     "practice": "S’entraîner",
     "race": "Course",
     "rankings": "Classement",
-    "stats": "Stats"
+    "stats": "Stats",
+    "questions": "Questions"
+  },
+  "questions": {
+    "note": "Nos villes et notre histoire, de l’aube de l’islam à aujourd’hui.",
+    "play": "Les trois questions du jour",
+    "number": "Question {number} sur {total}",
+    "ask": {
+      "born": "Naissance : dans quelle ville ?",
+      "died": "Décès : dans quelle ville ?",
+      "founded": "Quelle ville a-t-il fondée ?",
+      "capital": "Quelle ville était la capitale ?",
+      "landmark": "Dans quelle ville est-ce ?",
+      "event": "Dans quelle ville était-ce ?",
+      "name": "Quelle ville porte ce nom ?"
+    },
+    "away": "Ce n’est pas {city}. La bonne ville est à {km} km, direction {way}.",
+    "again": "Il vous reste un essai.",
+    "first": "Juste du premier coup !",
+    "second": "Juste !",
+    "missed": "Voici la ville",
+    "next": "Question suivante",
+    "finish": "Mon résultat",
+    "done": "C’est tout pour aujourd’hui",
+    "countdown": "Nouvelles questions dans",
+    "ready": "De nouvelles questions sont prêtes",
+    "report": "Signaler une erreur",
+    "map": "Carte de la ville",
+    "way": {
+      "n": "nord",
+      "ne": "nord-est",
+      "e": "est",
+      "se": "sud-est",
+      "s": "sud",
+      "sw": "sud-ouest",
+      "w": "ouest",
+      "nw": "nord-ouest"
+    }
   }
 }

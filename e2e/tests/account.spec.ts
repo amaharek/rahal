@@ -81,7 +81,7 @@ test("hard mode hides names on the map until the game ends", async ({ page }) =>
   await page.getByText("Hard: no names on the map").click();
   await openGame(page, "/en/r/world/ESP-AUT");
   await guess(page, "France");
-  await expect(page.locator('path[data-look="joined"]')).toHaveCount(1);
+  await expect(page.locator('path[data-look="on_track"]')).toHaveCount(1);
   await expect(page.locator("svg text")).toHaveCount(0);
   await guess(page, "Italy");
   await expect(page.getByTestId("result")).toBeVisible();

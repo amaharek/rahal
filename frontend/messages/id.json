@@ -22,7 +22,9 @@
     "weekly": "Tantangan Mingguan",
     "maps": "Peta",
     "rankings": "Peringkat",
-    "race": "Balapan langsung"
+    "race": "Balapan langsung",
+    "questions": "Tiga pertanyaan",
+    "modes": "Cara main lainnya"
   },
   "list": {
     "comma": ", "
@@ -49,11 +51,13 @@
     "count": "Tebakan {used} dari {total}",
     "countOnly": "Tebakan: {used}",
     "hard": "Mode sulit: nama disembunyikan di peta.",
-    "hidden": "Peta disembunyikan. Anda bisa menampilkannya lagi di Pengaturan."
+    "hidden": "Peta disembunyikan. Anda bisa menampilkannya lagi di Pengaturan.",
+    "country": "Ketik nama negara",
+    "available": "Jatah tebakan: {total}"
   },
   "marks": {
     "on_track": "Di jalur",
-    "right": "Benar, tapi bukan berikutnya",
+    "right": "Benar, belum terhubung",
     "close": "Dekat",
     "detour": "Memutar",
     "off_land": "Tak ada jalan darat"
@@ -67,32 +71,29 @@
   "hints": {
     "title": "Petunjuk",
     "note": "Petunjuk tidak memakai jatah tebakan, tapi tampil di hasil Anda.",
-    "nextShown": "Tempat berikutnya digambar di peta dengan garis putus-putus.",
+    "nextShown": "Satu tempat di jalurnya digambar di peta dengan garis putus-putus.",
     "allShown": "Semua tempat yang tersisa digambar di peta dengan garis putus-putus.",
     "initials": "Huruf awal, berurutan:",
-    "take1": "Gambar tempat berikutnya",
+    "take1": "Gambar satu tempat di jalurnya",
     "take2": "Gambar semua yang tersisa",
     "take3": "Tampilkan huruf awal"
   },
   "intro": {
-    "title": "Baru pertama kali?",
-    "one": "Sebutkan negara yang menghubungkan awal dan akhir lewat darat, urutannya bebas.",
-    "two": "Setelah tiap tebakan, sebuah tanda memberi tahu seberapa bagus.",
-    "three": "Nama yang salah ketik atau berulang tidak mengurangi jatah.",
-    "ok": "Ayo main",
-    "more": "Lihat contoh"
+    "line": "Sebutkan yang menghubungkan keduanya lewat darat, urutannya bebas."
   },
   "result": {
     "perfect": "Sempurna",
     "failed": "Tebakan habis",
     "perfectNote": "Rute terpendek, berurutan dari awal ke akhir. Tebakan: {count}. Jawaban terpendek: {shortest}.",
-    "wonNote": "Berhasil! Tebakan: {count}. Jawaban terpendek: {shortest}.",
+    "wonNote": "Tebakan: {count}. Jawaban terpendek: {shortest}.",
     "failedNote": "Tempat yang masih kurang untuk melengkapi rute: {count}.",
     "shortest": "Rute terpendek",
     "missed": "Yang terlewat: {names}",
     "again": "Main lagi",
     "next": "Rute berikutnya dalam",
-    "nextReady": "Rute baru sudah siap"
+    "nextReady": "Rute baru sudah siap",
+    "arrived": "Anda sampai!",
+    "streak": "Berturut-turut: {days}"
   },
   "share": {
     "copy": "Salin",
@@ -180,7 +181,7 @@
   "privacy": {
     "title": "Privasi",
     "gamesTitle": "Permainan Anda",
-    "games": "Kami menyimpan tebakan dan hasil Anda untuk menilainya dan menampilkan statistik. Kami memakai dua kuki yang diperlukan: satu mengenali permainan Anda tanpa memuat nama, satu lagi mengingat bahasa Anda.",
+    "games": "Kami menyimpan tebakan, jawaban, dan hasil Anda untuk menilainya dan menampilkan statistik. Kami memakai dua kuki yang diperlukan: satu mengenali permainan Anda tanpa memuat nama, satu lagi mengingat bahasa Anda.",
     "accountTitle": "Akun Anda",
     "account": "Akun bersifat opsional. Jika Anda membuatnya, kami menyimpan email Anda dan hanya memakainya untuk masuk.",
     "countingTitle": "Hitungan pemakaian",
@@ -191,7 +192,7 @@
     "data": "Batas dan nama berasal dari Natural Earth (domain publik), geoBoundaries (Kantor Statistik Pusat Irak dan OCHA, CC BY 3.0 IGO), dan kontributor OpenStreetMap (ODbL), dengan perubahan dari kami.",
     "othersTitle": "Yang dilihat pemain lain",
     "others": "Peringkat, tantangan, dan balapan menampilkan nama panggilan, bendera, dan hasil Anda kepada pemain lain. Anda sendiri yang memilih nama dan bendera, dan tidak ada yang tampil sebelum Anda ikut. Email Anda tidak pernah ditampilkan.",
-    "gamesApp": "Kami menyimpan tebakan dan hasil Anda untuk menghitung skor dan menampilkan statistik. Aplikasi menyimpan satu kunci di ponsel ini yang mengenali permainan Anda dan tidak memuat nama Anda."
+    "gamesApp": "Kami menyimpan tebakan, jawaban, dan hasil Anda untuk menghitung skor dan menampilkan statistik. Aplikasi menyimpan satu kunci di ponsel ini yang mengenali permainan Anda dan tidak memuat nama Anda."
   },
   "help": {
     "title": "Cara bermain",
@@ -201,14 +202,14 @@
     "example": {
       "jordan": "Yordania: benar, tapi belum terhubung ke Libya.",
       "egypt": "Mesir: di jalur. Letaknya tepat setelah Libya.",
-      "syria": "Suriah: dekat. Lewat sana membuat rute lebih panjang satu negara.",
-      "iran": "Iran: memutar. Lewat sana menambah lebih dari satu negara.",
+      "syria": "Suriah: dekat. Letaknya di samping jalur, tapi tidak memendekkannya.",
       "japan": "Jepang: tak ada jalan darat dari sini.",
-      "palestine": "Palestina: di jalur, dan selesai! Mesir, Palestina, lalu Yordania."
+      "palestine": "Palestina: di jalur, dan selesai! Mesir, Palestina, lalu Yordania.",
+      "afghanistan": "Afganistan: jalan memutar. Lewat sana membuat Anda jauh melenceng."
     },
     "anyOrder": "Urutan tidak penting untuk menang. Tapi rute terpendek yang ditebak berurutan dari awal ke akhir adalah “Sempurna”. +1 berarti satu tebakan lebih, dan seterusnya.",
     "hintsTitle": "Petunjuk",
-    "hints": "Tiga petunjuk terbuka satu per satu: garis batas tempat berikutnya, garis batas semua yang tersisa, lalu huruf awalnya. Tidak memakai jatah tebakan, tapi tampil di hasil Anda.",
+    "hints": "Tiga petunjuk terbuka satu per satu: garis batas satu tempat di jalurnya, garis batas semua yang tersisa, lalu huruf awalnya. Tidak memakai jatah tebakan, tapi tampil di hasil Anda.",
     "limitTitle": "Berapa tebakan?",
     "limit": "Sebanyak yang dibutuhkan jawaban terpendek, ditambah sedikit: 4 untuk jawaban 3 negara, hingga 8 untuk rute terpanjang. Nama yang tidak dikenal atau berulang tidak dihitung.",
     "bordersTitle": "Apa yang dihitung sebagai batas?",
@@ -216,11 +217,11 @@
       "bridges": "Jembatan dan terowongan yang sudah ada dihitung: Arab Saudi dan Bahrain, Britania Raya dan Prancis, Denmark dan Swedia, Malaysia dan Singapura.",
       "points": "Bersentuhan di satu titik dihitung.",
       "pieces": "Bagian negara yang terpisah tidak saling terhubung: tak ada jalan dari Spanyol ke Maroko lewat Ceuta, atau dari Rusia ke Polandia lewat Kaliningrad.",
-      "palestine": "Palestina adalah satu negara yang terhubung: berbatasan dengan Mesir dan Yordania.",
+      "palestine": "Palestina adalah satu negara yang terhubung dari laut sampai sungai: berbatasan dengan Mesir, Yordania, Lebanon, dan Suriah.",
       "islands": "Tiga hubungan pulau diperbolehkan: Irlandia dan Britania Raya, Indonesia dan Malaysia, Greenland dan Kanada.",
       "far": "Wilayah yang jauh punya nama sendiri: Guyana Prancis bukan Prancis.",
       "planned": "Jembatan yang belum dibangun tidak dihitung, seperti Mesir ke Arab Saudi.",
-      "disputed": "Di wilayah sengketa, kami menggambar siapa yang menguasai tanahnya sekarang. Itu menjelaskan peta, bukan sikap kami."
+      "disputed": "Peta kami menampilkan dunia dari sudut pandang Arab dan Muslim: Palestina utuh, dan Golan bagian dari Suriah."
     },
     "dayTitle": "Kapan rute berganti?",
     "day": "Tengah malam UTC, pada saat yang sama untuk semua orang di dunia."
@@ -229,7 +230,7 @@
     "unknown": "Kami tidak mengenal nama itu. Pilih dari daftar.",
     "repeated": "Itu sudah Anda tebak.",
     "is_start": "Itu titik awal.",
-    "is_end": "Itu titik akhir. Sebutkan yang sebelumnya.",
+    "is_end": "Itu titik akhir. Sebutkan tempat di tengah jalan.",
     "not_allowed": "Tempat itu tidak boleh dipakai di rute ini.",
     "finished": "Permainan ini sudah selesai.",
     "no_more_hints": "Semua petunjuk sudah dipakai.",
@@ -285,7 +286,8 @@
     "share": "Salin statistik saya",
     "guest": "Statistik Anda hanya ada di perangkat ini. Agar tersimpan selamanya:",
     "daily": "Rute harian",
-    "weeklyNote": "Di sini hanya Tantangan Mingguan yang dihitung, dan rentetan dihitung per minggu."
+    "weeklyNote": "Di sini hanya Tantangan Mingguan yang dihitung, dan rentetan dihitung per minggu.",
+    "none": "Belum ada angka di sini. Angkanya muncul setelah permainan pertama Anda selesai."
   },
   "world": {
     "title": "Dunia hari ini",
@@ -514,6 +516,43 @@
     "practice": "Latihan",
     "race": "Balapan",
     "rankings": "Peringkat",
-    "stats": "Statistik"
+    "stats": "Statistik",
+    "questions": "Pertanyaan"
+  },
+  "questions": {
+    "note": "Kota dan sejarah kita, dari awal Islam hingga kini.",
+    "play": "Tiga pertanyaan hari ini",
+    "number": "Pertanyaan {number} dari {total}",
+    "ask": {
+      "born": "Lahir di kota mana?",
+      "died": "Wafat di kota mana?",
+      "founded": "Kota mana yang ia dirikan?",
+      "capital": "Kota mana yang menjadi ibu kotanya?",
+      "landmark": "Ada di kota mana?",
+      "event": "Terjadi di kota mana?",
+      "name": "Kota mana yang dikenal dengan nama ini?"
+    },
+    "away": "Bukan {city}. Kota yang benar berjarak {km} km, ke arah {way}.",
+    "again": "Masih ada satu kesempatan.",
+    "first": "Benar pada percobaan pertama!",
+    "second": "Benar!",
+    "missed": "Inilah kotanya",
+    "next": "Pertanyaan berikutnya",
+    "finish": "Hasil saya",
+    "done": "Selesai untuk hari ini",
+    "countdown": "Pertanyaan baru dalam",
+    "ready": "Pertanyaan baru sudah siap",
+    "report": "Laporkan kesalahan",
+    "map": "Peta kota",
+    "way": {
+      "n": "utara",
+      "ne": "timur laut",
+      "e": "timur",
+      "se": "tenggara",
+      "s": "selatan",
+      "sw": "barat daya",
+      "w": "barat",
+      "nw": "barat laut"
+    }
   }
 }

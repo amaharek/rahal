@@ -1,13 +1,16 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import type { ReactNode } from "react";
+import { type ReactNode, useEffect, useState } from "react";
 import { LANGUAGES, type Locale } from "@/i18n/languages";
 import { Link } from "@/i18n/routing";
-import { useNumber } from "@/lib/numbers";
+import { load } from "@/lib/api";
+import { useDays, useNumber } from "@/lib/numbers";
+import { setPref } from "@/lib/prefs";
+import { questionMarks, useQuestions } from "@/lib/questions";
 import { isolate, shareText } from "@/lib/share";
 import { siteUrl } from "@/lib/site";
-import type { Game } from "@/lib/types";
+import type { Game, Stats } from "@/lib/types";
 import { useGameTitle, useResultName } from "@/lib/words";
 import { Countdown } from "./Countdown";
 import { Reminder } from "./Reminder";
@@ -28,6 +31,9 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
   const nameResult = useResultName();
   const titleOf = useGameTitle();
   const result = game.result;
+  const today = game.mode === "daily" && game.map === "world";
+  const { questions } = useQuestions(today);
+  useEffect(() => setPref("played", true), []);
   if (!result) return null;
 
   const used = game.guesses.length;
@@ -50,6 +56,7 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
     notes: [
       game.hints.used ? `💡 ${t("share.hints", { count: n(game.hints.used) })}` : "",
       game.hard ? `💪 ${t("share.hard")}` : "",
+      today && questions?.done ? `${t("nav.questions")}: ${questionMarks(questions)}` : "",
     ],
     url: link,
     rtl: LANGUAGES[locale].dir === "rtl",
@@ -58,8 +65,11 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
   return (
     <section className="card space-y-4" aria-labelledby="result">
       <div>
-        <h2 id="result" className="font-bold text-2xl" data-testid="result">
-          {nameResult(result)}
+        <h2 id="result" className="font-bold text-3xl">
+          {result.won && `${t("result.arrived")} `}
+          <span data-testid="result" className={result.won ? "text-brand" : ""}>
+            {nameResult(result)}
+          </span>
         </h2>
         <p className="mt-1">
           {result.won
@@ -67,9 +77,18 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
                 count: n(used),
                 shortest: n(result.path.length),
               })
-            : t("result.failedNote", { count: n(result.missing) })}
+            : t("result.failedNote", { count: n(result.missed.length) })}
         </p>
+        {game.mode === "daily" && <Streak map={game.map} />}
       </div>
+
+      <ShareButtons text={text} main label={t("share.result")} />
+
+      {today && questions && !questions.done && (
+        <Link href="/questions" className="btn w-full bg-tint">
+          {t("questions.play")}
+        </Link>
+      )}
 
       <div>
         <h3 className="font-semibold">{t("result.shortest")}</h3>
@@ -100,8 +119,6 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
         )}
       </div>
 
-      <ShareButtons text={text} main label={t("share.result")} />
-
       {game.mode !== "race" && (
         <details>
           <summary className="font-semibold">{t("share.route")}</summary>
@@ -129,5 +146,19 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
         </button>
       )}
     </section>
+  );
+}
+
+/** Days in a row, once there are at least two. */
+function Streak({ map }: { map: string }) {
+  const t = useTranslations("result");
+  const writeDays = useDays();
+  const [days, setDays] = useState(0);
+  useEffect(() => load<Stats>(`/stats?map=${map}`, (stats) => setDays(stats.streak)), [map]);
+  if (days < 2) return null;
+  return (
+    <p className="mt-1 font-semibold" data-testid="streak">
+      🔥 {t("streak", { days: writeDays(days) })}
+    </p>
   );
 }

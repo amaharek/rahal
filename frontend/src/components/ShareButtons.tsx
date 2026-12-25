@@ -34,25 +34,27 @@ export function ShareButtons({
       setState("failed");
     }
   };
+  const send = () => {
+    count("share");
+    // Closing the share sheet counts as an error, and needs no message.
+    if (phone) phone.use((n) => n.share(text));
+    else navigator.share({ text }).catch(() => {});
+  };
+  const copyButton = (look: string) => (
+    <button type="button" className={look} onClick={copy}>
+      {state === "copied" ? t("copied") : (label ?? t("copy"))}
+    </button>
+  );
+  // One big button for the thing we hope they do, and copying stays within reach.
+  const big = `${main ? "btn-main grow text-lg" : "btn"}`;
   return (
     <div className="flex flex-wrap items-center gap-2">
-      <button type="button" className={main ? "btn-main" : "btn"} onClick={copy}>
-        {state === "copied" ? t("copied") : (label ?? t("copy"))}
-      </button>
       {canShare && (
-        <button
-          type="button"
-          className="btn"
-          onClick={() => {
-            count("share");
-            // Closing the share sheet counts as an error, and needs no message.
-            if (phone) phone.use((n) => n.share(text));
-            else navigator.share({ text }).catch(() => {});
-          }}
-        >
+        <button type="button" className={big} onClick={send}>
           {t("send")}
         </button>
       )}
+      {copyButton(canShare ? "btn" : big)}
       {state === "failed" && (
         <textarea readOnly className="field" aria-label={t("manual")} rows={5} value={text} />
       )}

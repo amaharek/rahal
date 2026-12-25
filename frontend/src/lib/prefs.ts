@@ -13,7 +13,8 @@ export type Prefs = {
   projection: "even" | "mercator";
   /** Pinned maps, by id, with commas between. */
   pins: string;
-  introduced: boolean;
+  /** Whether a game was finished here. Until then, we don't ask anything of a new player. */
+  played: boolean;
   /** Vibration after each guess, in the apps. */
   buzz: "on" | "off";
   /** When the apps' daily notification comes, such as "09:00". Empty for none. */
@@ -29,7 +30,7 @@ const DEFAULTS: Prefs = {
   level: "normal",
   projection: "even",
   pins: "",
-  introduced: false,
+  played: false,
   buzz: "on",
   reminder: "",
   lang: "",
