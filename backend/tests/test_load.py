@@ -100,7 +100,7 @@ async def test_200_races_at_once(database: None) -> None:
     port = 8123
     server = await asyncio.create_subprocess_exec(
         *("uv", "run", "uvicorn", "app.main:app", "--port", str(port), "--log-level", "warning"),
-        *("--proxy-headers", "--forwarded-allow-ips", "*"),
+        *("--proxy-headers", "--forwarded-allow-ips", "*", "--timeout-keep-alive", "130"),
     )
     base = f"http://127.0.0.1:{port}"
     try:

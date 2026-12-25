@@ -13,7 +13,10 @@ xcodebuild -quiet -project mobile/ios/App/App.xcodeproj -scheme App -configurati
 
 phone=$(xcrun simctl list devices booted | sed -n 's/.*iPhone.*(\([0-9A-F-]\{36\}\)).*/\1/p' | head -1)
 if [ -z "$phone" ]; then
-  phone=$(xcrun simctl list devices available | sed -n 's/.*iPhone.*(\([0-9A-F-]\{36\}\)).*/\1/p' | tail -1)
+  # The newest numbered model, such as "iPhone 17 (", because folding ones have two screens.
+  phones=$(xcrun simctl list devices available | grep iPhone || true)
+  phone=$( (echo "$phones"; echo "$phones" | grep -E 'iPhone [0-9]+ \(' || true) |
+    sed -n 's/.*(\([0-9A-F-]\{36\}\)).*/\1/p' | tail -1)
   [ -n "$phone" ] || { echo "Add an iPhone in Xcode: Window > Devices and Simulators." >&2; exit 1; }
   xcrun simctl bootstatus "$phone" -b >/dev/null
 fi

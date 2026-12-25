@@ -19,5 +19,8 @@ USER rahal
 EXPOSE 8000
 HEALTHCHECK --interval=5s --timeout=3s --start-period=20s --retries=12 \
   CMD ["python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/api/health', timeout=2)"]
+# Idle connections stay open longer than Caddy keeps them (2 minutes). With uvicorn's own 5 seconds,
+# a request could arrive just as its connection closed, and get lost.
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--proxy-headers", "--forwarded-allow-ips", "*", \
-     "--ws-ping-interval", "10", "--ws-ping-timeout", "10", "--timeout-graceful-shutdown", "5"]
+     "--ws-ping-interval", "10", "--ws-ping-timeout", "10", "--timeout-graceful-shutdown", "5", \
+     "--timeout-keep-alive", "130"]
