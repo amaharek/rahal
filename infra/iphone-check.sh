@@ -57,7 +57,7 @@ sleep 3
 picture english
 words=$(swift infra/read-picture.swift "$pictures/english.png")
 echo "$words"
-for word in Rahal English Menu Today Practice Race Rankings Stats; do
+for word in Rahal English Menu Today Questions Race Stats; do
   echo "$words" | grep -q "$word" || { echo "Not on the screen: $word" >&2; exit 1; }
 done
 echo "ok: the screen shows the game and the tabs"
