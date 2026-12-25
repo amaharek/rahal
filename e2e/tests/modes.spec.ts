@@ -125,18 +125,18 @@ test("bonus round: flags are matched, and only the count is told", async ({ page
 });
 
 test("bonus round: Common Ground can be played or given up", async ({ page }) => {
-  // Turkey to Italy: both are in the G20 and in NATO.
-  await win(page, await openGame(page, "/en/archive/world/2026-12-13"), "en");
+  // Tunisia to Syria, one of the hand-picked first routes.
+  await win(page, await openGame(page, "/en/archive/world/2026-12-22"), "en");
   await page.getByText("Bonus rounds").click();
   await expect(page.getByTestId("facts").getByRole("listitem")).toHaveText([
-    "Is in the G20",
-    "Is in NATO",
+    /Arab League/,
+    /Mediterranean/,
   ]);
   const note = page.getByTestId("common-note");
-  await guess(page, "Canada");
-  await expect(note).toContainText("Found 1 of 5");
-  await guess(page, "Spain");
-  await expect(note).toContainText("Not Spain");
+  await guess(page, "Egypt");
+  await expect(note).toContainText("Found 1 of 6");
+  await guess(page, "Iraq");
+  await expect(note).toContainText("Not Iraq");
   await page.getByRole("button", { name: "Show the answers" }).click();
-  await expect(page.getByText("United Kingdom")).toBeVisible();
+  await expect(page.getByText("Morocco")).toBeVisible();
 });
