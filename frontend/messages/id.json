@@ -168,6 +168,13 @@
       "note": "Getaran singkat setelah setiap tebakan.",
       "on": "Ya",
       "off": "Tidak"
+    },
+    "ages": {
+      "title": "Berapa usia Anda?",
+      "note": "Kami memilih pertanyaan yang sesuai dengan usia Anda. Jika pertanyaan hari ini sudah dimulai, perubahan berlaku besok.",
+      "kids": "Di bawah 12 tahun",
+      "teens": "12 sampai 17 tahun",
+      "adults": "18 tahun ke atas"
     }
   },
   "feedback": {
@@ -192,7 +199,9 @@
     "data": "Batas dan nama berasal dari Natural Earth (domain publik), geoBoundaries (Kantor Statistik Pusat Irak dan OCHA, CC BY 3.0 IGO), dan kontributor OpenStreetMap (ODbL), dengan perubahan dari kami.",
     "othersTitle": "Yang dilihat pemain lain",
     "others": "Peringkat, tantangan, dan balapan menampilkan nama panggilan, bendera, dan hasil Anda kepada pemain lain. Anda sendiri yang memilih nama dan bendera, dan tidak ada yang tampil sebelum Anda ikut. Email Anda tidak pernah ditampilkan.",
-    "gamesApp": "Kami menyimpan tebakan, jawaban, dan hasil Anda untuk menghitung skor dan menampilkan statistik. Aplikasi menyimpan satu kunci di ponsel ini yang mengenali permainan Anda dan tidak memuat nama Anda."
+    "gamesApp": "Kami menyimpan tebakan, jawaban, dan hasil Anda untuk menghitung skor dan menampilkan statistik. Aplikasi menyimpan satu kunci di ponsel ini yang mengenali permainan Anda dan tidak memuat nama Anda.",
+    "ageTitle": "Kelompok usia Anda",
+    "age": "Kami hanya menanyakan kelompok usia, bukan tanggal lahir, dan memakainya hanya untuk memilih pertanyaan Anda. Data ini disimpan di perangkat Anda dan bersama jawaban setiap hari."
   },
   "help": {
     "title": "Cara bermain",
@@ -530,13 +539,18 @@
       "capital": "Kota mana yang menjadi ibu kotanya?",
       "landmark": "Ada di kota mana?",
       "event": "Terjadi di kota mana?",
-      "name": "Kota mana yang dikenal dengan nama ini?"
+      "name": "Kota mana yang dikenal dengan nama ini?",
+      "was": "Kota mana yang dulu bernama ini?",
+      "before": "Apa nama lama kota ini?"
     },
     "away": "Bukan {city}. Kota yang benar berjarak {km} km, ke arah {way}.",
+    "other": "Bukan {old}. Itu nama lama {city}.",
     "again": "Masih ada satu kesempatan.",
     "first": "Benar pada percobaan pertama!",
     "second": "Benar!",
     "missed": "Inilah kotanya",
+    "missedName": "Inilah nama lamanya",
+    "more": "Ketahui lebih banyak",
     "next": "Pertanyaan berikutnya",
     "finish": "Hasil saya",
     "done": "Selesai untuk hari ini",
@@ -553,6 +567,7 @@
       "sw": "barat daya",
       "w": "barat",
       "nw": "barat laut"
-    }
+    },
+    "ages": "Agar kami bisa memilih pertanyaan yang sesuai dengan usia Anda. Anda bisa mengubahnya nanti di Pengaturan."
   }
 }

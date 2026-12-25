@@ -8,6 +8,8 @@ from sqlalchemy import ForeignKey, Index, String, Text, text
 from sqlalchemy.dialects.postgresql import JSONB, TIMESTAMP
 from sqlalchemy.orm import Mapped, mapped_column
 
+from rahal_engine import Ages
+
 from .db import Base
 
 
@@ -96,6 +98,8 @@ class QuestionDay(Base):
     __tablename__ = "question_days"
 
     day: Mapped[date] = mapped_column(primary_key=True)
+    # "kids", "teens" or "adults". Each has questions of its own.
+    ages: Mapped[Ages] = mapped_column(String(8), primary_key=True)
     # [{"id": "saladin-born", "choices": ["tikrit", …]}, …]
     questions: Mapped[list[dict[str, Any]]] = mapped_column(JSONB)
 
@@ -109,6 +113,8 @@ class QuestionTries(Base):
         ForeignKey("players.id", ondelete="CASCADE"), primary_key=True
     )
     day: Mapped[date] = mapped_column(primary_key=True)
+    # Whose questions these are. It stays for the day, or a new age would mean new tries.
+    ages: Mapped[Ages] = mapped_column(String(8))
     tries: Mapped[dict[str, list[str]]] = mapped_column(JSONB, default=dict)
     started_at: Mapped[datetime] = mapped_column(TIMESTAMP(timezone=True), default=now)
     finished_at: Mapped[datetime | None] = mapped_column(TIMESTAMP(timezone=True))

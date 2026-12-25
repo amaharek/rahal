@@ -168,6 +168,13 @@
       "note": "Une courte vibration après chaque essai.",
       "on": "Oui",
       "off": "Non"
+    },
+    "ages": {
+      "title": "Quel âge avez-vous ?",
+      "note": "Nous choisissons des questions adaptées à votre âge. Si vous avez commencé celles du jour, le changement prend effet demain.",
+      "kids": "Moins de 12 ans",
+      "teens": "De 12 à 17 ans",
+      "adults": "18 ans ou plus"
     }
   },
   "feedback": {
@@ -192,7 +199,9 @@
     "data": "Frontières et noms viennent de Natural Earth (domaine public), de geoBoundaries (Office central de statistique d’Irak et OCHA, CC BY 3.0 IGO) et des contributeurs d’OpenStreetMap (ODbL), avec nos modifications.",
     "othersTitle": "Ce que voient les autres joueurs",
     "others": "Le classement, les défis et les courses montrent aux autres joueurs votre pseudo, votre drapeau et vos résultats. Vous choisissez le pseudo et le drapeau, et rien n’apparaît avant que vous participiez. Votre e-mail n’est jamais affiché.",
-    "gamesApp": "Nous gardons vos essais, vos réponses et vos résultats pour calculer les scores et afficher vos statistiques. L’application garde sur ce téléphone une clé qui reconnaît vos parties et ne contient pas votre nom."
+    "gamesApp": "Nous gardons vos essais, vos réponses et vos résultats pour calculer les scores et afficher vos statistiques. L’application garde sur ce téléphone une clé qui reconnaît vos parties et ne contient pas votre nom.",
+    "ageTitle": "Votre tranche d’âge",
+    "age": "Nous demandons seulement une tranche d’âge, jamais une date de naissance, et ne l’utilisons que pour choisir vos questions. Elle est gardée sur votre appareil et avec les réponses de chaque jour."
   },
   "help": {
     "title": "Comment jouer",
@@ -530,13 +539,18 @@
       "capital": "Quelle ville était la capitale ?",
       "landmark": "Dans quelle ville est-ce ?",
       "event": "Dans quelle ville était-ce ?",
-      "name": "Quelle ville porte ce nom ?"
+      "name": "Quelle ville porte ce nom ?",
+      "was": "Quelle ville portait autrefois ce nom ?",
+      "before": "Comment s’appelait autrefois cette ville ?"
     },
     "away": "Ce n’est pas {city}. La bonne ville est à {km} km, direction {way}.",
+    "other": "Ce n’est pas {old}. C’est l’ancien nom de cette ville : {city}.",
     "again": "Il vous reste un essai.",
     "first": "Juste du premier coup !",
     "second": "Juste !",
     "missed": "Voici la ville",
+    "missedName": "Voici l’ancien nom",
+    "more": "En savoir plus",
     "next": "Question suivante",
     "finish": "Mon résultat",
     "done": "C’est tout pour aujourd’hui",
@@ -553,6 +567,7 @@
       "sw": "sud-ouest",
       "w": "ouest",
       "nw": "nord-ouest"
-    }
+    },
+    "ages": "Pour choisir des questions adaptées à votre âge. Vous pourrez le changer dans les Réglages."
   }
 }

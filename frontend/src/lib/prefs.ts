@@ -11,6 +11,8 @@ export type Prefs = {
   /** Harder ways to play. Only one can be on at a time (R-25). */
   level: "normal" | "hard" | "hidden";
   projection: "even" | "mercator";
+  /** Who the questions are for: under 12, 12 to 17, or older. Empty until the player says. */
+  ages: "" | "kids" | "teens" | "adults";
   /** Pinned maps, by id, with commas between. */
   pins: string;
   /** Whether a game was finished here. Until then, we don't ask anything of a new player. */
@@ -29,6 +31,7 @@ const DEFAULTS: Prefs = {
   counting: "ask",
   level: "normal",
   projection: "even",
+  ages: "",
   pins: "",
   played: false,
   buzz: "on",

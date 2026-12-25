@@ -43,13 +43,9 @@ export function Choice<T extends string>({
   );
 }
 
-function PrefChoice<K extends "theme" | "digits" | "counting" | "level" | "projection" | "buzz">({
-  name,
-  values,
-}: {
-  name: K;
-  values: Prefs[K][];
-}) {
+type Asked = "theme" | "digits" | "counting" | "level" | "projection" | "buzz" | "ages";
+
+function PrefChoice<K extends Asked>({ name, values }: { name: K; values: Prefs[K][] }) {
   const translate = useTranslations("settings");
   const t = (key: string) => translate(`${name as string}.${key}`);
   return (
@@ -72,6 +68,7 @@ export function SettingsForm() {
     <div className="page space-y-4">
       <h1 className="font-bold text-2xl">{t("title")}</h1>
       <PrefChoice name="level" values={["normal", "hard", "hidden"]} />
+      <PrefChoice name="ages" values={["kids", "teens", "adults"]} />
       <PrefChoice name="projection" values={["even", "mercator"]} />
       <PrefChoice name="theme" values={["auto", "light", "dark", "contrast"]} />
       {phone && <PrefChoice name="buzz" values={["on", "off"]} />}

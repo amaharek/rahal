@@ -210,6 +210,10 @@ test("the app and a browser race each other", async ({ phone, browser }) => {
 
 test("the three questions can be played in the app", async ({ phone }) => {
   const page = await phone.open("rahal://questions");
+  // The phone may remember the age from an earlier run.
+  const age = page.locator('[data-ages="adults"]');
+  await expect(age.or(page.locator("[data-city]").first())).toBeVisible();
+  if (await age.isVisible()) await age.click();
   await expect(page.locator("[data-city]")).toHaveCount(4);
   await page.locator("[data-city]").first().click();
   await expect(page.locator("[data-pin]")).toHaveCount(1);

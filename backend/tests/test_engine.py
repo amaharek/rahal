@@ -10,6 +10,7 @@ from typing import Any
 import pytest
 
 from rahal_engine import (
+    Ages,
     Game,
     MapPack,
     Mark,
@@ -398,16 +399,24 @@ def test_trivia_can_always_be_told_apart() -> None:
 # R-42: questions
 
 
-def test_questions_do_not_repeat_for_four_weeks() -> None:
-    days = [QUIZ.of_day(n) for n in range(1, 29)]
+@pytest.mark.parametrize(
+    ("ages", "count", "levels"),
+    [
+        ("kids", 16, {(1, 1, 2)}),
+        ("teens", 25, {(1, 2, 2)}),
+        ("adults", 28, {(1, 2, 2), (1, 2, 3)}),
+    ],
+)
+def test_questions_suit_the_age_and_do_not_repeat(ages: Ages, count: int, levels: set) -> None:
+    days = [QUIZ.of_day(n, ages) for n in range(1, count + 1)]
     asked = [q.id for day in days for q in day]
-    assert len(asked) == len(set(asked)) == 84
+    assert len(asked) == len(set(asked)) == 3 * count
+    assert {tuple(q.level for q in day) for day in days} == levels
     for day in days:
-        assert [q.level for q in day] == sorted(q.level for q in day)
-        assert day[0].level == 1
+        assert ages != "kids" or all(q.kids for q in day)
         assert len({q.answer for q in day}) == len({q.subject for q in day}) == 3
         assert len({q.era for q in day}) > 1
-    assert QUIZ.of_day(400)
+    assert QUIZ.of_day(400, ages)
 
 
 def test_choices_are_fair() -> None:
@@ -420,6 +429,31 @@ def test_choices_are_fair() -> None:
     # The right city is not always on the same button.
     places = {QUIZ.choices(q, "x").index(q.answer) for q in QUIZ.questions.values()}
     assert places == {0, 1, 2, 3}
+
+
+def test_questions_about_old_names() -> None:
+    old = {c.id for c in QUIZ.cities.values() if c.old}
+    asked = [q for q in QUIZ.questions.values() if q.ask in ("was", "before")]
+    assert {q.ask for q in asked} == {"was", "before"}
+    assert {q.answer for q in asked} == old
+    for q in asked:
+        city = QUIZ.cities[q.answer]
+        assert q.about == (city.old if q.ask == "was" else city.names)
+        if q.ask == "before":
+            assert set(QUIZ.choices(q, "2027-01-06")) <= old
+        else:
+            # The id reaches the player's device with the question.
+            assert city.id not in q.id
+    for lang in ("ar", "en"):
+        names = [QUIZ.cities[c].old[lang] for c in old]  # type: ignore[index]
+        assert len(set(names)) == len(names)
+
+
+def test_every_question_teaches_something_more() -> None:
+    for q in QUIZ.questions.values():
+        for lang, text in q.more.items():
+            assert 20 < len(text) < 260, (q.id, lang)
+            assert text != q.fact[lang], (q.id, lang)
 
 
 def test_the_way_from_one_city_to_another() -> None:

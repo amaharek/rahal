@@ -310,7 +310,7 @@ def build_region(map_id: str, src: dict, cfg: dict, admin1: list[dict], world: d
     write(map_id, pack, simplified(shapes, 0.01, 3))
 
 
-ASKS = {"born", "died", "founded", "capital", "landmark", "event", "name"}
+ASKS = {"born", "died", "founded", "capital", "landmark", "event", "name", "was", "before"}
 ERAS = {"early", "golden", "empires", "modern"}
 
 
@@ -323,16 +323,26 @@ def write_questions(world: dict) -> None:
         if country not in world or set(place) != set(LANGS):
             sys.exit(f"questions.yaml: check the place {key}")
         places[key] = {"country": country, "at": at, "names": place}
+    for key, names in bank["old_names"].items():
+        if key not in places or set(names) != set(LANGS):
+            sys.exit(f"questions.yaml: check the old name of {key}")
+        places[key]["old"] = names
     seen = set()
     for q in bank["questions"]:
+        # Questions about old names take both names from the lists above.
+        if q["ask"] in ("was", "before") and "about" not in q:
+            q["about"] = places.get(q["answer"], {}).get("old" if q["ask"] == "was" else "names", {})
         q["not"] = q.get("not", [])
+        q["kids"] = q.get("kids", True)
         if not (
             q["id"] not in seen
             and q["ask"] in ASKS
             and q["era"] in ERAS
             and q["level"] in (1, 2, 3)
+            and q["kids"] in (True, False)
             and {q["answer"], *q["not"]} <= set(places)
-            and set(q["about"]) == set(q["fact"]) == set(LANGS)
+            and set(q["about"]) == set(q["fact"]) == set(q.get("more", ())) == set(LANGS)
+            and (q["ask"] != "before" or "old" in places[q["answer"]])
         ):
             sys.exit(f"questions.yaml: check the question {q['id']}")
         seen.add(q["id"])

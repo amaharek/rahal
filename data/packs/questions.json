@@ -168,6 +168,16 @@
     "tr": "Edirne",
     "fr": "Edirne",
     "id": "Edirne"
+   },
+   "old": {
+    "ar": "أدريانوبل",
+    "ur": "ایڈریانوپل",
+    "fa": "آدریانوپل",
+    "en": "Adrianople",
+    "es": "Adrianópolis",
+    "tr": "Adrianopolis",
+    "fr": "Andrinople",
+    "id": "Adrianopel"
    }
   },
   "andijan": {
@@ -491,6 +501,16 @@
     "tr": "Medine",
     "fr": "Médine",
     "id": "Madinah"
+   },
+   "old": {
+    "ar": "يثرب",
+    "ur": "یثرب",
+    "fa": "یثرب",
+    "en": "Yathrib",
+    "es": "Yathrib",
+    "tr": "Yesrib",
+    "fr": "Yathrib",
+    "id": "Yatsrib"
    }
   },
   "istanbul": {
@@ -508,6 +528,16 @@
     "tr": "İstanbul",
     "fr": "Istanbul",
     "id": "Istanbul"
+   },
+   "old": {
+    "ar": "القسطنطينية",
+    "ur": "قسطنطنیہ",
+    "fa": "قسطنطنیه",
+    "en": "Constantinople",
+    "es": "Constantinopla",
+    "tr": "Konstantinopolis",
+    "fr": "Constantinople",
+    "id": "Konstantinopel"
    }
   },
   "kairouan": {
@@ -678,6 +708,16 @@
     "tr": "Halep",
     "fr": "Alep",
     "id": "Aleppo"
+   },
+   "old": {
+    "ar": "بيرويا",
+    "ur": "بیرویا",
+    "fa": "برویا",
+    "en": "Beroea",
+    "es": "Beroea",
+    "tr": "Beroia",
+    "fr": "Béroia",
+    "id": "Beroea"
    }
   },
   "bursa": {
@@ -729,6 +769,16 @@
     "tr": "Kudüs",
     "fr": "Al-Qods (Jérusalem)",
     "id": "Al-Quds (Yerusalem)"
+   },
+   "old": {
+    "ar": "إيلياء",
+    "ur": "ایلیا",
+    "fa": "ایلیا",
+    "en": "Aelia (Iliya)",
+    "es": "Aelia (Iliya)",
+    "tr": "İlya (Aelia)",
+    "fr": "Aelia (Iliya)",
+    "id": "Aelia (Iliya)"
    }
   },
   "hebron": {
@@ -831,6 +881,16 @@
     "tr": "Cakarta",
     "fr": "Jakarta",
     "id": "Jakarta"
+   },
+   "old": {
+    "ar": "باتافيا",
+    "ur": "بٹاویا",
+    "fa": "باتاویا",
+    "en": "Batavia",
+    "es": "Batavia",
+    "tr": "Batavya",
+    "fr": "Batavia",
+    "id": "Batavia"
    }
   },
   "bandung": {
@@ -882,6 +942,16 @@
     "tr": "Cezayir (şehir)",
     "fr": "Alger",
     "id": "Aljir"
+   },
+   "old": {
+    "ar": "إيكوزيوم",
+    "ur": "اکوسیم",
+    "fa": "ایکوسیوم",
+    "en": "Icosium",
+    "es": "Icosium",
+    "tr": "Icosium",
+    "fr": "Icosium",
+    "id": "Icosium"
    }
   },
   "xian": {
@@ -1052,6 +1122,16 @@
     "tr": "Trablusgarp",
     "fr": "Tripoli (Libye)",
     "id": "Tripoli (Libya)"
+   },
+   "old": {
+    "ar": "أويا",
+    "ur": "اویا",
+    "fa": "اویا",
+    "en": "Oea",
+    "es": "Oea",
+    "tr": "Oea",
+    "fr": "Oea",
+    "id": "Oea"
    }
   },
   "benghazi": {
@@ -1257,6 +1337,438 @@
     "fr": "Najaf",
     "id": "Najaf"
    }
+  },
+  "luxor": {
+   "country": "EGY",
+   "at": [
+    32.64,
+    25.7
+   ],
+   "names": {
+    "ar": "الأقصر",
+    "ur": "الاقصر",
+    "fa": "اقصر",
+    "en": "Luxor",
+    "es": "Luxor",
+    "tr": "Luksor",
+    "fr": "Louxor",
+    "id": "Luxor"
+   },
+   "old": {
+    "ar": "طيبة",
+    "ur": "تھیبس",
+    "fa": "تبس",
+    "en": "Thebes",
+    "es": "Tebas",
+    "tr": "Teb",
+    "fr": "Thèbes",
+    "id": "Thebes"
+   }
+  },
+  "astana": {
+   "country": "KAZ",
+   "at": [
+    71.43,
+    51.13
+   ],
+   "names": {
+    "ar": "أستانا",
+    "ur": "آستانہ",
+    "fa": "آستانه",
+    "en": "Astana",
+    "es": "Astaná",
+    "tr": "Astana",
+    "fr": "Astana",
+    "id": "Astana"
+   },
+   "old": {
+    "ar": "نور سلطان",
+    "ur": "نور سلطان",
+    "fa": "نورسلطان",
+    "en": "Nur-Sultan",
+    "es": "Nur-Sultán",
+    "tr": "Nur Sultan",
+    "fr": "Noursoultan",
+    "id": "Nur-Sultan"
+   }
+  },
+  "amman": {
+   "country": "JOR",
+   "at": [
+    35.93,
+    31.95
+   ],
+   "names": {
+    "ar": "عمّان",
+    "ur": "عمان (اردن)",
+    "fa": "عَمّان",
+    "en": "Amman",
+    "es": "Amán",
+    "tr": "Amman",
+    "fr": "Amman",
+    "id": "Amman"
+   },
+   "old": {
+    "ar": "فيلادلفيا",
+    "ur": "فلاڈیلفیا",
+    "fa": "فیلادلفیا",
+    "en": "Philadelphia",
+    "es": "Filadelfia",
+    "tr": "Philadelphia",
+    "fr": "Philadelphie",
+    "id": "Philadelphia"
+   }
+  },
+  "nablus": {
+   "country": "PSE",
+   "at": [
+    35.26,
+    32.22
+   ],
+   "names": {
+    "ar": "نابلس",
+    "ur": "نابلس",
+    "fa": "نابلس",
+    "en": "Nablus",
+    "es": "Nablus",
+    "tr": "Nablus",
+    "fr": "Naplouse",
+    "id": "Nablus"
+   },
+   "old": {
+    "ar": "نيابوليس",
+    "ur": "نیاپولس",
+    "fa": "نئاپولیس",
+    "en": "Neapolis",
+    "es": "Neápolis",
+    "tr": "Neapolis",
+    "fr": "Néapolis",
+    "id": "Neapolis"
+   }
+  },
+  "izmir": {
+   "country": "TUR",
+   "at": [
+    27.13,
+    38.42
+   ],
+   "names": {
+    "ar": "إزمير",
+    "ur": "ازمیر",
+    "fa": "ازمیر",
+    "en": "Izmir",
+    "es": "İzmir",
+    "tr": "İzmir",
+    "fr": "Izmir",
+    "id": "Izmir"
+   },
+   "old": {
+    "ar": "سميرنا",
+    "ur": "سمرنا",
+    "fa": "سمیرنا",
+    "en": "Smyrna",
+    "es": "Esmirna (Smyrna)",
+    "tr": "Smyrna",
+    "fr": "Smyrne",
+    "id": "Smyrna"
+   }
+  },
+  "urfa": {
+   "country": "TUR",
+   "at": [
+    38.79,
+    37.16
+   ],
+   "names": {
+    "ar": "شانلي أورفا",
+    "ur": "شانلی اورفہ",
+    "fa": "شانلی‌اورفه",
+    "en": "Şanlıurfa",
+    "es": "Şanlıurfa",
+    "tr": "Şanlıurfa",
+    "fr": "Şanlıurfa",
+    "id": "Şanlıurfa"
+   },
+   "old": {
+    "ar": "الرُّها",
+    "ur": "الرہا (ایڈیسا)",
+    "fa": "رُها (اِدِسا)",
+    "en": "Edessa (al-Ruha)",
+    "es": "Edesa (al-Ruha)",
+    "tr": "Edessa (er-Ruha)",
+    "fr": "Édesse (al-Ruha)",
+    "id": "Edessa (ar-Ruha)"
+   }
+  },
+  "constantine": {
+   "country": "DZA",
+   "at": [
+    6.6,
+    36.35
+   ],
+   "names": {
+    "ar": "قسنطينة",
+    "ur": "قسنطینہ",
+    "fa": "قسنطینه",
+    "en": "Constantine",
+    "es": "Constantina",
+    "tr": "Kostantine",
+    "fr": "Constantine",
+    "id": "Constantine"
+   },
+   "old": {
+    "ar": "سيرتا",
+    "ur": "سرتا",
+    "fa": "سیرتا",
+    "en": "Cirta",
+    "es": "Cirta",
+    "tr": "Cirta",
+    "fr": "Cirta",
+    "id": "Cirta"
+   }
+  },
+  "essaouira": {
+   "country": "MAR",
+   "at": [
+    -9.77,
+    31.51
+   ],
+   "names": {
+    "ar": "الصويرة",
+    "ur": "الصویرہ",
+    "fa": "صویره",
+    "en": "Essaouira",
+    "es": "Esauira",
+    "tr": "Suveyre",
+    "fr": "Essaouira",
+    "id": "Essaouira"
+   },
+   "old": {
+    "ar": "موغادور",
+    "ur": "موگادور",
+    "fa": "موگادور",
+    "en": "Mogador",
+    "es": "Mogador",
+    "tr": "Mogador",
+    "fr": "Mogador",
+    "id": "Mogador"
+   }
+  },
+  "faisalabad": {
+   "country": "PAK",
+   "at": [
+    73.09,
+    31.42
+   ],
+   "names": {
+    "ar": "فيصل آباد",
+    "ur": "فیصل آباد",
+    "fa": "فیصل‌آباد",
+    "en": "Faisalabad",
+    "es": "Faisalabad",
+    "tr": "Faysalabad",
+    "fr": "Faisalabad",
+    "id": "Faisalabad"
+   },
+   "old": {
+    "ar": "ليالبور",
+    "ur": "لائل پور",
+    "fa": "لایال‌پور",
+    "en": "Lyallpur",
+    "es": "Lyallpur",
+    "tr": "Lyallpur",
+    "fr": "Lyallpur",
+    "id": "Lyallpur"
+   }
+  },
+  "ndjamena": {
+   "country": "TCD",
+   "at": [
+    15.04,
+    12.11
+   ],
+   "names": {
+    "ar": "إنجمينا",
+    "ur": "انجمینا",
+    "fa": "انجامنا",
+    "en": "N'Djamena",
+    "es": "Yamena",
+    "tr": "Encemine",
+    "fr": "N'Djaména",
+    "id": "N'Djamena"
+   },
+   "old": {
+    "ar": "فور لامي",
+    "ur": "فورٹ لامی",
+    "fa": "فور لامی",
+    "en": "Fort-Lamy",
+    "es": "Fort-Lamy",
+    "tr": "Fort-Lamy",
+    "fr": "Fort-Lamy",
+    "id": "Fort-Lamy"
+   }
+  },
+  "diyarbakir": {
+   "country": "TUR",
+   "at": [
+    40.24,
+    37.91
+   ],
+   "names": {
+    "ar": "ديار بكر",
+    "ur": "دیار بکر",
+    "fa": "دیاربکر",
+    "en": "Diyarbakır",
+    "es": "Diyarbakır",
+    "tr": "Diyarbakır",
+    "fr": "Diyarbakır",
+    "id": "Diyarbakır"
+   },
+   "old": {
+    "ar": "آمِد",
+    "ur": "آمد",
+    "fa": "آمِد",
+    "en": "Amid (Amida)",
+    "es": "Amid (Amida)",
+    "tr": "Amid",
+    "fr": "Amid (Amida)",
+    "id": "Amid (Amida)"
+   }
+  },
+  "tashkent": {
+   "country": "UZB",
+   "at": [
+    69.28,
+    41.31
+   ],
+   "names": {
+    "ar": "طشقند",
+    "ur": "تاشقند",
+    "fa": "تاشکند",
+    "en": "Tashkent",
+    "es": "Taskent",
+    "tr": "Taşkent",
+    "fr": "Tachkent",
+    "id": "Tashkent"
+   },
+   "old": {
+    "ar": "الشاش",
+    "ur": "شاش (چاچ)",
+    "fa": "چاچ (شاش)",
+    "en": "al-Shash (Chach)",
+    "es": "al-Shash (Chach)",
+    "tr": "Şaş (Çaç)",
+    "fr": "al-Chach (Tchatch)",
+    "id": "asy-Syasy (Chach)"
+   }
+  },
+  "dhaka": {
+   "country": "BGD",
+   "at": [
+    90.39,
+    23.76
+   ],
+   "names": {
+    "ar": "دكا",
+    "ur": "ڈھاکہ",
+    "fa": "داکا",
+    "en": "Dhaka",
+    "es": "Daca",
+    "tr": "Dakka",
+    "fr": "Dacca",
+    "id": "Dhaka"
+   },
+   "old": {
+    "ar": "جهانكيرنكر",
+    "ur": "جہانگیر نگر",
+    "fa": "جهانگیرنگر",
+    "en": "Jahangirnagar",
+    "es": "Jahangirnagar",
+    "tr": "Cihangirnagar",
+    "fr": "Jahangirnagar",
+    "id": "Jahangirnagar"
+   }
+  },
+  "bishkek": {
+   "country": "KGZ",
+   "at": [
+    74.61,
+    42.87
+   ],
+   "names": {
+    "ar": "بيشكك",
+    "ur": "بشکیک",
+    "fa": "بیشکک",
+    "en": "Bishkek",
+    "es": "Biskek",
+    "tr": "Bişkek",
+    "fr": "Bichkek",
+    "id": "Bishkek"
+   },
+   "old": {
+    "ar": "فرونزي",
+    "ur": "فرونزے",
+    "fa": "فرونزه",
+    "en": "Frunze",
+    "es": "Frunze",
+    "tr": "Frunze",
+    "fr": "Frounze",
+    "id": "Frunze"
+   }
+  },
+  "banjul": {
+   "country": "GMB",
+   "at": [
+    -16.58,
+    13.45
+   ],
+   "names": {
+    "ar": "بانجول",
+    "ur": "بانجول",
+    "fa": "بانجول",
+    "en": "Banjul",
+    "es": "Banjul",
+    "tr": "Banjul",
+    "fr": "Banjul",
+    "id": "Banjul"
+   },
+   "old": {
+    "ar": "باثورست",
+    "ur": "باتھرسٹ",
+    "fa": "باتهرست",
+    "en": "Bathurst",
+    "es": "Bathurst",
+    "tr": "Bathurst",
+    "fr": "Bathurst",
+    "id": "Bathurst"
+   }
+  },
+  "dushanbe": {
+   "country": "TJK",
+   "at": [
+    68.78,
+    38.54
+   ],
+   "names": {
+    "ar": "دوشنبه",
+    "ur": "دوشنبہ",
+    "fa": "دوشنبه",
+    "en": "Dushanbe",
+    "es": "Dusambé",
+    "tr": "Duşanbe",
+    "fr": "Douchanbé",
+    "id": "Dushanbe"
+   },
+   "old": {
+    "ar": "ستالين آباد",
+    "ur": "اسٹالن آباد",
+    "fa": "استالین‌آباد",
+    "en": "Stalinabad",
+    "es": "Stalinabad",
+    "tr": "Stalinabad",
+    "fr": "Stalinabad",
+    "id": "Stalinabad"
+   }
   }
  },
  "questions": [
@@ -1287,7 +1799,18 @@
     "fr": "Il est né vers 1137 dans une famille kurde. Son père gouvernait la citadelle de Tikrit.",
     "id": "Ia lahir sekitar 1137 dari keluarga Kurdi. Ayahnya gubernur benteng Tikrit."
    },
-   "not": []
+   "more": {
+    "ar": "انتصر في معركة حطين عام ١١٨٧، واستعاد القدس بعدها بثلاثة أشهر. وأسس الدولة الأيوبية التي حكمت مصر والشام.",
+    "ur": "انہوں نے 1187ء میں حطین کی جنگ جیتی اور تین ماہ بعد القدس واپس لیا۔ انہوں نے ایوبی سلطنت کی بنیاد رکھی جس نے مصر اور شام پر حکومت کی۔",
+    "fa": "در سال ۱۱۸۷ در نبرد حطین پیروز شد و سه ماه بعد قدس را بازپس گرفت. او دولت ایوبی را بنیاد گذاشت که بر مصر و شام فرمان راند.",
+    "en": "He won the battle of Hattin in 1187 and took back Al-Quds three months later. He founded the Ayyubid state, which ruled Egypt and Syria.",
+    "es": "Ganó la batalla de Hattin en 1187 y recuperó Al-Quds tres meses después. Fundó el Estado ayubí, que gobernó Egipto y Siria.",
+    "tr": "1187'de Hıttin Savaşı'nı kazandı ve üç ay sonra Kudüs'ü geri aldı. Mısır ve Suriye'yi yöneten Eyyubi Devleti'ni kurdu.",
+    "fr": "Il gagna la bataille de Hattin en 1187 et reprit Al-Qods trois mois plus tard. Il fonda l'État ayyoubide, qui gouverna l'Égypte et la Syrie.",
+    "id": "Ia memenangkan Pertempuran Hattin pada 1187 dan merebut kembali Al-Quds tiga bulan kemudian. Ia mendirikan negara Ayyubiyah yang memerintah Mesir dan Suriah."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "battuta-born",
@@ -1316,7 +1839,18 @@
     "fr": "Il quitte Tanger en 1325, à 21 ans, et voyage pendant près de trente ans.",
     "id": "Ia meninggalkan Tangier pada 1325 di usia 21 tahun dan mengembara hampir tiga puluh tahun."
    },
-   "not": []
+   "more": {
+    "ar": "أملى أخبار رحلاته في فاس على الكاتب ابن جُزَيّ. ويُعرف الكتاب باسم «الرحلة»، وفيه وصف بلاد من مالي إلى الصين.",
+    "ur": "انہوں نے فاس میں اپنے سفر کا حال ابن جزی کو لکھوایا۔ یہ کتاب \"رحلہ\" کہلاتی ہے اور اس میں مالی سے چین تک کے مقامات کا ذکر ہے۔",
+    "fa": "او سفرهایش را در فاس برای نویسنده‌ای به نام ابن جُزَی بازگو کرد. این کتاب «رحله» نام دارد و از مالی تا چین را وصف می‌کند.",
+    "en": "He dictated his travels in Fez to a writer, Ibn Juzayy. The book is known as the Rihla, and describes places from Mali to China.",
+    "es": "Dictó sus viajes en Fez al escritor Ibn Yuzayy. El libro se conoce como la Rihla y describe lugares desde Malí hasta China.",
+    "tr": "Yolculuklarını Fes'te İbn Cüzey adlı bir yazara yazdırdı. Rıhle diye bilinen kitap, Mali'den Çin'e kadar pek çok yeri anlatır.",
+    "fr": "Il dicta ses voyages à Fès à un écrivain, Ibn Juzayy. Le livre, appelé la Rihla, décrit des lieux allant du Mali à la Chine.",
+    "id": "Ia mendiktekan kisah perjalanannya di Fez kepada penulis Ibnu Juzay. Bukunya dikenal sebagai Rihlah dan menggambarkan tempat-tempat dari Mali hingga Tiongkok."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "khaldun-born",
@@ -1345,7 +1879,18 @@
     "fr": "Il est né en 1332. Sa Muqaddima explique comment les États naissent et tombent.",
     "id": "Ia lahir pada 1332. Kitab Mukadimah-nya menjelaskan bagaimana negara bangkit dan runtuh."
    },
-   "not": []
+   "more": {
+    "ar": "التقى تيمورلنك خارج دمشق عام ١٤٠١ وكتب عن حديثهما. وأمضى سنواته الأخيرة في القاهرة قاضيًا ومعلمًا.",
+    "ur": "1401ء میں دمشق کے باہر ان کی تیمور سے ملاقات ہوئی، جس کا حال انہوں نے لکھا۔ آخری سال انہوں نے قاہرہ میں قاضی اور استاد کے طور پر گزارے۔",
+    "fa": "در سال ۱۴۰۱ بیرون دمشق با تیمور دیدار کرد و گفت‌وگویشان را نوشت. سال‌های پایانی را در قاهره به قضاوت و تدریس گذراند.",
+    "en": "He met Timur outside Damascus in 1401 and wrote about their talks. He spent his last years in Cairo as a judge and teacher.",
+    "es": "Se reunió con Tamerlán a las afueras de Damasco en 1401 y escribió sobre sus conversaciones. Pasó sus últimos años en El Cairo como juez y maestro.",
+    "tr": "1401'de Şam dışında Timur'la görüştü ve konuşmalarını yazdı. Son yıllarını Kahire'de kadı ve hoca olarak geçirdi.",
+    "fr": "Il rencontra Tamerlan près de Damas en 1401 et raconta leurs entretiens. Il passa ses dernières années au Caire comme juge et enseignant.",
+    "id": "Ia bertemu Timur di luar Damaskus pada 1401 dan menuliskan percakapan mereka. Tahun-tahun terakhirnya ia jalani di Kairo sebagai hakim dan guru."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "averroes-born",
@@ -1374,7 +1919,18 @@
     "fr": "Il est né en 1126. L'Europe a enseigné ses commentaires d'Aristote pendant des siècles.",
     "id": "Ia lahir pada 1126. Ulasannya tentang Aristoteles diajarkan di Eropa selama berabad-abad."
    },
-   "not": []
+   "more": {
+    "ar": "كان أيضًا قاضيًا وطبيبًا. وردّ على الغزالي بكتابه «تهافت التهافت».",
+    "ur": "وہ قاضی اور طبیب بھی تھے۔ امام غزالی کے جواب میں ان کی کتاب \"تہافت التہافت\" ہے۔",
+    "fa": "او قاضی و پزشک هم بود. پاسخش به غزالی کتاب «تهافت التهافت» است.",
+    "en": "He was also a judge and a doctor. His answer to al-Ghazali is a book called The Incoherence of the Incoherence.",
+    "es": "También fue juez y médico. Respondió a Algazel con un libro titulado La incoherencia de la incoherencia.",
+    "tr": "Aynı zamanda kadı ve hekimdi. Gazali'ye Tehâfütü't-Tehâfüt adlı kitabıyla cevap verdi.",
+    "fr": "Il était aussi juge et médecin. Il répondit à al-Ghazali par un livre intitulé L'Incohérence de l'incohérence.",
+    "id": "Ia juga seorang hakim dan dokter. Jawabannya kepada al-Ghazali adalah kitab Tahafut at-Tahafut."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "bukhari-born",
@@ -1403,7 +1959,18 @@
     "fr": "Né en 810, il est connu par le nom de sa ville. Il a compilé le Sahih al-Boukhari.",
     "id": "Lahir pada 810, ia dikenal dengan nama kotanya. Ia menyusun Sahih al-Bukhari."
    },
-   "not": []
+   "more": {
+    "ar": "يُروى أنه انتقى أحاديث كتابه من نحو ٦٠٠ ألف رواية. وقبره قرب سمرقند.",
+    "ur": "کہا جاتا ہے کہ انہوں نے تقریباً چھ لاکھ روایات میں سے اپنی کتاب کی احادیث منتخب کیں۔ ان کی قبر سمرقند کے قریب ہے۔",
+    "fa": "گفته‌اند که حدیث‌های کتابش را از میان حدود ۶۰۰ هزار روایت برگزید. آرامگاهش نزدیک سمرقند است.",
+    "en": "He is said to have chosen the hadiths in his book from about 600,000 reports. He is buried near Samarkand.",
+    "es": "Se dice que eligió los hadices de su libro entre unos 600.000 relatos. Está enterrado cerca de Samarcanda.",
+    "tr": "Kitabındaki hadisleri yaklaşık 600 bin rivayet arasından seçtiği söylenir. Kabri Semerkant yakınlarındadır.",
+    "fr": "On dit qu'il choisit les hadiths de son livre parmi environ 600 000 récits. Il est enterré près de Samarcande.",
+    "id": "Konon ia memilih hadis dalam kitabnya dari sekitar 600.000 riwayat. Makamnya berada di dekat Samarkand."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "shafii-born",
@@ -1432,7 +1999,18 @@
     "fr": "Il est né en 767. L'école chaféite, l'une des quatre écoles juridiques sunnites, porte son nom.",
     "id": "Ia lahir pada 767. Mazhab Syafi'i, salah satu dari empat mazhab Suni, dinamai menurut namanya."
    },
-   "not": []
+   "more": {
+    "ar": "درس على الإمام مالك في المدينة. وكتابه «الرسالة» من أوائل الكتب التي وضعت أصول الفقه.",
+    "ur": "انہوں نے مدینہ میں امام مالک سے تعلیم پائی۔ ان کی کتاب \"الرسالہ\" اصولِ فقہ کی اولین کتابوں میں سے ہے۔",
+    "fa": "او در مدینه نزد امام مالک درس خواند. کتابش «الرساله» از نخستین کتاب‌ها در اصول فقه است.",
+    "en": "He studied with Imam Malik in Medina. His book al-Risala was one of the first to set out the principles of Islamic law.",
+    "es": "Estudió con el imán Malik en Medina. Su libro al-Risala fue uno de los primeros en exponer los principios del derecho islámico.",
+    "tr": "Medine'de İmam Malik'ten ders aldı. er-Risâle adlı eseri, fıkıh usulünü ortaya koyan ilk kitaplardandır.",
+    "fr": "Il étudia auprès de l'imam Malik à Médine. Son livre al-Risala fut l'un des premiers à exposer les principes du droit islamique.",
+    "id": "Ia belajar kepada Imam Malik di Madinah. Kitabnya, ar-Risalah, termasuk yang pertama merumuskan usul fikih."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "mutanabbi-born",
@@ -1461,7 +2039,18 @@
     "fr": "Il est né en 915. Beaucoup le tiennent pour le plus grand poète de langue arabe.",
     "id": "Ia lahir pada 915. Banyak orang menyebutnya penyair terbesar bahasa Arab."
    },
-   "not": []
+   "more": {
+    "ar": "أمضى نحو تسع سنوات في بلاط سيف الدولة في حلب، وهناك قال بعض أجمل قصائده.",
+    "ur": "انہوں نے تقریباً نو سال حلب میں سیف الدولہ کے دربار میں گزارے، اور اپنی بہترین نظموں میں سے کچھ وہیں کہیں۔",
+    "fa": "حدود نه سال در دربار سیف‌الدوله در حلب ماند و برخی از بهترین شعرهایش را آنجا سرود.",
+    "en": "He spent about nine years at the court of Sayf al-Dawla in Aleppo, and wrote some of his finest poems there.",
+    "es": "Pasó unos nueve años en la corte de Sayf al-Dawla, en Alepo, y allí escribió algunos de sus mejores poemas.",
+    "tr": "Halep'te Seyfüddevle'nin sarayında yaklaşık dokuz yıl kaldı ve en güzel şiirlerinden bazılarını orada yazdı.",
+    "fr": "Il passa environ neuf ans à la cour de Sayf al-Dawla, à Alep, où il écrivit certains de ses plus beaux poèmes.",
+    "id": "Ia tinggal sekitar sembilan tahun di istana Saif ad-Daulah di Aleppo dan menulis sebagian puisi terbaiknya di sana."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "haytham-born",
@@ -1490,7 +2079,18 @@
     "fr": "Il est né vers 965. Son Traité d'optique montre que l'on voit parce que la lumière entre dans l'œil.",
     "id": "Ia lahir sekitar 965. Kitab al-Manazir-nya menunjukkan bahwa kita melihat karena cahaya masuk ke mata."
    },
-   "not": []
+   "more": {
+    "ar": "كان يختبر أفكاره بالتجربة، ومنها دخول الضوء من ثقب صغير إلى غرفة مظلمة. وأنجز معظم عمله في القاهرة.",
+    "ur": "وہ اپنے خیالات کو تجربوں سے پرکھتے تھے، جیسے اندھیرے کمرے میں چھوٹے سوراخ سے آتی روشنی۔ ان کا زیادہ تر کام قاہرہ میں ہوا۔",
+    "fa": "او اندیشه‌هایش را با آزمایش می‌سنجید، مانند گذر نور از روزنه‌ای کوچک به اتاقی تاریک. بیشتر کارهایش را در قاهره انجام داد.",
+    "en": "He tested his ideas with experiments, such as light entering a dark room through a small hole. He did most of his work in Cairo.",
+    "es": "Ponía a prueba sus ideas con experimentos, como la luz que entra en una sala oscura por un agujero pequeño. Hizo la mayor parte de su obra en El Cairo.",
+    "tr": "Düşüncelerini deneylerle sınadı; örneğin ışığın küçük bir delikten karanlık odaya girişini inceledi. Çalışmalarının çoğunu Kahire'de yaptı.",
+    "fr": "Il vérifiait ses idées par l'expérience, comme la lumière entrant dans une pièce sombre par un petit trou. Il fit l'essentiel de son œuvre au Caire.",
+    "id": "Ia menguji gagasannya dengan percobaan, misalnya cahaya yang masuk ke ruang gelap lewat lubang kecil. Sebagian besar karyanya dikerjakan di Kairo."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "suleiman-born",
@@ -1519,7 +2119,18 @@
     "fr": "Il est né en 1494, alors que son père Selim gouvernait Trabzon.",
     "id": "Ia lahir pada 1494, saat ayahnya Selim menjadi gubernur Trabzon."
    },
-   "not": []
+   "more": {
+    "ar": "حكم ٤٦ عامًا، أطول من أي سلطان عثماني آخر. ويلقبه الأتراك بالقانوني لما وضعه من قوانين.",
+    "ur": "انہوں نے 46 سال حکومت کی، جو کسی بھی دوسرے عثمانی سلطان سے زیادہ ہے۔ قوانین کی وجہ سے ترک انہیں \"قانونی\" کہتے ہیں۔",
+    "fa": "او ۴۶ سال فرمان راند، بیش از هر سلطان عثمانی دیگر. ترک‌ها او را به سبب قانون‌هایش «قانونی» می‌نامند.",
+    "en": "He ruled for 46 years, longer than any other Ottoman sultan. Turks call him Kanuni, the Lawgiver.",
+    "es": "Reinó 46 años, más que ningún otro sultán otomano. Los turcos lo llaman Kanuni, el Legislador.",
+    "tr": "46 yıl hüküm sürdü; hiçbir Osmanlı padişahı daha uzun süre tahtta kalmadı. Koyduğu kanunlar nedeniyle Kanuni diye anılır.",
+    "fr": "Il régna 46 ans, plus longtemps que tout autre sultan ottoman. Les Turcs l'appellent Kanuni, le Législateur.",
+    "id": "Ia memerintah selama 46 tahun, terlama di antara semua sultan Utsmaniyah. Orang Turki menyebutnya Kanuni, Sang Pembuat Hukum."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "fatih-born",
@@ -1548,7 +2159,18 @@
     "fr": "Il est né en 1432, quand Edirne était la capitale ottomane. Il prit Constantinople à 21 ans.",
     "id": "Ia lahir pada 1432, saat Edirne menjadi ibu kota Utsmaniyah. Ia menaklukkan Konstantinopel di usia 21."
    },
-   "not": []
+   "more": {
+    "ar": "أمر بجرّ السفن على البر إلى القرن الذهبي ليتجاوز السلسلة التي أغلقته. ودام الحصار ٥٣ يومًا.",
+    "ur": "انہوں نے زنجیر سے بند شاخِ زریں تک پہنچنے کے لیے جہاز خشکی پر سے کھنچوائے۔ محاصرہ 53 دن جاری رہا۔",
+    "fa": "دستور داد کشتی‌ها را از خشکی به شاخ زرین بکشند تا از زنجیری که راه را بسته بود بگذرند. محاصره ۵۳ روز طول کشید.",
+    "en": "He had ships dragged over land into the Golden Horn, to get past the chain that closed it. The siege lasted 53 days.",
+    "es": "Hizo arrastrar barcos por tierra hasta el Cuerno de Oro para evitar la cadena que lo cerraba. El asedio duró 53 días.",
+    "tr": "Haliç'i kapatan zinciri aşmak için gemileri karadan yürüttü. Kuşatma 53 gün sürdü.",
+    "fr": "Il fit tirer des navires par la terre jusqu'à la Corne d'Or, pour contourner la chaîne qui la fermait. Le siège dura 53 jours.",
+    "id": "Ia memerintahkan kapal ditarik lewat daratan ke Tanduk Emas untuk menghindari rantai yang menutupnya. Pengepungan berlangsung 53 hari."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "babur-born",
@@ -1577,7 +2199,18 @@
     "fr": "Né en 1483 dans l'actuel Ouzbékistan, il fonda ensuite l'Empire moghol en Inde.",
     "id": "Ia lahir pada 1483 di Uzbekistan sekarang, lalu mendirikan Kesultanan Mughal di India."
    },
-   "not": []
+   "more": {
+    "ar": "كتب سيرته «بابرنامه» بالتركية الجغتائية. وانتصر في معركة بانيبت عام ١٥٢٦، وقبره في كابل.",
+    "ur": "انہوں نے اپنی آپ بیتی \"بابر نامہ\" چغتائی ترکی میں لکھی۔ 1526ء میں پانی پت کی جنگ جیتی، اور ان کی قبر کابل میں ہے۔",
+    "fa": "زندگی‌نامهٔ خود، «بابرنامه»، را به ترکی جغتایی نوشت. در سال ۱۵۲۶ در پانی‌پت پیروز شد و آرامگاهش در کابل است.",
+    "en": "He wrote his life story, the Baburnama, in Chagatai Turkic. He won the battle of Panipat in 1526, and is buried in Kabul.",
+    "es": "Escribió su autobiografía, el Baburnama, en turco chagatai. Ganó la batalla de Panipat en 1526 y está enterrado en Kabul.",
+    "tr": "Hayatını anlattığı Babürnâme'yi Çağatay Türkçesiyle yazdı. 1526'da Panipat Savaşı'nı kazandı; kabri Kâbil'dedir.",
+    "fr": "Il écrivit sa vie, le Baburnama, en turc tchaghataï. Il gagna la bataille de Panipat en 1526 et repose à Kaboul.",
+    "id": "Ia menulis kisah hidupnya, Baburnama, dalam bahasa Turki Chagatai. Ia memenangkan Pertempuran Panipat pada 1526 dan dimakamkan di Kabul."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "khayyam-born",
@@ -1606,7 +2239,18 @@
     "fr": "Il est né en 1048. Poète et astronome, il participa à un calendrier solaire d'une grande précision.",
     "id": "Ia lahir pada 1048. Penyair dan astronom ini ikut menyusun kalender matahari yang sangat akurat."
    },
-   "not": []
+   "more": {
+    "ar": "وجد أيضًا طريقة لحل المعادلات التكعيبية بالهندسة. واشتهرت رباعياته في الغرب بترجمة فيتزجيرالد عام ١٨٥٩.",
+    "ur": "انہوں نے ہندسے کی مدد سے مکعب مساواتیں حل کرنے کا طریقہ بھی نکالا۔ مغرب میں ان کی رباعیات 1859ء میں فٹزجیرلڈ کے ترجمے سے مشہور ہوئیں۔",
+    "fa": "او راهی هندسی برای حل معادله‌های درجهٔ سوم هم یافت. رباعیاتش با ترجمهٔ فیتزجرالد در ۱۸۵۹ در غرب نامدار شد.",
+    "en": "He also found a way to solve cubic equations with geometry. His quatrains became famous in the West through FitzGerald's translation of 1859.",
+    "es": "También halló una forma de resolver ecuaciones cúbicas con geometría. Sus cuartetas se hicieron famosas en Occidente con la traducción de FitzGerald de 1859.",
+    "tr": "Üçüncü derece denklemleri geometriyle çözmenin bir yolunu da buldu. Rubaileri Batı'da FitzGerald'ın 1859 tarihli çevirisiyle ünlendi.",
+    "fr": "Il trouva aussi un moyen de résoudre les équations cubiques par la géométrie. Ses quatrains devinrent célèbres en Occident grâce à la traduction de FitzGerald en 1859.",
+    "id": "Ia juga menemukan cara menyelesaikan persamaan kubik dengan geometri. Rubaiyatnya terkenal di Barat lewat terjemahan FitzGerald pada 1859."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "ibnarabi-born",
@@ -1635,7 +2279,18 @@
     "fr": "Le penseur soufi est né en al-Andalus en 1165. Il est enterré à Damas.",
     "id": "Pemikir sufi ini lahir di Andalusia pada 1165 dan dimakamkan di Damaskus."
    },
-   "not": []
+   "more": {
+    "ar": "يلقبه أتباعه بالشيخ الأكبر. وأكبر كتبه «الفتوحات المكية».",
+    "ur": "ان کے ماننے والے انہیں \"شیخِ اکبر\" کہتے ہیں۔ ان کی سب سے بڑی کتاب \"الفتوحات المکیہ\" ہے۔",
+    "fa": "پیروانش او را «شیخ اکبر» می‌خوانند. بزرگ‌ترین کتابش «فتوحات مکیه» است.",
+    "en": "Followers call him al-Shaykh al-Akbar, the Greatest Master. His largest work is The Meccan Openings.",
+    "es": "Sus seguidores lo llaman al-Shaykh al-Akbar, el Gran Maestro. Su obra más extensa es Las iluminaciones de La Meca.",
+    "tr": "Sevenleri ona Şeyh-i Ekber, yani En Büyük Şeyh der. En hacimli eseri el-Fütûhâtü'l-Mekkiyye'dir.",
+    "fr": "Ses disciples l'appellent al-Shaykh al-Akbar, le plus grand maître. Son œuvre la plus vaste est Les Illuminations de La Mecque.",
+    "id": "Para pengikutnya menyebutnya Syekh al-Akbar, Guru Terbesar. Karya terbesarnya adalah al-Futuhat al-Makkiyyah."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "nasser-born",
@@ -1664,7 +2319,18 @@
     "fr": "Il y est né en 1918. En 1956, c'est de là qu'il annonça la nationalisation du canal de Suez.",
     "id": "Ia lahir di sana pada 1918. Pada 1956, dari kota yang sama ia mengumumkan nasionalisasi Terusan Suez."
    },
-   "not": []
+   "more": {
+    "ar": "كان من الضباط الأحرار الذين أنهوا الملكية عام ١٩٥٢. وفي عهده بُني السد العالي في أسوان.",
+    "ur": "وہ ان افسروں میں تھے جنہوں نے 1952ء میں بادشاہت ختم کی۔ اسوان کا ہائی ڈیم انہی کے دور میں بنا۔",
+    "fa": "از افسرانی بود که در ۱۹۵۲ به پادشاهی پایان دادند. سد بلند اسوان در زمان او ساخته شد.",
+    "en": "He was one of the officers who ended the monarchy in 1952. The Aswan High Dam was built in his time.",
+    "es": "Fue uno de los oficiales que acabaron con la monarquía en 1952. La presa alta de Asuán se construyó en su época.",
+    "tr": "1952'de krallığa son veren subaylardan biriydi. Asvan Yüksek Barajı onun döneminde yapıldı.",
+    "fr": "Il fut l'un des officiers qui mirent fin à la monarchie en 1952. Le haut barrage d'Assouan fut construit à son époque.",
+    "id": "Ia salah satu perwira yang mengakhiri monarki pada 1952. Bendungan Tinggi Aswan dibangun pada masanya."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "mahfouz-born",
@@ -1693,13 +2359,25 @@
     "fr": "Né en 1911 dans le vieux quartier d'al-Gamaliya, il fut en 1988 le premier Arabe prix Nobel de littérature.",
     "id": "Lahir di kawasan tua al-Gamaliya pada 1911, ia orang Arab pertama peraih Nobel Sastra, pada 1988."
    },
-   "not": []
+   "more": {
+    "ar": "تتبع «ثلاثية القاهرة» أسرة واحدة عبر ثلاثة أجيال. وكل جزء منها يحمل اسم مكان في القاهرة القديمة.",
+    "ur": "ان کی \"قاہرہ ٹرائلوجی\" ایک خاندان کی تین نسلوں کی کہانی ہے۔ ہر حصے کا نام پرانے قاہرہ کی کسی جگہ پر ہے۔",
+    "fa": "«سه‌گانهٔ قاهره» سرگذشت سه نسل از یک خانواده است. هر جلد نام جایی در قاهرهٔ قدیم را دارد.",
+    "en": "His Cairo Trilogy follows one family through three generations. Each volume is named after a place in the old city.",
+    "es": "Su Trilogía de El Cairo sigue a una familia durante tres generaciones. Cada volumen lleva el nombre de un lugar de la ciudad antigua.",
+    "tr": "Kahire Üçlemesi bir ailenin üç kuşağını anlatır. Her cilt, eski şehirdeki bir yerin adını taşır.",
+    "fr": "Sa Trilogie du Caire suit une famille sur trois générations. Chaque volume porte le nom d'un lieu de la vieille ville.",
+    "id": "Trilogi Kairo karyanya mengikuti satu keluarga selama tiga generasi. Setiap jilid dinamai menurut tempat di kota tua."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "bourguiba-born",
    "ask": "born",
    "answer": "monastir",
    "level": 2,
+   "kids": false,
    "era": "modern",
    "source": "Q643348",
    "about": {
@@ -1721,6 +2399,16 @@
     "tr": "1903'te doğdu, 1956'da Tunus'u bağımsızlığa taşıdı ve ilk cumhurbaşkanı oldu.",
     "fr": "Né en 1903, il mena la Tunisie à l'indépendance en 1956 et en fut le premier président.",
     "id": "Lahir pada 1903, ia memimpin Tunisia merdeka pada 1956 dan menjadi presiden pertamanya."
+   },
+   "more": {
+    "ar": "في عام ١٩٥٦ منعت مجلة الأحوال الشخصية تعدد الزوجات في تونس. ودُفن في روضته بالمنستير.",
+    "ur": "1956ء میں ایک نئے عائلی قانون نے تیونس میں ایک سے زیادہ شادیوں پر پابندی لگائی۔ ان کا مقبرہ المنستیر میں ہے۔",
+    "fa": "در ۱۹۵۶ قانون تازهٔ خانواده چندهمسری را در تونس ممنوع کرد. آرامگاهش در مناستیر است.",
+    "en": "In 1956 a new family law banned polygamy in Tunisia. He is buried in a mausoleum in Monastir.",
+    "es": "En 1956 una nueva ley de familia prohibió la poligamia en Túnez. Está enterrado en un mausoleo en Monastir.",
+    "tr": "1956'da yeni aile yasası Tunus'ta çok eşliliği yasakladı. Anıt mezarı Münestir'dedir.",
+    "fr": "En 1956, un nouveau code de la famille interdit la polygamie en Tunisie. Il repose dans un mausolée à Monastir.",
+    "id": "Pada 1956 undang-undang keluarga yang baru melarang poligami di Tunisia. Ia dimakamkan di sebuah mausoleum di Monastir."
    },
    "not": []
   },
@@ -1751,7 +2439,18 @@
     "fr": "Le poète et philosophe est né en 1877. Il repose à Lahore, près de la mosquée Badshahi.",
     "id": "Penyair dan filsuf ini lahir pada 1877. Ia dimakamkan di Lahore, di samping Masjid Badshahi."
    },
-   "not": []
+   "more": {
+    "ar": "كتب شعره بالأردية والفارسية. وتكرّمه باكستان شاعرًا وطنيًا لها.",
+    "ur": "انہوں نے اردو اور فارسی میں شاعری کی۔ پاکستان انہیں اپنا قومی شاعر مانتا ہے۔",
+    "fa": "او به اردو و فارسی شعر می‌سرود. پاکستان او را شاعر ملی خود می‌داند.",
+    "en": "He wrote his poems in Urdu and Persian. Pakistan honours him as its national poet.",
+    "es": "Escribió sus poemas en urdu y persa. Pakistán lo honra como su poeta nacional.",
+    "tr": "Şiirlerini Urduca ve Farsça yazdı. Pakistan onu millî şairi sayar.",
+    "fr": "Il écrivit ses poèmes en ourdou et en persan. Le Pakistan l'honore comme son poète national.",
+    "id": "Ia menulis puisinya dalam bahasa Urdu dan Persia. Pakistan menghormatinya sebagai penyair nasional."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "hadid-born",
@@ -1780,13 +2479,25 @@
     "fr": "Née en 1950, elle fut en 2004 la première femme à recevoir le prix Pritzker d'architecture.",
     "id": "Lahir pada 1950, ia perempuan pertama peraih Penghargaan Arsitektur Pritzker, pada 2004."
    },
-   "not": []
+   "more": {
+    "ar": "درست الرياضيات في بيروت قبل أن تدرس العمارة في لندن. ومن مبانيها مركز حيدر علييف في باكو.",
+    "ur": "انہوں نے لندن میں فنِ تعمیر سے پہلے بیروت میں ریاضی پڑھی۔ باکو کا حیدر علییف مرکز انہی کا بنایا ہوا ہے۔",
+    "fa": "پیش از معماری در لندن، در بیروت ریاضی خواند. مرکز حیدر علی‌اف در باکو از کارهای اوست.",
+    "en": "She studied mathematics in Beirut before architecture in London. Her buildings include the Heydar Aliyev Center in Baku.",
+    "es": "Estudió matemáticas en Beirut antes que arquitectura en Londres. Entre sus edificios está el Centro Heydar Aliyev de Bakú.",
+    "tr": "Londra'da mimarlıktan önce Beyrut'ta matematik okudu. Bakü'deki Haydar Aliyev Merkezi onun eserlerindendir.",
+    "fr": "Elle étudia les mathématiques à Beyrouth avant l'architecture à Londres. On lui doit le Centre Heydar-Aliyev à Bakou.",
+    "id": "Ia belajar matematika di Beirut sebelum arsitektur di London. Salah satu karyanya adalah Pusat Heydar Aliyev di Baku."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "kanafani-born",
    "ask": "born",
    "answer": "acre",
    "level": 2,
+   "kids": false,
    "era": "modern",
    "source": "Q369696",
    "about": {
@@ -1808,6 +2519,16 @@
     "tr": "1936'da doğdu, 1948'de ailesiyle yurdundan sürüldü. Güneşteki Adamlar romanını yazdı.",
     "fr": "Né en 1936, il fut chassé avec sa famille en 1948. Il a écrit le roman Des hommes dans le soleil.",
     "id": "Lahir pada 1936, ia terusir bersama keluarganya pada 1948. Ia menulis novel Men in the Sun."
+   },
+   "more": {
+    "ar": "كان أيضًا صحفيًا ورسامًا. واغتيل في بيروت عام ١٩٧٢ بسيارة مفخخة، واستُشهدت معه ابنة أخته لميس.",
+    "ur": "وہ صحافی اور مصور بھی تھے۔ 1972ء میں بیروت میں کار بم سے انہیں شہید کیا گیا؛ ان کی بھانجی لمیس بھی ساتھ شہید ہوئیں۔",
+    "fa": "او روزنامه‌نگار و نقاش هم بود. در ۱۹۷۲ در بیروت با بمب‌گذاری در خودرو ترور شد و خواهرزاده‌اش لمیس نیز با او جان باخت.",
+    "en": "He was also a journalist and a painter. He was assassinated in Beirut in 1972 by a car bomb, which also killed his niece Lamis.",
+    "es": "También fue periodista y pintor. Fue asesinado en Beirut en 1972 con un coche bomba, que mató también a su sobrina Lamis.",
+    "tr": "Aynı zamanda gazeteci ve ressamdı. 1972'de Beyrut'ta bombalı araçla suikasta uğradı; yeğeni Lemis de onunla birlikte öldü.",
+    "fr": "Il était aussi journaliste et peintre. Il fut assassiné à Beyrouth en 1972 par une voiture piégée, qui tua aussi sa nièce Lamis.",
+    "id": "Ia juga wartawan dan pelukis. Ia dibunuh di Beirut pada 1972 dengan bom mobil, yang juga menewaskan keponakannya, Lamis."
    },
    "not": []
   },
@@ -1838,7 +2559,18 @@
     "fr": "Né en 1769 dans l'actuelle Grèce, il gouverna l'Égypte dès 1805. Sa famille resta jusqu'à la révolution de 1952.",
     "id": "Lahir pada 1769 di Yunani sekarang, ia memerintah Mesir sejak 1805. Keluarganya bertahan hingga revolusi 1952."
    },
-   "not": []
+   "more": {
+    "ar": "أرسل البعثات للدراسة في أوروبا، وأسس مطبعة بولاق نحو عام ١٨٢٠. ومسجده قائم في قلعة القاهرة.",
+    "ur": "انہوں نے طلبہ کو یورپ پڑھنے بھیجا اور تقریباً 1820ء میں بولاق کا چھاپہ خانہ قائم کیا۔ ان کی مسجد قلعہ قاہرہ میں ہے۔",
+    "fa": "دانشجویانی را به اروپا فرستاد و حدود ۱۸۲۰ چاپخانهٔ بولاق را بنیاد گذاشت. مسجدش در ارگ قاهره است.",
+    "en": "He sent students to Europe and founded the Bulaq press around 1820. His mosque stands in the Cairo Citadel.",
+    "es": "Envió estudiantes a Europa y fundó la imprenta de Bulaq hacia 1820. Su mezquita está en la Ciudadela de El Cairo.",
+    "tr": "Avrupa'ya öğrenci gönderdi ve 1820 civarında Bulak Matbaası'nı kurdu. Camisi Kahire Kalesi'ndedir.",
+    "fr": "Il envoya des étudiants en Europe et fonda l'imprimerie de Boulaq vers 1820. Sa mosquée se dresse dans la Citadelle du Caire.",
+    "id": "Ia mengirim pelajar ke Eropa dan mendirikan percetakan Bulaq sekitar 1820. Masjidnya berdiri di Benteng Kairo."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "aliboxer-born",
@@ -1867,7 +2599,18 @@
     "fr": "Né Cassius Clay en 1942, il annonça en 1964 qu'il était musulman et changea de nom.",
     "id": "Lahir dengan nama Cassius Clay pada 1942, ia mengumumkan keislamannya dan berganti nama pada 1964."
    },
-   "not": []
+   "more": {
+    "ar": "فاز بذهبية أولمبياد روما عام ١٩٦٠، ثم بلقب بطل العالم للوزن الثقيل ثلاث مرات. وأدى الحج عام ١٩٧٢.",
+    "ur": "انہوں نے 1960ء کے روم اولمپکس میں سونے کا تمغہ جیتا اور تین بار ہیوی ویٹ عالمی چیمپئن بنے۔ 1972ء میں انہوں نے حج کیا۔",
+    "fa": "در المپیک ۱۹۶۰ رم طلا گرفت و سه بار قهرمان سنگین‌وزن جهان شد. در ۱۹۷۲ به حج رفت.",
+    "en": "He won Olympic gold in Rome in 1960, and was world heavyweight champion three times. He made the hajj in 1972.",
+    "es": "Ganó el oro olímpico en Roma en 1960 y fue tres veces campeón mundial de los pesos pesados. Hizo el hach en 1972.",
+    "tr": "1960'ta Roma'da olimpiyat altını kazandı ve üç kez dünya ağır siklet şampiyonu oldu. 1972'de hacca gitti.",
+    "fr": "Il remporta l'or olympique à Rome en 1960 et fut trois fois champion du monde des poids lourds. Il fit le hajj en 1972.",
+    "id": "Ia meraih emas Olimpiade di Roma pada 1960 dan tiga kali menjadi juara dunia kelas berat. Ia berhaji pada 1972."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "zewail-born",
@@ -1896,7 +2639,18 @@
     "fr": "Né en 1946, il reçut le prix Nobel de chimie 1999 pour avoir observé des réactions au laser ultrarapide.",
     "id": "Lahir pada 1946, ia meraih Nobel Kimia 1999 karena mengamati reaksi dengan laser ultracepat."
    },
-   "not": []
+   "more": {
+    "ar": "كان يقيس الزمن بالفيمتوثانية، وهي جزء من مليون مليار جزء من الثانية. وهو أول مصري ينال نوبل في العلوم.",
+    "ur": "وہ وقت کو فیمٹو سیکنڈ میں ناپتے تھے، یعنی ایک سیکنڈ کے دس لاکھ اربویں حصے میں۔ وہ سائنس میں نوبل پانے والے پہلے مصری تھے۔",
+    "fa": "او زمان را با فمتوثانیه می‌سنجید: یک میلیونیم از یک میلیاردیم ثانیه. نخستین مصری برندهٔ نوبل علمی بود.",
+    "en": "He measured time in femtoseconds: millionths of a billionth of a second. He was the first Egyptian to win a Nobel Prize in science.",
+    "es": "Medía el tiempo en femtosegundos: millonésimas de una milmillonésima de segundo. Fue el primer egipcio en ganar un Nobel de ciencias.",
+    "tr": "Zamanı femtosaniyeyle, yani saniyenin milyarda birinin milyonda biriyle ölçtü. Bilim dalında Nobel alan ilk Mısırlıydı.",
+    "fr": "Il mesurait le temps en femtosecondes : des millionièmes de milliardième de seconde. Il fut le premier Égyptien à recevoir un Nobel scientifique.",
+    "id": "Ia mengukur waktu dalam femtodetik: sepersejuta dari sepermiliar detik. Ia orang Mesir pertama yang meraih Nobel bidang sains."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "harun-born",
@@ -1925,7 +2679,18 @@
     "fr": "Ray se trouve près de l'actuelle Téhéran. Sous son règne, Bagdad était l'une des plus grandes villes du monde.",
     "id": "Ray terletak di dekat Teheran sekarang. Pada masanya, Bagdad termasuk kota terbesar di dunia."
    },
-   "not": []
+   "more": {
+    "ar": "حكم من عام ٧٨٦ إلى ٨٠٩. وتبادل الهدايا مع شارلمان، وأرسل إليه فيلًا اسمه أبو العباس.",
+    "ur": "انہوں نے 786ء سے 809ء تک حکومت کی۔ شارلیمین سے تحائف کا تبادلہ کیا اور اسے ابوالعباس نامی ہاتھی بھیجا۔",
+    "fa": "از ۷۸۶ تا ۸۰۹ خلافت کرد. با شارلمانی هدیه رد و بدل کرد و فیلی به نام ابوالعباس برایش فرستاد.",
+    "en": "He ruled from 786 to 809. He exchanged gifts with Charlemagne, and sent him an elephant called Abul-Abbas.",
+    "es": "Gobernó de 786 a 809. Intercambió regalos con Carlomagno y le envió un elefante llamado Abul-Abbas.",
+    "tr": "786'dan 809'a kadar hüküm sürdü. Şarlman'la hediyeleşti ve ona Ebü'l-Abbas adlı bir fil gönderdi.",
+    "fr": "Il régna de 786 à 809. Il échangea des cadeaux avec Charlemagne et lui envoya un éléphant nommé Abul-Abbas.",
+    "id": "Ia memerintah dari 786 hingga 809. Ia bertukar hadiah dengan Karel Agung dan mengiriminya gajah bernama Abul-Abbas."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "qabbani-born",
@@ -1954,13 +2719,25 @@
     "fr": "Il est né en 1923. Damas et son jasmin traversent ses poèmes.",
     "id": "Ia lahir pada 1923. Damaskus dan melatinya selalu hadir dalam puisinya."
    },
-   "not": []
+   "more": {
+    "ar": "عمل دبلوماسيًا قبل أن يتفرغ للشعر. وغنّى قصائده كبار المطربين، ومنهم أم كلثوم وعبد الحليم حافظ.",
+    "ur": "وہ پوری طرح شاعری کو اپنانے سے پہلے سفارت کار تھے۔ ام کلثوم اور عبدالحلیم حافظ جیسے گلوکاروں نے ان کی نظمیں گائیں۔",
+    "fa": "پیش از آن‌که یکسره به شعر بپردازد دیپلمات بود. ام کلثوم و عبدالحلیم حافظ شعرهایش را خوانده‌اند.",
+    "en": "He was a diplomat before he gave all his time to poetry. Great singers such as Umm Kulthum and Abdel Halim Hafez sang his poems.",
+    "es": "Fue diplomático antes de dedicarse por completo a la poesía. Grandes voces como Umm Kulthum y Abdel Halim Hafez cantaron sus poemas.",
+    "tr": "Kendini tümüyle şiire vermeden önce diplomattı. Ümmü Gülsüm ve Abdülhalim Hafız gibi büyük sesler şiirlerini söyledi.",
+    "fr": "Il fut diplomate avant de se consacrer à la poésie. De grandes voix comme Oum Kalthoum et Abdel Halim Hafez ont chanté ses poèmes.",
+    "id": "Ia seorang diplomat sebelum sepenuhnya menekuni puisi. Penyanyi besar seperti Umm Kulthum dan Abdel Halim Hafez menyanyikan puisinya."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "baybars-died",
    "ask": "died",
    "answer": "damascus",
    "level": 1,
+   "kids": false,
    "era": "empires",
    "source": "Q192960",
    "about": {
@@ -1982,6 +2759,16 @@
     "tr": "1277'de öldü, Zâhiriyye Medresesi'nde gömülüdür. Karadeniz'in kuzeyindeki bozkırlarda doğdu, tam yeri bilinmiyor.",
     "fr": "Mort en 1277, il est enterré dans la madrasa Zahiriyya. Il est né dans les steppes au nord de la mer Noire, on ignore où exactement.",
     "id": "Ia wafat pada 1277 dan dimakamkan di Madrasah Zahiriyah. Ia lahir di padang rumput utara Laut Hitam, tempat pastinya tidak diketahui."
+   },
+   "more": {
+    "ar": "قاتل في عين جالوت عام ١٢٦٠ حيث أوقف المماليك زحف المغول. وصعد من مملوك إلى سلطان لمصر والشام.",
+    "ur": "وہ 1260ء میں عین جالوت میں لڑے جہاں مملوکوں نے منگولوں کو روکا۔ وہ غلام سپاہی سے مصر و شام کے سلطان بنے۔",
+    "fa": "در ۱۲۶۰ در عین جالوت جنگید، جایی که مملوکان مغولان را متوقف کردند. از سربازی برده به سلطانی مصر و شام رسید.",
+    "en": "He fought at Ain Jalut in 1260, where the Mamluks stopped the Mongols. He rose from slave soldier to sultan of Egypt and Syria.",
+    "es": "Luchó en Ain Yalut en 1260, donde los mamelucos frenaron a los mongoles. Pasó de soldado esclavo a sultán de Egipto y Siria.",
+    "tr": "1260'ta Memlüklerin Moğolları durdurduğu Ayn Calut'ta savaştı. Köle askerlikten Mısır ve Suriye sultanlığına yükseldi.",
+    "fr": "Il combattit à Aïn Djalout en 1260, où les Mamelouks arrêtèrent les Mongols. De soldat esclave, il devint sultan d'Égypte et de Syrie.",
+    "id": "Ia bertempur di Ain Jalut pada 1260, tempat kaum Mamluk menghentikan bangsa Mongol. Dari prajurit budak ia naik menjadi sultan Mesir dan Suriah."
    },
    "not": []
   },
@@ -2012,7 +2799,18 @@
     "fr": "Il est mort en 1193, six ans après avoir repris Al-Qods. Son tombeau jouxte la mosquée des Omeyyades.",
     "id": "Ia wafat pada 1193, enam tahun setelah merebut kembali Al-Quds. Makamnya di samping Masjid Umayyah."
    },
-   "not": []
+   "more": {
+    "ar": "يروي صاحبه ابن شداد أنه لم يترك من المال سوى دينار واحد و٤٧ درهمًا.",
+    "ur": "ان کے ساتھی ابن شداد لکھتے ہیں کہ انہوں نے ترکے میں صرف ایک دینار اور 47 درہم چھوڑے۔",
+    "fa": "یارش ابن شداد نوشته است که از او تنها یک دینار و ۴۷ درهم به جا ماند.",
+    "en": "His companion Ibn Shaddad wrote that the only money he left was one gold coin and 47 silver ones.",
+    "es": "Su compañero Ibn Shaddad escribió que solo dejó una moneda de oro y 47 de plata.",
+    "tr": "Yakın arkadaşı İbn Şeddad, geride yalnızca bir altın ve 47 gümüş para bıraktığını yazar.",
+    "fr": "Son compagnon Ibn Shaddad écrit qu'il ne laissa qu'une pièce d'or et 47 pièces d'argent.",
+    "id": "Sahabatnya, Ibnu Syaddad, menulis bahwa ia hanya meninggalkan satu keping emas dan 47 keping perak."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "averroes-died",
@@ -2041,7 +2839,18 @@
     "fr": "Il est mort en 1198. Sa dépouille fut ensuite ramenée à Cordoue, sa ville.",
     "id": "Ia wafat pada 1198. Jenazahnya kemudian dibawa pulang ke Kordoba."
    },
-   "not": []
+   "more": {
+    "ar": "في أواخر حياته نُفي وأُحرقت كتبه في الفلسفة. ثم استدعاه الخليفة إلى مراكش قبيل وفاته.",
+    "ur": "آخری عمر میں انہیں جلاوطن کیا گیا اور فلسفے کی کتابیں جلائی گئیں۔ وفات سے کچھ پہلے خلیفہ نے انہیں مراکش واپس بلا لیا۔",
+    "fa": "در سال‌های پایانی تبعید شد و کتاب‌های فلسفی‌اش را سوزاندند. اندکی پیش از مرگ، خلیفه او را به مراکش بازخواند.",
+    "en": "Late in life he was banished, and his philosophy books were burned. The caliph called him back to Marrakesh shortly before he died.",
+    "es": "Al final de su vida fue desterrado y quemaron sus libros de filosofía. El califa lo llamó de nuevo a Marrakech poco antes de su muerte.",
+    "tr": "Ömrünün sonlarında sürüldü ve felsefe kitapları yakıldı. Halife, ölümünden kısa süre önce onu Marakeş'e geri çağırdı.",
+    "fr": "À la fin de sa vie, il fut banni et ses livres de philosophie furent brûlés. Le calife le rappela à Marrakech peu avant sa mort.",
+    "id": "Menjelang akhir hidupnya ia diasingkan dan buku filsafatnya dibakar. Khalifah memanggilnya kembali ke Marrakesh tak lama sebelum ia wafat."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "shafii-died",
@@ -2070,7 +2879,18 @@
     "fr": "Il est mort en 820 à Fostat, aujourd'hui dans Le Caire. Son mausolée est un monument de la ville.",
     "id": "Ia wafat pada 820 di Fustat, kini bagian dari Kairo. Makamnya menjadi penanda kota itu."
    },
-   "not": []
+   "more": {
+    "ar": "غيّر بعض آرائه بعد انتقاله إلى مصر. ولا يزال الفقهاء يميزون بين مذهبه القديم في العراق والجديد في مصر.",
+    "ur": "مصر آنے کے بعد انہوں نے اپنی کچھ آراء بدلیں۔ فقہا آج بھی ان کے عراق والے قدیم اور مصر والے جدید قول میں فرق کرتے ہیں۔",
+    "fa": "پس از رفتن به مصر برخی فتواهایش را تغییر داد. فقیهان هنوز از قول قدیم او در عراق و قول جدیدش در مصر سخن می‌گویند.",
+    "en": "He changed some of his rulings after moving to Egypt. Scholars still tell apart his old school, from Iraq, and his new one, from Egypt.",
+    "es": "Cambió algunas de sus opiniones al trasladarse a Egipto. Los estudiosos aún distinguen su doctrina antigua, de Irak, y la nueva, de Egipto.",
+    "tr": "Mısır'a taşındıktan sonra bazı görüşlerini değiştirdi. Âlimler hâlâ Irak'taki eski görüşüyle Mısır'daki yeni görüşünü ayırır.",
+    "fr": "Il changea certains de ses avis après son installation en Égypte. Les savants distinguent encore sa doctrine ancienne, d'Irak, et la nouvelle, d'Égypte.",
+    "id": "Ia mengubah sebagian pendapatnya setelah pindah ke Mesir. Para ulama masih membedakan qaul qadim di Irak dan qaul jadid di Mesir."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "avicenna-died",
@@ -2099,7 +2919,18 @@
     "fr": "Il est mort en 1037. Son Canon de la médecine servit de manuel en Europe pendant des siècles.",
     "id": "Ia wafat pada 1037. Kitab al-Qanun fi at-Tibb-nya menjadi buku ajar di Eropa selama berabad-abad."
    },
-   "not": []
+   "more": {
+    "ar": "وُلد قرب بخارى نحو عام ٩٨٠، ومارس الطب وهو شاب صغير. وله أيضًا «كتاب الشفاء» في الفلسفة والعلوم.",
+    "ur": "وہ تقریباً 980ء میں بخارا کے قریب پیدا ہوئے اور کم عمری ہی میں علاج کرنے لگے۔ فلسفے اور علوم پر ان کی \"کتاب الشفاء\" بھی مشہور ہے۔",
+    "fa": "حدود ۹۸۰ نزدیک بخارا به دنیا آمد و در نوجوانی پزشکی می‌کرد. «کتاب شفا» را هم در فلسفه و علوم نوشت.",
+    "en": "He was born near Bukhara around 980, and was treating patients in his teens. He also wrote The Book of Healing, about philosophy and science.",
+    "es": "Nació cerca de Bujará hacia 980 y ya trataba pacientes de adolescente. También escribió El libro de la curación, sobre filosofía y ciencia.",
+    "tr": "980 civarında Buhara yakınlarında doğdu ve daha gençken hasta tedavi ediyordu. Felsefe ve bilim üzerine Kitâbü'ş-Şifâ'yı da yazdı.",
+    "fr": "Né près de Boukhara vers 980, il soignait déjà des malades à l'adolescence. Il écrivit aussi Le Livre de la guérison, sur la philosophie et les sciences.",
+    "id": "Ia lahir di dekat Bukhara sekitar 980 dan sudah mengobati orang sejak remaja. Ia juga menulis Kitab asy-Syifa tentang filsafat dan sains."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "rumi-died",
@@ -2128,7 +2959,18 @@
     "fr": "Il est mort en 1273. Des millions de personnes visitent son tombeau au dôme vert.",
     "id": "Ia wafat pada 1273. Jutaan orang mengunjungi makamnya yang berkubah hijau."
    },
-   "not": []
+   "more": {
+    "ar": "وُلد في الشرق عام ١٢٠٧، وتُنسب أسرته إلى بلخ. وديوانه «المثنوي» بالفارسية نحو ٢٥ ألف بيت.",
+    "ur": "وہ 1207ء میں مشرق میں پیدا ہوئے، اور ان کا خاندان بلخ سے منسوب ہے۔ فارسی میں ان کی \"مثنوی\" تقریباً 25 ہزار اشعار پر مشتمل ہے۔",
+    "fa": "در ۱۲۰۷ در شرق به دنیا آمد و خاندانش از بلخ دانسته می‌شود. «مثنوی» او نزدیک ۲۵ هزار بیت دارد.",
+    "en": "He was born in the east in 1207, to a family linked with Balkh. His Masnavi, in Persian, has about 25,000 verses.",
+    "es": "Nació en el este en 1207, en una familia vinculada a Balj. Su Masnavi, en persa, tiene unos 25.000 versos.",
+    "tr": "1207'de doğuda, Belh'le anılan bir ailede doğdu. Farsça yazdığı Mesnevi yaklaşık 25 bin beyittir.",
+    "fr": "Il est né en Orient en 1207, dans une famille liée à Balkh. Son Masnavi, en persan, compte environ 25 000 vers.",
+    "id": "Ia lahir di timur pada 1207 dari keluarga yang dikaitkan dengan Balkh. Matsnawi karyanya, dalam bahasa Persia, berisi sekitar 25.000 bait."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "abuhanifa-died",
@@ -2157,13 +2999,25 @@
     "fr": "Il est mort en 767. Le quartier d'al-Adhamiya porte son titre, « le plus grand imam ».",
     "id": "Ia wafat pada 767. Kawasan al-A'zamiyah dinamai menurut gelarnya, Imam Agung."
    },
-   "not": []
+   "more": {
+    "ar": "وُلد في الكوفة وكان تاجر حرير. والمذهب الحنفي المنسوب إليه أوسع المذاهب السنية انتشارًا.",
+    "ur": "وہ کوفہ میں پیدا ہوئے اور ریشم کے تاجر تھے۔ ان سے منسوب حنفی مسلک اہلِ سنت میں سب سے زیادہ پھیلا ہوا ہے۔",
+    "fa": "در کوفه به دنیا آمد و بازرگان ابریشم بود. مذهب حنفی که به نام اوست پرپیروترین مذهب اهل سنت است.",
+    "en": "He was born in Kufa and traded in silk. The Hanafi school, named after him, has the most followers in Sunni Islam.",
+    "es": "Nació en Kufa y comerciaba con seda. La escuela hanafí, que lleva su nombre, es la más seguida del islam suní.",
+    "tr": "Kûfe'de doğdu ve ipek ticareti yaptı. Adını taşıyan Hanefi mezhebi, Sünni İslam'da en çok mensubu olan mezheptir.",
+    "fr": "Né à Koufa, il était marchand de soie. L'école hanafite, qui porte son nom, est la plus suivie de l'islam sunnite.",
+    "id": "Ia lahir di Kufah dan berdagang sutra. Mazhab Hanafi yang dinamai darinya memiliki pengikut terbanyak dalam Islam Sunni."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "husayn-died",
    "ask": "died",
    "answer": "karbala",
    "level": 1,
+   "kids": false,
    "era": "early",
    "source": "Q112128",
    "about": {
@@ -2186,6 +3040,16 @@
     "fr": "Le petit-fils du Prophète ﷺ y tomba en martyr le 10 mouharram 61 de l'Hégire (680).",
     "id": "Cucu Nabi ﷺ ini syahid di sana pada 10 Muharam 61 H (680 M)."
    },
+   "more": {
+    "ar": "ضريحه في المدينة. ويسير إليها الملايين كل عام في الأربعين، بعد أربعين يومًا من عاشوراء.",
+    "ur": "ان کا روضہ اسی شہر میں ہے۔ ہر سال لاکھوں لوگ عاشورا کے چالیس دن بعد اربعین پر پیدل یہاں آتے ہیں۔",
+    "fa": "آرامگاهش در این شهر است. هر سال میلیون‌ها نفر در اربعین، چهل روز پس از عاشورا، پیاده به آنجا می‌روند.",
+    "en": "His shrine is in the city. Millions walk there every year for Arbaeen, forty days after Ashura.",
+    "es": "Su santuario está en la ciudad. Millones de personas caminan hasta allí cada año por el Arbaín, cuarenta días después de Ashura.",
+    "tr": "Türbesi bu şehirdedir. Her yıl milyonlarca kişi, Aşure'den kırk gün sonraki Erbain'de oraya yürür.",
+    "fr": "Son sanctuaire est dans la ville. Des millions de personnes y marchent chaque année pour l'Arbaïn, quarante jours après l'Achoura.",
+    "id": "Makamnya ada di kota ini. Jutaan orang berjalan kaki ke sana setiap tahun untuk Arbain, empat puluh hari setelah Asyura."
+   },
    "not": []
   },
   {
@@ -2193,6 +3057,7 @@
    "ask": "died",
    "answer": "kufa",
    "level": 2,
+   "kids": false,
    "era": "early",
    "not": [
     "najaf"
@@ -2217,6 +3082,16 @@
     "tr": "Dördüncü halife Kûfe'yi başkent yaptı ve hicrî 40'ta (661) orada şehit edildi.",
     "fr": "Le quatrième calife fit de Koufa sa capitale et y tomba en martyr en l'an 40 de l'Hégire (661).",
     "id": "Khalifah keempat ini menjadikan Kufah ibu kotanya dan syahid di sana pada 40 H (661 M)."
+   },
+   "more": {
+    "ar": "هو ابن عم النبي ﷺ وزوج ابنته فاطمة. والمشهور أن قبره في النجف، قرب الكوفة.",
+    "ur": "وہ نبی ﷺ کے چچازاد بھائی اور ان کی بیٹی فاطمہؓ کے شوہر تھے۔ مشہور ہے کہ ان کی قبر کوفہ کے قریب نجف میں ہے۔",
+    "fa": "او پسرعموی پیامبر ﷺ و همسر دخترش فاطمه بود. مشهور است که آرامگاهش در نجف، نزدیک کوفه، است.",
+    "en": "He was the Prophet's ﷺ cousin, and married his daughter Fatima. Tradition places his tomb in Najaf, close to Kufa.",
+    "es": "Era primo del Profeta ﷺ y se casó con su hija Fátima. La tradición sitúa su tumba en Náyaf, cerca de Kufa.",
+    "tr": "Peygamber'in ﷺ amcasının oğluydu ve kızı Fatıma ile evlendi. Kabrinin Kûfe yakınındaki Necef'te olduğu kabul edilir.",
+    "fr": "Cousin du Prophète ﷺ, il épousa sa fille Fatima. La tradition place son tombeau à Najaf, près de Koufa.",
+    "id": "Ia sepupu Nabi ﷺ dan menikah dengan putri beliau, Fatimah. Menurut tradisi, makamnya ada di Najaf, dekat Kufah."
    }
   },
   {
@@ -2246,7 +3121,18 @@
     "fr": "Il y passa presque toute sa vie, jusqu'en 795, et y écrivit al-Mouwatta.",
     "id": "Hampir seluruh hidupnya dihabiskan di sana hingga 795, dan di sana ia menulis al-Muwatta."
    },
-   "not": []
+   "more": {
+    "ar": "يُنسب إليه المذهب المالكي، وهو الغالب في المغرب العربي وغرب أفريقيا.",
+    "ur": "مالکی مسلک انہی سے منسوب ہے، جو شمالی اور مغربی افریقہ میں سب سے عام ہے۔",
+    "fa": "مذهب مالکی به نام اوست و در مغرب عربی و غرب آفریقا رایج‌ترین مذهب است.",
+    "en": "The Maliki school is named after him. It is the main one in the Maghreb and West Africa.",
+    "es": "La escuela malikí lleva su nombre. Es la principal en el Magreb y en África occidental.",
+    "tr": "Maliki mezhebi adını ondan alır. Mağrip'te ve Batı Afrika'da en yaygın mezheptir.",
+    "fr": "L'école malikite porte son nom. C'est la principale au Maghreb et en Afrique de l'Ouest.",
+    "id": "Mazhab Maliki dinamai darinya. Mazhab ini paling banyak diikuti di Maghrib dan Afrika Barat."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "khattabi-died",
@@ -2275,7 +3161,18 @@
     "fr": "Le chef du Rif vainquit l'armée espagnole à Anoual en 1921. Il mourut en exil en 1963.",
     "id": "Pemimpin Rif ini mengalahkan tentara Spanyol di Annual pada 1921. Ia wafat di pengasingan pada 1963."
    },
-   "not": []
+   "more": {
+    "ar": "قاد جمهورية الريف من ١٩٢١ إلى ١٩٢٦. ولم تسقط إلا بعد أن اجتمعت عليها جيوش إسبانيا وفرنسا.",
+    "ur": "انہوں نے 1921ء سے 1926ء تک جمہوریہ ریف کی قیادت کی۔ یہ تبھی ختم ہوئی جب اسپین اور فرانس کی فوجیں مل گئیں۔",
+    "fa": "از ۱۹۲۱ تا ۱۹۲۶ جمهوری ریف را رهبری کرد. این جمهوری تنها وقتی سقوط کرد که ارتش‌های اسپانیا و فرانسه همدست شدند.",
+    "en": "He led the Rif Republic from 1921 to 1926. It fell only when the armies of Spain and France joined forces.",
+    "es": "Dirigió la República del Rif de 1921 a 1926. Solo cayó cuando se unieron los ejércitos de España y Francia.",
+    "tr": "1921'den 1926'ya kadar Rif Cumhuriyeti'ni yönetti. Cumhuriyet ancak İspanya ve Fransa orduları birleşince düştü.",
+    "fr": "Il dirigea la République du Rif de 1921 à 1926. Elle ne tomba que lorsque les armées d'Espagne et de France s'unirent.",
+    "id": "Ia memimpin Republik Rif dari 1921 hingga 1926. Republik itu baru runtuh ketika tentara Spanyol dan Prancis bersatu."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "dakhil-died",
@@ -2304,7 +3201,18 @@
     "fr": "Le « faucon de Quraych » échappa aux Abbassides, passa en al-Andalus et y fonda un État. Il mourut en 788.",
     "id": "\"Elang Quraisy\" ini lolos dari Abbasiyah, menyeberang ke Andalusia, dan mendirikan negara. Ia wafat pada 788."
    },
-   "not": []
+   "more": {
+    "ar": "بدأ بناء جامع قرطبة الكبير نحو عام ٧٨٥. ويُروى أن خصمه الخليفة المنصور هو من لقّبه بصقر قريش.",
+    "ur": "انہوں نے تقریباً 785ء میں قرطبہ کی جامع مسجد کی تعمیر شروع کی۔ کہا جاتا ہے کہ \"صقرِ قریش\" کا لقب ان کے مخالف خلیفہ منصور نے دیا۔",
+    "fa": "حدود ۷۸۵ ساخت مسجد جامع قرطبه را آغاز کرد. گفته‌اند لقب «شاهین قریش» را دشمنش، خلیفه منصور، به او داد.",
+    "en": "He began the Great Mosque of Córdoba around 785. It is said that his enemy, Caliph al-Mansur, gave him the name Falcon of Quraysh.",
+    "es": "Comenzó la Gran Mezquita de Córdoba hacia 785. Se dice que fue su enemigo, el califa al-Mansur, quien lo llamó Halcón de Quraysh.",
+    "tr": "785 civarında Kurtuba Ulu Camii'nin yapımını başlattı. Ona Kureyş'in Şahini adını düşmanı Halife Mansur'un verdiği anlatılır.",
+    "fr": "Il commença la Grande Mosquée de Cordoue vers 785. On raconte que son ennemi, le calife al-Mansur, le surnomma le Faucon de Quraych.",
+    "id": "Ia memulai Masjid Agung Kordoba sekitar 785. Konon musuhnya, Khalifah al-Mansur, yang menjulukinya Elang Quraisy."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "barbarossa-died",
@@ -2333,13 +3241,25 @@
     "fr": "L'amiral ottoman est mort en 1546. Son tombeau est à Beşiktaş, au bord du Bosphore.",
     "id": "Laksamana Utsmaniyah ini wafat pada 1546. Makamnya di Beşiktaş, di tepi Bosporus."
    },
-   "not": []
+   "more": {
+    "ar": "انتصر في معركة بروزة البحرية عام ١٥٣٨. وعلى يده صارت الجزائر جزءًا من الدولة العثمانية.",
+    "ur": "انہوں نے 1538ء میں پریویزا کی بحری جنگ جیتی۔ انہی کے ذریعے الجزائر عثمانی سلطنت کا حصہ بنا۔",
+    "fa": "در ۱۵۳۸ در نبرد دریایی پروزه پیروز شد. الجزایر به دست او بخشی از دولت عثمانی شد.",
+    "en": "He won the sea battle of Preveza in 1538. Through him, Algiers became part of the Ottoman state.",
+    "es": "Ganó la batalla naval de Préveza en 1538. Gracias a él, Argel pasó a formar parte del Estado otomano.",
+    "tr": "1538'de Preveze Deniz Savaşı'nı kazandı. Cezayir onun sayesinde Osmanlı Devleti'ne katıldı.",
+    "fr": "Il gagna la bataille navale de Préveza en 1538. Par lui, Alger entra dans l'État ottoman.",
+    "id": "Ia memenangkan pertempuran laut Preveza pada 1538. Lewat dirinya, Aljir menjadi bagian dari negara Utsmaniyah."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "abdelkader-died",
    "ask": "died",
    "answer": "damascus",
    "level": 2,
+   "kids": false,
    "era": "modern",
    "source": "Q179825",
    "about": {
@@ -2362,6 +3282,16 @@
     "fr": "Il combattit les Français pendant 15 ans et mourut en exil en 1883. Après l'indépendance, l'Algérie ramena sa dépouille.",
     "id": "Ia melawan Prancis selama 15 tahun dan wafat di pengasingan pada 1883. Setelah merdeka, Aljazair memulangkan jenazahnya."
    },
+   "more": {
+    "ar": "في دمشق عام ١٨٦٠ حمى آلاف المسيحيين من القتل. فكرّمته دول كثيرة بالأوسمة.",
+    "ur": "1860ء میں دمشق میں انہوں نے ہزاروں مسیحیوں کو قتل ہونے سے بچایا۔ کئی ملکوں نے انہیں تمغے دیے۔",
+    "fa": "در ۱۸۶۰ در دمشق جان هزاران مسیحی را از کشتار نجات داد. کشورهای بسیاری به او نشان دادند.",
+    "en": "In Damascus in 1860 he protected thousands of Christians from a massacre. Several countries sent him medals for it.",
+    "es": "En Damasco, en 1860, protegió a miles de cristianos de una matanza. Varios países lo condecoraron por ello.",
+    "tr": "1860'ta Şam'da binlerce Hristiyanı katliamdan korudu. Birçok ülke ona nişan gönderdi.",
+    "fr": "À Damas, en 1860, il protégea des milliers de chrétiens d'un massacre. Plusieurs pays le décorèrent.",
+    "id": "Di Damaskus pada 1860 ia melindungi ribuan orang Kristen dari pembantaian. Beberapa negara memberinya medali."
+   },
    "not": []
   },
   {
@@ -2369,6 +3299,7 @@
    "ask": "died",
    "answer": "suluq",
    "level": 3,
+   "kids": false,
    "era": "modern",
    "source": "Q212388",
    "about": {
@@ -2390,6 +3321,16 @@
     "tr": "\"Çöl Aslanı\" 16 Eylül 1931'de, 70 yaşlarında, İtalyanlar tarafından asıldı.",
     "fr": "Le « Lion du désert » fut pendu par les Italiens le 16 septembre 1931, à environ 70 ans.",
     "id": "\"Singa Padang Pasir\" ini digantung oleh Italia pada 16 September 1931, di usia sekitar 70 tahun."
+   },
+   "more": {
+    "ar": "كان معلمًا للقرآن قبل أن يقود المقاومة نحو عشرين عامًا. ويروي فيلم «أسد الصحراء» قصته.",
+    "ur": "وہ تقریباً بیس سال مزاحمت کی قیادت کرنے سے پہلے قرآن کے استاد تھے۔ فلم \"لائن آف دی ڈیزرٹ\" ان کی کہانی ہے۔",
+    "fa": "پیش از آن‌که حدود بیست سال مقاومت را رهبری کند، معلم قرآن بود. فیلم «شیر صحرا» سرگذشت اوست.",
+    "en": "He taught the Qur'an before leading the resistance for about twenty years. The film Lion of the Desert tells his story.",
+    "es": "Enseñaba el Corán antes de dirigir la resistencia durante unos veinte años. La película El león del desierto cuenta su historia.",
+    "tr": "Yaklaşık yirmi yıl direnişe önderlik etmeden önce Kur'an öğretirdi. Çöl Aslanı filmi onun hikâyesini anlatır.",
+    "fr": "Il enseignait le Coran avant de mener la résistance pendant une vingtaine d'années. Le film Le Lion du désert raconte son histoire.",
+    "id": "Ia mengajar Al-Qur'an sebelum memimpin perlawanan selama sekitar dua puluh tahun. Film Lion of the Desert menceritakan kisahnya."
    },
    "not": []
   },
@@ -2420,7 +3361,18 @@
     "fr": "Le Prophète ﷺ logea chez lui à Médine. Il mourut vers 674 au siège de Constantinople. Le quartier d'Eyüp porte son nom.",
     "id": "Nabi ﷺ tinggal di rumahnya di Madinah. Ia wafat sekitar 674 saat pengepungan Konstantinopel. Distrik Eyüp dinamai menurut namanya."
    },
-   "not": []
+   "more": {
+    "ar": "تقول الرواية العثمانية إن قبره وُجد أثناء حصار ١٤٥٣. وكان السلاطين الجدد يتقلدون السيف عنده.",
+    "ur": "عثمانی روایت کے مطابق ان کی قبر 1453ء کے محاصرے میں ملی۔ نئے سلطان وہیں تلوار باندھتے تھے۔",
+    "fa": "به روایت عثمانیان، آرامگاهش هنگام محاصرهٔ ۱۴۵۳ پیدا شد. سلطان‌های تازه در کنار آن شمشیر می‌بستند.",
+    "en": "Ottoman tradition says his grave was found during the siege of 1453. New sultans were given their sword beside it.",
+    "es": "La tradición otomana dice que su tumba se halló durante el asedio de 1453. Los nuevos sultanes recibían allí su espada.",
+    "tr": "Osmanlı geleneğine göre kabri 1453 kuşatması sırasında bulundu. Yeni padişahlar kılıcı burada kuşanırdı.",
+    "fr": "Selon la tradition ottomane, sa tombe fut retrouvée pendant le siège de 1453. Les nouveaux sultans y recevaient leur épée.",
+    "id": "Menurut tradisi Utsmaniyah, makamnya ditemukan saat pengepungan 1453. Sultan baru menerima pedangnya di sana."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "mansur-founded",
@@ -2449,7 +3401,18 @@
     "fr": "Il la bâtit en 762 sur un plan rond et l'appela Madinat al-Salam, la Ville de la paix.",
     "id": "Ia membangunnya pada 762 sebagai kota bundar dan menamainya Madinat as-Salam, Kota Kedamaian."
    },
-   "not": []
+   "more": {
+    "ar": "كانت لها أربعة أبواب نحو البصرة والكوفة وخراسان والشام. ولم يبق من المدينة المدورة شيء ظاهر اليوم.",
+    "ur": "اس کے چار دروازے بصرہ، کوفہ، خراسان اور شام کی طرف کھلتے تھے۔ آج اس گول شہر کا کوئی نشان نظر نہیں آتا۔",
+    "fa": "چهار دروازه داشت رو به بصره، کوفه، خراسان و شام. امروز چیزی از آن شهر گرد دیده نمی‌شود.",
+    "en": "It had four gates, facing Basra, Kufa, Khurasan and Syria. Nothing of the round city can be seen today.",
+    "es": "Tenía cuatro puertas, hacia Basora, Kufa, Jorasán y Siria. Hoy no se ve nada de la ciudad redonda.",
+    "tr": "Basra'ya, Kûfe'ye, Horasan'a ve Suriye'ye bakan dört kapısı vardı. Yuvarlak şehirden bugün görünen bir iz kalmadı.",
+    "fr": "Elle avait quatre portes, vers Bassora, Koufa, le Khorassan et la Syrie. Il ne reste rien de visible de la ville ronde.",
+    "id": "Kota itu punya empat gerbang, menghadap Basra, Kufah, Khurasan, dan Suriah. Kini tak ada sisa kota bundar yang terlihat."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "uqba-founded",
@@ -2478,7 +3441,18 @@
     "fr": "Il la fonda en 670 et y bâtit la première grande mosquée du Maghreb.",
     "id": "Ia mendirikannya pada 670 dan membangun masjid agung pertama di Magrib di sana."
    },
-   "not": []
+   "more": {
+    "ar": "أُعيد بناء المسجد في القرن التاسع، وصار نموذجًا لمساجد المغرب. والمدينة على قائمة التراث العالمي.",
+    "ur": "مسجد نویں صدی میں دوبارہ بنی اور مغرب کی مسجدوں کے لیے نمونہ بنی۔ یہ شہر عالمی ورثہ ہے۔",
+    "fa": "مسجد در سدهٔ نهم بازسازی شد و الگوی مسجدهای مغرب شد. شهر در فهرست میراث جهانی است.",
+    "en": "The mosque was rebuilt in the 9th century and became a model for others across the Maghreb. The city is a World Heritage site.",
+    "es": "La mezquita se reconstruyó en el siglo IX y fue modelo para otras del Magreb. La ciudad es Patrimonio Mundial.",
+    "tr": "Cami 9. yüzyılda yeniden yapıldı ve Mağrip'teki camilere örnek oldu. Şehir Dünya Mirası listesindedir.",
+    "fr": "La mosquée fut rebâtie au IXe siècle et servit de modèle dans tout le Maghreb. La ville est au patrimoine mondial.",
+    "id": "Masjidnya dibangun ulang pada abad ke-9 dan menjadi contoh di seluruh Maghrib. Kota ini termasuk Warisan Dunia."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "jawhar-founded",
@@ -2507,7 +3481,18 @@
     "fr": "Le général fatimide la fonda en 969, puis bâtit la mosquée al-Azhar.",
     "id": "Jenderal Fatimiyah ini mendirikannya pada 969, lalu membangun Masjid al-Azhar."
    },
-   "not": []
+   "more": {
+    "ar": "كان قد فتح مصر للخليفة الفاطمي المعز لدين الله. ومعنى اسم القاهرة: المنتصرة الغالبة.",
+    "ur": "انہوں نے فاطمی خلیفہ المعز کے لیے مصر فتح کیا تھا۔ \"القاہرہ\" کا مطلب ہے غالب آنے والی۔",
+    "fa": "او مصر را برای خلیفهٔ فاطمی، المعز، گشوده بود. نام قاهره یعنی «چیره و پیروز».",
+    "en": "He had taken Egypt for the Fatimid caliph al-Mu'izz. The name al-Qahira means the Victorious.",
+    "es": "Había conquistado Egipto para el califa fatimí al-Muizz. El nombre al-Qahira significa la Victoriosa.",
+    "tr": "Mısır'ı Fatımi halifesi Muiz için almıştı. Kahire adı \"üstün gelen, galip\" demektir.",
+    "fr": "Il avait conquis l'Égypte pour le calife fatimide al-Muizz. Le nom al-Qahira signifie la Victorieuse.",
+    "id": "Ia telah menaklukkan Mesir untuk khalifah Fatimiyah, al-Mu'izz. Nama al-Qahirah berarti Yang Berjaya."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "mutasim-founded",
@@ -2536,7 +3521,18 @@
     "fr": "Il y transféra la capitale depuis Bagdad en 836.",
     "id": "Ia memindahkan ibu kota dari Bagdad ke sana pada 836."
    },
-   "not": []
+   "more": {
+    "ar": "بقيت عاصمة حتى عام ٨٩٢. وتمتد آثارها عشرات الكيلومترات على ضفة دجلة.",
+    "ur": "یہ 892ء تک دارالحکومت رہا۔ اس کے کھنڈر دجلہ کے کنارے دسیوں کلومیٹر تک پھیلے ہیں۔",
+    "fa": "تا ۸۹۲ پایتخت ماند. ویرانه‌هایش ده‌ها کیلومتر در کنار دجله کشیده شده است.",
+    "en": "It stayed the capital until 892. Its ruins stretch for tens of kilometres along the Tigris.",
+    "es": "Fue la capital hasta 892. Sus ruinas se extienden decenas de kilómetros junto al Tigris.",
+    "tr": "892'ye kadar başkent kaldı. Kalıntıları Dicle boyunca onlarca kilometre uzanır.",
+    "fr": "Elle resta la capitale jusqu'en 892. Ses ruines s'étendent sur des dizaines de kilomètres le long du Tigre.",
+    "id": "Kota ini menjadi ibu kota hingga 892. Reruntuhannya membentang puluhan kilometer di sepanjang Sungai Tigris."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "idris-founded",
@@ -2565,7 +3561,18 @@
     "fr": "Il la fonda en 789. Son fils Idris II l'agrandit et en fit sa capitale.",
     "id": "Ia mendirikannya pada 789. Putranya, Idris II, memperluasnya dan menjadikannya ibu kota."
    },
-   "not": []
+   "more": {
+    "ar": "كان من نسل النبي ﷺ، ولجأ إلى المغرب هربًا من العباسيين. وضريحه في مدينة مولاي إدريس زرهون.",
+    "ur": "وہ نبی ﷺ کی نسل سے تھے اور عباسیوں سے بچ کر مراکش آئے۔ ان کا مزار شہر مولائے ادریس زرہون میں ہے۔",
+    "fa": "از نسل پیامبر ﷺ بود و از دست عباسیان به مغرب گریخت. آرامگاهش در شهر مولای ادریس زرهون است.",
+    "en": "He was a descendant of the Prophet ﷺ who fled to Morocco from the Abbasids. His tomb is in the town of Moulay Idriss Zerhoun.",
+    "es": "Era descendiente del Profeta ﷺ y huyó de los abasíes a Marruecos. Su tumba está en la ciudad de Mulay Idris Zerhun.",
+    "tr": "Peygamber'in ﷺ soyundandı ve Abbasilerden kaçıp Fas'a sığındı. Türbesi Mevlay İdris Zerhun şehrindedir.",
+    "fr": "Descendant du Prophète ﷺ, il avait fui les Abbassides jusqu'au Maroc. Son tombeau est à Moulay Idriss Zerhoun.",
+    "id": "Ia keturunan Nabi ﷺ yang melarikan diri dari Abbasiyah ke Maroko. Makamnya di kota Moulay Idriss Zerhoun."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "madrid-founded",
@@ -2594,7 +3601,18 @@
     "fr": "Au IXe siècle, il bâtit un fort appelé Majrit. C'est aujourd'hui la capitale de l'Espagne.",
     "id": "Pada abad ke-9 ia membangun benteng bernama Majrit. Kini kota itu ibu kota Spanyol."
    },
-   "not": []
+   "more": {
+    "ar": "لا يزال جزء من السور الإسلامي قائمًا قرب كاتدرائية «المودينا»، واسمها من العربية: المُدَينة.",
+    "ur": "اسلامی فصیل کا ایک حصہ آج بھی المودینا گرجے کے پاس کھڑا ہے۔ \"المودینا\" عربی لفظ \"المُدَینہ\" سے نکلا ہے۔",
+    "fa": "بخشی از باروی اسلامی هنوز نزدیک کلیسای «آلمودنا» برپاست؛ این نام از واژهٔ عربی «المُدَینه» می‌آید.",
+    "en": "Part of the Muslim wall still stands near the Almudena Cathedral. The name Almudena comes from the Arabic al-mudayna, the citadel.",
+    "es": "Parte de la muralla musulmana sigue en pie junto a la catedral de la Almudena. Ese nombre viene del árabe al-mudayna, la ciudadela.",
+    "tr": "Müslümanların surunun bir bölümü Almudena Katedrali yakınında hâlâ durur. Almudena adı Arapça el-müdeyne'den, yani iç kaleden gelir.",
+    "fr": "Une partie du mur musulman subsiste près de la cathédrale de l'Almudena. Ce nom vient de l'arabe al-mudayna, la citadelle.",
+    "id": "Sebagian tembok Muslim masih berdiri di dekat Katedral Almudena. Nama Almudena berasal dari kata Arab al-mudayna, benteng kota."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "umayyad-capital",
@@ -2625,7 +3643,18 @@
     "tr": "Emevîler 661'den itibaren, Endülüs'ten Hindistan sınırına uzanan devleti oradan yönetti.",
     "fr": "Dès 661, les Omeyyades y dirigèrent un État qui s'étendit d'al-Andalus aux portes de l'Inde.",
     "id": "Sejak 661 Bani Umayyah memerintah dari sana negara yang membentang dari Andalusia hingga perbatasan India."
-   }
+   },
+   "more": {
+    "ar": "جعل عبد الملك بن مروان العربية لغة الدواوين، وسكّ أول دينار ذهبي إسلامي خالص.",
+    "ur": "عبدالملک بن مروان نے عربی کو سرکاری زبان بنایا اور پہلا خالص اسلامی سونے کا دینار جاری کیا۔",
+    "fa": "عبدالملک بن مروان عربی را زبان دیوان‌ها کرد و نخستین دینار طلای کاملاً اسلامی را ضرب زد.",
+    "en": "Caliph Abd al-Malik made Arabic the language of government, and minted the first fully Islamic gold dinars.",
+    "es": "El califa Abd al-Malik hizo del árabe la lengua del gobierno y acuñó los primeros dinares de oro plenamente islámicos.",
+    "tr": "Halife Abdülmelik Arapçayı devlet dili yaptı ve ilk tam İslami altın dinarları bastırdı.",
+    "fr": "Le calife Abd al-Malik fit de l'arabe la langue de l'administration et frappa les premiers dinars d'or proprement islamiques.",
+    "id": "Khalifah Abdul Malik menjadikan bahasa Arab bahasa pemerintahan dan mencetak dinar emas Islam pertama."
+   },
+   "kids": true
   },
   {
    "id": "abbasid-capital",
@@ -2657,7 +3686,18 @@
     "tr": "Moğollar 1258'de alana kadar yaklaşık beş yüzyıl boyunca başkentleri oldu.",
     "fr": "Elle fut leur capitale pendant près de cinq siècles, jusqu'à l'arrivée des Mongols en 1258.",
     "id": "Kota ini ibu kota mereka selama hampir lima abad, sampai direbut Mongol pada 1258."
-   }
+   },
+   "more": {
+    "ar": "بدأت صناعة الورق فيها أواخر القرن الثامن. وازدهر معها سوق الورّاقين، أي ناسخي الكتب وبائعيها.",
+    "ur": "آٹھویں صدی کے آخر میں یہاں کاغذ بننے لگا۔ اس کے ساتھ کتابیں نقل کرنے اور بیچنے والوں کا بازار پھلا پھولا۔",
+    "fa": "در پایان سدهٔ هشتم کاغذسازی در آن آغاز شد. بازار ورّاقان، رونویسان و فروشندگان کتاب، هم با آن رونق گرفت.",
+    "en": "Paper was made there from the end of the 8th century. A whole market of book copiers and booksellers grew up with it.",
+    "es": "Allí se fabricó papel desde finales del siglo VIII. Con él creció todo un mercado de copistas y libreros.",
+    "tr": "8. yüzyılın sonundan itibaren orada kâğıt üretildi. Bununla birlikte kitap kopyalayan ve satanların çarşısı büyüdü.",
+    "fr": "On y fabriqua du papier dès la fin du VIIIe siècle. Tout un marché de copistes et de libraires se développa avec lui.",
+    "id": "Kertas dibuat di sana sejak akhir abad ke-8. Bersamanya tumbuh pasar para penyalin dan penjual buku."
+   },
+   "kids": true
   },
   {
    "id": "nasrid-capital",
@@ -2686,7 +3726,18 @@
     "fr": "Elle tint jusqu'au 2 janvier 1492. Ils y bâtirent l'Alhambra.",
     "id": "Kota ini bertahan hingga 2 Januari 1492. Di sana mereka membangun Alhambra."
    },
-   "not": []
+   "more": {
+    "ar": "آخر حكامها أبو عبد الله، ويسميه الإسبان «بوعبديل». ويرجّح مؤرخون أنه أمضى آخر أيامه في فاس.",
+    "ur": "اس کے آخری حکمران ابو عبداللہ کو ہسپانوی \"بوابدیل\" کہتے ہیں۔ بہت سے مؤرخین کے مطابق انہوں نے آخری دن فاس میں گزارے۔",
+    "fa": "آخرین فرمانروایش ابوعبدالله بود که اسپانیایی‌ها «بوآبدیل» می‌نامندش. بسیاری از تاریخ‌نگاران می‌گویند پایان عمرش در فاس گذشت.",
+    "en": "Its last ruler, Abu Abdallah, is known in Spain as Boabdil. Many historians think he ended his days in Fez.",
+    "es": "Su último soberano, Abu Abdallah, es conocido en España como Boabdil. Muchos historiadores creen que acabó sus días en Fez.",
+    "tr": "Son hükümdarı Ebu Abdullah, İspanya'da Boabdil diye bilinir. Birçok tarihçi son günlerini Fes'te geçirdiğini düşünür.",
+    "fr": "Son dernier souverain, Abu Abdallah, est appelé Boabdil en Espagne. Beaucoup d'historiens pensent qu'il finit ses jours à Fès.",
+    "id": "Penguasa terakhirnya, Abu Abdullah, dikenal di Spanyol sebagai Boabdil. Banyak sejarawan menduga ia menghabiskan hari terakhirnya di Fez."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "safavid-capital",
@@ -2717,7 +3768,18 @@
     "tr": "Şah Abbas 1598 civarında başkenti oraya taşıdı ve Nakş-ı Cihan Meydanı'nı yaptırdı.",
     "fr": "Chah Abbas y installa sa capitale vers 1598 et fit bâtir la place Naghch-e Djahan.",
     "id": "Syah Abbas memindahkan ibu kotanya ke sana sekitar 1598 dan membangun Lapangan Naqsh-e Jahan."
-   }
+   },
+   "more": {
+    "ar": "يبلغ طول الميدان نحو ٥٦٠ مترًا، وهو من أكبر ميادين العالم. وحوله مسجد الشاه ومسجد الشيخ لطف الله وقصر عالي قابو.",
+    "ur": "اس میدان کی لمبائی تقریباً 560 میٹر ہے اور یہ دنیا کے بڑے چوکوں میں سے ہے۔ اس کے گرد مسجدِ شاہ، مسجدِ شیخ لطف اللہ اور عالی قاپو محل ہیں۔",
+    "fa": "درازای میدان حدود ۵۶۰ متر است و از بزرگ‌ترین میدان‌های جهان به شمار می‌رود. مسجد شاه، مسجد شیخ لطف‌الله و عالی‌قاپو گرد آن‌اند.",
+    "en": "The square is about 560 metres long, one of the largest in the world. Around it stand the Shah Mosque, the Sheikh Lotfollah Mosque and the Ali Qapu palace.",
+    "es": "La plaza mide unos 560 metros de largo y es una de las mayores del mundo. La rodean la mezquita del Shah, la del jeque Lotfollah y el palacio Ali Qapu.",
+    "tr": "Meydan yaklaşık 560 metre uzunluğundadır ve dünyanın en büyüklerindendir. Çevresinde Şah Camii, Şeyh Lütfullah Camii ve Âli Kapu Sarayı vardır.",
+    "fr": "La place mesure environ 560 mètres de long, l'une des plus grandes du monde. Autour se trouvent la mosquée du Shah, celle du cheikh Lotfollah et le palais Ali Qapu.",
+    "id": "Alun-alunnya sekitar 560 meter, salah satu yang terbesar di dunia. Di sekelilingnya ada Masjid Syah, Masjid Syekh Lotfollah, dan Istana Ali Qapu."
+   },
+   "kids": true
   },
   {
    "id": "songhai-capital",
@@ -2748,7 +3810,18 @@
     "tr": "15. ve 16. yüzyıllarda Nijer Nehri kıyısından yönetilen, Afrika'nın en büyük devletlerindendi.",
     "fr": "Aux XVe et XVIe siècles, c'était l'un des plus grands États d'Afrique, dirigé depuis les rives du Niger.",
     "id": "Pada abad ke-15 dan ke-16, negara ini termasuk yang terbesar di Afrika, diperintah dari tepi Sungai Niger."
-   }
+   },
+   "more": {
+    "ar": "أدى حاكمها أسكيا محمد الحج في تسعينيات القرن الخامس عشر. وضريحه، وهو هرم من الطين، لا يزال قائمًا في غاو.",
+    "ur": "اس کے حکمران اسکیا محمد نے 1490ء کی دہائی میں حج کیا۔ ان کا مٹی سے بنا اہرام نما مقبرہ آج بھی گاؤ میں ہے۔",
+    "fa": "فرمانروایش اسکیا محمد در دههٔ ۱۴۹۰ به حج رفت. آرامگاه هرمی و گلی او هنوز در گائو برپاست.",
+    "en": "Its ruler Askia Muhammad made the hajj in the 1490s. His tomb, a pyramid of mud, still stands in Gao.",
+    "es": "Su gobernante Askia Muhammad hizo el hach en la década de 1490. Su tumba, una pirámide de barro, sigue en pie en Gao.",
+    "tr": "Hükümdarı Askiya Muhammed 1490'larda hacca gitti. Kerpiçten piramit biçimindeki türbesi hâlâ Gao'dadır.",
+    "fr": "Son souverain Askia Mohammed fit le hajj dans les années 1490. Son tombeau, une pyramide de terre, se dresse encore à Gao.",
+    "id": "Penguasanya, Askia Muhammad, berhaji pada 1490-an. Makamnya yang berbentuk piramida tanah masih berdiri di Gao."
+   },
+   "kids": true
   },
   {
    "id": "rum-capital",
@@ -2777,7 +3850,18 @@
     "fr": "Ils y gouvernaient l'Anatolie. Roumi vécut dans la ville à leur époque.",
     "id": "Dari sana mereka memerintah Anatolia. Rumi tinggal di kota itu pada masa mereka."
    },
-   "not": []
+   "more": {
+    "ar": "بنى السلاجقة خانات على طرق التجارة، بين الواحد والآخر نحو مسيرة يوم، لينزل فيها التجار.",
+    "ur": "سلجوقیوں نے تجارتی راستوں پر تقریباً ایک ایک دن کے فاصلے پر کارواں سرائے بنائے جہاں تاجر ٹھہرتے تھے۔",
+    "fa": "سلجوقیان بر راه‌های بازرگانی، تقریباً به فاصلهٔ یک روز راه، کاروان‌سرا ساختند تا بازرگانان بیاسایند.",
+    "en": "The Seljuks built inns for merchants along the trade routes, about a day's journey apart. Many still stand.",
+    "es": "Los selyúcidas construyeron posadas para mercaderes en las rutas comerciales, a un día de camino unas de otras. Muchas siguen en pie.",
+    "tr": "Selçuklular ticaret yolları üzerinde, aralarında yaklaşık bir günlük mesafeyle kervansaraylar yaptı. Birçoğu hâlâ ayaktadır.",
+    "fr": "Les Seldjoukides bâtirent des caravansérails sur les routes du commerce, à environ un jour de marche les uns des autres. Beaucoup existent encore.",
+    "id": "Bangsa Seljuk membangun karavanserai bagi pedagang di jalur niaga, berjarak sekitar satu hari perjalanan. Banyak yang masih berdiri."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "ottoman-capital",
@@ -2809,13 +3893,25 @@
     "tr": "Orhan Gazi 1326'da alıp başkent yaptı. Ardından Edirne, sonra İstanbul geldi.",
     "fr": "Orhan la prit en 1326 et en fit sa capitale. Vinrent ensuite Edirne, puis Istanbul.",
     "id": "Orhan merebutnya pada 1326 dan menjadikannya ibu kota. Setelah itu Edirne, lalu Istanbul."
-   }
+   },
+   "more": {
+    "ar": "فيها أضرحة السلاطين الأوائل. ولجامعها الكبير، الذي اكتمل نحو عام ١٤٠٠، عشرون قبة.",
+    "ur": "ابتدائی سلطانوں کے مزار یہیں ہیں۔ تقریباً 1400ء میں مکمل ہونے والی جامع مسجد کے بیس گنبد ہیں۔",
+    "fa": "آرامگاه نخستین سلطان‌ها در آنجاست. مسجد جامعش که حدود ۱۴۰۰ به پایان رسید بیست گنبد دارد.",
+    "en": "The first sultans are buried there. Its Great Mosque, finished around 1400, has twenty domes.",
+    "es": "Allí están enterrados los primeros sultanes. Su Gran Mezquita, terminada hacia 1400, tiene veinte cúpulas.",
+    "tr": "İlk padişahların türbeleri oradadır. 1400 civarında tamamlanan Ulu Cami'nin yirmi kubbesi vardır.",
+    "fr": "Les premiers sultans y sont enterrés. Sa Grande Mosquée, achevée vers 1400, compte vingt coupoles.",
+    "id": "Para sultan pertama dimakamkan di sana. Masjid Agungnya, selesai sekitar 1400, memiliki dua puluh kubah."
+   },
+   "kids": true
   },
   {
    "id": "oman-capital",
    "ask": "capital",
    "answer": "zanzibar",
    "level": 3,
+   "kids": false,
    "era": "modern",
    "not": [
     "muscat"
@@ -2840,6 +3936,16 @@
     "tr": "Sultan başkentini Maskat'tan oraya taşıdı. Şehir Doğu Afrika'nın ticaret merkezi oldu.",
     "fr": "Le sultan y transféra sa capitale depuis Mascate. Elle devint le centre du commerce d'Afrique de l'Est.",
     "id": "Sultan memindahkan ibu kotanya dari Muskat ke sana. Kota itu menjadi pusat dagang Afrika Timur."
+   },
+   "more": {
+    "ar": "قامت ثروتها على القرنفل والعاج وتجارة الرقيق. وبعد وفاة السلطان عام ١٨٥٦ انقسمت الدولة إلى عُمان وزنجبار.",
+    "ur": "اس کی دولت لونگ، ہاتھی دانت اور غلاموں کی تجارت سے آئی۔ 1856ء میں سلطان کی وفات کے بعد عمان اور زنجبار الگ ہو گئے۔",
+    "fa": "ثروتش از میخک، عاج و تجارت برده بود. پس از درگذشت سلطان در ۱۸۵۶، عمان و زنگبار از هم جدا شدند.",
+    "en": "Its wealth came from cloves, ivory and the slave trade. After the sultan died in 1856, Oman and Zanzibar became two states.",
+    "es": "Su riqueza venía del clavo, el marfil y la trata de esclavos. Tras la muerte del sultán en 1856, Omán y Zanzíbar se separaron.",
+    "tr": "Zenginliği karanfil, fildişi ve köle ticaretinden geliyordu. Sultan 1856'da ölünce Umman ve Zengibar ayrı devletler oldu.",
+    "fr": "Sa richesse venait du clou de girofle, de l'ivoire et de la traite. Après la mort du sultan en 1856, Oman et Zanzibar se séparèrent.",
+    "id": "Kekayaannya berasal dari cengkih, gading, dan perdagangan budak. Setelah sultan wafat pada 1856, Oman dan Zanzibar menjadi dua negara."
    }
   },
   {
@@ -2871,13 +3977,25 @@
     "tr": "10. yüzyılda sarayı Mütenebbî ve Fârâbî gibi büyük şair ve âlimleri topladı.",
     "fr": "Au Xe siècle, sa cour réunit de grands poètes et savants, dont al-Mutanabbi et al-Farabi.",
     "id": "Pada abad ke-10 istananya mengumpulkan penyair dan ilmuwan besar, antara lain al-Mutanabbi dan al-Farabi."
-   }
+   },
+   "more": {
+    "ar": "أمضى الفارابي، الملقب بالمعلم الثاني بعد أرسطو، آخر سنواته في رعايته. وكان الشاعر أبو فراس ابن عمه.",
+    "ur": "ارسطو کے بعد \"معلمِ ثانی\" کہلانے والے فارابی نے آخری سال ان کی سرپرستی میں گزارے۔ شاعر ابو فراس ان کے چچازاد تھے۔",
+    "fa": "فارابی، که پس از ارسطو «معلم ثانی» خوانده می‌شود، سال‌های پایانی را در پناه او گذراند. ابوفراس شاعر پسرعمویش بود.",
+    "en": "Al-Farabi, called the Second Teacher after Aristotle, spent his last years under his protection. The poet Abu Firas was his cousin.",
+    "es": "Al-Farabi, llamado el Segundo Maestro después de Aristóteles, pasó sus últimos años bajo su protección. El poeta Abu Firas era su primo.",
+    "tr": "Aristoteles'ten sonra İkinci Öğretmen sayılan Farabi son yıllarını onun himayesinde geçirdi. Şair Ebu Firas kuzeniydi.",
+    "fr": "Al-Farabi, dit le Second Maître après Aristote, passa ses dernières années sous sa protection. Le poète Abu Firas était son cousin.",
+    "id": "Al-Farabi, yang dijuluki Guru Kedua setelah Aristoteles, menjalani tahun terakhirnya di bawah lindungannya. Penyair Abu Firas adalah sepupunya."
+   },
+   "kids": true
   },
   {
    "id": "umayyadmosque",
    "ask": "landmark",
    "answer": "damascus",
    "level": 1,
+   "kids": false,
    "era": "early",
    "not": [
     "aleppo",
@@ -2903,6 +4021,16 @@
     "tr": "Halife Velîd 706-715 arasında yaptırdı. Dünyanın en eski ulu camilerindendir.",
     "fr": "Le calife al-Walid la bâtit entre 706 et 715. C'est l'une des plus anciennes grandes mosquées du monde.",
     "id": "Khalifah al-Walid membangunnya antara 706 dan 715. Ini salah satu masjid agung tertua di dunia."
+   },
+   "more": {
+    "ar": "فيه مقام يُقال إنه يضم رأس النبي يحيى عليه السلام. وبعض فسيفسائه من زمن بنائه الأول.",
+    "ur": "اس میں ایک مقام ہے جہاں کہا جاتا ہے کہ حضرت یحییٰؑ کا سر دفن ہے۔ اس کے کچھ موزائیک اسی پہلے دور کے ہیں۔",
+    "fa": "در آن زیارتگاهی است که گفته می‌شود سر حضرت یحیی در آن است. بخشی از موزاییک‌هایش از زمان ساخت نخستین است.",
+    "en": "A shrine inside is said to hold the head of the Prophet Yahya (John the Baptist). Some of its mosaics date from the first building.",
+    "es": "Un santuario en su interior guarda, según se dice, la cabeza del profeta Yahya (Juan el Bautista). Algunos mosaicos son del primer edificio.",
+    "tr": "İçindeki bir makamda Hz. Yahya'nın başının bulunduğu söylenir. Mozaiklerinin bir kısmı ilk yapıdan kalmadır.",
+    "fr": "Un sanctuaire y abriterait la tête du prophète Yahya (Jean-Baptiste). Certaines mosaïques datent du premier édifice.",
+    "id": "Di dalamnya ada makam yang konon menyimpan kepala Nabi Yahya. Sebagian mosaiknya berasal dari bangunan pertama."
    }
   },
   {
@@ -2932,7 +4060,18 @@
     "fr": "Elle ouvrit en 972. Son université est l'une des plus anciennes encore en activité.",
     "id": "Masjid ini dibuka pada 972. Universitasnya termasuk yang tertua yang masih mengajar."
    },
-   "not": []
+   "more": {
+    "ar": "بناه الفاطميون، ويُرجَّح أن اسمه نسبة إلى فاطمة الزهراء. وصار لاحقًا مرجعًا كبيرًا لعلوم أهل السنة.",
+    "ur": "اسے فاطمیوں نے بنایا، اور خیال ہے کہ نام فاطمہ الزہراءؓ کی نسبت سے ہے۔ بعد میں یہ اہلِ سنت کے علوم کا بڑا مرکز بنا۔",
+    "fa": "فاطمیان آن را ساختند و گمان می‌رود نامش از فاطمهٔ زهرا گرفته شده باشد. بعدها مرکز بزرگ دانش اهل سنت شد.",
+    "en": "The Fatimids built it, and its name probably honours Fatima al-Zahra. Later it became a great centre of Sunni learning.",
+    "es": "La construyeron los fatimíes y su nombre probablemente honra a Fátima al-Zahra. Más tarde fue un gran centro del saber suní.",
+    "tr": "Fatımiler yaptırdı; adının Fatımatü'z-Zehra'dan geldiği düşünülür. Sonradan Sünni ilimlerin büyük merkezi oldu.",
+    "fr": "Bâtie par les Fatimides, elle doit sans doute son nom à Fatima al-Zahra. Elle devint ensuite un grand centre du savoir sunnite.",
+    "id": "Dibangun oleh dinasti Fatimiyah, namanya mungkin diambil dari Fatimah az-Zahra. Kemudian menjadi pusat besar ilmu Sunni."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "qarawiyyin",
@@ -2963,7 +4102,18 @@
     "tr": "Rivayete göre 859'da Fâtıma el-Fihrî adlı bir kadın kendi parasıyla kurdu.",
     "fr": "Selon la tradition, une femme, Fatima al-Fihri, la fonda en 859 avec sa fortune.",
     "id": "Menurut riwayat, seorang perempuan, Fatimah al-Fihri, mendirikannya pada 859 dengan hartanya sendiri."
-   }
+   },
+   "more": {
+    "ar": "مكتبته من أقدم مكتبات العالم، وفيها مخطوط لابن خلدون. وقد رُمّمت في العقد الثاني من هذا القرن.",
+    "ur": "اس کا کتب خانہ دنیا کے قدیم ترین کتب خانوں میں سے ہے اور وہاں ابن خلدون کا ایک مخطوطہ ہے۔ 2010ء کی دہائی میں اس کی مرمت ہوئی۔",
+    "fa": "کتابخانه‌اش از کهن‌ترین کتابخانه‌های جهان است و دست‌نویسی از ابن خلدون دارد. در دههٔ ۲۰۱۰ بازسازی شد.",
+    "en": "Its library is one of the oldest in the world, and keeps a manuscript of Ibn Khaldun's work. It was restored in the 2010s.",
+    "es": "Su biblioteca es una de las más antiguas del mundo y guarda un manuscrito de la obra de Ibn Jaldún. Se restauró en la década de 2010.",
+    "tr": "Kütüphanesi dünyanın en eskilerindendir ve İbn Haldun'un bir eserinin yazmasını saklar. 2010'larda onarıldı.",
+    "fr": "Sa bibliothèque, l'une des plus anciennes du monde, conserve un manuscrit d'une œuvre d'Ibn Khaldoun. Elle a été restaurée dans les années 2010.",
+    "id": "Perpustakaannya termasuk yang tertua di dunia dan menyimpan naskah karya Ibnu Khaldun. Perpustakaan itu dipugar pada 2010-an."
+   },
+   "kids": true
   },
   {
    "id": "alhambra",
@@ -2992,7 +4142,18 @@
     "fr": "Une phrase se répète partout sur ses murs : « Il n'y a de vainqueur que Dieu ».",
     "id": "Satu kalimat berulang di seluruh dindingnya: \"Tiada pemenang selain Allah\"."
    },
-   "not": []
+   "more": {
+    "ar": "اسمها من العربية: الحمراء. وتحمل اثنا عشر أسدًا من الرخام نافورة أشهر ساحاتها.",
+    "ur": "اس کا نام عربی لفظ \"الحمراء\" یعنی سرخ سے ہے۔ اس کے مشہور ترین صحن میں سنگِ مرمر کے بارہ شیر فوارے کو اٹھائے ہوئے ہیں۔",
+    "fa": "نامش از واژهٔ عربی «الحمراء»، یعنی سرخ، است. در نامدارترین حیاطش دوازده شیر مرمرین فواره را بر دوش دارند.",
+    "en": "The name comes from the Arabic al-Hamra, the Red One. Twelve marble lions carry the fountain in its best-known courtyard.",
+    "es": "El nombre viene del árabe al-Hamra, la Roja. Doce leones de mármol sostienen la fuente de su patio más famoso.",
+    "tr": "Adı Arapça el-Hamra'dan, yani \"kızıl\"dan gelir. En ünlü avlusundaki çeşmeyi on iki mermer aslan taşır.",
+    "fr": "Son nom vient de l'arabe al-Hamra, la Rouge. Douze lions de marbre portent la fontaine de sa cour la plus célèbre.",
+    "id": "Namanya dari bahasa Arab al-Hamra, Yang Merah. Dua belas singa marmer menopang air mancur di halamannya yang paling terkenal."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "domeofrock",
@@ -3021,13 +4182,25 @@
     "fr": "Abd al-Malik ibn Marwan l'acheva vers 691, dans l'enceinte d'al-Aqsa.",
     "id": "Abdul Malik bin Marwan menyelesaikannya sekitar 691, di dalam kompleks al-Aqsa."
    },
-   "not": []
+   "more": {
+    "ar": "بناؤها مثمّن الأضلاع، وقطر قبتها نحو ٢٠ مترًا. وتقوم على الصخرة المرتبطة بمعراج النبي ﷺ.",
+    "ur": "اس کی عمارت آٹھ پہلو ہے اور گنبد کا قطر تقریباً 20 میٹر ہے۔ یہ اس چٹان پر ہے جسے نبی ﷺ کی معراج سے نسبت ہے۔",
+    "fa": "ساختمانش هشت‌ضلعی است و قطر گنبدش حدود ۲۰ متر. بر صخره‌ای بنا شده که با معراج پیامبر ﷺ پیوند دارد.",
+    "en": "It has eight sides, and its dome is about 20 metres across. It stands over the rock linked to the Prophet's ﷺ ascent to heaven.",
+    "es": "Tiene ocho lados y su cúpula mide unos 20 metros de diámetro. Se alza sobre la roca vinculada a la ascensión del Profeta ﷺ.",
+    "tr": "Sekiz köşelidir ve kubbesinin çapı yaklaşık 20 metredir. Peygamber'in ﷺ miracıyla ilişkilendirilen kayanın üzerindedir.",
+    "fr": "Il a huit côtés et sa coupole mesure environ 20 mètres de diamètre. Il s'élève sur le rocher lié à l'ascension du Prophète ﷺ.",
+    "id": "Bangunannya bersegi delapan dengan kubah selebar sekitar 20 meter. Berdiri di atas batu yang dikaitkan dengan mikraj Nabi ﷺ."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "ibrahimi",
    "ask": "landmark",
    "answer": "hebron",
    "level": 1,
+   "kids": false,
    "era": "early",
    "source": "Q204200",
    "about": {
@@ -3049,6 +4222,16 @@
     "tr": "Rivayete göre Hz. İbrahim'in kabri buradadır. Şehir adını onun \"Halîl\", yani dost, sıfatından alır.",
     "fr": "La tradition y place le tombeau du prophète Ibrahim (Abraham). La ville porte son surnom : al-Khalil, l'Ami.",
     "id": "Menurut riwayat, makam Nabi Ibrahim ada di sini. Kota ini dinamai menurut gelarnya: al-Khalil, Sang Kekasih."
+   },
+   "more": {
+    "ar": "عمر الأسوار الضخمة حوله نحو ألفي عام. وفي عام ١٩٩٤ قتل مستوطن ٢٩ فلسطينيًا وهم يصلّون فيه.",
+    "ur": "اس کے گرد بڑی دیواریں تقریباً دو ہزار سال پرانی ہیں۔ 1994ء میں ایک آبادکار نے یہاں نماز پڑھتے 29 فلسطینیوں کو شہید کیا۔",
+    "fa": "دیوارهای بزرگ پیرامونش حدود دو هزار سال قدمت دارند. در ۱۹۹۴ یک شهرک‌نشین ۲۹ فلسطینی را هنگام نماز در آن کشت.",
+    "en": "The great walls around it are about two thousand years old. In 1994 a settler killed 29 Palestinians while they prayed there.",
+    "es": "Los grandes muros que la rodean tienen unos dos mil años. En 1994 un colono mató a 29 palestinos mientras rezaban allí.",
+    "tr": "Çevresindeki büyük duvarlar yaklaşık iki bin yıllıktır. 1994'te bir yerleşimci orada namaz kılan 29 Filistinliyi öldürdü.",
+    "fr": "Les grands murs qui l'entourent ont environ deux mille ans. En 1994, un colon y tua 29 Palestiniens en prière.",
+    "id": "Tembok besar di sekelilingnya berusia sekitar dua ribu tahun. Pada 1994 seorang pemukim membunuh 29 warga Palestina yang sedang salat di sana."
    },
    "not": []
   },
@@ -3079,7 +4262,18 @@
     "fr": "L'empereur Shah Jahan le fit bâtir au XVIIe siècle comme tombeau de son épouse, Mumtaz Mahal.",
     "id": "Kaisar Shah Jahan membangunnya pada abad ke-17 sebagai makam istrinya, Mumtaz Mahal."
    },
-   "not": []
+   "more": {
+    "ar": "عمل في بنائه نحو ٢٠ ألف شخص لأكثر من عشرين عامًا. وشاه جهان مدفون فيه بجانب زوجته.",
+    "ur": "تقریباً بیس ہزار لوگوں نے بیس سال سے زیادہ عرصے تک اس پر کام کیا۔ شاہ جہاں بھی یہیں اپنی اہلیہ کے پہلو میں دفن ہیں۔",
+    "fa": "حدود ۲۰ هزار نفر بیش از بیست سال در ساختش کار کردند. شاه جهان نیز در کنار همسرش آنجا آرمیده است.",
+    "en": "About 20,000 people worked on it for more than twenty years. Shah Jahan is buried there beside his wife.",
+    "es": "Unas 20.000 personas trabajaron en él durante más de veinte años. Shah Jahan está enterrado allí junto a su esposa.",
+    "tr": "Yapımında yaklaşık 20 bin kişi yirmi yıldan uzun süre çalıştı. Şah Cihan da orada, eşinin yanında yatar.",
+    "fr": "Environ 20 000 personnes y travaillèrent pendant plus de vingt ans. Shah Jahan y repose à côté de son épouse.",
+    "id": "Sekitar 20.000 orang mengerjakannya selama lebih dari dua puluh tahun. Shah Jahan dimakamkan di sana di samping istrinya."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "registan",
@@ -3108,7 +4302,18 @@
     "fr": "La plus ancienne fut bâtie par Oulough Beg, petit-fils de Tamerlan et astronome.",
     "id": "Yang tertua dibangun Ulugh Beg, cucu Timur yang juga astronom."
    },
-   "not": []
+   "more": {
+    "ar": "معنى «ريكستان» بالفارسية: المكان الرملي. وقد رصد ألوغ بيك في مرصده القريب مواقع أكثر من ألف نجم.",
+    "ur": "فارسی میں \"ریگستان\" کا مطلب ریتلی جگہ ہے۔ الغ بیگ نے قریب کی اپنی رصدگاہ میں ایک ہزار سے زیادہ ستاروں کی فہرست بنائی۔",
+    "fa": "ریگستان یعنی جای پر از ریگ و شن. الغ‌بیگ در رصدخانهٔ نزدیک آن جای بیش از هزار ستاره را ثبت کرد.",
+    "en": "Registan means a sandy place in Persian. At his observatory nearby, Ulugh Beg recorded the positions of more than a thousand stars.",
+    "es": "Registán significa lugar arenoso en persa. En su observatorio cercano, Ulugh Beg registró la posición de más de mil estrellas.",
+    "tr": "Registan, Farsçada kumluk yer demektir. Uluğ Bey yakındaki rasathanesinde binden fazla yıldızın yerini kaydetti.",
+    "fr": "Registan signifie lieu sablonneux en persan. Dans son observatoire tout proche, Ulugh Beg releva la position de plus de mille étoiles.",
+    "id": "Registan berarti tempat berpasir dalam bahasa Persia. Di observatoriumnya yang tak jauh, Ulugh Beg mencatat posisi lebih dari seribu bintang."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "djinguereber",
@@ -3140,7 +4345,18 @@
     "tr": "Mansa Musa, hacdan döndükten sonra 1327 civarında yaptırdı.",
     "fr": "Mansa Moussa la fit bâtir vers 1327, à son retour du hajj.",
     "id": "Mansa Musa membangunnya sekitar 1327, sepulang dari haji."
-   }
+   },
+   "more": {
+    "ar": "بُني من الطين والخشب، ويصعد العمال على أخشابه البارزة لترميم جدرانه. ويُروى أن ذهب منسا موسى خفّض سعر الذهب في القاهرة.",
+    "ur": "یہ مٹی اور لکڑی سے بنی ہے، اور کاریگر باہر نکلی لکڑیوں پر چڑھ کر دیواروں کی مرمت کرتے ہیں۔ کہا جاتا ہے کہ منسا موسیٰ کے سونے سے قاہرہ میں سونے کی قیمت گر گئی۔",
+    "fa": "از گل و چوب ساخته شده و کارگران برای ترمیم از چوب‌های بیرون‌زده بالا می‌روند. گفته‌اند زر منسا موسی بهای طلا را در قاهره پایین آورد.",
+    "en": "It is made of mud and wood, and workers climb the beams that stick out to repair its walls. Mansa Musa is said to have brought so much gold to Cairo that its price fell.",
+    "es": "Es de barro y madera, y los obreros trepan por las vigas salientes para reparar sus muros. Se dice que Mansa Musa llevó tanto oro a El Cairo que su precio cayó.",
+    "tr": "Kerpiç ve ahşaptan yapılmıştır; işçiler duvarları onarmak için dışarı çıkan kirişlere tırmanır. Mansa Musa'nın Kahire'ye getirdiği altının fiyatları düşürdüğü anlatılır.",
+    "fr": "Elle est faite de terre et de bois, et les ouvriers grimpent sur les poutres saillantes pour la réparer. On dit que l'or de Mansa Moussa fit baisser les cours au Caire.",
+    "id": "Masjid ini terbuat dari tanah dan kayu; para pekerja memanjat balok yang menonjol untuk memperbaikinya. Konon emas Mansa Musa membuat harga emas di Kairo jatuh."
+   },
+   "kids": true
   },
   {
    "id": "selimiye",
@@ -3173,7 +4389,18 @@
     "tr": "1575 civarında tamamlandı. Dört minaresi 70 metreden yüksektir.",
     "fr": "Elle fut achevée vers 1575. Ses quatre minarets dépassent 70 mètres.",
     "id": "Masjid ini selesai sekitar 1575. Keempat menaranya lebih tinggi dari 70 meter."
-   }
+   },
+   "more": {
+    "ar": "يبلغ قطر قبته نحو ٣١ مترًا، وتقوم على ثماني دعامات. وكان سنان قد تجاوز الثمانين حين اكتمل البناء.",
+    "ur": "اس کے گنبد کا قطر تقریباً 31 میٹر ہے اور یہ آٹھ ستونوں پر ہے۔ تکمیل کے وقت سنان کی عمر اسّی سے اوپر تھی۔",
+    "fa": "قطر گنبدش حدود ۳۱ متر است و بر هشت ستون ایستاده. سنان هنگام پایان کار بیش از هشتاد سال داشت.",
+    "en": "Its dome is about 31 metres across and rests on eight pillars. Sinan was over 80 when it was finished.",
+    "es": "Su cúpula mide unos 31 metros de diámetro y descansa sobre ocho pilares. Sinan tenía más de 80 años cuando se terminó.",
+    "tr": "Kubbesinin çapı yaklaşık 31 metredir ve sekiz ayağa oturur. Tamamlandığında Sinan 80 yaşını geçmişti.",
+    "fr": "Sa coupole, large d'environ 31 mètres, repose sur huit piliers. Sinan avait plus de 80 ans à son achèvement.",
+    "id": "Kubahnya selebar sekitar 31 meter dan bertumpu pada delapan pilar. Sinan berusia lebih dari 80 tahun saat masjid ini selesai."
+   },
+   "kids": true
   },
   {
    "id": "malwiya",
@@ -3202,7 +4429,18 @@
     "fr": "Il mesure environ 52 mètres, avec une rampe extérieure en spirale. Il date du IXe siècle.",
     "id": "Tingginya sekitar 52 meter dengan jalur melingkar di luar. Dibangun pada abad ke-9."
    },
-   "not": []
+   "more": {
+    "ar": "بُنيت مع المسجد الكبير بجانبها في عهد الخليفة المتوكل. وكان ذلك المسجد من أكبر مساجد العالم في زمانه.",
+    "ur": "یہ خلیفہ متوکل کے دور میں اپنے ساتھ والی جامع مسجد کے ساتھ بنا۔ وہ مسجد اپنے وقت میں دنیا کی سب سے بڑی مسجدوں میں تھی۔",
+    "fa": "در زمان خلیفه متوکل همراه مسجد بزرگ کنارش ساخته شد. آن مسجد در روزگار خود از بزرگ‌ترین مسجدهای جهان بود.",
+    "en": "Caliph al-Mutawakkil had it built together with the Great Mosque beside it. In its time, that mosque was one of the largest in the world.",
+    "es": "El califa al-Mutawákkil lo mandó construir junto con la Gran Mezquita contigua. En su época, esa mezquita era una de las mayores del mundo.",
+    "tr": "Halife Mütevekkil, yanındaki Ulu Cami ile birlikte yaptırdı. O cami, zamanında dünyanın en büyüklerindendi.",
+    "fr": "Le calife al-Mutawakkil le fit bâtir avec la Grande Mosquée voisine. À son époque, cette mosquée était l'une des plus grandes du monde.",
+    "id": "Khalifah al-Mutawakkil membangunnya bersama Masjid Agung di sampingnya. Pada masanya, masjid itu termasuk yang terbesar di dunia."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "giralda",
@@ -3233,7 +4471,18 @@
     "tr": "Muvahhidlerin ulu camisinin minaresiydi. Bugün katedralin çan kulesi.",
     "fr": "C'était le minaret de la grande mosquée des Almohades. C'est aujourd'hui le clocher de la cathédrale.",
     "id": "Dulu menara masjid agung Muwahhidun. Kini menjadi menara lonceng katedral."
-   }
+   },
+   "more": {
+    "ar": "بداخلها ممرات مائلة بدل الدرج، ليصعد المؤذن راكبًا. وتشبهها الكتبية في مراكش وصومعة حسان في الرباط.",
+    "ur": "اس کے اندر سیڑھیوں کی جگہ ڈھلوان راستے ہیں تاکہ مؤذن سوار ہو کر اوپر جا سکے۔ مراکش کا کتبیہ اور رباط کا حسان مینار اس سے ملتے جلتے ہیں۔",
+    "fa": "درونش به جای پله، شیب‌راه دارد تا مؤذن سواره بالا رود. مناره‌های کتبیه در مراکش و حسان در رباط همانند آن‌اند.",
+    "en": "Inside it has ramps instead of stairs, so that the muezzin could ride up. The Kutubiyya in Marrakesh and the Hassan Tower in Rabat are built like it.",
+    "es": "Por dentro tiene rampas en lugar de escaleras, para que el almuédano subiera a caballo. La Kutubía de Marrakech y la Torre Hasán de Rabat se le parecen.",
+    "tr": "İçinde merdiven yerine rampalar vardır; müezzin binek üstünde çıkabilsin diye. Marakeş'teki Kütübiyye ve Rabat'taki Hassan Kulesi ona benzer.",
+    "fr": "À l'intérieur, des rampes remplacent l'escalier, pour que le muezzin puisse monter à cheval. La Koutoubia de Marrakech et la tour Hassan de Rabat lui ressemblent.",
+    "id": "Di dalamnya ada jalur landai, bukan tangga, agar muazin bisa naik dengan berkuda. Kutubiyya di Marrakesh dan Menara Hassan di Rabat serupa dengannya."
+   },
+   "kids": true
   },
   {
    "id": "hassan2",
@@ -3264,7 +4513,18 @@
     "tr": "1993'te Atlas Okyanusu kıyısında açıldı. Minaresi yaklaşık 200 metredir.",
     "fr": "Elle ouvrit en 1993 au bord de l'Atlantique. Son minaret mesure environ 200 mètres.",
     "id": "Masjid ini dibuka pada 1993 di tepi Atlantik. Menaranya sekitar 200 meter."
-   }
+   },
+   "more": {
+    "ar": "يقوم جزء منه فوق البحر. ويتسع لنحو ٢٥ ألف مصلٍّ في الداخل و٨٠ ألفًا في الساحة.",
+    "ur": "اس کا ایک حصہ سمندر کے اوپر ہے۔ اندر تقریباً 25 ہزار اور صحن میں 80 ہزار نمازیوں کی گنجائش ہے۔",
+    "fa": "بخشی از آن روی دریا ساخته شده. درونش حدود ۲۵ هزار و صحنش ۸۰ هزار نمازگزار جا دارد.",
+    "en": "Part of it stands over the sea. There is room for about 25,000 people inside and 80,000 in the courtyard.",
+    "es": "Una parte se levanta sobre el mar. Caben unas 25.000 personas dentro y 80.000 en la explanada.",
+    "tr": "Bir bölümü denizin üzerindedir. İçeride yaklaşık 25 bin, avluda 80 bin kişilik yer vardır.",
+    "fr": "Une partie s'avance au-dessus de la mer. Elle accueille environ 25 000 personnes à l'intérieur et 80 000 sur l'esplanade.",
+    "id": "Sebagian bangunannya berdiri di atas laut. Muat sekitar 25.000 orang di dalam dan 80.000 di pelatarannya."
+   },
+   "kids": true
   },
   {
    "id": "faisalmosque",
@@ -3295,7 +4555,18 @@
     "tr": "Bir bedevi çadırını andırır. Adını, ülkesi masrafını karşılayan Kral Faysal'dan alır.",
     "fr": "Elle a la forme d'une tente bédouine et porte le nom du roi Faisal, dont le pays la finança.",
     "id": "Bentuknya seperti tenda Badui, dan dinamai menurut Raja Faisal yang negaranya membiayainya."
-   }
+   },
+   "more": {
+    "ar": "فاز المعماري التركي ودات دالوكاي بمسابقة تصميمه. واكتمل عام ١٩٨٦ من دون قبة تقليدية.",
+    "ur": "ترک معمار ودات دالوکے نے اس کے ڈیزائن کا مقابلہ جیتا۔ یہ 1986ء میں روایتی گنبد کے بغیر مکمل ہوئی۔",
+    "fa": "معمار ترک، ودات دالوکای، در مسابقهٔ طراحی آن برنده شد. در ۱۹۸۶ بی‌گنبد سنتی به پایان رسید.",
+    "en": "A Turkish architect, Vedat Dalokay, won the competition to design it. It was finished in 1986, without a traditional dome.",
+    "es": "Un arquitecto turco, Vedat Dalokay, ganó el concurso para diseñarla. Se terminó en 1986, sin cúpula tradicional.",
+    "tr": "Tasarım yarışmasını Türk mimar Vedat Dalokay kazandı. 1986'da, geleneksel bir kubbe olmadan tamamlandı.",
+    "fr": "Un architecte turc, Vedat Dalokay, remporta le concours. Elle fut achevée en 1986, sans coupole traditionnelle.",
+    "id": "Arsitek Turki, Vedat Dalokay, memenangkan sayembara rancangannya. Selesai pada 1986 tanpa kubah tradisional."
+   },
+   "kids": true
   },
   {
    "id": "istiqlal",
@@ -3326,7 +4597,18 @@
     "tr": "1978'de açıldı. Arapça adı Endonezya'nın bağımsızlığını anar.",
     "fr": "Elle ouvrit en 1978. Son nom arabe signifie indépendance.",
     "id": "Masjid ini dibuka pada 1978. Nama Arabnya berarti kemerdekaan."
-   }
+   },
+   "more": {
+    "ar": "صممه مهندس مسيحي هو فريدريش سيلابان. وتقع كاتدرائية جاكرتا على الجانب الآخر من الشارع.",
+    "ur": "اسے ایک مسیحی معمار فریڈرک سلابان نے ڈیزائن کیا۔ جکارتہ کا بڑا گرجا سڑک کے دوسری طرف ہے۔",
+    "fa": "معمار آن، فریدریش سیلابان، مسیحی بود. کلیسای جامع جاکارتا آن سوی خیابان است.",
+    "en": "Its architect, Friedrich Silaban, was a Christian. Jakarta's cathedral stands across the street.",
+    "es": "Su arquitecto, Friedrich Silaban, era cristiano. La catedral de Yakarta está al otro lado de la calle.",
+    "tr": "Mimarı Friedrich Silaban bir Hristiyandı. Cakarta Katedrali yolun karşısındadır.",
+    "fr": "Son architecte, Friedrich Silaban, était chrétien. La cathédrale de Jakarta se trouve de l'autre côté de la rue.",
+    "id": "Arsiteknya, Friedrich Silaban, beragama Kristen. Katedral Jakarta berdiri di seberang jalan."
+   },
+   "kids": true
   },
   {
    "id": "badshahi",
@@ -3357,7 +4639,18 @@
     "tr": "Babür hükümdarı Evrengzîb 1673'te yaptırdı.",
     "fr": "L'empereur moghol Aurangzeb la fit bâtir en 1673.",
     "id": "Kaisar Mughal Aurangzeb membangunnya pada 1673."
-   }
+   },
+   "more": {
+    "ar": "بُني من الحجر الرملي الأحمر، وله ثلاث قباب من الرخام الأبيض. ويقابل باب قلعة لاهور.",
+    "ur": "یہ سرخ پتھر سے بنی ہے اور اس کے تین سفید سنگِ مرمر کے گنبد ہیں۔ یہ قلعہ لاہور کے دروازے کے سامنے ہے۔",
+    "fa": "از ماسه‌سنگ سرخ ساخته شده و سه گنبد از مرمر سفید دارد. روبه‌روی دروازهٔ قلعهٔ لاهور است.",
+    "en": "It is built of red sandstone, with three domes of white marble. It faces the gate of Lahore Fort.",
+    "es": "Es de arenisca roja, con tres cúpulas de mármol blanco. Está frente a la puerta del Fuerte de Lahore.",
+    "tr": "Kırmızı kumtaşından yapılmıştır ve üç beyaz mermer kubbesi vardır. Lahor Kalesi'nin kapısına bakar.",
+    "fr": "Elle est en grès rouge, avec trois coupoles de marbre blanc. Elle fait face à la porte du fort de Lahore.",
+    "id": "Dibangun dari batu pasir merah dengan tiga kubah marmer putih. Letaknya menghadap gerbang Benteng Lahore."
+   },
+   "kids": true
   },
   {
    "id": "zaytuna",
@@ -3388,7 +4681,18 @@
     "tr": "İslam'ın en eski ilim merkezlerindendir. Mağribli pek çok âlim orada okudu.",
     "fr": "C'est l'un des plus anciens foyers de savoir de l'islam. Bien des savants du Maghreb y étudièrent.",
     "id": "Ini salah satu pusat ilmu tertua dalam Islam. Banyak ulama Magrib belajar di sana."
-   }
+   },
+   "more": {
+    "ar": "يقوم سقف بيت الصلاة على أعمدة قديمة جُلب كثير منها من آثار قرطاج.",
+    "ur": "نماز کا ہال قدیم ستونوں پر کھڑا ہے جن میں سے بہت سے قرطاج کے کھنڈروں سے لائے گئے۔",
+    "fa": "شبستانش بر ستون‌هایی کهن استوار است که بسیاری از آن‌ها از ویرانه‌های کارتاژ آورده شده‌اند.",
+    "en": "The name means the olive tree. The prayer hall rests on ancient columns, many of them brought from the ruins of Carthage.",
+    "es": "El nombre significa el olivo. La sala de oración descansa sobre columnas antiguas, muchas traídas de las ruinas de Cartago.",
+    "tr": "Adı zeytin ağacı demektir. Namaz salonu, çoğu Kartaca harabelerinden getirilen eski sütunlara dayanır.",
+    "fr": "Son nom signifie l'olivier. La salle de prière repose sur des colonnes antiques, souvent venues des ruines de Carthage.",
+    "id": "Namanya berarti pohon zaitun. Ruang salatnya bertumpu pada tiang-tiang kuno, banyak yang dibawa dari reruntuhan Kartago."
+   },
+   "kids": true
   },
   {
    "id": "quba",
@@ -3419,7 +4723,18 @@
     "tr": "İslam'ın ilk mescidi. Peygamberimiz ﷺ 622'de hicret ettiğinde kurdu.",
     "fr": "La première mosquée de l'islam. Le Prophète ﷺ la fonda à son arrivée, lors de l'Hégire, en 622.",
     "id": "Masjid pertama dalam Islam. Nabi ﷺ mendirikannya saat tiba dalam Hijrah pada 622."
-   }
+   },
+   "more": {
+    "ar": "كان النبي ﷺ يزوره كل سبت، ماشيًا أو راكبًا. وفي الحديث أن الصلاة فيه كعمرة.",
+    "ur": "نبی ﷺ ہر ہفتے کے دن پیدل یا سوار ہو کر یہاں آتے تھے۔ حدیث میں ہے کہ اس میں نماز عمرے کے برابر ہے۔",
+    "fa": "پیامبر ﷺ هر شنبه پیاده یا سواره به آنجا می‌رفت. در حدیث آمده که نماز در آن همچون عمره است.",
+    "en": "The Prophet ﷺ used to go there every Saturday, on foot or riding. A hadith says that a prayer there is like an umra.",
+    "es": "El Profeta ﷺ iba allí cada sábado, a pie o montado. Un hadiz dice que rezar allí equivale a una umra.",
+    "tr": "Peygamber ﷺ her cumartesi oraya yürüyerek ya da binekle giderdi. Bir hadise göre orada kılınan namaz umre gibidir.",
+    "fr": "Le Prophète ﷺ s'y rendait chaque samedi, à pied ou sur une monture. Selon un hadith, y prier équivaut à une omra.",
+    "id": "Nabi ﷺ pergi ke sana setiap Sabtu, berjalan kaki atau berkendara. Sebuah hadis menyebut salat di sana seperti umrah."
+   },
+   "kids": true
   },
   {
    "id": "houseofwisdom",
@@ -3448,7 +4763,18 @@
     "fr": "Sous le calife al-Mamoun, la traduction et les sciences y prospérèrent. Al-Khwarizmi y travailla.",
     "id": "Penerjemahan dan ilmu berkembang di sana di masa Khalifah al-Ma'mun. Al-Khawarizmi bekerja di sana."
    },
-   "not": []
+   "more": {
+    "ar": "كلمة «algebra» الأوروبية من عنوان كتاب الخوارزمي في الجبر، وكلمة «algorithm» من اسمه.",
+    "ur": "انگریزی لفظ \"الجبرا\" الخوارزمی کی کتاب کے نام سے اور \"الگورتھم\" خود ان کے نام سے نکلا ہے۔",
+    "fa": "واژهٔ «algebra» از نام کتاب خوارزمی دربارهٔ جبر آمده و «algorithm» از نام خود او.",
+    "en": "The word algebra comes from the title of al-Khwarizmi's book, and the word algorithm from his own name.",
+    "es": "La palabra álgebra viene del título del libro de al-Juarismi, y algoritmo, de su propio nombre.",
+    "tr": "Cebir anlamındaki \"algebra\" sözcüğü Harezmi'nin kitabının adından, \"algoritma\" ise kendi adından gelir.",
+    "fr": "Le mot algèbre vient du titre du livre d'al-Khwarizmi, et le mot algorithme de son propre nom.",
+    "id": "Kata aljabar berasal dari judul kitab al-Khawarizmi, dan kata algoritma dari namanya sendiri."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "ketchaoua",
@@ -3477,7 +4803,18 @@
     "fr": "Les Français en firent une cathédrale. Elle redevint une mosquée à l'indépendance, en 1962.",
     "id": "Prancis mengubahnya menjadi katedral. Setelah merdeka pada 1962, ia kembali menjadi masjid."
    },
-   "not": []
+   "more": {
+    "ar": "يقع عند سفح القصبة، المدينة القديمة المدرجة في التراث العالمي. وأُعيد افتتاحه عام ٢٠١٨ بعد ترميم طويل.",
+    "ur": "یہ عالمی ورثہ قرار دیے گئے پرانے شہر \"قصبہ\" کے دامن میں ہے۔ طویل مرمت کے بعد 2018ء میں دوبارہ کھلی۔",
+    "fa": "در پای «قصبه»، شهر کهنی که میراث جهانی است، قرار دارد. پس از مرمتی طولانی در ۲۰۱۸ بازگشایی شد.",
+    "en": "It stands at the foot of the Casbah, the old city and a World Heritage site. It reopened in 2018 after a long restoration.",
+    "es": "Está al pie de la Casba, la ciudad antigua, que es Patrimonio Mundial. Reabrió en 2018 tras una larga restauración.",
+    "tr": "Dünya Mirası olan eski şehir Kasbah'ın eteğindedir. Uzun bir onarımdan sonra 2018'de yeniden açıldı.",
+    "fr": "Elle se trouve au pied de la Casbah, la vieille ville classée au patrimoine mondial. Elle a rouvert en 2018 après une longue restauration.",
+    "id": "Letaknya di kaki Casbah, kota tua yang menjadi Warisan Dunia. Dibuka kembali pada 2018 setelah pemugaran panjang."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "xianmosque",
@@ -3506,7 +4843,18 @@
     "fr": "L'islam arriva dans cette ville avec les marchands de la route de la soie, qui commençait ici.",
     "id": "Islam tiba di kota ini bersama pedagang Jalur Sutra, yang bermula di sini."
    },
-   "not": []
+   "more": {
+    "ar": "تشبه مئذنته الباغودا الصينية. وكان اسم المدينة تشانغآن حين كانت عاصمة لأسرة تانغ.",
+    "ur": "اس کا مینار چینی پگوڈا جیسا ہے۔ یہ شہر پہلے چانگ آن کہلاتا تھا اور تانگ خاندان کا دارالحکومت تھا۔",
+    "fa": "مناره‌اش به پاگودای چینی می‌ماند. این شهر روزگاری چانگ‌آن نام داشت و پایتخت دودمان تانگ بود.",
+    "en": "Its minaret looks like a Chinese pagoda. The city was once called Chang'an, and was the capital of the Tang dynasty.",
+    "es": "Su alminar parece una pagoda china. La ciudad se llamaba antes Chang'an y fue la capital de la dinastía Tang.",
+    "tr": "Minaresi bir Çin pagodasına benzer. Şehrin adı eskiden Çang'an'dı ve Tang hanedanının başkentiydi.",
+    "fr": "Son minaret ressemble à une pagode chinoise. La ville s'appelait autrefois Chang'an et fut la capitale des Tang.",
+    "id": "Menaranya mirip pagoda Tiongkok. Kota ini dulu bernama Chang'an dan menjadi ibu kota Dinasti Tang."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "djenne",
@@ -3538,7 +4886,18 @@
     "tr": "Her yıl şehir halkı toplanıp duvarlarını yeniden çamurla sıvar.",
     "fr": "Chaque année, les habitants se réunissent pour recrépir ses murs.",
     "id": "Setiap tahun warga kota berkumpul untuk melapisi dindingnya dengan lumpur baru."
-   }
+   },
+   "more": {
+    "ar": "يعود البناء الحالي إلى عام ١٩٠٧. والأخشاب البارزة من جدرانه تُستعمل سلالم عند تجديد الطين.",
+    "ur": "موجودہ عمارت 1907ء کی ہے۔ دیواروں سے نکلی لکڑیاں لپائی کرنے والوں کے لیے سیڑھی کا کام دیتی ہیں۔",
+    "fa": "ساختمان کنونی از ۱۹۰۷ است. چوب‌های بیرون‌زده از دیوارها نردبان اندودکاران‌اند.",
+    "en": "Today's building dates from 1907. The wooden beams that stick out of its walls serve as ladders for the plasterers.",
+    "es": "El edificio actual es de 1907. Las vigas que sobresalen de los muros sirven de escalera a quienes lo revocan.",
+    "tr": "Bugünkü yapı 1907'den kalmadır. Duvarlardan çıkan ahşap kirişler sıvacılara merdiven olur.",
+    "fr": "L'édifice actuel date de 1907. Les poutres qui dépassent des murs servent d'échelles à ceux qui les enduisent.",
+    "id": "Bangunan sekarang berasal dari 1907. Balok kayu yang menonjol dari dindingnya menjadi tangga bagi para pemlester."
+   },
+   "kids": true
   },
   {
    "id": "arableague",
@@ -3567,13 +4926,25 @@
     "fr": "Elle commença avec sept pays et en compte aujourd'hui 22.",
     "id": "Dimulai dengan tujuh negara, kini anggotanya 22."
    },
-   "not": []
+   "more": {
+    "ar": "المؤسسون هم مصر والعراق والأردن ولبنان والسعودية وسوريا واليمن. وانتقل مقرها إلى تونس من ١٩٧٩ إلى ١٩٩٠.",
+    "ur": "بانی مصر، عراق، اردن، لبنان، سعودی عرب، شام اور یمن تھے۔ 1979ء سے 1990ء تک اس کا صدر دفتر تیونس میں رہا۔",
+    "fa": "بنیان‌گذارانش مصر، عراق، اردن، لبنان، عربستان، سوریه و یمن بودند. از ۱۹۷۹ تا ۱۹۹۰ مقرش در تونس بود.",
+    "en": "The founders were Egypt, Iraq, Jordan, Lebanon, Saudi Arabia, Syria and Yemen. From 1979 to 1990 its headquarters were in Tunis.",
+    "es": "Los fundadores fueron Egipto, Irak, Jordania, Líbano, Arabia Saudí, Siria y Yemen. De 1979 a 1990 su sede estuvo en Túnez.",
+    "tr": "Kurucular Mısır, Irak, Ürdün, Lübnan, Suudi Arabistan, Suriye ve Yemen'di. 1979-1990 arasında merkezi Tunus'taydı.",
+    "fr": "Les fondateurs étaient l'Égypte, l'Irak, la Jordanie, le Liban, l'Arabie saoudite, la Syrie et le Yémen. De 1979 à 1990, son siège était à Tunis.",
+    "id": "Pendirinya adalah Mesir, Irak, Yordania, Lebanon, Arab Saudi, Suriah, dan Yaman. Dari 1979 hingga 1990 kantor pusatnya di Tunis."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "oic",
    "ask": "event",
    "answer": "rabat",
    "level": 2,
+   "kids": false,
    "era": "modern",
    "not": [
     "mecca",
@@ -3599,6 +4970,16 @@
     "tr": "Mescid-i Aksâ'nın yakılmasının ardından toplandı ve İslam İşbirliği Teşkilatı'nı doğurdu.",
     "fr": "Réuni après l'incendie criminel de la mosquée al-Aqsa, il donna naissance à l'Organisation de la coopération islamique.",
     "id": "Digelar setelah pembakaran Masjid al-Aqsa, dan melahirkan Organisasi Kerja Sama Islam."
+   },
+   "more": {
+    "ar": "تضم المنظمة اليوم ٥٧ دولة، ومقرها في جدة.",
+    "ur": "آج اس تنظیم میں 57 ممالک ہیں اور اس کا صدر دفتر جدہ میں ہے۔",
+    "fa": "این سازمان امروز ۵۷ عضو دارد و مقرش در جده است.",
+    "en": "The organisation now has 57 member states, and its headquarters are in Jeddah.",
+    "es": "La organización tiene hoy 57 Estados miembros y su sede está en Yeda.",
+    "tr": "Örgütün bugün 57 üyesi vardır ve merkezi Cidde'dedir.",
+    "fr": "L'organisation compte aujourd'hui 57 États membres et son siège est à Djeddah.",
+    "id": "Organisasi ini kini beranggotakan 57 negara dan berkantor pusat di Jeddah."
    }
   },
   {
@@ -3628,7 +5009,18 @@
     "fr": "Ses fondateurs étaient l'Irak, l'Iran, le Koweït, l'Arabie saoudite et le Venezuela.",
     "id": "Pendirinya Irak, Iran, Kuwait, Arab Saudi, dan Venezuela."
    },
-   "not": []
+   "more": {
+    "ar": "أراد المؤسسون كلمة مسموعة في سعر نفطهم أمام الشركات الأجنبية الكبرى. ومقر المنظمة في فيينا منذ عام ١٩٦٥.",
+    "ur": "بانی چاہتے تھے کہ بڑی غیر ملکی کمپنیوں کے مقابلے میں اپنے تیل کی قیمت پر ان کی بات سنی جائے۔ 1965ء سے اس کا صدر دفتر ویانا میں ہے۔",
+    "fa": "بنیان‌گذاران می‌خواستند در برابر شرکت‌های بزرگ خارجی در بهای نفت خود سهمی داشته باشند. از ۱۹۶۵ مقرش در وین است.",
+    "en": "The founders wanted a say in the price of their own oil, which large foreign companies set. Its headquarters have been in Vienna since 1965.",
+    "es": "Los fundadores querían opinar sobre el precio de su propio petróleo, que fijaban grandes empresas extranjeras. Su sede está en Viena desde 1965.",
+    "tr": "Kurucular, büyük yabancı şirketlerin belirlediği kendi petrollerinin fiyatında söz sahibi olmak istiyordu. Merkezi 1965'ten beri Viyana'dadır.",
+    "fr": "Les fondateurs voulaient avoir leur mot à dire sur le prix de leur pétrole, fixé par de grandes compagnies étrangères. Son siège est à Vienne depuis 1965.",
+    "id": "Para pendiri ingin ikut menentukan harga minyak mereka sendiri, yang ditetapkan perusahaan asing besar. Kantor pusatnya di Wina sejak 1965."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "palestine1988",
@@ -3657,13 +5049,25 @@
     "fr": "Yasser Arafat la lut le 15 novembre. Le poète Mahmoud Darwich en écrivit le texte.",
     "id": "Yasser Arafat membacakannya pada 15 November. Naskahnya ditulis penyair Mahmoud Darwish."
    },
-   "not": []
+   "more": {
+    "ar": "اعترفت بها عشرات الدول خلال أسابيع. وفي عام ٢٠١٢ صارت دولة مراقبة في الأمم المتحدة.",
+    "ur": "چند ہفتوں میں درجنوں ملکوں نے اسے تسلیم کیا۔ 2012ء میں یہ اقوامِ متحدہ میں مبصر ریاست بنی۔",
+    "fa": "ده‌ها کشور در چند هفته آن را به رسمیت شناختند. در ۲۰۱۲ دولت ناظر در سازمان ملل شد.",
+    "en": "Dozens of countries recognised the state within weeks. In 2012 it became an observer state at the United Nations.",
+    "es": "Decenas de países reconocieron el Estado en pocas semanas. En 2012 pasó a ser Estado observador en las Naciones Unidas.",
+    "tr": "Onlarca ülke devleti haftalar içinde tanıdı. 2012'de Birleşmiş Milletler'de gözlemci devlet oldu.",
+    "fr": "Des dizaines de pays reconnurent l'État en quelques semaines. En 2012, il devint État observateur aux Nations unies.",
+    "id": "Puluhan negara mengakuinya dalam beberapa minggu. Pada 2012 Palestina menjadi negara pengamat di PBB."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "arabspring",
    "ask": "event",
    "answer": "sidibouzid",
    "level": 1,
+   "kids": false,
    "era": "modern",
    "source": "Q46959",
    "about": {
@@ -3685,6 +5089,16 @@
     "tr": "Seyyar satıcı Muhammed Buazizi'nin başına gelenler ateşledi. Protestolar birçok Arap ülkesine yayıldı.",
     "fr": "Le sort d'un vendeur ambulant, Mohamed Bouazizi, la déclencha. Les protestations gagnèrent de nombreux pays arabes.",
     "id": "Nasib seorang pedagang kaki lima, Mohamed Bouazizi, memicunya. Protes lalu menyebar ke banyak negara Arab."
+   },
+   "more": {
+    "ar": "غادر الرئيس بن علي البلاد في ١٤ يناير ٢٠١١. وأقرّت تونس دستورًا جديدًا عام ٢٠١٤.",
+    "ur": "صدر بن علی 14 جنوری 2011ء کو ملک چھوڑ گئے۔ 2014ء میں تیونس نے نیا آئین منظور کیا۔",
+    "fa": "رئیس‌جمهور بن علی در ۱۴ ژانویهٔ ۲۰۱۱ کشور را ترک کرد. تونس در ۲۰۱۴ قانون اساسی تازه‌ای تصویب کرد.",
+    "en": "President Ben Ali left the country on 14 January 2011. Tunisia adopted a new constitution in 2014.",
+    "es": "El presidente Ben Ali abandonó el país el 14 de enero de 2011. Túnez aprobó una nueva constitución en 2014.",
+    "tr": "Cumhurbaşkanı Bin Ali 14 Ocak 2011'de ülkeden ayrıldı. Tunus 2014'te yeni bir anayasa kabul etti.",
+    "fr": "Le président Ben Ali quitta le pays le 14 janvier 2011. La Tunisie adopta une nouvelle constitution en 2014.",
+    "id": "Presiden Ben Ali meninggalkan negara itu pada 14 Januari 2011. Tunisia mengesahkan konstitusi baru pada 2014."
    },
    "not": []
   },
@@ -3717,7 +5131,18 @@
     "tr": "Sukarno bildiriyi 17 Ağustos'ta okudu. Mısır onu ilk tanıyan ülkelerdendi.",
     "fr": "Sukarno lut la proclamation le 17 août. L'Égypte fut l'un des premiers pays à la reconnaître.",
     "id": "Sukarno membacakan proklamasi pada 17 Agustus. Mesir termasuk negara pertama yang mengakuinya."
-   }
+   },
+   "more": {
+    "ar": "أُلقي الإعلان أمام بيت سوكارنو. ولم تعترف هولندا بالاستقلال إلا في ديسمبر ١٩٤٩ بعد سنوات من القتال.",
+    "ur": "اعلان سوکارنو کے گھر کے سامنے پڑھا گیا۔ نیدرلینڈز نے برسوں کی لڑائی کے بعد دسمبر 1949ء میں آزادی مانی۔",
+    "fa": "بیانیه جلوی خانهٔ سوکارنو خوانده شد. هلند تنها در دسامبر ۱۹۴۹ و پس از سال‌ها جنگ استقلال را پذیرفت.",
+    "en": "It was read out in front of Sukarno's house. The Dutch accepted independence only in December 1949, after years of fighting.",
+    "es": "Se leyó delante de la casa de Sukarno. Los neerlandeses no aceptaron la independencia hasta diciembre de 1949, tras años de lucha.",
+    "tr": "Bildiri Sukarno'nun evinin önünde okundu. Hollanda bağımsızlığı ancak yıllar süren savaştan sonra, Aralık 1949'da kabul etti.",
+    "fr": "Elle fut lue devant la maison de Sukarno. Les Pays-Bas n'acceptèrent l'indépendance qu'en décembre 1949, après des années de combats.",
+    "id": "Proklamasi dibacakan di depan rumah Sukarno. Belanda baru mengakui kemerdekaan pada Desember 1949 setelah bertahun-tahun perang."
+   },
+   "kids": true
   },
   {
    "id": "worldcup",
@@ -3746,7 +5171,18 @@
     "fr": "Dans ce tournoi, le Maroc devint la première équipe arabe et africaine à atteindre les demi-finales.",
     "id": "Di turnamen itu Maroko menjadi tim Arab dan Afrika pertama yang mencapai semifinal."
    },
-   "not": []
+   "more": {
+    "ar": "فازت الأرجنتين على فرنسا بركلات الترجيح بعد التعادل ٣–٣. وأُقيم النهائي في ١٨ ديسمبر، اليوم الوطني لقطر.",
+    "ur": "ارجنٹینا نے 3–3 کی برابری کے بعد پنالٹی شوٹ آؤٹ پر فرانس کو ہرایا۔ فائنل 18 دسمبر کو ہوا، جو قطر کا قومی دن ہے۔",
+    "fa": "آرژانتین پس از تساوی ۳–۳ در ضربات پنالتی فرانسه را شکست داد. فینال در ۱۸ دسامبر، روز ملی قطر، برگزار شد.",
+    "en": "Argentina beat France on penalties after a 3–3 draw. The final was on 18 December, Qatar's National Day.",
+    "es": "Argentina venció a Francia en los penaltis tras empatar 3–3. La final fue el 18 de diciembre, Día Nacional de Catar.",
+    "tr": "Arjantin, 3–3 biten maçta Fransa'yı penaltılarla yendi. Final, Katar'ın Ulusal Günü olan 18 Aralık'ta oynandı.",
+    "fr": "L'Argentine battit la France aux tirs au but après un match nul 3–3. La finale eut lieu le 18 décembre, fête nationale du Qatar.",
+    "id": "Argentina mengalahkan Prancis lewat adu penalti setelah imbang 3–3. Final digelar pada 18 Desember, Hari Nasional Qatar."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "hejazrailway",
@@ -3778,7 +5214,18 @@
     "tr": "Hacıların yaklaşık kırk günlük yolunu birkaç güne indirdi.",
     "fr": "Il réduisit le voyage des pèlerins d'une quarantaine de jours à quelques-uns.",
     "id": "Kereta ini memangkas perjalanan jemaah haji dari sekitar empat puluh hari menjadi beberapa hari."
-   }
+   },
+   "more": {
+    "ar": "تبرّع مسلمون من أنحاء العالم لبنائه. وتوقف قسمه الجنوبي بعد الحرب العالمية الأولى، ومحطته الأخيرة اليوم متحف.",
+    "ur": "دنیا بھر کے مسلمانوں نے اس کے لیے چندہ دیا۔ پہلی جنگِ عظیم کے بعد اس کا جنوبی حصہ بند ہو گیا، اور آخری اسٹیشن اب عجائب گھر ہے۔",
+    "fa": "مسلمانان سراسر جهان برای ساختش پول دادند. بخش جنوبی آن پس از جنگ جهانی اول از کار افتاد و ایستگاه پایانی امروز موزه است.",
+    "en": "Muslims around the world gave money to build it. Its southern part closed after the First World War, and the last station is now a museum.",
+    "es": "Musulmanes de todo el mundo dieron dinero para construirlo. Su parte sur cerró tras la Primera Guerra Mundial y la última estación es hoy un museo.",
+    "tr": "Yapımı için dünyanın dört yanındaki Müslümanlar bağış yaptı. Güney bölümü Birinci Dünya Savaşı'ndan sonra kapandı; son istasyon bugün müzedir.",
+    "fr": "Des musulmans du monde entier donnèrent de l'argent pour le construire. Sa partie sud ferma après la Première Guerre mondiale et la dernière gare est un musée.",
+    "id": "Umat Islam di seluruh dunia menyumbang untuk membangunnya. Bagian selatannya tutup setelah Perang Dunia I, dan stasiun terakhirnya kini museum."
+   },
+   "kids": true
   },
   {
    "id": "uae1971",
@@ -3809,7 +5256,18 @@
     "tr": "Birlik Evi'nde imzalandı. Haftalar sonra Resülhayme de katılınca yedi emirlik oldular.",
     "fr": "L'acte fut signé à la Maison de l'Union. Ras el Khaïmah les rejoignit des semaines plus tard : sept émirats.",
     "id": "Ditandatangani di Union House. Ras al-Khaimah bergabung beberapa minggu kemudian, menjadi tujuh emirat."
-   }
+   },
+   "more": {
+    "ar": "صار الشيخ زايد، حاكم أبو ظبي، أول رئيس للدولة. ويُحتفل بيوم ٢ ديسمبر عيدًا وطنيًا.",
+    "ur": "ابوظبی کے حکمران شیخ زاید پہلے صدر بنے۔ 2 دسمبر قومی دن کے طور پر منایا جاتا ہے۔",
+    "fa": "شیخ زاید، فرمانروای ابوظبی، نخستین رئیس کشور شد. ۲ دسامبر روز ملی است.",
+    "en": "Sheikh Zayed, the ruler of Abu Dhabi, became the first president. 2 December is celebrated as the national day.",
+    "es": "El jeque Zayed, gobernante de Abu Dabi, fue el primer presidente. El 2 de diciembre se celebra la fiesta nacional.",
+    "tr": "Abu Dabi emiri Şeyh Zayid ilk devlet başkanı oldu. 2 Aralık millî gün olarak kutlanır.",
+    "fr": "Le cheikh Zayed, souverain d'Abou Dabi, devint le premier président. Le 2 décembre est la fête nationale.",
+    "id": "Syekh Zayed, penguasa Abu Dhabi, menjadi presiden pertama. Tanggal 2 Desember dirayakan sebagai hari nasional."
+   },
+   "kids": true
   },
   {
    "id": "ummalqura",
@@ -3840,11 +5298,22 @@
     "tr": "Bu ad Kur'an'da geçer. Müslümanların kıblesi Kâbe oradadır.",
     "fr": "Ce nom figure dans le Coran. Là se dresse la Kaaba, vers laquelle prient les musulmans.",
     "id": "Nama ini disebut dalam Al-Qur'an. Di sana berdiri Ka'bah, kiblat umat Islam."
-   }
+   },
+   "more": {
+    "ar": "أُعيد بناء الكعبة أكثر من مرة عبر التاريخ. وكان المسلمون يتجهون إلى القدس قبل أن تصير الكعبة قبلتهم في السنة الثانية للهجرة.",
+    "ur": "تاریخ میں کعبہ کئی بار دوبارہ تعمیر ہوا۔ 2 ہجری میں کعبہ قبلہ بننے سے پہلے مسلمان القدس کی طرف رخ کرتے تھے۔",
+    "fa": "کعبه در تاریخ چند بار بازسازی شده است. مسلمانان پیش از آن‌که کعبه در سال دوم هجری قبله شود رو به قدس نماز می‌خواندند.",
+    "en": "The Kaaba has been rebuilt several times. Muslims faced Al-Quds in prayer until the second year after the Hijra, when they turned to the Kaaba.",
+    "es": "La Kaaba se ha reconstruido varias veces. Los musulmanes rezaban hacia Al-Quds hasta el segundo año de la Hégira, cuando se volvieron hacia la Kaaba.",
+    "tr": "Kâbe tarihte birkaç kez yeniden yapıldı. Müslümanlar, hicretin ikinci yılında Kâbe'ye dönmeden önce Kudüs'e doğru namaz kılardı.",
+    "fr": "La Kaaba a été rebâtie plusieurs fois. Les musulmans priaient vers Al-Qods jusqu'à la deuxième année de l'Hégire, où ils se tournèrent vers la Kaaba.",
+    "id": "Ka'bah pernah dibangun ulang beberapa kali. Umat Islam salat menghadap Al-Quds hingga tahun kedua Hijriah, saat kiblat beralih ke Ka'bah."
+   },
+   "kids": true
   },
   {
    "id": "yathrib",
-   "ask": "name",
+   "ask": "was",
    "answer": "medina",
    "level": 1,
    "era": "early",
@@ -3871,7 +5340,18 @@
     "tr": "Peygamberimiz ﷺ 622'de hicret edene kadar adı buydu. Sonra onun şehri oldu.",
     "fr": "C'était son nom jusqu'à l'arrivée du Prophète ﷺ en 622. Elle devint alors sa ville.",
     "id": "Itulah namanya hingga Nabi ﷺ hijrah ke sana pada 622. Sejak itu ia menjadi kota beliau."
-   }
+   },
+   "more": {
+    "ar": "بهذه الهجرة يبدأ التقويم الإسلامي. وفي المدينة المسجد النبوي وقبر النبي ﷺ.",
+    "ur": "اسی ہجرت سے اسلامی تقویم شروع ہوتی ہے۔ مدینہ میں مسجدِ نبوی اور نبی ﷺ کی قبرِ مبارک ہے۔",
+    "fa": "تقویم اسلامی از همین هجرت آغاز می‌شود. مسجد نبوی و آرامگاه پیامبر ﷺ در این شهر است.",
+    "en": "The Islamic calendar begins with that journey, the Hijra. The Prophet's ﷺ mosque and his grave are in the city.",
+    "es": "El calendario islámico empieza con ese viaje, la Hégira. En la ciudad están la mezquita del Profeta ﷺ y su tumba.",
+    "tr": "İslam takvimi bu yolculukla, hicretle başlar. Peygamber'in ﷺ mescidi ve kabri bu şehirdedir.",
+    "fr": "Le calendrier islamique commence avec ce voyage, l'Hégire. La mosquée du Prophète ﷺ et sa tombe s'y trouvent.",
+    "id": "Kalender Islam dimulai dari perjalanan itu, yaitu Hijrah. Masjid Nabi ﷺ dan makam beliau ada di kota ini."
+   },
+   "kids": true
   },
   {
    "id": "shahba",
@@ -3900,7 +5380,18 @@
     "fr": "Le nom viendrait de la couleur de sa pierre. Sa citadelle est l'une des plus anciennes et des plus vastes du monde.",
     "id": "Konon namanya berasal dari warna batunya. Bentengnya termasuk yang tertua dan terbesar di dunia."
    },
-   "not": []
+   "more": {
+    "ar": "كانت أسواقها المسقوفة تمتد كيلومترات، وهي من أطول أسواق العالم. واحترق كثير منها عام ٢٠١٢، ويجري ترميمها.",
+    "ur": "اس کے چھت والے بازار کئی کلومیٹر لمبے اور دنیا کے طویل ترین بازاروں میں تھے۔ 2012ء میں ان کا بڑا حصہ جل گیا اور مرمت جاری ہے۔",
+    "fa": "بازارهای سرپوشیده‌اش کیلومترها درازا داشت و از بلندترین‌های جهان بود. بخش زیادی از آن در ۲۰۱۲ سوخت و در حال بازسازی است.",
+    "en": "Its covered markets ran for kilometres and were among the longest in the world. Much of them burned in 2012, and repairs go on.",
+    "es": "Sus mercados cubiertos se extendían kilómetros y eran de los más largos del mundo. Gran parte ardió en 2012 y la reparación continúa.",
+    "tr": "Kapalı çarşıları kilometrelerce uzanırdı ve dünyanın en uzunlarındandı. Büyük bölümü 2012'de yandı; onarım sürüyor.",
+    "fr": "Ses souks couverts s'étendaient sur des kilomètres, parmi les plus longs du monde. Une grande partie a brûlé en 2012 et la restauration continue.",
+    "id": "Pasar beratapnya membentang berkilo-kilometer dan termasuk yang terpanjang di dunia. Banyak yang terbakar pada 2012 dan perbaikan masih berjalan."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "halfworld",
@@ -3929,7 +5420,18 @@
     "fr": "Ce surnom date des Safavides, quand sa place, ses ponts et ses mosquées éblouissaient les visiteurs.",
     "id": "Julukan ini dari masa Safawi, ketika alun-alun, jembatan, dan masjidnya memukau para pengunjung."
    },
-   "not": []
+   "more": {
+    "ar": "للقب سجع بالفارسية: «أصفهان نصف جهان». ومن معالمها جسر الثلاثة والثلاثين قوسًا، من نحو عام ١٦٠٠.",
+    "ur": "فارسی میں یہ قافیہ ہے: \"اصفہان نصفِ جہان\"۔ تینتیس محرابوں والا پل \"سی و سہ پل\" تقریباً 1600ء کا ہے۔",
+    "fa": "این لقب در فارسی قافیه دارد: «اصفهان نصف جهان». سی‌وسه‌پل، با سی‌وسه دهانه، از حدود ۱۶۰۰ است.",
+    "en": "In Persian it rhymes: Esfahan, nesf-e jahan. The city's bridge of thirty-three arches, Si-o-se-pol, dates from about 1600.",
+    "es": "En persa rima: Esfahan, nesf-e yahan. El puente de treinta y tres arcos, Si-o-se-pol, es de hacia 1600.",
+    "tr": "Farsçada kafiyelidir: Isfahan, nısf-ı cihan. Otuz üç kemerli Si-o-se-pol köprüsü 1600 civarından kalmadır.",
+    "fr": "En persan, cela rime : Esfahan, nesf-e jahan. Le pont aux trente-trois arches, Si-o-se-pol, date d'environ 1600.",
+    "id": "Dalam bahasa Persia julukan ini berima: Esfahan, nesf-e jahan. Jembatan tiga puluh tiga lengkung, Si-o-se-pol, berasal dari sekitar 1600."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "bridemed",
@@ -3958,7 +5460,18 @@
     "fr": "Alexandre le Grand la fonda. Amr ibn al-As l'ouvrit à l'islam au VIIe siècle.",
     "id": "Didirikan Aleksander Agung, lalu dibebaskan Amr bin Ash pada abad ke-7."
    },
-   "not": []
+   "more": {
+    "ar": "كانت منارتها إحدى عجائب الدنيا السبع في العالم القديم. وافتُتحت مكتبتها الجديدة عام ٢٠٠٢.",
+    "ur": "اس کا روشنی مینار قدیم دنیا کے سات عجائبات میں سے تھا۔ نیا کتب خانہ 2002ء میں کھلا۔",
+    "fa": "فانوس دریایی‌اش از عجایب هفت‌گانهٔ جهان باستان بود. کتابخانهٔ تازه‌اش در ۲۰۰۲ گشوده شد.",
+    "en": "Its lighthouse was one of the Seven Wonders of the ancient world. The new library opened in 2002, in memory of the ancient one.",
+    "es": "Su faro fue una de las siete maravillas del mundo antiguo. La nueva biblioteca abrió en 2002, en recuerdo de la antigua.",
+    "tr": "Feneri antik dünyanın yedi harikasından biriydi. Yeni kütüphane, eskisinin anısına 2002'de açıldı.",
+    "fr": "Son phare était l'une des Sept Merveilles du monde antique. La nouvelle bibliothèque a ouvert en 2002, en mémoire de l'ancienne.",
+    "id": "Mercusuarnya adalah salah satu Tujuh Keajaiban Dunia Kuno. Perpustakaan barunya dibuka pada 2002 untuk mengenang yang lama."
+   },
+   "not": [],
+   "kids": true
   },
   {
    "id": "saints333",
@@ -3990,7 +5503,938 @@
     "tr": "Çölün ilim merkeziydi. Yüz binlerce el yazması bugüne ulaştı.",
     "fr": "C'était un foyer de savoir dans le désert. Des centaines de milliers de ses manuscrits subsistent.",
     "id": "Dulu pusat ilmu di gurun. Ratusan ribu manuskripnya masih terselamatkan."
-   }
+   },
+   "more": {
+    "ar": "في عام ٢٠١٢ هرّبت أسر وأمناء مكتبات أعدادًا هائلة من المخطوطات سرًّا إلى باماكو لحمايتها.",
+    "ur": "2012ء میں خاندانوں اور کتب داروں نے بہت بڑی تعداد میں مخطوطات خفیہ طور پر حفاظت کے لیے بماکو پہنچائے۔",
+    "fa": "در ۲۰۱۲ خانواده‌ها و کتابداران شمار بسیاری از دست‌نویس‌ها را پنهانی به باماکو بردند تا در امان بمانند.",
+    "en": "In 2012, families and librarians secretly carried huge numbers of the manuscripts to Bamako to keep them safe.",
+    "es": "En 2012, familias y bibliotecarios llevaron en secreto una enorme cantidad de manuscritos a Bamako para protegerlos.",
+    "tr": "2012'de aileler ve kütüphaneciler çok sayıda yazmayı korumak için gizlice Bamako'ya taşıdı.",
+    "fr": "En 2012, des familles et des bibliothécaires transportèrent en secret d'innombrables manuscrits à Bamako pour les protéger.",
+    "id": "Pada 2012 keluarga dan pustakawan diam-diam membawa sangat banyak naskah ke Bamako agar selamat."
+   },
+   "kids": true
+  },
+  {
+   "id": "istanbul-before",
+   "ask": "before",
+   "answer": "istanbul",
+   "level": 1,
+   "era": "empires",
+   "source": "Q406",
+   "fact": {
+    "ar": "سُمّيت على اسم الإمبراطور قسطنطين. وفتحها محمد الفاتح عام ١٤٥٣ وجعلها عاصمته.",
+    "ur": "یہ نام شہنشاہ قسطنطین پر تھا۔ 1453ء میں محمد فاتح نے اسے فتح کر کے اپنا دارالحکومت بنایا۔",
+    "fa": "نامش از امپراتور کنستانتین بود. محمد فاتح در ۱۴۵۳ آن را گشود و پایتخت خود کرد.",
+    "en": "It was named after the emperor Constantine. Mehmed the Conqueror took it in 1453 and made it his capital.",
+    "es": "Llevaba el nombre del emperador Constantino. Mehmed el Conquistador la tomó en 1453 y la hizo su capital.",
+    "tr": "Adını imparator Konstantin'den almıştı. Fatih Sultan Mehmed 1453'te fethedip başkent yaptı.",
+    "fr": "Elle portait le nom de l'empereur Constantin. Mehmed le Conquérant la prit en 1453 et en fit sa capitale.",
+    "id": "Namanya diambil dari kaisar Konstantinus. Mehmed Sang Penakluk merebutnya pada 1453 dan menjadikannya ibu kota."
+   },
+   "more": {
+    "ar": "يُرجَّح أن اسم إسطنبول من عبارة يونانية معناها «إلى المدينة». ولم يعتمده العالم إلا في ثلاثينيات القرن العشرين بطلب من تركيا.",
+    "ur": "غالباً \"استنبول\" ایک یونانی فقرے سے نکلا ہے جس کا مطلب ہے \"شہر کی طرف\"۔ ترکی کے کہنے پر دنیا نے یہ نام 1930ء کی دہائی میں اپنایا۔",
+    "fa": "گمان می‌رود «استانبول» از عبارتی یونانی به معنای «به سوی شهر» آمده باشد. جهان در دههٔ ۱۹۳۰ و به خواست ترکیه این نام را پذیرفت.",
+    "en": "The name Istanbul probably comes from a Greek phrase meaning \"to the city\". Other countries took it up only in the 1930s, when Turkey asked them to.",
+    "es": "El nombre Estambul viene probablemente de una frase griega que significa «a la ciudad». Otros países lo adoptaron en los años treinta, a petición de Turquía.",
+    "tr": "İstanbul adı büyük olasılıkla \"şehre\" anlamındaki Yunanca bir sözden gelir. Diğer ülkeler bu adı Türkiye'nin isteğiyle ancak 1930'larda benimsedi.",
+    "fr": "Le nom Istanbul vient sans doute d'une expression grecque signifiant « à la ville ». Les autres pays ne l'adoptèrent que dans les années 1930, à la demande de la Turquie.",
+    "id": "Nama Istanbul mungkin berasal dari ungkapan Yunani yang berarti \"ke kota\". Negara lain baru memakainya pada 1930-an atas permintaan Turki."
+   },
+   "about": {
+    "ar": "إسطنبول",
+    "ur": "استنبول",
+    "fa": "استانبول",
+    "en": "Istanbul",
+    "es": "Estambul",
+    "tr": "İstanbul",
+    "fr": "Istanbul",
+    "id": "Istanbul"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "thebes-was",
+   "ask": "was",
+   "answer": "luxor",
+   "level": 1,
+   "era": "early",
+   "source": "Q130514",
+   "fact": {
+    "ar": "كانت عاصمة مصر القديمة في عهد الدولة الحديثة، وسمّاها اليونانيون طيبة.",
+    "ur": "یہ جدید سلطنت کے دور میں قدیم مصر کا دارالحکومت تھا، اور یونانی اسے تھیبس کہتے تھے۔",
+    "fa": "در دورهٔ پادشاهی نو پایتخت مصر باستان بود و یونانیان آن را تبس می‌نامیدند.",
+    "en": "It was a capital of ancient Egypt in the New Kingdom. Thebes is the name the Greeks gave it.",
+    "es": "Fue capital del antiguo Egipto en el Imperio Nuevo. Tebas es el nombre que le dieron los griegos.",
+    "tr": "Yeni Krallık döneminde eski Mısır'ın başkentiydi. Teb, Yunanların verdiği addır.",
+    "fr": "Elle fut capitale de l'Égypte antique au Nouvel Empire. Thèbes est le nom que lui donnèrent les Grecs.",
+    "id": "Kota ini ibu kota Mesir kuno pada masa Kerajaan Baru. Thebes adalah nama pemberian orang Yunani."
+   },
+   "more": {
+    "ar": "الأقصر جمع قصر، نسبة إلى معابدها الضخمة. وعلى الضفة الأخرى من النيل وادي الملوك، وفيه مقبرة توت عنخ آمون.",
+    "ur": "\"الاقصر\" عربی میں قصر کی جمع ہے، یعنی محلات، جو اس کے مندروں کی طرف اشارہ ہے۔ نیل کے پار وادیِ ملوک میں توتن خامون کا مقبرہ ہے۔",
+    "fa": "«اُقصُر» در عربی جمع قصر است و به پرستشگاه‌های بزرگش اشاره دارد. آن سوی نیل، در درهٔ پادشاهان، آرامگاه توت‌عنخ‌آمون است.",
+    "en": "The name Luxor is Arabic: al-Uqsur, the palaces, after its great temples. Across the Nile, the Valley of the Kings holds the tomb of Tutankhamun.",
+    "es": "El nombre Luxor es árabe: al-Uqsur, los palacios, por sus grandes templos. Al otro lado del Nilo, el Valle de los Reyes guarda la tumba de Tutankamón.",
+    "tr": "Luksor adı Arapça el-Uksur'dan, yani \"saraylar\"dan gelir; büyük tapınaklarını anlatır. Nil'in karşı yakasındaki Krallar Vadisi'nde Tutankhamun'un mezarı vardır.",
+    "fr": "Le nom Louxor est arabe : al-Uqsur, les palais, à cause de ses grands temples. De l'autre côté du Nil, la Vallée des Rois abrite la tombe de Toutânkhamon.",
+    "id": "Nama Luxor berasal dari bahasa Arab al-Uqsur, istana-istana, karena kuil-kuil besarnya. Di seberang Nil, Lembah Para Raja menyimpan makam Tutankhamun."
+   },
+   "about": {
+    "ar": "طيبة",
+    "ur": "تھیبس",
+    "fa": "تبس",
+    "en": "Thebes",
+    "es": "Tebas",
+    "tr": "Teb",
+    "fr": "Thèbes",
+    "id": "Thebes"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "nursultan-was",
+   "ask": "was",
+   "answer": "astana",
+   "level": 1,
+   "era": "modern",
+   "source": "Q1520",
+   "fact": {
+    "ar": "سُمّيت عام ٢٠١٩ على اسم الرئيس السابق نور سلطان نزارباييف، ثم عاد اسمها القديم عام ٢٠٢٢.",
+    "ur": "2019ء میں اسے سابق صدر نور سلطان نذربائیف کا نام دیا گیا، پھر 2022ء میں پرانا نام لوٹ آیا۔",
+    "fa": "در ۲۰۱۹ نام رئیس‌جمهور پیشین، نورسلطان نظربایف، بر آن نهاده شد و در ۲۰۲۲ نام پیشین بازگشت.",
+    "en": "It was named in 2019 after the former president, Nursultan Nazarbayev. In 2022 it went back to its earlier name.",
+    "es": "En 2019 recibió el nombre del expresidente Nursultán Nazarbáyev. En 2022 recuperó su nombre anterior.",
+    "tr": "2019'da eski cumhurbaşkanı Nursultan Nazarbayev'in adı verildi. 2022'de önceki adına döndü.",
+    "fr": "En 2019, elle prit le nom de l'ancien président Noursoultan Nazarbaïev. En 2022, elle retrouva son nom précédent.",
+    "id": "Pada 2019 kota ini dinamai menurut mantan presiden Nursultan Nazarbayev. Pada 2022 nama sebelumnya dikembalikan."
+   },
+   "more": {
+    "ar": "معنى أستانا بالكازاخية: العاصمة. وحملت من قبل اسمي أكمولا وتسيلينوغراد، وصارت العاصمة بدل ألماتي عام ١٩٩٧.",
+    "ur": "قازق زبان میں \"آستانہ\" کا مطلب دارالحکومت ہے۔ پہلے یہ اکمولا اور تسیلینوگراد بھی کہلایا، اور 1997ء میں الماتی کی جگہ دارالحکومت بنا۔",
+    "fa": "«آستانه» در قزاقی یعنی پایتخت. پیش‌تر آقمولا و تسلینوگراد هم نام داشت و در ۱۹۹۷ به جای آلماتی پایتخت شد.",
+    "en": "Astana means \"capital\" in Kazakh. The city has also been called Akmola and Tselinograd, and took over as capital from Almaty in 1997.",
+    "es": "Astaná significa «capital» en kazajo. La ciudad también se llamó Akmola y Tselinogrado, y sustituyó a Almaty como capital en 1997.",
+    "tr": "Astana, Kazakçada \"başkent\" demektir. Şehrin adı daha önce Akmola ve Tselinograd da oldu; 1997'de Almatı'nın yerine başkent oldu.",
+    "fr": "Astana signifie « capitale » en kazakh. La ville s'est aussi appelée Akmola et Tselinograd, et remplaça Almaty comme capitale en 1997.",
+    "id": "Astana berarti \"ibu kota\" dalam bahasa Kazakh. Kota ini pernah pula bernama Akmola dan Tselinograd, dan menggantikan Almaty sebagai ibu kota pada 1997."
+   },
+   "about": {
+    "ar": "نور سلطان",
+    "ur": "نور سلطان",
+    "fa": "نورسلطان",
+    "en": "Nur-Sultan",
+    "es": "Nur-Sultán",
+    "tr": "Nur Sultan",
+    "fr": "Noursoultan",
+    "id": "Nur-Sultan"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "aelia-was",
+   "ask": "was",
+   "answer": "jerusalem",
+   "level": 1,
+   "era": "early",
+   "source": "Q1218",
+   "fact": {
+    "ar": "سمّاها الرومان إيليا كابيتولينا. وبهذا الاسم عرفها المسلمون الأوائل حين فتحها عمر بن الخطاب نحو عام ٦٣٧.",
+    "ur": "رومیوں نے اسے ایلیا کیپیٹولینا کا نام دیا۔ تقریباً 637ء میں حضرت عمرؓ کے زمانے کی فتح کے وقت مسلمان اسے اسی نام سے جانتے تھے۔",
+    "fa": "رومیان آن را آئلیا کاپیتولینا نامیدند. مسلمانان نخستین هم هنگام فتح آن در زمان عمر بن خطاب، حدود ۶۳۷، همین نام را به کار می‌بردند.",
+    "en": "The Romans named it Aelia Capitolina. The first Muslims knew it by that name when the city opened its gates to Caliph Umar around 637.",
+    "es": "Los romanos la llamaron Aelia Capitolina. Los primeros musulmanes la conocían así cuando abrió sus puertas al califa Umar hacia 637.",
+    "tr": "Romalılar ona Aelia Capitolina adını verdi. 637 civarında şehir Halife Ömer'e kapılarını açtığında ilk Müslümanlar onu bu adla bilirdi.",
+    "fr": "Les Romains la nommèrent Aelia Capitolina. Les premiers musulmans la connaissaient sous ce nom quand elle ouvrit ses portes au calife Omar vers 637.",
+    "id": "Orang Romawi menamainya Aelia Capitolina. Kaum Muslim awal mengenalnya dengan nama itu ketika kota ini membuka gerbangnya bagi Khalifah Umar sekitar 637."
+   },
+   "more": {
+    "ar": "أعطى عمر أهلها الأمان على أنفسهم وكنائسهم في «العهدة العمرية». ومن أسمائها أيضًا بيت المقدس.",
+    "ur": "حضرت عمرؓ نے \"عہدِ عمری\" میں اس کے باشندوں کو جان اور گرجوں کی امان دی۔ اس کا ایک نام بیت المقدس بھی ہے۔",
+    "fa": "عمر در «عهد عمری» جان و کلیساهای مردمش را امان داد. بیت‌المقدس نیز از نام‌های آن است.",
+    "en": "In the Covenant of Umar, the caliph promised its people safety for their lives and churches. It is also called Bayt al-Maqdis, the Holy House.",
+    "es": "En el Pacto de Umar, el califa prometió a sus habitantes seguridad para sus vidas y sus iglesias. También se llama Bayt al-Maqdis, la Casa Santa.",
+    "tr": "Halife, Hz. Ömer Emannamesi'nde halkının canına ve kiliselerine güvence verdi. Şehrin bir adı da Beytülmakdis'tir.",
+    "fr": "Dans le Pacte d'Omar, le calife garantit à ses habitants la sécurité de leur vie et de leurs églises. On l'appelle aussi Bayt al-Maqdis, la Maison sainte.",
+    "id": "Dalam Perjanjian Umar, khalifah menjamin keselamatan jiwa dan gereja penduduknya. Kota ini juga disebut Baitul Maqdis."
+   },
+   "about": {
+    "ar": "إيلياء",
+    "ur": "ایلیا",
+    "fa": "ایلیا",
+    "en": "Aelia (Iliya)",
+    "es": "Aelia (Iliya)",
+    "tr": "İlya (Aelia)",
+    "fr": "Aelia (Iliya)",
+    "id": "Aelia (Iliya)"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "amman-before",
+   "ask": "before",
+   "answer": "amman",
+   "level": 1,
+   "era": "early",
+   "source": "Q3805",
+   "fact": {
+    "ar": "سُمّيت نسبة إلى بطليموس الثاني «فيلادلفوس»، حاكم مصر في القرن الثالث قبل الميلاد.",
+    "ur": "یہ نام تیسری صدی قبلِ مسیح میں مصر کے حکمران بطلیموس دوم \"فلاڈیلفس\" کی نسبت سے تھا۔",
+    "fa": "این نام از بطلمیوس دوم «فیلادلفوس»، فرمانروای مصر در سدهٔ سوم پیش از میلاد، گرفته شده بود.",
+    "en": "It was named after Ptolemy II Philadelphus, who ruled Egypt in the 3rd century BC.",
+    "es": "Recibió el nombre de Ptolomeo II Filadelfo, que gobernó Egipto en el siglo III a. C.",
+    "tr": "Adını MÖ 3. yüzyılda Mısır'ı yöneten II. Ptolemaios Philadelphos'tan almıştı.",
+    "fr": "Elle fut nommée d'après Ptolémée II Philadelphe, qui régna sur l'Égypte au IIIe siècle av. J.-C.",
+    "id": "Namanya diambil dari Ptolemaios II Philadelphos, penguasa Mesir pada abad ke-3 SM."
+   },
+   "more": {
+    "ar": "اسم عمّان أقدم من ذلك، ويعود إلى العمّونيين. ولا يزال مدرجها الروماني، الذي يتسع لنحو ٦٠٠٠ شخص، يستضيف الحفلات.",
+    "ur": "\"عمان\" اس سے بھی پرانا نام ہے جو عمونیوں سے نکلا۔ تقریباً 6000 نشستوں والے رومی تھیٹر میں آج بھی تقریبات ہوتی ہیں۔",
+    "fa": "نام «عَمّان» کهن‌تر است و به عمونیان بازمی‌گردد. تماشاخانهٔ رومی‌اش با حدود ۶۰۰۰ جا هنوز میزبان برنامه‌هاست.",
+    "en": "The name Amman is older still, and recalls the Ammonites. Its Roman theatre, with room for about 6,000 people, still hosts concerts.",
+    "es": "El nombre Amán es aún más antiguo y recuerda a los amonitas. Su teatro romano, para unas 6.000 personas, todavía acoge conciertos.",
+    "tr": "Amman adı daha da eskidir ve Ammonlulardan gelir. Yaklaşık 6.000 kişilik Roma tiyatrosunda hâlâ konser verilir.",
+    "fr": "Le nom Amman est plus ancien encore et rappelle les Ammonites. Son théâtre romain, d'environ 6 000 places, accueille toujours des concerts.",
+    "id": "Nama Amman lebih tua lagi dan berasal dari bangsa Amon. Teater Romawinya, muat sekitar 6.000 orang, masih dipakai untuk konser."
+   },
+   "about": {
+    "ar": "عمّان",
+    "ur": "عمان (اردن)",
+    "fa": "عَمّان",
+    "en": "Amman",
+    "es": "Amán",
+    "tr": "Amman",
+    "fr": "Amman",
+    "id": "Amman"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "nablus-before",
+   "ask": "before",
+   "answer": "nablus",
+   "level": 1,
+   "era": "early",
+   "source": "Q214178",
+   "fact": {
+    "ar": "أسسها الإمبراطور فسباسيان عام ٧٢ وسمّاها «المدينة الجديدة». ومن نيابوليس جاء اسم نابلس.",
+    "ur": "شہنشاہ ویسپاسین نے 72ء میں اسے \"نیا شہر\" کے نام سے بسایا۔ نیاپولس ہی سے نابلس بنا۔",
+    "fa": "امپراتور وسپاسیان در سال ۷۲ آن را «شهر نو» نامید. نابلس از همین نئاپولیس آمده است.",
+    "en": "The emperor Vespasian named it the \"new city\" in 72 CE. Nablus is how Neapolis came to sound in Arabic.",
+    "es": "El emperador Vespasiano la llamó «ciudad nueva» en el año 72. Nablus es como Neápolis acabó sonando en árabe.",
+    "tr": "İmparator Vespasianus 72 yılında ona \"yeni şehir\" adını verdi. Neapolis, Arapçada Nablus'a dönüştü.",
+    "fr": "L'empereur Vespasien la nomma « ville nouvelle » en 72. Naplouse vient de la forme arabe de Néapolis.",
+    "id": "Kaisar Vespasianus menamainya \"kota baru\" pada tahun 72. Nablus adalah bunyi Neapolis dalam bahasa Arab."
+   },
+   "more": {
+    "ar": "تقع بين جبلي عيبال وجرزيم في فلسطين. وتشتهر بالكنافة وبالصابون المصنوع من زيت الزيتون.",
+    "ur": "یہ فلسطین میں عیبال اور جرزیم پہاڑوں کے درمیان ہے۔ کنافہ اور زیتون کے تیل کا صابن اس کی پہچان ہیں۔",
+    "fa": "در فلسطین، میان کوه‌های عیبال و جرزیم، جای دارد. به کُنافه و صابون روغن زیتون نامدار است.",
+    "en": "It lies between Mount Ebal and Mount Gerizim in Palestine. It is famous for knafeh, a cheese pastry, and for soap made from olive oil.",
+    "es": "Está entre los montes Ebal y Gerizim, en Palestina. Es famosa por el knafeh, un dulce de queso, y por su jabón de aceite de oliva.",
+    "tr": "Filistin'de Aybal ve Cerizim dağları arasındadır. Künefesi ve zeytinyağı sabunuyla ünlüdür.",
+    "fr": "Elle se trouve entre les monts Ébal et Garizim, en Palestine. Elle est célèbre pour le knafeh, une pâtisserie au fromage, et son savon à l'huile d'olive.",
+    "id": "Letaknya di antara Gunung Ebal dan Gerizim di Palestina. Terkenal dengan knafeh, kue keju, dan sabun minyak zaitun."
+   },
+   "about": {
+    "ar": "نابلس",
+    "ur": "نابلس",
+    "fa": "نابلس",
+    "en": "Nablus",
+    "es": "Nablus",
+    "tr": "Nablus",
+    "fr": "Naplouse",
+    "id": "Nablus"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "jakarta-before",
+   "ask": "before",
+   "answer": "jakarta",
+   "level": 2,
+   "era": "modern",
+   "source": "Q3630",
+   "fact": {
+    "ar": "سمّاها الهولنديون باتافيا عام ١٦١٩ وحكموا منها مستعمرتهم. وتغيّر الاسم إلى جاكرتا عام ١٩٤٢.",
+    "ur": "ولندیزیوں نے 1619ء میں اسے بٹاویا کا نام دیا اور یہیں سے نوآبادی چلائی۔ 1942ء میں نام جکارتہ ہوا۔",
+    "fa": "هلندی‌ها در ۱۶۱۹ آن را باتاویا نامیدند و از آنجا بر مستعمرهٔ خود فرمان راندند. در ۱۹۴۲ نامش جاکارتا شد.",
+    "en": "The Dutch named it Batavia in 1619 and ruled their colony from there. It became Jakarta in 1942.",
+    "es": "Los neerlandeses la llamaron Batavia en 1619 y gobernaron desde allí su colonia. Pasó a ser Yakarta en 1942.",
+    "tr": "Hollandalılar 1619'da Batavya adını verdi ve sömürgelerini oradan yönetti. 1942'de Cakarta oldu.",
+    "fr": "Les Néerlandais la nommèrent Batavia en 1619 et y gouvernèrent leur colonie. Elle devint Jakarta en 1942.",
+    "id": "Belanda menamainya Batavia pada 1619 dan memerintah koloninya dari sana. Pada 1942 namanya menjadi Jakarta."
+   },
+   "more": {
+    "ar": "قبل الهولنديين فتحها القائد المسلم فتح الله عام ١٥٢٧ وسمّاها جاياكارتا، ومعناها النصر. ومنه اسمها اليوم.",
+    "ur": "ولندیزیوں سے پہلے 1527ء میں مسلم سپہ سالار فتح اللہ نے اسے فتح کر کے جایاکرتا نام دیا، جس میں فتح کا مفہوم ہے۔ آج کا نام اسی سے ہے۔",
+    "fa": "پیش از هلندی‌ها، فتح‌الله، سردار مسلمان، در ۱۵۲۷ آن را گشود و جایاکارتا، به معنای پیروزی، نامید. نام امروز از همان است.",
+    "en": "Before the Dutch, the Muslim commander Fatahillah took the port in 1527 and called it Jayakarta, a name about victory. Today's name comes from it.",
+    "es": "Antes de los neerlandeses, el jefe musulmán Fatahillah tomó el puerto en 1527 y lo llamó Jayakarta, un nombre que habla de victoria. De ahí viene el actual.",
+    "tr": "Hollandalılardan önce Müslüman komutan Fatahillah 1527'de limanı aldı ve zafer anlamı taşıyan Jayakarta adını verdi. Bugünkü ad oradan gelir.",
+    "fr": "Avant les Néerlandais, le chef musulman Fatahillah prit le port en 1527 et l'appela Jayakarta, un nom qui évoque la victoire. Le nom actuel en vient.",
+    "id": "Sebelum Belanda, panglima Muslim Fatahillah merebut pelabuhan ini pada 1527 dan menamainya Jayakarta, yang bermakna kemenangan. Dari situlah nama sekarang."
+   },
+   "about": {
+    "ar": "جاكرتا",
+    "ur": "جکارتہ",
+    "fa": "جاکارتا",
+    "en": "Jakarta",
+    "es": "Yakarta",
+    "tr": "Cakarta",
+    "fr": "Jakarta",
+    "id": "Jakarta"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "izmir-before",
+   "ask": "before",
+   "answer": "izmir",
+   "level": 2,
+   "era": "modern",
+   "source": "Q35997",
+   "fact": {
+    "ar": "سميرنا اسمها اليوناني القديم، وإزمير صيغته التركية. ولم يشع الاسم التركي في العالم إلا نحو عام ١٩٣٠.",
+    "ur": "سمرنا اس کا پرانا یونانی نام ہے اور ازمیر اسی کی ترکی شکل۔ دنیا میں ترکی نام تقریباً 1930ء میں عام ہوا۔",
+    "fa": "سمیرنا نام کهن یونانی است و ازمیر شکل ترکی آن. نام ترکی حدود ۱۹۳۰ در جهان جا افتاد.",
+    "en": "Smyrna is the old Greek name, and Izmir is its Turkish form. The world began to use the Turkish one around 1930.",
+    "es": "Smyrna es el antiguo nombre griego e İzmir es su forma turca. El mundo empezó a usar la forma turca hacia 1930.",
+    "tr": "Smyrna eski Yunanca addır; İzmir onun Türkçe biçimidir. Dünya Türkçe adı 1930 civarında kullanmaya başladı.",
+    "fr": "Smyrne est l'ancien nom grec, et Izmir sa forme turque. Le monde adopta la forme turque vers 1930.",
+    "id": "Smyrna adalah nama Yunani kuno, dan Izmir bentuk Turkinya. Dunia mulai memakai bentuk Turki sekitar 1930."
+   },
+   "more": {
+    "ar": "تنسب الروايات القديمة الشاعر هوميروس إليها. وهي اليوم ثالث أكبر مدن تركيا، وميناء كبير على بحر إيجة.",
+    "ur": "پرانی روایات شاعر ہومر کو اسی شہر کا بتاتی ہیں۔ آج یہ ترکی کا تیسرا بڑا شہر اور بحیرہ ایجیئن کی بڑی بندرگاہ ہے۔",
+    "fa": "روایت‌های کهن هومر شاعر را از این شهر می‌دانند. امروز سومین شهر بزرگ ترکیه و بندری مهم در دریای اژه است.",
+    "en": "Old traditions say that the poet Homer came from here. Today it is Turkey's third-largest city and a major port on the Aegean Sea.",
+    "es": "Antiguas tradiciones dicen que el poeta Homero era de aquí. Hoy es la tercera ciudad de Turquía y un gran puerto del mar Egeo.",
+    "tr": "Eski rivayetler şair Homeros'un buralı olduğunu söyler. Bugün Türkiye'nin üçüncü büyük şehri ve Ege'nin önemli bir limanıdır.",
+    "fr": "D'anciennes traditions y font naître le poète Homère. C'est aujourd'hui la troisième ville de Turquie et un grand port de la mer Égée.",
+    "id": "Tradisi lama menyebut penyair Homeros berasal dari sini. Kini kota ini terbesar ketiga di Turki dan pelabuhan besar di Laut Aegea."
+   },
+   "about": {
+    "ar": "إزمير",
+    "ur": "ازمیر",
+    "fa": "ازمیر",
+    "en": "Izmir",
+    "es": "İzmir",
+    "tr": "İzmir",
+    "fr": "Izmir",
+    "id": "Izmir"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "edessa-was",
+   "ask": "was",
+   "answer": "urfa",
+   "level": 2,
+   "era": "golden",
+   "source": "Q133118",
+   "fact": {
+    "ar": "أقام فيها الصليبيون أول إماراتهم في المشرق عام ١٠٩٨. واستعادها عماد الدين زنكي عام ١١٤٤.",
+    "ur": "1098ء میں صلیبیوں نے مشرق میں اپنی پہلی ریاست یہیں بنائی۔ 1144ء میں عماد الدین زنگی نے اسے واپس لیا۔",
+    "fa": "صلیبیان در ۱۰۹۸ نخستین دولت خود در شرق را آنجا برپا کردند. عمادالدین زنگی در ۱۱۴۴ آن را بازپس گرفت.",
+    "en": "The Crusaders set up their first state in the East there in 1098. Imad al-Din Zengi took the city back in 1144.",
+    "es": "Los cruzados fundaron allí su primer Estado en Oriente en 1098. Imad al-Din Zengi recuperó la ciudad en 1144.",
+    "tr": "Haçlılar 1098'de Doğu'daki ilk devletlerini orada kurdu. İmadeddin Zengi şehri 1144'te geri aldı.",
+    "fr": "Les croisés y fondèrent leur premier État en Orient en 1098. Imad al-Din Zengi reprit la ville en 1144.",
+    "id": "Tentara Salib mendirikan negara pertama mereka di Timur di sana pada 1098. Imaduddin Zengi merebutnya kembali pada 1144."
+   },
+   "more": {
+    "ar": "تربطها الروايات الشعبية بالنبي إبراهيم عليه السلام، ولا يصيد أهلها سمك بركتها. وأُضيف إلى اسمها لقب «شانلي»، أي المجيدة، عام ١٩٨٤.",
+    "ur": "مقامی روایت اسے حضرت ابراہیمؑ سے جوڑتی ہے، اور لوگ اس کے تالاب کی مچھلیاں نہیں پکڑتے۔ 1984ء میں نام کے ساتھ \"شانلی\" یعنی شاندار لگایا گیا۔",
+    "fa": "روایت‌های محلی آن را به حضرت ابراهیم پیوند می‌دهند و مردم ماهی‌های برکه‌اش را نمی‌گیرند. در ۱۹۸۴ لقب «شانلی»، یعنی پرافتخار، به نامش افزوده شد.",
+    "en": "Local tradition links it to the Prophet Ibrahim (Abraham), and nobody catches the fish in its sacred pool. In 1984 Turkey added Şanlı, \"glorious\", to its name.",
+    "es": "La tradición local la vincula al profeta Ibrahim (Abraham), y nadie pesca los peces de su estanque sagrado. En 1984 Turquía añadió a su nombre Şanlı, «gloriosa».",
+    "tr": "Yerel gelenek şehri Hz. İbrahim'le ilişkilendirir; Balıklıgöl'ün balıkları avlanmaz. 1984'te adına \"Şanlı\" eklendi.",
+    "fr": "La tradition locale la relie au prophète Ibrahim (Abraham), et personne ne pêche les poissons de son bassin sacré. En 1984, la Turquie ajouta Şanlı, « glorieuse », à son nom.",
+    "id": "Tradisi setempat mengaitkannya dengan Nabi Ibrahim, dan tak seorang pun menangkap ikan di kolam sucinya. Pada 1984 Turki menambahkan Şanlı, \"yang mulia\", pada namanya."
+   },
+   "about": {
+    "ar": "الرُّها",
+    "ur": "الرہا (ایڈیسا)",
+    "fa": "رُها (اِدِسا)",
+    "en": "Edessa (al-Ruha)",
+    "es": "Edesa (al-Ruha)",
+    "tr": "Edessa (er-Ruha)",
+    "fr": "Édesse (al-Ruha)",
+    "id": "Edessa (ar-Ruha)"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "adrianople-was",
+   "ask": "was",
+   "answer": "edirne",
+   "level": 2,
+   "era": "empires",
+   "source": "Q43387",
+   "fact": {
+    "ar": "سُمّيت على اسم الإمبراطور الروماني هادريان. وكانت عاصمة العثمانيين قبل إسطنبول.",
+    "ur": "یہ نام رومی شہنشاہ ہیڈریان پر تھا۔ استنبول سے پہلے یہ عثمانی دارالحکومت تھا۔",
+    "fa": "نامش از هادریان، امپراتور روم، بود. پیش از استانبول پایتخت عثمانیان بود.",
+    "en": "It was named after the Roman emperor Hadrian. It was the Ottoman capital before Istanbul.",
+    "es": "Llevaba el nombre del emperador romano Adriano. Fue la capital otomana antes que Estambul.",
+    "tr": "Adını Roma imparatoru Hadrianus'tan almıştı. İstanbul'dan önce Osmanlı başkentiydi.",
+    "fr": "Elle portait le nom de l'empereur romain Hadrien. Elle fut la capitale ottomane avant Istanbul.",
+    "id": "Namanya diambil dari kaisar Romawi Hadrianus. Kota ini ibu kota Utsmaniyah sebelum Istanbul."
+   },
+   "more": {
+    "ar": "واسم أدرنة نفسه مأخوذ من الاسم القديم. وتُقام قربها كل صيف مصارعة الزيت، وهي من أقدم الرياضات في تركيا.",
+    "ur": "\"ادرنہ\" خود اسی پرانے نام سے بنا ہے۔ ہر گرمیوں میں اس کے قریب تیل مل کر کشتی کا مقابلہ ہوتا ہے، جو ترکی کے قدیم ترین کھیلوں میں سے ہے۔",
+    "fa": "نام ادرنه خود از همان نام کهن آمده است. هر تابستان نزدیک آن کشتی روغنی برگزار می‌شود که از کهن‌ترین ورزش‌های ترکیه است.",
+    "en": "The name Edirne grew out of the old one. Every summer an oil-wrestling contest, one of Turkey's oldest sports, is held close to the city.",
+    "es": "El nombre Edirne surgió del antiguo. Cada verano se celebra cerca un torneo de lucha con aceite, uno de los deportes más antiguos de Turquía.",
+    "tr": "Edirne adı eskisinden türemiştir. Her yaz şehrin yakınında, Türkiye'nin en eski sporlarından olan Kırkpınar yağlı güreşleri yapılır.",
+    "fr": "Le nom Edirne vient de l'ancien. Chaque été, un tournoi de lutte à l'huile, l'un des plus vieux sports de Turquie, se tient près de la ville.",
+    "id": "Nama Edirne tumbuh dari nama lama itu. Setiap musim panas di dekatnya digelar gulat minyak, salah satu olahraga tertua di Turki."
+   },
+   "about": {
+    "ar": "أدريانوبل",
+    "ur": "ایڈریانوپل",
+    "fa": "آدریانوپل",
+    "en": "Adrianople",
+    "es": "Adrianópolis",
+    "tr": "Adrianopolis",
+    "fr": "Andrinople",
+    "id": "Adrianopel"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "cirta-was",
+   "ask": "was",
+   "answer": "constantine",
+   "level": 2,
+   "era": "early",
+   "source": "Q187346",
+   "fact": {
+    "ar": "كانت سيرتا عاصمة مملكة نوميديا. ثم سُمّيت على اسم الإمبراطور قسطنطين الذي أعاد بناءها.",
+    "ur": "سرتا مملکتِ نومیدیا کا دارالحکومت تھا۔ پھر اسے دوبارہ تعمیر کرنے والے شہنشاہ قسطنطین کا نام دیا گیا۔",
+    "fa": "سیرتا پایتخت پادشاهی نومیدیا بود. سپس نام امپراتور کنستانتین، که آن را بازساخت، بر آن نهاده شد.",
+    "en": "Cirta was the capital of the kingdom of Numidia. It was later renamed after the emperor Constantine, who had it rebuilt.",
+    "es": "Cirta fue la capital del reino de Numidia. Después recibió el nombre del emperador Constantino, que la hizo reconstruir.",
+    "tr": "Cirta, Numidya Krallığı'nın başkentiydi. Sonradan onu yeniden inşa ettiren imparator Konstantin'in adını aldı.",
+    "fr": "Cirta était la capitale du royaume de Numidie. Elle prit ensuite le nom de l'empereur Constantin, qui la fit rebâtir.",
+    "id": "Cirta adalah ibu kota kerajaan Numidia. Kemudian namanya diganti menurut kaisar Konstantinus yang membangunnya kembali."
+   },
+   "more": {
+    "ar": "تُعرف بمدينة الجسور المعلّقة لأنها تقوم على صخور فوق وادي الرمال. وفيها وُلد المصلح عبد الحميد بن باديس عام ١٨٨٩.",
+    "ur": "گہری گھاٹی کے اوپر چٹانوں پر بسے ہونے کی وجہ سے یہ پلوں کا شہر کہلاتا ہے۔ مصلح عبدالحمید بن بادیس 1889ء میں یہیں پیدا ہوئے۔",
+    "fa": "چون بر صخره‌هایی بر فراز دره‌ای ژرف ساخته شده، شهر پل‌ها نام گرفته است. عبدالحمید بن بادیس، اصلاح‌گر، در ۱۸۸۹ آنجا زاده شد.",
+    "en": "It stands on rocks above a deep gorge, and is known as the City of Bridges. The reformer Abdelhamid Ben Badis was born there in 1889.",
+    "es": "Se alza sobre rocas ante un profundo barranco y se la conoce como la ciudad de los puentes. El reformador Abdelhamid Ben Badis nació allí en 1889.",
+    "tr": "Derin bir vadinin üzerindeki kayalıklarda kuruludur ve Köprüler Şehri diye bilinir. Islahatçı Abdülhamid bin Badis 1889'da orada doğdu.",
+    "fr": "Bâtie sur des rochers au-dessus d'une gorge profonde, elle est appelée la ville des ponts. Le réformateur Abdelhamid Ben Badis y est né en 1889.",
+    "id": "Kota ini berdiri di atas tebing di tepi ngarai yang dalam dan dikenal sebagai Kota Jembatan. Tokoh pembaru Abdelhamid Ben Badis lahir di sana pada 1889."
+   },
+   "about": {
+    "ar": "سيرتا",
+    "ur": "سرتا",
+    "fa": "سیرتا",
+    "en": "Cirta",
+    "es": "Cirta",
+    "tr": "Cirta",
+    "fr": "Cirta",
+    "id": "Cirta"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "mogador-was",
+   "ask": "was",
+   "answer": "essaouira",
+   "level": 2,
+   "era": "empires",
+   "source": "Q216939",
+   "fact": {
+    "ar": "عرفها الأوروبيون باسم موغادور حتى ستينيات القرن العشرين. وقد بنى السلطان محمد بن عبد الله المدينة الحالية في ستينيات القرن الثامن عشر.",
+    "ur": "یورپی اسے 1960ء کی دہائی تک موگادور کہتے رہے۔ آج کا شہر سلطان محمد بن عبداللہ نے 1760ء کی دہائی میں بنوایا۔",
+    "fa": "اروپاییان تا دههٔ ۱۹۶۰ آن را موگادور می‌نامیدند. سلطان محمد بن عبدالله شهر کنونی را در دههٔ ۱۷۶۰ ساخت.",
+    "en": "Europeans called it Mogador until the 1960s. Sultan Muhammad ibn Abdallah built today's town in the 1760s.",
+    "es": "Los europeos la llamaron Mogador hasta la década de 1960. El sultán Muhammad ibn Abdallah construyó la ciudad actual en la década de 1760.",
+    "tr": "Avrupalılar 1960'lara kadar ona Mogador dedi. Bugünkü şehri Sultan Muhammed bin Abdullah 1760'larda kurdu.",
+    "fr": "Les Européens l'appelèrent Mogador jusque dans les années 1960. Le sultan Mohammed ben Abdallah bâtit la ville actuelle dans les années 1760.",
+    "id": "Orang Eropa menyebutnya Mogador hingga 1960-an. Sultan Muhammad bin Abdullah membangun kota yang sekarang pada 1760-an."
+   },
+   "more": {
+    "ar": "مدينتها القديمة وأسوارها على البحر من التراث العالمي. وتستضيف كل عام مهرجانًا لموسيقى كناوة.",
+    "ur": "اس کا پرانا شہر اور سمندر کنارے فصیلیں عالمی ورثہ ہیں۔ ہر سال یہاں گناوہ موسیقی کا میلہ ہوتا ہے۔",
+    "fa": "شهر کهن و باروهای کنار دریایش میراث جهانی‌اند. هر سال جشنوارهٔ موسیقی گناوه در آن برپا می‌شود.",
+    "en": "Its old town and sea walls are a World Heritage site. Every year it holds a festival of Gnawa music.",
+    "es": "Su casco antiguo y sus murallas frente al mar son Patrimonio Mundial. Cada año celebra un festival de música gnawa.",
+    "tr": "Eski şehri ve deniz surları Dünya Mirası'dır. Her yıl Gnawa müziği festivali düzenlenir.",
+    "fr": "Sa vieille ville et ses remparts sur la mer sont au patrimoine mondial. Chaque année s'y tient un festival de musique gnaoua.",
+    "id": "Kota tua dan tembok lautnya adalah Warisan Dunia. Setiap tahun digelar festival musik Gnawa."
+   },
+   "about": {
+    "ar": "موغادور",
+    "ur": "موگادور",
+    "fa": "موگادور",
+    "en": "Mogador",
+    "es": "Mogador",
+    "tr": "Mogador",
+    "fr": "Mogador",
+    "id": "Mogador"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "lyallpur-was",
+   "ask": "was",
+   "answer": "faisalabad",
+   "level": 2,
+   "era": "modern",
+   "source": "Q173985",
+   "fact": {
+    "ar": "سُمّيت على اسم الحاكم البريطاني جيمس لايل. وفي أواخر السبعينيات سُمّيت فيصل آباد تكريمًا للملك فيصل.",
+    "ur": "یہ برطانوی گورنر جیمز لائل کے نام پر تھا۔ 1970ء کی دہائی کے آخر میں شاہ فیصل کے اعزاز میں فیصل آباد نام رکھا گیا۔",
+    "fa": "نامش از جیمز لایال، فرماندار بریتانیایی، بود. در پایان دههٔ ۱۹۷۰ به احترام ملک فیصل، فیصل‌آباد نام گرفت.",
+    "en": "It was named after a British governor, James Lyall. In the late 1970s it was renamed in honour of King Faisal of Saudi Arabia.",
+    "es": "Llevaba el nombre de un gobernador británico, James Lyall. A finales de los setenta se rebautizó en honor del rey Faisal de Arabia Saudí.",
+    "tr": "Adını İngiliz vali James Lyall'dan almıştı. 1970'lerin sonunda Suudi Arabistan Kralı Faysal'ın onuruna yeniden adlandırıldı.",
+    "fr": "Elle portait le nom d'un gouverneur britannique, James Lyall. À la fin des années 1970, elle fut renommée en l'honneur du roi Fayçal d'Arabie saoudite.",
+    "id": "Namanya diambil dari gubernur Inggris, James Lyall. Pada akhir 1970-an diganti untuk menghormati Raja Faisal dari Arab Saudi."
+   },
+   "more": {
+    "ar": "في وسطها برج ساعة تتفرع منه ثمانية أسواق. وهي قلب صناعة النسيج في باكستان.",
+    "ur": "اس کے بیچ میں گھنٹہ گھر ہے جس سے آٹھ بازار نکلتے ہیں۔ یہ پاکستان کی کپڑے کی صنعت کا مرکز ہے۔",
+    "fa": "در مرکزش برج ساعتی است که هشت بازار از آن جدا می‌شوند. این شهر قلب صنعت پارچهٔ پاکستان است.",
+    "en": "Eight markets spread out from the clock tower at its centre. It is the heart of Pakistan's textile industry.",
+    "es": "Ocho mercados parten de la torre del reloj de su centro. Es el corazón de la industria textil de Pakistán.",
+    "tr": "Merkezindeki saat kulesinden sekiz çarşı açılır. Pakistan'ın tekstil sanayisinin kalbidir.",
+    "fr": "Huit marchés rayonnent autour de la tour de l'horloge, en son centre. C'est le cœur de l'industrie textile du Pakistan.",
+    "id": "Delapan pasar menyebar dari menara jam di pusatnya. Kota ini jantung industri tekstil Pakistan."
+   },
+   "about": {
+    "ar": "ليالبور",
+    "ur": "لائل پور",
+    "fa": "لایال‌پور",
+    "en": "Lyallpur",
+    "es": "Lyallpur",
+    "tr": "Lyallpur",
+    "fr": "Lyallpur",
+    "id": "Lyallpur"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "fortlamy-was",
+   "ask": "was",
+   "answer": "ndjamena",
+   "level": 2,
+   "kids": false,
+   "era": "modern",
+   "source": "Q3659",
+   "fact": {
+    "ar": "أسسها الفرنسيون عام ١٩٠٠ وسمّوها على اسم ضابط قُتل في معركة قريبة. وغيّرت تشاد الاسم عام ١٩٧٣.",
+    "ur": "فرانسیسیوں نے 1900ء میں اسے بسایا اور قریبی جنگ میں مارے گئے ایک افسر کا نام دیا۔ 1973ء میں چاڈ نے نام بدل دیا۔",
+    "fa": "فرانسوی‌ها در ۱۹۰۰ آن را ساختند و نام افسری را که در نبردی نزدیک آنجا کشته شده بود بر آن نهادند. چاد در ۱۹۷۳ نامش را عوض کرد.",
+    "en": "The French founded it in 1900 and named it after an officer killed in a battle nearby. Chad changed the name in 1973.",
+    "es": "Los franceses la fundaron en 1900 y le dieron el nombre de un oficial muerto en una batalla cercana. Chad cambió el nombre en 1973.",
+    "tr": "Fransızlar 1900'de kurdu ve yakındaki bir savaşta ölen bir subayın adını verdi. Çad adı 1973'te değiştirdi.",
+    "fr": "Les Français la fondèrent en 1900 et lui donnèrent le nom d'un officier tué dans une bataille voisine. Le Tchad changea ce nom en 1973.",
+    "id": "Prancis mendirikannya pada 1900 dan menamainya menurut perwira yang tewas dalam pertempuran di dekatnya. Chad mengganti namanya pada 1973."
+   },
+   "more": {
+    "ar": "الاسم الجديد من العربية المحلية، ومعناه مكان الراحة. والعربية لغة رسمية في تشاد إلى جانب الفرنسية.",
+    "ur": "نیا نام مقامی عربی سے ہے اور اس کا مطلب آرام کی جگہ ہے۔ چاڈ میں فرانسیسی کے ساتھ عربی بھی سرکاری زبان ہے۔",
+    "fa": "نام تازه از عربی محلی است و معنایش جای آسودن. عربی در کنار فرانسوی زبان رسمی چاد است.",
+    "en": "The new name comes from local Arabic, and means a place of rest. Arabic is an official language of Chad, along with French.",
+    "es": "El nuevo nombre viene del árabe local y significa lugar de descanso. El árabe es lengua oficial de Chad, junto con el francés.",
+    "tr": "Yeni ad yerel Arapçadan gelir ve dinlenme yeri demektir. Arapça, Fransızcayla birlikte Çad'ın resmî dilidir.",
+    "fr": "Le nouveau nom vient de l'arabe local et signifie lieu de repos. L'arabe est langue officielle du Tchad, avec le français.",
+    "id": "Nama barunya dari bahasa Arab setempat dan berarti tempat beristirahat. Bahasa Arab adalah bahasa resmi Chad, bersama bahasa Prancis."
+   },
+   "about": {
+    "ar": "فور لامي",
+    "ur": "فورٹ لامی",
+    "fa": "فور لامی",
+    "en": "Fort-Lamy",
+    "es": "Fort-Lamy",
+    "tr": "Fort-Lamy",
+    "fr": "Fort-Lamy",
+    "id": "Fort-Lamy"
+   },
+   "not": []
+  },
+  {
+   "id": "tripoli-before",
+   "ask": "before",
+   "answer": "tripoli",
+   "level": 3,
+   "era": "early",
+   "source": "Q3579",
+   "fact": {
+    "ar": "كانت أويا واحدة من ثلاث مدن مع صبراتة ولبدة الكبرى. ومن «المدن الثلاث» باليونانية جاء اسم طرابلس.",
+    "ur": "اویا، صبراتہ اور لبدہ کے ساتھ تین شہروں میں سے ایک تھا۔ یونانی میں \"تین شہر\" سے طرابلس کا نام بنا۔",
+    "fa": "اویا در کنار صبراته و لبده یکی از سه شهر بود. نام طرابلس از «سه شهر» در زبان یونانی آمده است.",
+    "en": "Oea was one of three cities, with Sabratha and Leptis Magna. The name Tripoli comes from the Greek for \"three cities\".",
+    "es": "Oea era una de tres ciudades, con Sabratha y Leptis Magna. El nombre Trípoli viene del griego «tres ciudades».",
+    "tr": "Oea, Sabratha ve Leptis Magna ile birlikte üç şehirden biriydi. Trablus adı Yunanca \"üç şehir\"den gelir.",
+    "fr": "Oea était l'une de trois villes, avec Sabratha et Leptis Magna. Le nom Tripoli vient du grec « trois villes ».",
+    "id": "Oea adalah satu dari tiga kota, bersama Sabratha dan Leptis Magna. Nama Tripoli berasal dari bahasa Yunani \"tiga kota\"."
+   },
+   "more": {
+    "ar": "يسمّيها العرب طرابلس الغرب تمييزًا لها عن طرابلس الشام في لبنان. ولا يزال قوس ماركوس أوريليوس قائمًا في مدينتها القديمة.",
+    "ur": "عرب اسے لبنان کے طرابلس سے الگ کرنے کے لیے \"طرابلس الغرب\" کہتے ہیں۔ پرانے شہر میں مارکس اوریلیئس کی محراب آج بھی کھڑی ہے۔",
+    "fa": "عرب‌ها آن را طرابلس غرب می‌خوانند تا با طرابلس لبنان اشتباه نشود. طاق مارکوس اورلیوس هنوز در شهر کهن برپاست.",
+    "en": "Arabs call it Tripoli of the West, to tell it apart from the Tripoli in Lebanon. The arch of Marcus Aurelius still stands in its old town.",
+    "es": "Los árabes la llaman Trípoli de Occidente, para distinguirla de la del Líbano. El arco de Marco Aurelio sigue en pie en su ciudad vieja.",
+    "tr": "Araplar, Lübnan'daki Trablus'tan ayırmak için ona Batı Trablus'u der. Marcus Aurelius Kemeri eski şehirde hâlâ ayaktadır.",
+    "fr": "Les Arabes l'appellent Tripoli de l'Ouest, pour la distinguer de celle du Liban. L'arc de Marc Aurèle se dresse encore dans la vieille ville.",
+    "id": "Orang Arab menyebutnya Tripoli Barat untuk membedakannya dari Tripoli di Lebanon. Gapura Marcus Aurelius masih berdiri di kota tuanya."
+   },
+   "about": {
+    "ar": "طرابلس الغرب",
+    "ur": "طرابلس",
+    "fa": "طرابلس (لیبی)",
+    "en": "Tripoli (Libya)",
+    "es": "Trípoli (Libia)",
+    "tr": "Trablusgarp",
+    "fr": "Tripoli (Libye)",
+    "id": "Tripoli (Libya)"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "algiers-before",
+   "ask": "before",
+   "answer": "algiers",
+   "level": 3,
+   "era": "golden",
+   "source": "Q3561",
+   "fact": {
+    "ar": "كانت إيكوزيوم ميناءً في العهد الروماني. وعلى أنقاضها أسس بلكين بن زيري المدينة الحالية في القرن العاشر.",
+    "ur": "اکوسیم رومی دور کی بندرگاہ تھی۔ دسویں صدی میں بلکین بن زیری نے اس کے کھنڈروں پر آج کا شہر بسایا۔",
+    "fa": "ایکوسیوم در روزگار روم بندر بود. بلکین بن زیری در سدهٔ دهم شهر کنونی را بر ویرانه‌هایش ساخت.",
+    "en": "Icosium was a port in Roman times. Buluggin ibn Ziri founded today's city on its ruins in the 10th century.",
+    "es": "Icosium era un puerto en época romana. Buluggin ibn Ziri fundó la ciudad actual sobre sus ruinas en el siglo X.",
+    "tr": "Icosium, Roma döneminde bir limandı. Bugünkü şehri 10. yüzyılda onun kalıntıları üzerine Buluggin bin Ziri kurdu.",
+    "fr": "Icosium était un port à l'époque romaine. Bologhine ibn Ziri fonda la ville actuelle sur ses ruines au Xe siècle.",
+    "id": "Icosium adalah pelabuhan pada zaman Romawi. Buluggin bin Ziri mendirikan kota sekarang di atas reruntuhannya pada abad ke-10."
+   },
+   "more": {
+    "ar": "سُمّيت الجزائر نسبة إلى جزر صغيرة كانت أمام شاطئها، ثم وُصلت باليابسة. ومن اسم المدينة أخذ البلد كله اسمه.",
+    "ur": "\"الجزائر\" یعنی جزیرے، ان چھوٹے جزیروں کی وجہ سے جو ساحل کے سامنے تھے اور بعد میں خشکی سے جوڑ دیے گئے۔ پورے ملک کا نام اسی شہر سے ہے۔",
+    "fa": "«الجزایر» یعنی جزیره‌ها، به سبب جزیره‌های کوچکی که روبه‌روی ساحل بود و بعد به خشکی پیوست. نام کشور از همین شهر آمده است.",
+    "en": "Its Arabic name, al-Jaza'ir, means the islands, after small ones off the shore that were later joined to the land. The whole country is named after the city.",
+    "es": "Su nombre árabe, al-Yazair, significa las islas, por unos islotes frente a la costa que luego se unieron a tierra. Todo el país lleva el nombre de la ciudad.",
+    "tr": "Arapça adı el-Cezâir, \"adalar\" demektir; kıyıdaki küçük adalar sonradan karaya bağlandı. Bütün ülke adını bu şehirden alır.",
+    "fr": "Son nom arabe, al-Jaza'ir, signifie les îles, à cause d'îlots plus tard reliés à la terre. Tout le pays porte le nom de la ville.",
+    "id": "Nama Arabnya, al-Jaza'ir, berarti pulau-pulau, karena pulau kecil di lepas pantainya yang kemudian disambung ke daratan. Seluruh negara dinamai dari kota ini."
+   },
+   "about": {
+    "ar": "الجزائر العاصمة",
+    "ur": "الجزائر شہر",
+    "fa": "الجزیره",
+    "en": "Algiers",
+    "es": "Argel",
+    "tr": "Cezayir (şehir)",
+    "fr": "Alger",
+    "id": "Aljir"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "aleppo-before",
+   "ask": "before",
+   "answer": "aleppo",
+   "level": 3,
+   "era": "early",
+   "source": "Q41183",
+   "fact": {
+    "ar": "سمّاها السلوقيون، خلفاء الإسكندر، على اسم مدينة في مقدونيا. ثم عاد اسمها الأقدم: حلب.",
+    "ur": "سکندر کے جانشین سلوقیوں نے اسے مقدونیہ کے ایک شہر کا نام دیا۔ پھر اس کا پرانا نام حلب لوٹ آیا۔",
+    "fa": "سلوکیان، جانشینان اسکندر، نام شهری در مقدونیه را بر آن نهادند. سپس نام کهن‌ترش، حلب، بازگشت.",
+    "en": "The Seleucids, who came after Alexander, named it after a city in Macedonia. Its older name, Halab, came back.",
+    "es": "Los seléucidas, sucesores de Alejandro, le dieron el nombre de una ciudad de Macedonia. Después volvió su nombre más antiguo, Halab.",
+    "tr": "İskender'in ardından gelen Selevkoslar ona Makedonya'daki bir şehrin adını verdi. Sonra daha eski adı Halep geri döndü.",
+    "fr": "Les Séleucides, successeurs d'Alexandre, lui donnèrent le nom d'une ville de Macédoine. Puis son nom plus ancien, Halab, revint.",
+    "id": "Dinasti Seleukia, penerus Aleksander, menamainya menurut sebuah kota di Makedonia. Lalu nama yang lebih tua, Halab, kembali."
+   },
+   "more": {
+    "ar": "ورد اسم حلب في ألواح طينية عمرها أكثر من أربعة آلاف عام. وهي من أقدم مدن العالم المأهولة إلى اليوم.",
+    "ur": "حلب کا نام چار ہزار سال سے زیادہ پرانی مٹی کی تختیوں پر ملتا ہے۔ یہ دنیا کے ان قدیم ترین شہروں میں سے ہے جو آج بھی آباد ہیں۔",
+    "fa": "نام حلب بر لوح‌های گلی بیش از چهار هزار ساله آمده است. این شهر از کهن‌ترین شهرهای هنوز زندهٔ جهان است.",
+    "en": "Halab appears on clay tablets more than four thousand years old. It is one of the oldest cities in the world that people still live in.",
+    "es": "Halab aparece en tablillas de arcilla de más de cuatro mil años. Es una de las ciudades habitadas más antiguas del mundo.",
+    "tr": "Halep adı dört bin yıldan eski kil tabletlerde geçer. Dünyada hâlâ yaşanan en eski şehirlerden biridir.",
+    "fr": "Halab figure sur des tablettes d'argile de plus de quatre mille ans. C'est l'une des plus anciennes villes encore habitées du monde.",
+    "id": "Halab tercantum pada lempeng tanah liat berusia lebih dari empat ribu tahun. Kota ini termasuk kota tertua di dunia yang masih dihuni."
+   },
+   "about": {
+    "ar": "حلب",
+    "ur": "حلب",
+    "fa": "حلب",
+    "en": "Aleppo",
+    "es": "Alepo",
+    "tr": "Halep",
+    "fr": "Alep",
+    "id": "Aleppo"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "amid-was",
+   "ask": "was",
+   "answer": "diyarbakir",
+   "level": 3,
+   "era": "golden",
+   "source": "Q83387",
+   "fact": {
+    "ar": "كانت ديار بكر اسم المنطقة، نسبة إلى قبيلة بكر، والمدينة اسمها آمد. ثم أخذت المدينة اسم المنطقة.",
+    "ur": "دیار بکر علاقے کا نام تھا، قبیلہ بکر کی نسبت سے، اور شہر آمد کہلاتا تھا۔ بعد میں شہر نے علاقے کا نام لے لیا۔",
+    "fa": "دیاربکر نام منطقه بود، منسوب به قبیلهٔ بکر، و شهر آمِد نام داشت. بعدها نام منطقه بر شهر ماند.",
+    "en": "Diyar Bakr, \"land of the Bakr tribe\", was the name of the region, and the city was Amid. Later the city took the region's name.",
+    "es": "Diyar Bakr, «tierra de la tribu Bakr», era el nombre de la región, y la ciudad era Amid. Luego la ciudad tomó el nombre de la región.",
+    "tr": "Diyar-ı Bekir, \"Bekir kabilesinin yurdu\", bölgenin adıydı; şehre Amid denirdi. Sonra şehir bölgenin adını aldı.",
+    "fr": "Diyar Bakr, « pays de la tribu Bakr », désignait la région, et la ville s'appelait Amid. Plus tard, la ville prit le nom de la région.",
+    "id": "Diyar Bakr, \"negeri suku Bakr\", adalah nama wilayahnya, sedangkan kotanya bernama Amid. Kemudian kota itu memakai nama wilayahnya."
+   },
+   "more": {
+    "ar": "أسوارها من البازلت الأسود تمتد نحو ستة كيلومترات، وهي من التراث العالمي. وجامعها الكبير من أقدم جوامع الأناضول.",
+    "ur": "سیاہ بسالٹ پتھر کی فصیل تقریباً چھ کلومیٹر لمبی اور عالمی ورثہ ہے۔ اس کی جامع مسجد اناطولیہ کی قدیم ترین مسجدوں میں سے ہے۔",
+    "fa": "باروی بازالت سیاهش نزدیک شش کیلومتر درازا دارد و میراث جهانی است. مسجد جامعش از کهن‌ترین مسجدهای آناتولی است.",
+    "en": "Its walls of black basalt run for almost six kilometres and are a World Heritage site. Its Great Mosque is one of the oldest in Anatolia.",
+    "es": "Sus murallas de basalto negro miden casi seis kilómetros y son Patrimonio Mundial. Su Gran Mezquita es una de las más antiguas de Anatolia.",
+    "tr": "Siyah bazalttan surları yaklaşık altı kilometre uzunluğundadır ve Dünya Mirası'dır. Ulu Camii Anadolu'nun en eskilerindendir.",
+    "fr": "Ses murailles de basalte noir courent sur près de six kilomètres et sont au patrimoine mondial. Sa Grande Mosquée est l'une des plus anciennes d'Anatolie.",
+    "id": "Tembok basal hitamnya sepanjang hampir enam kilometer dan menjadi Warisan Dunia. Masjid Agungnya termasuk yang tertua di Anatolia."
+   },
+   "about": {
+    "ar": "آمِد",
+    "ur": "آمد",
+    "fa": "آمِد",
+    "en": "Amid (Amida)",
+    "es": "Amid (Amida)",
+    "tr": "Amid",
+    "fr": "Amid (Amida)",
+    "id": "Amid (Amida)"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "shash-was",
+   "ask": "was",
+   "answer": "tashkent",
+   "level": 3,
+   "era": "golden",
+   "source": "Q269",
+   "fact": {
+    "ar": "سمّى الجغرافيون العرب المدينة ومنطقتها الشاش. أما اسم طشقند فتركي الأصل، ومعناه مدينة الحجر.",
+    "ur": "عرب جغرافیہ دان شہر اور علاقے کو \"الشاش\" کہتے تھے۔ تاشقند ترکی نام ہے جس کا مطلب پتھر کا شہر ہے۔",
+    "fa": "جغرافی‌دانان مسلمان شهر و پیرامونش را چاچ یا شاش می‌نامیدند. تاشکند نامی ترکی است به معنای شهر سنگ.",
+    "en": "Arab geographers called the city and its region al-Shash. The name Tashkent is Turkic, and means \"stone city\".",
+    "es": "Los geógrafos árabes llamaban al-Shash a la ciudad y su región. El nombre Taskent es túrquico y significa «ciudad de piedra».",
+    "tr": "Arap coğrafyacılar şehre ve bölgesine Şaş derdi. Taşkent adı Türkçedir ve \"taş şehir\" anlamına gelir.",
+    "fr": "Les géographes arabes appelaient al-Chach la ville et sa région. Le nom Tachkent est turc et signifie « ville de pierre ».",
+    "id": "Para ahli geografi Arab menyebut kota dan wilayahnya asy-Syasy. Nama Tashkent berasal dari bahasa Turkik dan berarti \"kota batu\"."
+   },
+   "more": {
+    "ar": "يُنسب إليها الفقيه الشافعي القفّال الشاشي من القرن العاشر. وفيها مصحف قديم جدًا تنسبه الروايات إلى الخليفة عثمان.",
+    "ur": "دسویں صدی کے شافعی فقیہ القفال الشاشی اسی سے منسوب ہیں۔ یہاں ایک بہت پرانا مصحف ہے جسے روایت حضرت عثمانؓ سے جوڑتی ہے۔",
+    "fa": "قفال شاشی، فقیه شافعی سدهٔ دهم، منسوب به این شهر است. قرآنی بسیار کهن در آن نگهداری می‌شود که به روایت، از خلیفه عثمان است.",
+    "en": "Al-Qaffal al-Shashi, a jurist of the 10th century, takes his name from it. The city keeps a very old Qur'an that tradition links to Caliph Uthman.",
+    "es": "Al-Qaffal al-Shashi, jurista del siglo X, toma de ella su nombre. La ciudad guarda un Corán muy antiguo que la tradición vincula al califa Uthman.",
+    "tr": "10. yüzyıl fakihi Kaffâl eş-Şâşî adını buradan alır. Şehirde, geleneğin Halife Osman'la ilişkilendirdiği çok eski bir mushaf saklanır.",
+    "fr": "Al-Qaffal al-Chachi, juriste du Xe siècle, en tire son nom. La ville conserve un très ancien Coran que la tradition relie au calife Othman.",
+    "id": "Al-Qaffal asy-Syasyi, ahli fikih abad ke-10, mengambil namanya dari kota ini. Di sini tersimpan mushaf sangat tua yang menurut tradisi terkait Khalifah Utsman."
+   },
+   "about": {
+    "ar": "الشاش",
+    "ur": "شاش (چاچ)",
+    "fa": "چاچ (شاش)",
+    "en": "al-Shash (Chach)",
+    "es": "al-Shash (Chach)",
+    "tr": "Şaş (Çaç)",
+    "fr": "al-Chach (Tchatch)",
+    "id": "asy-Syasy (Chach)"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "dhaka-before",
+   "ask": "before",
+   "answer": "dhaka",
+   "level": 3,
+   "era": "empires",
+   "source": "Q1354",
+   "fact": {
+    "ar": "جعلها المغول عاصمة البنغال نحو عام ١٦١٠، وسمّوها على اسم الإمبراطور جهانكير.",
+    "ur": "مغلوں نے تقریباً 1610ء میں اسے بنگال کا دارالحکومت بنایا اور شہنشاہ جہانگیر کا نام دیا۔",
+    "fa": "گورکانیان حدود ۱۶۱۰ آن را پایتخت بنگال کردند و نام امپراتور جهانگیر را بر آن نهادند.",
+    "en": "The Mughals made it the capital of Bengal around 1610, and named it after Emperor Jahangir.",
+    "es": "Los mogoles la hicieron capital de Bengala hacia 1610 y le dieron el nombre del emperador Jahangir.",
+    "tr": "Babürlüler 1610 civarında onu Bengal'in başkenti yaptı ve İmparator Cihangir'in adını verdi.",
+    "fr": "Les Moghols en firent la capitale du Bengale vers 1610 et lui donnèrent le nom de l'empereur Jahangir.",
+    "id": "Dinasti Mughal menjadikannya ibu kota Benggala sekitar 1610 dan menamainya menurut Kaisar Jahangir."
+   },
+   "more": {
+    "ar": "اشتهر قماش الموسلين المنسوج فيها في أنحاء العالم لرقته. وتُلقّب اليوم بمدينة المساجد.",
+    "ur": "یہاں بُنی جانے والی ململ اپنی نفاست کے لیے دنیا بھر میں مشہور تھی۔ آج اسے مسجدوں کا شہر کہا جاتا ہے۔",
+    "fa": "پارچهٔ ململ آن به نازکی در سراسر جهان نامدار بود. امروز آن را شهر مسجدها می‌خوانند.",
+    "en": "The muslin woven there was so fine that it was famous across the world. Today it is known as the City of Mosques.",
+    "es": "La muselina que se tejía allí era tan fina que era famosa en todo el mundo. Hoy se la conoce como la ciudad de las mezquitas.",
+    "tr": "Orada dokunan muslin, inceliğiyle bütün dünyada ünlüydü. Bugün Camiler Şehri diye bilinir.",
+    "fr": "La mousseline qu'on y tissait était si fine qu'elle était célèbre dans le monde entier. On l'appelle aujourd'hui la ville des mosquées.",
+    "id": "Kain muslin yang ditenun di sana begitu halus hingga terkenal di seluruh dunia. Kini kota ini dijuluki Kota Masjid."
+   },
+   "about": {
+    "ar": "دكا",
+    "ur": "ڈھاکہ",
+    "fa": "داکا",
+    "en": "Dhaka",
+    "es": "Daca",
+    "tr": "Dakka",
+    "fr": "Dacca",
+    "id": "Dhaka"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "bishkek-before",
+   "ask": "before",
+   "answer": "bishkek",
+   "level": 3,
+   "era": "modern",
+   "source": "Q9361",
+   "fact": {
+    "ar": "سمّاها السوفييت عام ١٩٢٦ على اسم القائد العسكري ميخائيل فرونزي المولود فيها. وتغيّر الاسم عام ١٩٩١.",
+    "ur": "سوویت حکومت نے 1926ء میں یہاں پیدا ہونے والے فوجی رہنما میخائل فرونزے کا نام دیا۔ 1991ء میں نام بدل گیا۔",
+    "fa": "شوروی در ۱۹۲۶ نام میخائیل فرونزه، فرماندهٔ زادهٔ این شهر، را بر آن نهاد. در ۱۹۹۱ نامش عوض شد.",
+    "en": "The Soviets named it in 1926 after Mikhail Frunze, a military leader born there. The name was changed in 1991.",
+    "es": "Los soviéticos la llamaron así en 1926 por Mijaíl Frunze, un jefe militar nacido allí. El nombre cambió en 1991.",
+    "tr": "Sovyetler 1926'da orada doğan komutan Mihail Frunze'nin adını verdi. Ad 1991'de değişti.",
+    "fr": "Les Soviétiques lui donnèrent en 1926 le nom de Mikhaïl Frounze, un chef militaire né sur place. Le nom changea en 1991.",
+    "id": "Soviet menamainya pada 1926 menurut Mikhail Frunze, pemimpin militer yang lahir di sana. Namanya diganti pada 1991."
+   },
+   "more": {
+    "ar": "كان اسمها قبل العهد السوفييتي بيشبيك، وهو قريب من اسمها اليوم. ولا يزال رمز مطارها FRU من الاسم السوفييتي.",
+    "ur": "سوویت دور سے پہلے اس کا نام پشپیک تھا، جو آج کے نام سے ملتا ہے۔ ہوائی اڈے کا کوڈ FRU آج بھی سوویت نام سے ہے۔",
+    "fa": "پیش از شوروی پیشپک نام داشت که به نام امروزش نزدیک است. کد فرودگاهش هنوز FRU است، از نام شوروی.",
+    "en": "Before that it was called Pishpek, which is close to today's name. The airport's code is still FRU, from the Soviet name.",
+    "es": "Antes se llamaba Pishpek, parecido al nombre actual. El código del aeropuerto sigue siendo FRU, por el nombre soviético.",
+    "tr": "Ondan önceki adı bugünküne yakın olan Pişpek'ti. Havalimanının kodu Sovyet adından kalma FRU'dur.",
+    "fr": "Avant cela, elle s'appelait Pichpek, proche du nom actuel. Le code de l'aéroport est toujours FRU, d'après le nom soviétique.",
+    "id": "Sebelumnya kota ini bernama Pishpek, mirip nama sekarang. Kode bandaranya masih FRU, dari nama Soviet."
+   },
+   "about": {
+    "ar": "بيشكك",
+    "ur": "بشکیک",
+    "fa": "بیشکک",
+    "en": "Bishkek",
+    "es": "Biskek",
+    "tr": "Bişkek",
+    "fr": "Bichkek",
+    "id": "Bishkek"
+   },
+   "not": [],
+   "kids": true
+  },
+  {
+   "id": "bathurst-was",
+   "ask": "was",
+   "answer": "banjul",
+   "level": 3,
+   "kids": false,
+   "era": "modern",
+   "source": "Q3726",
+   "fact": {
+    "ar": "أسسها البريطانيون عام ١٨١٦ لمنع سفن تجارة الرقيق في نهر غامبيا. وتغيّر اسمها عام ١٩٧٣.",
+    "ur": "برطانیہ نے 1816ء میں دریائے گیمبیا پر غلاموں کے جہاز روکنے کے لیے اسے بسایا۔ 1973ء میں نام بدلا گیا۔",
+    "fa": "بریتانیا در ۱۸۱۶ آن را ساخت تا راه کشتی‌های برده‌فروشان را در رود گامبیا ببندد. نامش در ۱۹۷۳ عوض شد.",
+    "en": "The British founded it in 1816 to stop slave ships on the River Gambia. It was renamed in 1973.",
+    "es": "Los británicos la fundaron en 1816 para frenar los barcos de esclavos en el río Gambia. Cambió de nombre en 1973.",
+    "tr": "İngilizler 1816'da Gambiya Nehri'ndeki köle gemilerini durdurmak için kurdu. Adı 1973'te değişti.",
+    "fr": "Les Britanniques la fondèrent en 1816 pour arrêter les navires négriers sur le fleuve Gambie. Elle changea de nom en 1973.",
+    "id": "Inggris mendirikannya pada 1816 untuk menghentikan kapal budak di Sungai Gambia. Namanya diganti pada 1973."
+   },
+   "more": {
+    "ar": "تقع على جزيرة عند مصبّ النهر في المحيط الأطلسي. وأكثر من تسعة من كل عشرة من سكان غامبيا مسلمون.",
+    "ur": "یہ اس جزیرے پر ہے جہاں دریا بحرِ اوقیانوس میں گرتا ہے۔ گیمبیا کے ہر دس میں سے نو سے زیادہ لوگ مسلمان ہیں۔",
+    "fa": "بر جزیره‌ای است که رود آنجا به اقیانوس اطلس می‌ریزد. بیش از نُه نفر از هر ده نفر مردم گامبیا مسلمان‌اند.",
+    "en": "It stands on an island where the river meets the Atlantic. More than nine in ten people in the Gambia are Muslims.",
+    "es": "Está en una isla donde el río se une al Atlántico. Más de nueve de cada diez gambianos son musulmanes.",
+    "tr": "Nehrin Atlas Okyanusu'na kavuştuğu bir adadadır. Gambiya'da her on kişiden dokuzundan fazlası Müslümandır.",
+    "fr": "Elle se trouve sur une île, là où le fleuve rejoint l'Atlantique. Plus de neuf Gambiens sur dix sont musulmans.",
+    "id": "Kota ini berada di pulau tempat sungai bertemu Atlantik. Lebih dari sembilan dari sepuluh warga Gambia beragama Islam."
+   },
+   "about": {
+    "ar": "باثورست",
+    "ur": "باتھرسٹ",
+    "fa": "باتهرست",
+    "en": "Bathurst",
+    "es": "Bathurst",
+    "tr": "Bathurst",
+    "fr": "Bathurst",
+    "id": "Bathurst"
+   },
+   "not": []
+  },
+  {
+   "id": "stalinabad-was",
+   "ask": "was",
+   "answer": "dushanbe",
+   "level": 3,
+   "era": "modern",
+   "source": "Q9365",
+   "fact": {
+    "ar": "حملت اسم ستالين من عام ١٩٢٩ إلى ١٩٦١، ثم عاد إليها اسمها السابق.",
+    "ur": "1929ء سے 1961ء تک اس کا نام اسٹالن پر رہا، پھر پہلے والا نام لوٹ آیا۔",
+    "fa": "از ۱۹۲۹ تا ۱۹۶۱ نام استالین را بر خود داشت و سپس نام پیشین بازگشت.",
+    "en": "It carried Stalin's name from 1929 to 1961. Then its earlier name came back.",
+    "es": "Llevó el nombre de Stalin de 1929 a 1961. Después volvió su nombre anterior.",
+    "tr": "1929'dan 1961'e kadar Stalin'in adını taşıdı. Sonra önceki adı geri geldi.",
+    "fr": "Elle porta le nom de Staline de 1929 à 1961. Puis son nom précédent revint.",
+    "id": "Kota ini memakai nama Stalin dari 1929 hingga 1961. Lalu nama sebelumnya kembali."
+   },
+   "more": {
+    "ar": "معنى دوشنبه بالطاجيكية يوم الاثنين، لأن سوقها كانت تُقام فيه. وكانت قرية قبل أن تصير عاصمة طاجيكستان.",
+    "ur": "تاجک زبان میں \"دوشنبہ\" پیر کے دن کو کہتے ہیں، کیونکہ یہاں اسی دن بازار لگتا تھا۔ تاجکستان کا دارالحکومت بننے سے پہلے یہ گاؤں تھا۔",
+    "fa": "نامش همان روز دوشنبه است، چون بازار هفتگی‌اش آن روز برپا می‌شد. پیش از آن‌که پایتخت تاجیکستان شود روستا بود.",
+    "en": "Dushanbe means Monday in Tajik, because its market was held on that day. It was a village before it became the capital of Tajikistan.",
+    "es": "Dusambé significa lunes en tayiko, porque ese día había mercado. Era una aldea antes de ser la capital de Tayikistán.",
+    "tr": "Duşanbe, Tacikçede pazartesi demektir; çünkü pazarı o gün kurulurdu. Tacikistan'ın başkenti olmadan önce bir köydü.",
+    "fr": "Douchanbé signifie lundi en tadjik, car son marché se tenait ce jour-là. C'était un village avant de devenir la capitale du Tadjikistan.",
+    "id": "Dushanbe berarti Senin dalam bahasa Tajik, karena pasarnya digelar pada hari itu. Dulu desa kecil sebelum menjadi ibu kota Tajikistan."
+   },
+   "about": {
+    "ar": "ستالين آباد",
+    "ur": "اسٹالن آباد",
+    "fa": "استالین‌آباد",
+    "en": "Stalinabad",
+    "es": "Stalinabad",
+    "tr": "Stalinabad",
+    "fr": "Stalinabad",
+    "id": "Stalinabad"
+   },
+   "not": [],
+   "kids": true
   }
  ]
 }

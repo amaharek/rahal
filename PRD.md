@@ -355,14 +355,17 @@ An iPhone app and an Android app with every MVP feature, in all 8 languages. The
 
 <a id="r-42"></a>
 **R-42 · Three questions a day about our cities and history** · *Phase 5c*
-Such as: which city was Salah al-Din born in? Everyone gets the same three: one easy, one medium, one harder. They cover Arab and Muslim history and geography from the dawn of Islam to today. There is no timer.
+Such as: which city was Salah al-Din born in? Everyone in the same age group gets the same three. They cover Arab and Muslim history and geography from the dawn of Islam to today. There is no timer.
 
+- Before the first question we ask for an age group, never a birth date: under 12, 12 to 17, or 18 and older. It is asked once and can be changed in the settings. Once a day's questions are begun they stay, so a new age gives no new tries.
+- Under 12: two easy ones and a medium one, without killing, slavery and the like. 12 to 17: one easy, two medium. 18 and older: easy, medium, then harder.
 - Four cities to choose from and two tries. A wrong city is pinned on the map, with the distance and direction to the right one.
-- After each question the map shows the city, its country today and one fact. Every question has a "report a mistake" link.
+- Some ask about old and new names, both ways: which city used to be called Yathrib, and what was Istanbul called before? A wrong old name says which city it belongs to.
+- After each question the map shows the city, its country today, one fact, and a short "Know more" to learn from. Both can be read again in the day's summary. Every question has a "report a mistake" link.
 - ✅ first try, 🟧 second try, 🟥 missed. The line can be shared and joins the daily result ([R-12](#r-12)). There are no points and no effect on streaks or rankings.
 - As with routes, the answer never reaches the player's device before the question is over ([D-07](#d-07)).
 
-The questions are in `data/questions.yaml`: 92 of them, enough for about a month. Each names its source. **None has been checked by a historian yet** ([Q-6](#q-6)).
+The questions are in `data/questions.yaml`: 115 of them, 24 about old names. That is enough for 37 days for adults, 25 for teenagers and 17 for children before one comes back. Each names its source. **None has been checked by a historian yet** ([Q-6](#q-6)).
 
 ## Non-goals
 

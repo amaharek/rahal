@@ -32,7 +32,7 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
   const titleOf = useGameTitle();
   const result = game.result;
   const today = game.mode === "daily" && game.map === "world";
-  const { questions } = useQuestions(today);
+  const { ages, questions } = useQuestions(today);
   useEffect(() => setPref("played", true), []);
   if (!result) return null;
 
@@ -84,7 +84,7 @@ export function ResultPanel({ game, nameOf, onAgain, children }: Props) {
 
       <ShareButtons text={text} main label={t("share.result")} />
 
-      {today && questions && !questions.done && (
+      {today && (ages === "" || (questions && !questions.done)) && (
         <Link href="/questions" className="btn w-full bg-tint">
           {t("questions.play")}
         </Link>

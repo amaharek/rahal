@@ -177,12 +177,12 @@ export type Challenge = {
 export type City = { city: string; name: string; country: string; at: [number, number] };
 export type Question = {
   id: string;
-  ask: "born" | "died" | "founded" | "capital" | "landmark" | "event" | "name";
+  ask: "born" | "died" | "founded" | "capital" | "landmark" | "event" | "name" | "was" | "before";
   about: string;
   choices: { id: string; name: string }[];
   /** Wrong cities, with how far the right one is and which way: 0 is north, 90 is east. */
   tries: (City & { km: number; way: number })[];
   /** Only once it was found, or both tries are used. */
-  answer: (City & { right: boolean; fact: string }) | null;
+  answer: (City & { right: boolean; fact: string; more: string }) | null;
 };
 export type Questions = { day: string; questions: Question[]; done: boolean; next_at: string };

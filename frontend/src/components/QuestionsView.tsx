@@ -6,7 +6,8 @@ import { Link } from "@/i18n/routing";
 import { count } from "@/lib/counting";
 import { useDate, useNumber } from "@/lib/numbers";
 import { usePlaces, useShapes } from "@/lib/places";
-import { questionMark, questionMarks, useQuestions } from "@/lib/questions";
+import { setPref } from "@/lib/prefs";
+import { questionMark, questionMarks, solution, useQuestions } from "@/lib/questions";
 import { siteUrl } from "@/lib/site";
 import type { Question, Questions } from "@/lib/types";
 import { Countdown } from "./Countdown";
@@ -21,11 +22,12 @@ export function QuestionsView() {
   const t = useTranslations();
   const n = useNumber();
   const writeDate = useDate();
-  const { questions: today, error, busy, answer, reopen } = useQuestions();
+  const { ages, questions: today, error, busy, answer, reopen } = useQuestions();
   /** The question on screen. Without a choice, the first one that is still open. */
   const [chosen, setChosen] = useState<number | null>(null);
   useEffect(() => count("open_questions"), []);
 
+  if (ages === "") return <HowOld />;
   if (!today) {
     return (
       <div className="page space-y-3">
@@ -89,6 +91,30 @@ export function QuestionsView() {
   );
 }
 
+/** Asked once, before the first question. The answer can be changed in the settings. */
+function HowOld() {
+  const t = useTranslations();
+  return (
+    <div className="page space-y-4">
+      <h1 className="font-bold text-2xl">{t("settings.ages.title")}</h1>
+      <p>{t("questions.ages")}</p>
+      <div className="grid gap-2">
+        {(["kids", "teens", "adults"] as const).map((ages) => (
+          <button
+            key={ages}
+            type="button"
+            className="btn"
+            data-ages={ages}
+            onClick={() => setPref("ages", ages)}
+          >
+            {t(`settings.ages.${ages}`)}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 function Asked({
   question,
   number,
@@ -111,13 +137,17 @@ function Asked({
   const { tries, answer } = question;
   const places = usePlaces("world");
   const latest = tries.at(-1);
+  // The choices are old names, and the question already says which city it is.
+  const naming = question.ask === "before";
   const wrong = new Set(tries.map((x) => x.city));
   // Once it is answered, the buttons that no longer matter make room for the map.
   const choices = question.choices.filter(
     (c) => !answer || c.id === answer.city || wrong.has(c.id),
   );
   const far = latest && (latest.km < 100 ? latest.km : Math.round(latest.km / 10) * 10);
-  const verdict = answer && (answer.right ? (tries.length ? "second" : "first") : "missed");
+  const verdict =
+    answer &&
+    (answer.right ? (tries.length ? "second" : "first") : naming ? "missedName" : "missed");
   return (
     <>
       <div>
@@ -159,11 +189,16 @@ function Asked({
       <div role="status" className="space-y-3">
         {!answer && latest && (
           <p data-testid="clue">
-            {t("questions.away", {
-              city: latest.name,
-              km: n(far ?? 0),
-              way: t(`questions.way.${WAYS[Math.round(latest.way / 45) % 8]}`),
-            })}{" "}
+            {naming
+              ? t("questions.other", {
+                  old: question.choices.find((c) => c.id === latest.city)?.name ?? "",
+                  city: latest.name,
+                })
+              : t("questions.away", {
+                  city: latest.name,
+                  km: n(far ?? 0),
+                  way: t(`questions.way.${WAYS[Math.round(latest.way / 45) % 8]}`),
+                })}{" "}
             <strong>{t("questions.again")}</strong>
           </p>
         )}
@@ -172,13 +207,20 @@ function Asked({
             <p className="font-bold text-lg">
               {t(`questions.${verdict}`)}{" "}
               <span className="text-brand">
-                {answer.name}
-                {t("list.comma")}
-                {places?.get(answer.country)?.name ?? "…"}
+                {solution(question)}
+                {!naming && `${t("list.comma")}${places?.get(answer.country)?.name ?? "…"}`}
               </span>
             </p>
             <p>{answer.fact}</p>
           </div>
+        )}
+        {answer && (
+          <section className="card space-y-1" aria-labelledby="more" data-testid="more">
+            <h2 id="more" className="font-semibold">
+              {t("questions.more")}
+            </h2>
+            <p>{answer.more}</p>
+          </section>
         )}
       </div>
 
@@ -198,7 +240,7 @@ function Asked({
 }
 
 /** Where the cities are: the tried ones, and in the end the right one with its country. */
-function CityMap({ question: { tries, answer } }: { question: Question }) {
+function CityMap({ question: { ask, tries, answer } }: { question: Question }) {
   const t = useTranslations("questions");
   const places = usePlaces("world");
   const countries = [...tries, ...(answer ? [answer] : [])].map((c) => c.country);
@@ -218,14 +260,14 @@ function CityMap({ question: { tries, answer } }: { question: Question }) {
   const pins = useMemo(
     () => [
       ...tries.map((x): Pin => {
-        const way = answer ? undefined : x.way;
+        const way = answer || ask === "before" ? undefined : x.way;
         return { id: x.city, at: x.at, name: x.name, look: "wrong", way };
       }),
       ...(answer
         ? [{ id: answer.city, at: answer.at, name: answer.name, look: "right" } satisfies Pin]
         : []),
     ],
-    [tries, answer],
+    [ask, tries, answer],
   );
   // The country first, or the map would jump when it arrives.
   if (!pins.length || !countries.every((id) => shapes[id])) return null;
@@ -256,10 +298,14 @@ function Summary({ today, onAgain }: { today: Questions; onAgain: () => void }) 
               <p className="flex items-center gap-2 font-semibold">
                 {mark && <MarkBadge mark={mark} small />}
                 <span>
-                  {q.about}: <span className="text-brand">{q.answer?.name}</span>
+                  {q.about}: <span className="text-brand">{solution(q)}</span>
                 </span>
               </p>
               <p className="text-soft">{q.answer?.fact}</p>
+              <details>
+                <summary className="py-2 font-semibold">{t("questions.more")}</summary>
+                <p>{q.answer?.more}</p>
+              </details>
             </li>
           );
         })}

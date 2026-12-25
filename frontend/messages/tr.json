@@ -168,6 +168,13 @@
       "note": "Her tahminden sonra kısa bir titreşim.",
       "on": "Evet",
       "off": "Hayır"
+    },
+    "ages": {
+      "title": "Kaç yaşındasın?",
+      "note": "Soruları yaşına göre seçeriz. Bugünün sorularına başladıysan değişiklik yarın geçerli olur.",
+      "kids": "12 yaşından küçük",
+      "teens": "12-17 yaş",
+      "adults": "18 yaş ve üstü"
     }
   },
   "feedback": {
@@ -192,7 +199,9 @@
     "data": "Sınırlar ve adlar Natural Earth (kamu malı), geoBoundaries (Irak Merkezi İstatistik Ofisi ve OCHA, CC BY 3.0 IGO) ve OpenStreetMap katılımcılarından (ODbL) gelir; bizim düzeltmelerimizle.",
     "othersTitle": "Diğer oyuncuların gördükleri",
     "others": "Sıralama, meydan okuma ve yarışlar takma adını, bayrağını ve sonuçlarını diğer oyunculara gösterir. Takma adı ve bayrağı sen seçersin; bunlardan birine katılmadıkça hiçbiri görünmez. E-postan hiçbir zaman gösterilmez.",
-    "gamesApp": "Puanlamak ve istatistiklerini göstermek için tahminlerini, cevaplarını ve sonuçlarını saklarız. Uygulama bu telefonda, oyunlarını tanıyan ve adını içermeyen bir anahtar tutar."
+    "gamesApp": "Puanlamak ve istatistiklerini göstermek için tahminlerini, cevaplarını ve sonuçlarını saklarız. Uygulama bu telefonda, oyunlarını tanıyan ve adını içermeyen bir anahtar tutar.",
+    "ageTitle": "Yaş grubun",
+    "age": "Yalnızca yaş grubunu sorarız, doğum tarihini asla sormayız ve bunu yalnızca sorularını seçmek için kullanırız. Cihazında ve her günün cevaplarıyla birlikte saklanır."
   },
   "help": {
     "title": "Nasıl oynanır",
@@ -530,13 +539,18 @@
       "capital": "Başkent hangi şehirdi?",
       "landmark": "Hangi şehirde?",
       "event": "Bu hangi şehirde oldu?",
-      "name": "Hangi şehir bu adla anılır?"
+      "name": "Hangi şehir bu adla anılır?",
+      "was": "Hangi şehrin eski adı buydu?",
+      "before": "Bu şehrin eski adı neydi?"
     },
     "away": "{city} değil. Doğru şehir {km} km uzakta, {way} yönünde.",
+    "other": "{old} değil. O, şu şehrin eski adı: {city}.",
     "again": "Bir hakkın daha var.",
     "first": "İlk seferde doğru!",
     "second": "Doğru!",
     "missed": "Şehir burası",
+    "missedName": "Eski adı buydu",
+    "more": "Daha fazlasını öğren",
     "next": "Sonraki soru",
     "finish": "Sonucum",
     "done": "Bugünlük bu kadar",
@@ -553,6 +567,7 @@
       "sw": "güneybatı",
       "w": "batı",
       "nw": "kuzeybatı"
-    }
+    },
+    "ages": "Böylece yaşına uygun sorular seçeriz. Bunu sonra Ayarlar'dan değiştirebilirsin."
   }
 }

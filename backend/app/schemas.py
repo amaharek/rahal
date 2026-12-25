@@ -317,6 +317,8 @@ class NewAnswer(Asked):
 
 
 class Choice(BaseModel):
+    """A city, or an old name. An old name's id says nothing about the city it belongs to."""
+
     id: str
     name: str
 
@@ -339,6 +341,7 @@ class AnswerOut(BaseModel):
     at: tuple[float, float]
     right: bool
     fact: str
+    more: str
 
 
 class QuestionOut(BaseModel):

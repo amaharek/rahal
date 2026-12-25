@@ -168,6 +168,13 @@
       "note": "A short buzz after each guess.",
       "on": "Yes",
       "off": "No"
+    },
+    "ages": {
+      "title": "How old are you?",
+      "note": "We choose questions to suit your age. If you have started today's questions, a change begins tomorrow.",
+      "kids": "Under 12",
+      "teens": "12 to 17",
+      "adults": "18 or older"
     }
   },
   "feedback": {
@@ -192,7 +199,9 @@
     "data": "Borders and names come from Natural Earth (public domain), geoBoundaries (Iraq Central Statistics Office and OCHA, CC BY 3.0 IGO) and OpenStreetMap contributors (ODbL), with changes of our own.",
     "othersTitle": "What other players see",
     "others": "Rankings, challenges and races show your nickname, your flag and your results to other players. You choose the nickname and flag, and none of this happens until you join one of them. Your email is never shown.",
-    "gamesApp": "We save your guesses, answers and results to score them and show your stats. The app keeps a key on this phone that recognises your games and does not hold your name."
+    "gamesApp": "We save your guesses, answers and results to score them and show your stats. The app keeps a key on this phone that recognises your games and does not hold your name.",
+    "ageTitle": "Your age group",
+    "age": "We ask only for an age group, never a birth date, and use it only to choose your questions. It is kept on your device and with each day's answers."
   },
   "help": {
     "title": "How to play",
@@ -530,13 +539,18 @@
       "capital": "Which city was the capital?",
       "landmark": "Which city is it in?",
       "event": "Which city did it happen in?",
-      "name": "Which city is known by this name?"
+      "name": "Which city is known by this name?",
+      "was": "Which city used to have this name?",
+      "before": "What was this city called before?"
     },
     "away": "Not {city}. The right city is {km} km away, to the {way}.",
+    "other": "Not {old}. That is the old name of {city}.",
     "again": "You have one more try.",
     "first": "Right first time!",
     "second": "Right!",
     "missed": "This is the city",
+    "missedName": "This was the old name",
+    "more": "Know more",
     "next": "Next question",
     "finish": "My result",
     "done": "Done for today",
@@ -553,6 +567,7 @@
       "sw": "south-west",
       "w": "west",
       "nw": "north-west"
-    }
+    },
+    "ages": "So that we can choose questions to suit your age. You can change it later in Settings."
   }
 }
